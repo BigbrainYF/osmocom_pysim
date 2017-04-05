@@ -29,7 +29,7 @@ class SimCardCommands(object):
 	def __init__(self, transport):
 		self._tp = transport;
 		self._cla_byte = "a0"
-		self._sel_ctrl = "0000"
+		self.sel_ctrl = "0000"
 
 	@property
 	def cla_byte(self):
@@ -48,7 +48,7 @@ class SimCardCommands(object):
 	def select_file(self, dir_list):
 		rv = []
 		for i in dir_list:
-			data, sw = self._tp.send_apdu_checksw(self.cla_byte + "a4" + self._sel_ctrl + "02" + i)
+			data, sw = self._tp.send_apdu_checksw(self.cla_byte + "a4" + self.sel_ctrl + "02" + i)
 			rv.append(data)
 		return rv
 
