@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1a622d24_b95d574b",
+        "filename": "pySim/commands.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2017-04-06T11:55:58Z",
+      "side": 1,
+      "message": "this underscore would have been fine in the sense of initializing the internal _sel_ctrl value. But if it works like this then I\u0027m fine.",
+      "revId": "4146086d2fd2e1ffae06dfa5c1dece3b742e7648",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    }
+  ]
+}
