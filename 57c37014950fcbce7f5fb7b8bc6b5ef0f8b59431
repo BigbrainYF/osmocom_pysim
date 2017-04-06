@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "1a622d24_f31ff0b5",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 428,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2017-04-06T07:54:11Z",
+      "side": 1,
+      "message": "I have implemented the methods in order to be some sort of complete. There is also a get/set for cla_byte, ans from what I can see it is also not used. Maybe remove both?",
+      "parentUuid": "1a622d24_73fe406d",
+      "revId": "57c37014950fcbce7f5fb7b8bc6b5ef0f8b59431",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1a622d24_53034473",
         "filename": "pySim/commands.py",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2017-03-31T11:52:44Z",
       "side": 1,
       "message": "this also doesn\u0027t use sel_ctrl()",
+      "revId": "57c37014950fcbce7f5fb7b8bc6b5ef0f8b59431",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1a622d24_f9922ff5",
+        "filename": "pySim/commands.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2017-04-06T07:54:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1a622d24_53034473",
       "revId": "57c37014950fcbce7f5fb7b8bc6b5ef0f8b59431",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": false
