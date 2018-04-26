@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9a80dd14_6404e315",
+        "filename": "pySim/cards.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 706,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2018-04-26T09:19:38Z",
+      "side": 1,
+      "message": "ws",
+      "revId": "6f4fda2d64afef2e9d85ea2443d70c281a91149b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    }
+  ]
+}
