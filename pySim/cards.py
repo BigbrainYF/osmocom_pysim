@@ -84,7 +84,7 @@ class Card(object):
 		return sw
 
 	def update_smsp(self, smsp):
-		data, sw = self._scc.update_record(EF['SMSP'], 1, rpad(smsp, 84))
+		data, sw = self._scc.update_record(EF['SMSP'], 1, rpad(smsp, 84), True)
 		return sw
 
 	def read_spn(self):
