@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "de6f32c3_ebd47c1b",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2018-06-13T11:19:11Z",
+      "side": 1,
+      "message": "normally a \"*\" means \"absent or any value\", whereas a \"?\" means \"present but any value\". Not really important, but I think \"?\" would be better here",
+      "revId": "b1fdecd6c346d8cc5700df8622d8fc065a7b8377",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    }
+  ]
+}
