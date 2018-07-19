@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8aa472c9_da4ff354",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2018-07-19T15:09:29Z",
+      "side": 1,
+      "message": "my package manger says that the package is called \"python-pip\"",
+      "revId": "e110a495b4edbc13da06a33cee885481cac83074",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    }
+  ]
+}
