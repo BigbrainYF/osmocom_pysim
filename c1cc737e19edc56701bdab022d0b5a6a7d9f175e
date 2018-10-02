@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "01c66ccd_75463063",
+        "filename": "pySim-prog.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2018-10-02T18:01:05Z",
+      "side": 1,
+      "message": "\"If it starts with a \u0027+\u0027, Type-of-Number is programmed as \u0027international\u0027\" ?\n\n... is \"SMSP\" correct?",
+      "revId": "c1cc737e19edc56701bdab022d0b5a6a7d9f175e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8fdc456a_ce7baa36",
         "filename": "pySim-prog.py",
         "patchSetId": 1
@@ -13,6 +30,23 @@
       "writtenOn": "2018-10-02T17:59:23Z",
       "side": 1,
       "message": "cosmetic: the rest of the file is indented by tabs, the new lines by spaces",
+      "revId": "c1cc737e19edc56701bdab022d0b5a6a7d9f175e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7bb41b4_eae25940",
+        "filename": "pySim-prog.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 329,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2018-10-02T18:01:05Z",
+      "side": 1,
+      "message": "\"and optionally start with a \u0027+\u0027\" ?",
       "revId": "c1cc737e19edc56701bdab022d0b5a6a7d9f175e",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": false
