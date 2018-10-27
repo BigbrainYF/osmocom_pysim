@@ -73,6 +73,7 @@ if __name__ == '__main__':
 
 	# Parse options
 	opts = parse_options()
+	print(opts)
 
 	# Init card reader driver
 	if opts.pcsc_dev is not None:
