@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "684195bc_cae7c0b4",
+        "filename": "pySim/utils_test.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2018-12-11T12:00:24Z",
+      "side": 1,
+      "message": "(whitespace)",
+      "revId": "0f14900a74a725eb5e86655cf48c0935ae0d38e6",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
