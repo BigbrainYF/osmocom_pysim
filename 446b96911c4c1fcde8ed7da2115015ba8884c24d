@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a7ab38b1_7e5987a5",
+        "filename": "pySim-read.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2019-01-03T11:58:36Z",
+      "side": 1,
+      "message": "You\u0027re replacing tabs with spaces.",
+      "range": {
+        "startLine": 98,
+        "startChar": 0,
+        "endLine": 98,
+        "endChar": 8
+      },
+      "revId": "446b96911c4c1fcde8ed7da2115015ba8884c24d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    }
+  ]
+}
