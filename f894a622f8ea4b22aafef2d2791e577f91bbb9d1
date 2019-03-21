@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bf7b1d71_fd3cb72d",
+        "filename": "pySim/cards.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2019-03-21T17:02:17Z",
+      "side": 1,
+      "message": "You\u0027re overwriting the other sel_ctrl here, is that intended?\n\nDoes this break other stuff? Or remove the line above?",
+      "revId": "f894a622f8ea4b22aafef2d2791e577f91bbb9d1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    }
+  ]
+}
