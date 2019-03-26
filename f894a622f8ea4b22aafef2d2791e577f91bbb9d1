@@ -16,6 +16,24 @@
       "revId": "f894a622f8ea4b22aafef2d2791e577f91bbb9d1",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ac3d66ab_18667372",
+        "filename": "pySim/cards.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2019-03-26T10:05:03Z",
+      "side": 1,
+      "message": "During my tests it did not break anything.\n\nThe 0004 makes the card placing a report of the file properties in the buffer, we can then use a GET RESPONSE command to fetch this data to figure out the file length.\n\n(in the old days of normal SIMs things were much easier, the length was returned by default along with some other parameters, also no TLV parsing was necessary)",
+      "parentUuid": "bf7b1d71_fd3cb72d",
+      "revId": "f894a622f8ea4b22aafef2d2791e577f91bbb9d1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
