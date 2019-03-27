@@ -34,6 +34,24 @@
       "revId": "f894a622f8ea4b22aafef2d2791e577f91bbb9d1",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f3e0ef2_3df0cf6c",
+        "filename": "pySim/cards.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2019-03-27T07:23:38Z",
+      "side": 1,
+      "message": "Daniel\u0027s point remains: You\u0027re first setting the variable to 000C and then overwriting it with 0004.  Just remove the first [bogus] assignment for cleanliness. Thanks!",
+      "parentUuid": "ac3d66ab_18667372",
+      "revId": "f894a622f8ea4b22aafef2d2791e577f91bbb9d1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
