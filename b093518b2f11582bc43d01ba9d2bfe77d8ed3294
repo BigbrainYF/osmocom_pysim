@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8dbc5cc0_dc91c136",
+        "filename": "pySim/cards.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2019-03-27T07:27:13Z",
+      "side": 1,
+      "message": "so this is part of the generic \"card\" class...",
+      "revId": "b093518b2f11582bc43d01ba9d2bfe77d8ed3294",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d8d25224_5de0896c",
+        "filename": "pySim/cards.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 603,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2019-03-27T07:27:13Z",
+      "side": 1,
+      "message": "but it\u0027s used only from the sysmoUSIM-SJS1 specicic code.  However, the other cards likely have exactly the same problem.  I hope there\u0027s nothing card-model specific about writing EF.AD (a standard file) and hence I would assume we can simply make this common to all card typeS?  If there are cards where writing the file is not allowed, then we have to at least copy this block to all cards that do support it.",
+      "revId": "b093518b2f11582bc43d01ba9d2bfe77d8ed3294",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    }
+  ]
+}
