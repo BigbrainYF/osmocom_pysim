@@ -119,9 +119,16 @@ class Card(object):
 		return sw
 
 	def update_ad(self, mnc):
+                #See also: 3GPP TS 31.102, chapter 4.2.18
+                mnclen = len(str(mnc))
+                if mnclen == 1:
+                        mnclen = 2
+                if mnclen > 3:
+			raise RuntimeError('unable to calculate proper mnclen')
+
 	        data = self._scc.read_binary(EF['AD'], length=None, offset=0)
                 size = len(data[0])/2
-                content = data[0][0:6] + "%02X" % len(str(mnc))
+                content = data[0][0:6] + "%02X" % mnclen
 		data, sw = self._scc.update_binary(EF['AD'], content)
 		return sw
 
