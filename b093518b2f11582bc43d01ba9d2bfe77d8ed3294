@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "8cbd72f9_48f560cb",
+        "filename": "pySim/cards.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2019-04-01T14:43:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8dbc5cc0_dc91c136",
+      "revId": "b093518b2f11582bc43d01ba9d2bfe77d8ed3294",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d8d25224_5de0896c",
         "filename": "pySim/cards.py",
         "patchSetId": 3
@@ -30,6 +48,24 @@
       "writtenOn": "2019-03-27T07:27:13Z",
       "side": 1,
       "message": "but it\u0027s used only from the sysmoUSIM-SJS1 specicic code.  However, the other cards likely have exactly the same problem.  I hope there\u0027s nothing card-model specific about writing EF.AD (a standard file) and hence I would assume we can simply make this common to all card typeS?  If there are cards where writing the file is not allowed, then we have to at least copy this block to all cards that do support it.",
+      "revId": "b093518b2f11582bc43d01ba9d2bfe77d8ed3294",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "db7323ef_93dda3eb",
+        "filename": "pySim/cards.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 603,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2019-04-01T14:43:27Z",
+      "side": 1,
+      "message": "The file is specified by 3GPP TS 31.102, chapter 4.2.18. However this is an USIM spec. That probably also explains why fakemagicsim and sysmo-usim-gr1 have short files. (I have now also added the writing EF.AD for wavemobile-sim in #13478.)",
+      "parentUuid": "d8d25224_5de0896c",
       "revId": "b093518b2f11582bc43d01ba9d2bfe77d8ed3294",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": false
