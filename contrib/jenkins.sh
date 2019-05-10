@@ -13,7 +13,6 @@ virtualenv -p python2 venv --system-site-packages
 . venv/bin/activate
 pip install pytlv
 
-cp -a "$HOME/pysim-testdata/" pysim-testdata/
 cd pysim-testdata
 ../tests/pysim-test.sh
 
