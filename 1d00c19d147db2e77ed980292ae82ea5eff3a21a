@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "849cc9a9_b4ff7928",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 572,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2019-09-02T11:47:57Z",
+      "side": 1,
+      "message": "I think this should be: self._scc.verify_chv(0x0A, h2b(p[\u0027adm1\u0027]))\n\nThis also explains the problems with sysmo-usim-tool. The authentication here fails, and then the tests for sysmo-usim-tool also block because sysmo-usim-tool detects that only 2 or less authentication attempts are left. PySim won\u0027t complain, after the 3rd run of the test the card will lock down.",
+      "revId": "1d00c19d147db2e77ed980292ae82ea5eff3a21a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
