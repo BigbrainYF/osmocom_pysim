@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f48820b6_48b634f1",
+        "filename": "pySim-prog.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 625,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2019-09-09T08:47:49Z",
+      "side": 1,
+      "message": "This is redundant as you change first at the end of the loop in line 753. The change here has no effect",
+      "revId": "da33b64c86acf407b8c3e8432710b6c2cadbd386",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2cefa5d8_55257dac",
+        "filename": "pySim-prog.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 653,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2019-09-09T08:47:49Z",
+      "side": 1,
+      "message": "First will always be False here (I know, this was true before your patch as well, just became more visible with the refactoring)",
+      "revId": "da33b64c86acf407b8c3e8432710b6c2cadbd386",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8a582db0_34e87ff1",
+        "filename": "pySim-prog.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 659,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2019-09-09T08:47:49Z",
+      "side": 1,
+      "message": "Same. First will always be False here",
+      "revId": "da33b64c86acf407b8c3e8432710b6c2cadbd386",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fb3e1e02_4507d883",
+        "filename": "pySim-prog.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 673,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2019-09-09T08:47:49Z",
+      "side": 1,
+      "message": "Sorry, nothing you introduced, but this looks really weird and redundant.\nI hope opts.dry_run hasn\u0027t change from line 670 to here. If it was False there it can\u0027t be True here.",
+      "revId": "da33b64c86acf407b8c3e8432710b6c2cadbd386",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "71d4aa54_053a9fbd",
+        "filename": "pySim/card_handler.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2019-09-09T08:47:49Z",
+      "side": 1,
+      "message": "Is there a reason you are using os._exit() instead of sys.exit()? Unless you really need the properties of os._exit() (not flushing stdio, no cleanup) sys.exit() is probably the better choice.",
+      "revId": "da33b64c86acf407b8c3e8432710b6c2cadbd386",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
