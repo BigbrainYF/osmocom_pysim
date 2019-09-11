@@ -127,7 +127,7 @@ def parse_options():
 		)
 	parser.add_option("--acc", dest="acc",
 			help="Set ACC bits (Access Control Code). not all card types are supported",
-                )
+		)
 	parser.add_option("--read-imsi", dest="read_imsi", action="store_true",
 			help="Read the IMSI from the CARD", default=False
 		)
@@ -170,8 +170,8 @@ def parse_options():
 			print kls.name
 		sys.exit(0)
 
-        if options.probe:
-                return options
+	if options.probe:
+		return options
 
 	if options.source == 'csv':
 		if (options.imsi is None) and (options.batch_mode is False) and (options.read_imsi is False) and (options.read_iccid is False):
@@ -393,7 +393,7 @@ def gen_parameters(opts):
 		else:
 			raise ValueError("PIN-ADM needs to be <=8 digits (ascii)")
 
-        if opts.pin_adm_hex is not None:
+	if opts.pin_adm_hex is not None:
 		if len(opts.pin_adm_hex) == 16:
 			pin_adm = opts.pin_adm_hex
 			# Ensure that it's hex-encoded
@@ -452,8 +452,8 @@ def _read_params_csv(opts, iccid=None, imsi=None):
 	f = open(opts.read_csv, 'r')
 	cr = csv.DictReader(f)
 	i = 0
-        if not 'iccid' in cr.fieldnames:
-            raise Exception("CSV file in wrong format!")
+	if not 'iccid' in cr.fieldnames:
+	    raise Exception("CSV file in wrong format!")
 	for row in cr:
 		if opts.num is not None and opts.read_iccid is False and opts.read_imsi is False:
 			if opts.num == i:
@@ -648,9 +648,9 @@ if __name__ == '__main__':
 				else:
 					sys.exit(-1)
 
-                        # Probe only
-                        if opts.probe:
-                                break;
+			# Probe only
+			if opts.probe:
+				break;
 
 			# Erase if requested
 			if opts.erase:
@@ -662,8 +662,8 @@ if __name__ == '__main__':
 		if opts.source == 'cmdline':
 			cp = gen_parameters(opts)
 		elif opts.source == 'csv':
-                        imsi = None
-                        iccid = None
+			imsi = None
+			iccid = None
 			if opts.read_iccid:
 				if opts.dry_run:
 					# Connect transport
@@ -671,8 +671,8 @@ if __name__ == '__main__':
 					sl.wait_for_card(newcardonly=not first)
 				(res,_) = scc.read_binary(['3f00', '2fe2'], length=10)
 				iccid = dec_iccid(res)
-                                print iccid
-                        elif opts.read_imsi:
+				print iccid
+			elif opts.read_imsi:
 				if opts.dry_run:
 					# Connect transport
 					print "Insert card now (or CTRL-C to cancel)"
