@@ -127,7 +127,7 @@ def parse_options():
 		)
 	parser.add_option("--acc", dest="acc",
 			help="Set ACC bits (Access Control Code). not all card types are supported",
-                )
+		)
 	parser.add_option("--read-imsi", dest="read_imsi", action="store_true",
 			help="Read the IMSI from the CARD", default=False
 		)
@@ -167,11 +167,11 @@ def parse_options():
 
 	if options.type == 'list':
 		for kls in _cards_classes:
-			print kls.name
+			print(kls.name)
 		sys.exit(0)
 
-        if options.probe:
-                return options
+	if options.probe:
+		return options
 
 	if options.source == 'csv':
 		if (options.imsi is None) and (options.batch_mode is False) and (options.read_imsi is False) and (options.read_iccid is False):
@@ -393,7 +393,7 @@ def gen_parameters(opts):
 		else:
 			raise ValueError("PIN-ADM needs to be <=8 digits (ascii)")
 
-        if opts.pin_adm_hex is not None:
+	if opts.pin_adm_hex is not None:
 		if len(opts.pin_adm_hex) == 16:
 			pin_adm = opts.pin_adm_hex
 			# Ensure that it's hex-encoded
@@ -452,8 +452,8 @@ def _read_params_csv(opts, iccid=None, imsi=None):
 	f = open(opts.read_csv, 'r')
 	cr = csv.DictReader(f)
 	i = 0
-        if not 'iccid' in cr.fieldnames:
-            raise Exception("CSV file in wrong format!")
+	if not 'iccid' in cr.fieldnames:
+	    raise Exception("CSV file in wrong format!")
 	for row in cr:
 		if opts.num is not None and opts.read_iccid is False and opts.read_imsi is False:
 			if opts.num == i:
@@ -534,7 +534,7 @@ def init_batch(opts):
 
 	for k in BATCH_INCOMPATIBLE:
 		if getattr(opts, k):
-			print "Incompatible option with batch_state: %s" % (k,)
+			print("Incompatible option with batch_state: %s" % (k,))
 			sys.exit(-1)
 
 	# Don't load state if there is none ...
@@ -542,7 +542,7 @@ def init_batch(opts):
 		return
 
 	if not os.path.isfile(opts.batch_state):
-		print "No state file yet"
+		print("No state file yet")
 		return
 
 	# Get stored data
@@ -575,12 +575,12 @@ def card_detect(opts, scc):
 		for kls in _cards_classes:
 			card = kls.autodetect(scc)
 			if card:
-				print "Autodetected card type: %s" % card.name
+				print("Autodetected card type: %s" % card.name)
 				card.reset()
 				break
 
 		if card is None:
-			print "Autodetection failed"
+			print(Autodetection failed")
 			return
 
 		if opts.type == "auto_once":
@@ -632,7 +632,7 @@ if __name__ == '__main__':
 
 		if opts.dry_run is False:
 			# Connect transport
-			print "Insert card now (or CTRL-C to cancel)"
+			print("Insert card now (or CTRL-C to cancel)")
 			sl.wait_for_card(newcardonly=not first)
 
 		# Not the first anymore !
@@ -648,13 +648,13 @@ if __name__ == '__main__':
 				else:
 					sys.exit(-1)
 
-                        # Probe only
-                        if opts.probe:
-                                break;
+			# Probe only
+			if opts.probe:
+				break;
 
 			# Erase if requested
 			if opts.erase:
-				print "Formatting ..."
+				print("Formatting ...")
 				card.erase()
 				card.reset()
 
@@ -662,20 +662,20 @@ if __name__ == '__main__':
 		if opts.source == 'cmdline':
 			cp = gen_parameters(opts)
 		elif opts.source == 'csv':
-                        imsi = None
-                        iccid = None
+			imsi = None
+			iccid = None
 			if opts.read_iccid:
 				if opts.dry_run:
 					# Connect transport
-					print "Insert card now (or CTRL-C to cancel)"
+					print("Insert card now (or CTRL-C to cancel)")
 					sl.wait_for_card(newcardonly=not first)
 				(res,_) = scc.read_binary(['3f00', '2fe2'], length=10)
 				iccid = dec_iccid(res)
-                                print iccid
-                        elif opts.read_imsi:
+				print(iccid)
+			elif opts.read_imsi:
 				if opts.dry_run:
 					# Connect transport
-					print "Insert card now (or CTRL-C to cancel)"
+					print("Insert card now (or CTRL-C to cancel)")
 					sl.wait_for_card(newcardonly=not first)
 				(res,_) = scc.read_binary(EF['IMSI'])
 				imsi = swap_nibbles(res)[3:]
@@ -683,17 +683,17 @@ if __name__ == '__main__':
 				imsi = opts.imsi
 			cp = read_params_csv(opts, imsi=imsi, iccid=iccid)
 		if cp is None:
-			print "Error reading parameters\n"
+			print("Error reading parameters\n")
 			sys.exit(2)
 		print_parameters(cp)
 
 		if opts.dry_run is False:
 			# Program the card
-			print "Programming ..."
+			print("Programming ...")
 			if opts.dry_run is not True:
 				card.program(cp)
 		else:
-			print "Dry Run: NOT PROGRAMMING!"
+			print("Dry Run: NOT PROGRAMMING!")
 
 		# Write parameters permanently
 		write_parameters(opts, cp)
@@ -704,7 +704,7 @@ if __name__ == '__main__':
 		save_batch(opts)
 
 		# Done for this card and maybe for everything ?
-		print "Done !\n"
+		print("Done !\n")
 
 		if not opts.batch_mode:
 			done = True
