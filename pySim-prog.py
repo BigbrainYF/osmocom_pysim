@@ -708,6 +708,13 @@ if __name__ == '__main__':
 	# Create command layer
 	scc = SimCardCommands(transport=sl)
 
+	# If we use a CSV file as data input, check if the CSV file exists.
+	print "Using CSV file as data input: " + str(opts.read_csv)
+	if opts.source == 'csv':
+		if not os.path.isfile(opts.read_csv):
+			print "CSV file not found!"
+			sys.exit(1)
+
 	# Batch mode init
 	init_batch(opts)
 
