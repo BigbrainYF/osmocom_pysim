@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2a6a63b1_88211546",
+        "filename": "pySim/card_handler.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2019-09-12T12:36:13Z",
+      "side": 1,
+      "message": "safe_load might be the better choice here (especially if the input is untrusted.\nBut I\u0027m not sure if we care since the file comes from the user anyway.",
+      "revId": "c5b422e2ca59869ab130225dd7f48596805dc143",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
