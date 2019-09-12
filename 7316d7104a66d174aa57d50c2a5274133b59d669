@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "45b98526_1f59db15",
+        "filename": "pySim-prog.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2019-09-12T20:46:45Z",
+      "side": 1,
+      "message": "Huh, still spaces here.",
+      "range": {
+        "startLine": 456,
+        "startChar": 1,
+        "endLine": 456,
+        "endChar": 5
+      },
+      "revId": "7316d7104a66d174aa57d50c2a5274133b59d669",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
