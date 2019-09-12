@@ -23,14 +23,17 @@
 
 from __future__ import absolute_import
 
-import exceptions
+try:
+        # This if for compatibility with python 2 and 3
+	from exceptions import Exception
+except:
+        pass
 
-
-class NoCardError(exceptions.Exception):
+class NoCardError(Exception):
 	pass
 
-class ProtocolError(exceptions.Exception):
+class ProtocolError(Exception):
 	pass
 
-class ReaderError(exceptions.Exception):
+class ReaderError(Exception):
 	pass
