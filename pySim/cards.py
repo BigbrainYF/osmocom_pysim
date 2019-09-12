@@ -90,7 +90,7 @@ class Card(object):
 		# get size and write EF.OPLMNwAcT
 	        data = self._scc.read_binary(EF['OPLMNwAcT'], length=None, offset=0)
                 size = len(data[0])/2
-		hplmn = enc_plmn(mcc, mnc)
+		hplmn = enc_plmn(int(mcc), int(mnc))
 		content = hplmn + access_tech
 		data, sw = self._scc.update_binary(EF['OPLMNwAcT'], content + 'ffffff0000' * (size/5-1))
 		return sw
@@ -102,7 +102,7 @@ class Card(object):
 		# get size and write EF.PLMNwAcT
 	        data = self._scc.read_binary(EF['PLMNwAcT'], length=None, offset=0)
                 size = len(data[0])/2
-		hplmn = enc_plmn(mcc, mnc)
+		hplmn = enc_plmn(int(mcc), int(mnc))
 		content = hplmn + access_tech
 		data, sw = self._scc.update_binary(EF['PLMNwAcT'], content + 'ffffff0000' * (size/5-1))
 		return sw
@@ -110,7 +110,7 @@ class Card(object):
         def update_plmnsel(self, mcc, mnc):
 	        data = self._scc.read_binary(EF['PLMNsel'], length=None, offset=0)
                 size = len(data[0])/2
-		hplmn = enc_plmn(mcc, mnc)
+		hplmn = enc_plmn(int(mcc), int(mnc))
 		data, sw = self._scc.update_binary(EF['PLMNsel'], hplmn + 'ff' * (size-3))
 		return sw
 
@@ -200,7 +200,7 @@ class _MagicSimBase(Card):
 		self._scc.select_file(['3f00', '7f4d'])
 
 		# Home PLMN in PLMN_Sel format
-		hplmn = enc_plmn(p['mcc'], p['mnc'])
+		hplmn = enc_plmn(int(p['mcc']), int(p['mnc']))
 
 		# Operator name ( 3f00/7f4d/8f0c )
 		self._scc.update_record(self._files['name'][0], 2,
@@ -244,7 +244,7 @@ class _MagicSimBase(Card):
 		r = self._scc.select_file(['3f00', '7f20', '6f30'])
 		tl = int(r[-1][4:8], 16)
 
-		hplmn = enc_plmn(p['mcc'], p['mnc'])
+		hplmn = enc_plmn(int(p['mcc']), int(p['mnc']))
 		self._scc.update_binary('6f30', hplmn + 'ff' * (tl-3))
 
 	def erase(self):
@@ -330,7 +330,7 @@ class FakeMagicSim(Card):
 		r = self._scc.select_file(['3f00', '7f20', '6f30'])
 		tl = int(r[-1][4:8], 16)
 
-		hplmn = enc_plmn(p['mcc'], p['mnc'])
+		hplmn = enc_plmn(int(p['mcc']), int(p['mnc']))
 		self._scc.update_binary('6f30', hplmn + 'ff' * (tl-3))
 
 		# Get total number of entries and entry size
@@ -405,7 +405,7 @@ class GrcardSim(Card):
 		# EF.HPLMN
 		r = self._scc.select_file(['3f00', '7f20', '6f30'])
 		size = int(r[-1][4:8], 16)
-		hplmn = enc_plmn(p['mcc'], p['mnc'])
+		hplmn = enc_plmn(int(p['mcc']), int(p['mnc']))
 		self._scc.update_binary('6f30', hplmn + 'ff' * (size-3))
 
 		# EF.SPN (Service Provider Name)
@@ -523,7 +523,7 @@ class SysmoSIMgr2(Card):
 		# get size and write EF.HPLMN
 		r = self._scc.select_file(['6f30'])
 		size = int(r[-1][4:8], 16)
-		hplmn = enc_plmn(p['mcc'], p['mnc'])
+		hplmn = enc_plmn(int(p['mcc']), int(p['mnc']))
 		self._scc.update_binary('6f30', hplmn + 'ff' * (size-3))
 
 		# set COMP128 version 0 in proprietary file
