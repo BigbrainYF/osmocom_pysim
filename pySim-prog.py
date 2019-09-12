@@ -1,4 +1,4 @@
-#!/usr/bin/env python2
+#!/usr/bin/env python3
 
 #
 # Utility to deal with sim cards and program the 'magic' ones easily
@@ -606,7 +606,7 @@ def card_detect(opts, scc):
 				break
 
 		if card is None:
-			print(Autodetection failed")
+			print("Autodetection failed")
 			return
 
 		if opts.type == "auto_once":
