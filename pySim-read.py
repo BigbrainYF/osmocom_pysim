@@ -114,6 +114,32 @@ if __name__ == '__main__':
 	else:
 		print("IMSI: Can't read, response code = %s" % (sw,))
 
+	# EF.SST
+	(res, sw) = scc.read_binary(EF['SST'])
+	if sw == '9000':
+		swapped = swap_nibbles(res)
+		print("USIM Service Table: %s" % swapped)
+		if len(res) >= 24:
+			byte12 = int(swapped[(12*2) - 2:(12*2)], 16)
+			service96 = (byte12&0x80 == 0x80)
+			print("Service 96 - Non-Access Stratum configuration by USIM: %s" % service96)
+			service95 = (byte12&0x40 == 0x40)
+			print("Service 95 - Support of UICC access to IMS: %s" % service95)
+			service93 = (byte12&0x10 == 0x10)
+			print("Service 93 - Communication Control for IMS by USIM: %s" % service93)
+		if len(res) >= 6:
+			byte3 = int(swapped[(3*2) - 2:(3*2)], 16)
+			service21 = (byte3&0x10 == 0x10)
+			print("Service 21 - MSISDN: %s" % service21)
+		if len(res) >= 10:
+			byte5 = int(swapped[(5*2) - 2:(5*2)], 16)
+			service34 = (byte5&0x02 == 0x02)
+			service35 = (byte5&0x04 == 0x04)
+			print("Service 34 - Enabled Services Table: %s" % service34)
+			print("Service 35 - APN Control List (ACL): %s" % service35)
+	else:
+		print("USIM Service Table: Can't read, response code = %s" % (sw,))
+
 	# EF.SMSP
 	(res, sw) = scc.read_record(['3f00', '7f10', '6f42'], 1)
 	if sw == '9000':
