@@ -76,8 +76,10 @@ class Card(object):
 		access_tech = 'FFFF' # All technologues selected, even Reserved for Future Use ones
 		"""
 		# get size and write EF.HPLMNwAcT
-		r = self._scc.select_file(EF['HPLMNwAcT'])
-		size = int(r[-1][4:8], 16)
+		#r = self._scc.select_file(EF['HPLMNwAcT'])
+		#size = int(r[-1][4:8], 16)
+		data = self._scc.read_binary(EF['HPLMNwAcT'], length=None, offset=0)
+		size = len(data[0])/2
 		hplmn = enc_plmn(mcc, mnc)
 		content = hplmn + access_tech
 		data, sw = self._scc.update_binary(EF['HPLMNwAcT'], content + 'ffffff0000' * (size/5-1))
@@ -85,7 +87,11 @@ class Card(object):
 
 	def update_oplmn_act(self, mcc, mnc, access_tech='FFFF'):
 		"""
+<<<<<<< HEAD
 		See note in update_hplmn_act()
+=======
+				See note in update_hplmn_act()
+>>>>>>> Fixed messy indentation and added ability to write HPLMN_ACT in Sysmocom Card
 		"""
 		# get size and write EF.OPLMNwAcT
 		data = self._scc.read_binary(EF['OPLMNwAcT'], length=None, offset=0)
@@ -97,7 +103,11 @@ class Card(object):
 
 	def update_plmn_act(self, mcc, mnc, access_tech='FFFF'):
 		"""
+<<<<<<< HEAD
 		See note in update_hplmn_act()
+=======
+				See note in update_hplmn_act()
+>>>>>>> Fixed messy indentation and added ability to write HPLMN_ACT in Sysmocom Card
 		"""
 		# get size and write EF.PLMNwAcT
 		data = self._scc.read_binary(EF['PLMNwAcT'], length=None, offset=0)
@@ -122,7 +132,11 @@ class Card(object):
 		#See also: 3GPP TS 31.102, chapter 4.2.18
 		mnclen = len(str(mnc))
 		if mnclen == 1:
+<<<<<<< HEAD
 			mnclen = 2
+=======
+				mnclen = 2
+>>>>>>> Fixed messy indentation and added ability to write HPLMN_ACT in Sysmocom Card
 		if mnclen > 3:
 			raise RuntimeError('unable to calculate proper mnclen')
 
@@ -175,7 +189,7 @@ class _MagicSimBase(Card):
 	each possible provider uses a specific record number in each EF. The
 	indexes used are ( where N is the number of providers supported ) :
 	 - [2 .. N+1] for the operator name
-     - [1 .. N] for the programable EFs
+	 - [1 .. N] for the programable EFs
 
 	* 3f00/7f4d/8f0c : Operator Name
 
@@ -636,6 +650,12 @@ class SysmoUSIMSJS1(Card):
 			sw = self.update_oplmn_act(p['mcc'], p['mnc'])
 			if sw != '9000':
 				print("Programming OPLMNwAcT failed with code %s"%sw)
+
+		# EF.HPLMNwAcT
+		if p.get('mcc') and p.get('mnc'):
+			sw = self.update_hplmn_act(p['mcc'], p['mnc'])
+			if sw != '9000':
+				print("Programming HPLMNwAcT failed with code %s"%sw)
 
 		# EF.AD
 		if p.get('mcc') and p.get('mnc'):
