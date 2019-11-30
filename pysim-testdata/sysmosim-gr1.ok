@@ -2,6 +2,10 @@ Using PC/SC reader (dev=3) interface
 Reading ...
 ICCID: 1122334455667788990
 IMSI: 001010000000102
+USIM Service Table: fff3fff0f00000300000
+Service 21 - MSISDN: True
+Service 34 - Enabled Services Table: False
+Service 35 - APN Control List (ACL): False
 SMSP: ffffffffffffffffffffffffe1ffffffffffffffffffffffff0581005155f5ffffffffffff000000
 SPN: 
 Display HPLMN: False
