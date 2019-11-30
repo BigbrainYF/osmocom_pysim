@@ -114,6 +114,18 @@ if __name__ == '__main__':
 	else:
 		print("IMSI: Can't read, response code = %s" % (sw,))
 
+	# EF.SST
+	(res, sw) = scc.read_binary(EF['SST'])
+	if sw == '9000':
+		# print("USIM Service Table: %s" % res)
+		if len(res) >= 23:
+			swapped = swap_nibbles(res)
+			byte12 = int(swapped[22:24], 16)
+			service95_support = (byte12&0x40 == 0x40)
+			print("Service n95 - Support of UICC access to IMS: %s" % service95_support)
+	else:
+		print("USIM Service Table: Can't read, response code = %s" % (sw,))
+
 	# EF.SMSP
 	(res, sw) = scc.read_record(['3f00', '7f10', '6f42'], 1)
 	if sw == '9000':

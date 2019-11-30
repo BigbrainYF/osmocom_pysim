@@ -67,6 +67,8 @@ EF_num = {
 'EXT4': '6F4E',
 'CMI': '6F58',
 'ECCP': '6F4F',
+# IMS related parameters
+'EFUICCIARI': '6FE7',
 
 # DF_GRAPHICS
 'IMG': '4F20',
