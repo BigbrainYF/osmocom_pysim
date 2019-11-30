@@ -124,9 +124,13 @@ def dec_mcc_from_plmn(plmn):
 	digit3 = ia[1] & 0x0F		# 2nd byte, LSB
 	if digit3 == 0xF and digit2 == 0xF and digit1 == 0xF:
 		return 0xFFF # 4095
-	mcc = digit1 * 100
-	mcc += digit2 * 10
-	mcc += digit3
+	mcc = 0
+	if digit1 != 0XF:
+		mcc += digit1 * 100
+	if digit2 != 0XF:
+		mcc += digit2 * 10
+	if digit3 != 0XF:
+		mcc += digit3
 	return mcc
 
 def dec_mnc_from_plmn(plmn):
@@ -139,12 +143,17 @@ def dec_mnc_from_plmn(plmn):
 	mnc = 0
 	# signifies two digit MNC
 	if digit3 == 0xF:
-		mnc += digit1 * 10
-		mnc += digit2
+		if digit1 != 0XF:
+			mnc += digit1 * 10
+		if digit2 != 0XF:
+			mnc += digit2
 	else:
-		mnc += digit1 * 100
-		mnc += digit2 * 10
-		mnc += digit3
+		if digit1 != 0XF:
+			mnc += digit1 * 100
+		if digit2 != 0XF:
+			mnc += digit2 * 10
+		if digit3 != 0XF:
+			mnc += digit3
 	return mnc
 
 def dec_act(twohexbytes):
@@ -182,7 +191,7 @@ def format_xplmn_w_act(hexstr):
 		if rec_info['mcc'] == 0xFFF and rec_info['mnc'] == 0xFFF:
 			rec_str = "unused"
 		else:
-			rec_str = "MCC: %3s MNC: %3s AcT: %s" % (rec_info['mcc'], rec_info['mnc'], ", ".join(rec_info['act']))
+			rec_str = "MCC: %03d MNC: %03d AcT: %s" % (rec_info['mcc'], rec_info['mnc'], ", ".join(rec_info['act']))
 		s += "\t%s # %s\n" % (rec_data, rec_str)
 	return s
 
