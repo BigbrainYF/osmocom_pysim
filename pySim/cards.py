@@ -569,6 +569,7 @@ class SysmoUSIMSJS1(Card):
 		# authenticate as ADM using default key (written on the card..)
 		if not p['pin_adm']:
 			raise ValueError("Please provide a PIN-ADM as there is no default one")
+		print "=====================> CHV: " + h2b(p['pin_adm'])
 		self._scc.verify_chv(0x0A, h2b(p['pin_adm']))
 
 		# select MF
