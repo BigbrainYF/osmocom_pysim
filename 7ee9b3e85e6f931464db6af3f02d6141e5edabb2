@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c3a12b72_e9f4ccef",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 11
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2019-12-16T13:44:18Z",
+      "side": 1,
+      "message": "This sounds like an extremely fragile setup to begin with.  Is it not possible to make this more reliable in some way?  I know that currently there\u0027s no method to identify the USB physical path or iSerial of a given reader via pcsc-lite (I was tempted to work on that in the past)... but what about matching based on the ATR or some other criteria?",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 21
+      },
+      "revId": "7ee9b3e85e6f931464db6af3f02d6141e5edabb2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    }
+  ]
+}
