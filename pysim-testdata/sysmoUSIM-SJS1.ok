@@ -57,7 +57,7 @@ HPLMNAcT:
 	ffffff0000 # unused
 
 ACC: 0008
-MSISDN: Not available
+MSISDN: Can't read file -- MSISDN BCD length can be max 11 bytes
 AD: 00000002
 Done !
 
