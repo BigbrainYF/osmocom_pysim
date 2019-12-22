@@ -209,6 +209,7 @@ if __name__ == '__main__':
 	try:
 	#	print(scc.record_size(['3f00', '7f10', '6f40']))
 		(res, sw) = scc.read_record(['3f00', '7f10', '6f40'], 1)
+		#print res
 		if sw == '9000':
 			bytes_res = [res[i:i+2] for i in range(0, len(res), 2) ]
 			# Make sure mandatory fields are present
