@@ -131,6 +131,12 @@ if __name__ == '__main__':
 			byte3 = int(swapped[(3*2) - 2:(3*2)], 16)
 			service21 = (byte3&0x10 == 0x10)
 			print("Service 21 - MSISDN: %s" % service21)
+		if len(res) >= 10:
+			byte5 = int(swapped[(5*2) - 2:(5*2)], 16)
+			service34 = (byte5&0x02 == 0x02)
+			service35 = (byte5&0x04 == 0x04)
+			print("Service 34 - Enabled Services Table: %s" % service34)
+			print("Service 35 - APN Control List (ACL): %s" % service35)
 	else:
 		print("USIM Service Table: Can't read, response code = %s" % (sw,))
 
