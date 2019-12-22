@@ -648,6 +648,24 @@ class SysmoUSIMSJS1(Card):
 			r = self._scc.select_file(['3f00', '7f10'])
 			data, sw = self._scc.update_record('6f42', 1, lpad(p['smsp'], 104), force_len=True)
 
+		# EF.MSISDN
+		if p.get('msisdn') is not None:
+			msisdn = p['msisdn']
+			ton_npi = "81"
+			if msisdn[0] == '+':
+				ton_npi = "91"
+				msisdn = msisdn[1:]
+
+			even_dig = ((len(msisdn) % 2) == 0)
+			if not even_dig:
+				msisdn = msisdn + 'f'
+
+			msisdn = '%02d' % ((len(msisdn)/2)+1,) + ton_npi + swap_nibbles(rpad(msisdn, 24))
+			msisdn = (('ff' * 20) + msisdn)
+
+			r = self._scc.select_file(['3f00', '7f10'])
+			data, sw = self._scc.update_record('6F40', 1, msisdn, force_len=True)
+
 	def erase(self):
 		return
 
