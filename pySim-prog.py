@@ -276,21 +276,21 @@ def gen_parameters(opts):
 	# Digitize MCC/MNC (5 or 6 digits)
 	plmn_digits = _mcc_mnc_digits(mcc, mnc)
 
-	if opts.name is not None and len(opts.name) > 16:
-		raise ValueError('Service Provider Name must max 16 characters!');
+	name = None
+	if opts.name is not None:
+		if len(opts.name) > 16:
+			raise ValueError('Service Provider Name must max 16 characters!');
 		name = opts.name
-	else:
-		name = None
 
+	msisdn = None
 	if opts.msisdn is not None:
-		if not _isnum(opts.msisdn):
-			raise ValueError('MSISDN must be digits only!');
 		if len(opts.msisdn) > 10*2:
-			# Need to support MSISDN of length > 20
+			# ToDo: Support MSISDN of length > 20 (10 Bytes)
 			raise ValueError('For now support for MSISDN of length <= 20 digits!');
+		if (len(opts.msisdn) % 2) != 0:
+			# ToDo: Support odd number of MSISDN digits
+			raise ValueError('For now support for only even number of MSISDN digits!');
 		msisdn = opts.msisdn
-	else:
-		msisdn = None
 
 	# ICCID (19 digits, E.118), though some phase1 vendors use 20 :(
 	if opts.iccid is not None:

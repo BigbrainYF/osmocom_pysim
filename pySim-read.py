@@ -208,10 +208,14 @@ if __name__ == '__main__':
 	try:
 	#	print(scc.record_size(['3f00', '7f10', '6f40']))
 		(res, sw) = scc.read_record(['3f00', '7f10', '6f40'], 1)
+		#print res
 		if sw == '9000':
 			x_bytes = (len(res)/2) - 14
+			#print res[(x_bytes * 2):]
 			bcd_len = res[(x_bytes * 2):(x_bytes * 2) + 2]
+			#print bcd_len
 			ton_npi = res[(x_bytes * 2) + 2:(x_bytes * 2) + 4]
+			#print ton_npi
 			dial_num = res[(x_bytes * 2) + 4:(x_bytes * 2) + 24]
 			# Refer 3GPP TS 24.008 Called party BCD number information element
 			print("MSISDN: %s" % (swap_nibbles(dial_num).rstrip('f')))

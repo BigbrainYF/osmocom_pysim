@@ -627,8 +627,9 @@ class SysmoUSIMSJS1(Card):
 			data, sw = self._scc.update_binary('00F7', content)
 
 		# set Service Provider Name
-		content = enc_spn(p['name'], True, True)
-		data, sw = self._scc.update_binary('6F46', rpad(content, 32))
+		if p.get('name') is not None:
+			content = enc_spn(p['name'], True, True)
+			data, sw = self._scc.update_binary('6F46', rpad(content, 32))
 
 		# write EF.IMSI
 		data, sw = self._scc.update_binary('6f07', enc_imsi(p['imsi']))
@@ -667,6 +668,28 @@ class SysmoUSIMSJS1(Card):
 		if p.get('smsp'):
 			r = self._scc.select_file(['3f00', '7f10'])
 			data, sw = self._scc.update_record('6f42', 1, lpad(p['smsp'], 104), force_len=True)
+
+		# EF.MSISDN
+		if p.get('msisdn') is not None:
+			msisdn = p['msisdn']
+			ton = "81"
+			if msisdn[0] == '+':
+				ton = "91"
+				msisdn = msisdn[1:]
+			l = -1
+			if not (msisdn.isdigit() and ((l== -1) or (len(msisdn) == l))):
+				raise ValueError('MSISDN must be digits only!\n \
+					Start with \'+\' for international numbers')
+			even_dig = ((len(msisdn) % 2) == 0)
+			if even_dig:
+				msisdn = '%02d' % ((len(msisdn)/2)+1,) + ton + swap_nibbles(rpad(msisdn, 24))
+			else:
+				raise ValueError('MSISDN with even number of digits are supported for now!')
+
+			msisdn = (('ff' * 20) + msisdn)
+
+			r = self._scc.select_file(['3f00', '7f10'])
+			data, sw = self._scc.update_record('6F40', 1, msisdn, force_len=True)
 
 	def erase(self):
 		return
