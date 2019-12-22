@@ -165,9 +165,11 @@ def parse_options():
 	parser.add_option("--dry-run", dest="dry_run",
 			help="Perform a 'dry run', don't actually program the card",
 			default=False, action="store_true")
-
 	parser.add_option("--card_handler", dest="card_handler", metavar="FILE",
 			help="Use automatic card handling machine")
+	parser.add_option("--msisdn", dest="msisdn",
+			help="MSISDN",
+		)
 
 	(options, args) = parser.parse_args()
 
@@ -273,6 +275,22 @@ def gen_parameters(opts):
 
 	# Digitize MCC/MNC (5 or 6 digits)
 	plmn_digits = _mcc_mnc_digits(mcc, mnc)
+
+	if opts.name is not None and len(opts.name) > 16:
+		raise ValueError('Service Provider Name must max 16 characters!');
+		name = opts.name
+	else:
+		name = None
+
+	if opts.msisdn is not None:
+		if not _isnum(opts.msisdn):
+			raise ValueError('MSISDN must be digits only!');
+		if len(opts.msisdn) > 10*2:
+			# Need to support MSISDN of length > 20
+			raise ValueError('For now support for MSISDN of length <= 20 digits!');
+		msisdn = opts.msisdn
+	else:
+		msisdn = None
 
 	# ICCID (19 digits, E.118), though some phase1 vendors use 20 :(
 	if opts.iccid is not None:
@@ -412,7 +430,7 @@ def gen_parameters(opts):
 
 	# Return that
 	return {
-		'name'	: opts.name,
+		'name'	: name,
 		'iccid'	: iccid,
 		'mcc'	: mcc,
 		'mnc'	: mnc,
@@ -422,6 +440,7 @@ def gen_parameters(opts):
 		'opc'	: opc,
 		'acc'	: acc,
 		'pin_adm' : pin_adm,
+		'msisdn' : msisdn,
 	}
 
 
