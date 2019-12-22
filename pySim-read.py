@@ -210,8 +210,32 @@ if __name__ == '__main__':
 	#	print(scc.record_size(['3f00', '7f10', '6f40']))
 		(res, sw) = scc.read_record(['3f00', '7f10', '6f40'], 1)
 		if sw == '9000':
-			if res[1] != 'f':
-				print("MSISDN: %s" % (res,))
+			bytes_res = [res[i:i+2] for i in range(0, len(res), 2) ]
+			# Make sure mandatory fields are present
+			if len(bytes_res) < 14:
+				raise ValueError("MSISDN length is too short")
+			# Skip optional Alpha Identifier
+			xlen = len(bytes_res) - 14
+			msisdn_lhv = bytes_res[xlen:][:12]
+			if msisdn_lhv[0] != 'FF':
+				# Parse the length (in bytes) of BCD encoded number
+				bcd_len = int(msisdn_lhv[0], 16)
+				# BCD length = length of dial num (max. 10 bytes) + 1 byte TON and NPI
+				if bcd_len > 11:
+					raise ValueError("MSISDN BCD length can be max 11 bytes")
+				# Parse ToN / NPI
+				ton = (int(msisdn_lhv[1], 16) >> 4) & 0x07
+				npi = int(msisdn_lhv[1], 16) & 0x0f
+				bcd_len -= 1
+				# Parse MSISDN
+				msisdn = swap_nibbles(''.join(msisdn_lhv[2:][:bcd_len])).rstrip('f')
+				if (ton & 0x01) == 0x01:
+					# International number 10.5.118/3GPP TS 24.008
+					msisdn = '+' + msisdn
+				if msisdn != '':
+					print("MSISDN: %s" % (msisdn,))
+				else:
+					print("MSISDN: Not available")
 			else:
 				print("MSISDN: Not available")
 		else:
