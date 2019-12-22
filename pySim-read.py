@@ -117,12 +117,20 @@ if __name__ == '__main__':
 	# EF.SST
 	(res, sw) = scc.read_binary(EF['SST'])
 	if sw == '9000':
-		# print("USIM Service Table: %s" % res)
-		if len(res) >= 23:
-			swapped = swap_nibbles(res)
-			byte12 = int(swapped[22:24], 16)
-			service95_support = (byte12&0x40 == 0x40)
-			print("Service n95 - Support of UICC access to IMS: %s" % service95_support)
+		swapped = swap_nibbles(res)
+		print("USIM Service Table: %s" % swapped)
+		if len(res) >= 24:
+			byte12 = int(swapped[(12*2) - 2:(12*2)], 16)
+			service96 = (byte12&0x80 == 0x80)
+			print("Service 96 - Non-Access Stratum configuration by USIM: %s" % service96)
+			service95 = (byte12&0x40 == 0x40)
+			print("Service 95 - Support of UICC access to IMS: %s" % service95)
+			service93 = (byte12&0x10 == 0x10)
+			print("Service 93 - Communication Control for IMS by USIM: %s" % service93)
+		if len(res) >= 6:
+			byte3 = int(swapped[(3*2) - 2:(3*2)], 16)
+			service21 = (byte3&0x10 == 0x10)
+			print("Service 21 - MSISDN: %s" % service21)
 	else:
 		print("USIM Service Table: Can't read, response code = %s" % (sw,))
 
@@ -195,10 +203,16 @@ if __name__ == '__main__':
 	#	print(scc.record_size(['3f00', '7f10', '6f40']))
 		(res, sw) = scc.read_record(['3f00', '7f10', '6f40'], 1)
 		if sw == '9000':
-			if res[1] != 'f':
-				print("MSISDN: %s" % (res,))
-			else:
-				print("MSISDN: Not available")
+			x_bytes = (len(res)/2) - 14
+			bcd_len = res[(x_bytes * 2):(x_bytes * 2) + 2]
+			ton_npi = res[(x_bytes * 2) + 2:(x_bytes * 2) + 4]
+			dial_num = res[(x_bytes * 2) + 4:(x_bytes * 2) + 24]
+			# Refer 3GPP TS 24.008 Called party BCD number information element
+			print("MSISDN: %s" % (swap_nibbles(dial_num).rstrip('f')))
+			# if res[1] != 'f':
+			# 	print("MSISDN: %s" % (res,))
+			# else:
+			# 	print("MSISDN: Not available")
 		else:
 			print("MSISDN: Can't read, response code = %s" % (sw,))
 	except Exception as e:
