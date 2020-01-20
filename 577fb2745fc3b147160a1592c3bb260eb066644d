@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "92343b04_4f70f9bd",
+        "filename": "pySim-prog.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-01-20T14:28:30Z",
+      "side": 1,
+      "message": "this seesm to belong to another change, as it\u0027s not MSISDN",
+      "range": {
+        "startLine": 279,
+        "startChar": 1,
+        "endLine": 283,
+        "endChar": 13
+      },
+      "revId": "577fb2745fc3b147160a1592c3bb260eb066644d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    }
+  ]
+}
