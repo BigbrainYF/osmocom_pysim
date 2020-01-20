@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6747ec10_fc45a651",
+        "filename": "pySim-read.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-01-20T18:15:14Z",
+      "side": 1,
+      "message": "one more comment here: Please don\u0027t introduce new code that is only python 2.x, like this print without parentheisis. you can try to run your code explicitly with \"python3 pySim-read.py\" to verify before re-submitting.",
+      "revId": "07363bf13c8fd5868f6f4d7ca184933b85d11255",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    }
+  ]
+}
