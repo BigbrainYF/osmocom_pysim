@@ -87,11 +87,7 @@ class Card(object):
 
 	def update_oplmn_act(self, mcc, mnc, access_tech='FFFF'):
 		"""
-<<<<<<< HEAD
 		See note in update_hplmn_act()
-=======
-				See note in update_hplmn_act()
->>>>>>> Fixed messy indentation and added ability to write HPLMN_ACT in Sysmocom Card
 		"""
 		# get size and write EF.OPLMNwAcT
 		data = self._scc.read_binary(EF['OPLMNwAcT'], length=None, offset=0)
@@ -103,11 +99,7 @@ class Card(object):
 
 	def update_plmn_act(self, mcc, mnc, access_tech='FFFF'):
 		"""
-<<<<<<< HEAD
 		See note in update_hplmn_act()
-=======
-				See note in update_hplmn_act()
->>>>>>> Fixed messy indentation and added ability to write HPLMN_ACT in Sysmocom Card
 		"""
 		# get size and write EF.PLMNwAcT
 		data = self._scc.read_binary(EF['PLMNwAcT'], length=None, offset=0)
@@ -132,11 +124,7 @@ class Card(object):
 		#See also: 3GPP TS 31.102, chapter 4.2.18
 		mnclen = len(str(mnc))
 		if mnclen == 1:
-<<<<<<< HEAD
 			mnclen = 2
-=======
-				mnclen = 2
->>>>>>> Fixed messy indentation and added ability to write HPLMN_ACT in Sysmocom Card
 		if mnclen > 3:
 			raise RuntimeError('unable to calculate proper mnclen')
 
