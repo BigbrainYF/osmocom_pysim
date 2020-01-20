@@ -87,7 +87,7 @@ class Card(object):
 
 	def update_oplmn_act(self, mcc, mnc, access_tech='FFFF'):
 		"""
-				See note in update_hplmn_act()
+		See note in update_hplmn_act()
 		"""
 		# get size and write EF.OPLMNwAcT
 		data = self._scc.read_binary(EF['OPLMNwAcT'], length=None, offset=0)
@@ -99,7 +99,7 @@ class Card(object):
 
 	def update_plmn_act(self, mcc, mnc, access_tech='FFFF'):
 		"""
-				See note in update_hplmn_act()
+		See note in update_hplmn_act()
 		"""
 		# get size and write EF.PLMNwAcT
 		data = self._scc.read_binary(EF['PLMNwAcT'], length=None, offset=0)
@@ -124,7 +124,7 @@ class Card(object):
 		#See also: 3GPP TS 31.102, chapter 4.2.18
 		mnclen = len(str(mnc))
 		if mnclen == 1:
-				mnclen = 2
+			mnclen = 2
 		if mnclen > 3:
 			raise RuntimeError('unable to calculate proper mnclen')
 
@@ -145,6 +145,30 @@ class Card(object):
 		content = enc_spn(name, hplmn_disp, oplmn_disp)
 		data, sw = self._scc.update_binary(EF['SPN'], rpad(content, 32))
 		return sw
+
+	# Read the (full) AID for either ISIM or USIM application
+	def read_aid(self, isim = False):
+
+		# First (known) halves of the AID
+		aid_usim = "a0000000871002"
+		aid_isim = "a0000000871004"
+
+		# Select which one to look for
+		if isim:
+			aid = aid_isim
+		else:
+			aid = aid_usim
+
+		# Find out how many records the EF.DIR has, then go through
+		# all records and try to find the AID we are looking for
+		aid_record_count = self._scc.record_count(['2F00'])
+		for i in range(0, aid_record_count):
+			record = self._scc.read_record(['2F00'], i + 1)
+			if aid in record[0]:
+				aid_len = int(record[0][6:8], 16)
+				return record[0][8:8 + aid_len * 2]
+
+		return None
 
 
 class _MagicSimBase(Card):
@@ -396,8 +420,9 @@ class GrcardSim(Card):
 			data, sw = self._scc.update_binary('6f78', lpad(p['acc'], 4))
 
 		# EF.SMSP
-		r = self._scc.select_file(['3f00', '7f10', '6f42'])
-		data, sw = self._scc.update_record('6f42', 1, lpad(p['smsp'], 80))
+		if p.get('smsp'):
+			r = self._scc.select_file(['3f00', '7f10', '6f42'])
+			data, sw = self._scc.update_record('6f42', 1, lpad(p['smsp'], 80))
 
 		# Set the Ki using proprietary command
 		pdu = '80d4020010' + p['ki']
@@ -497,7 +522,7 @@ class SysmoSIMgr2(Card):
 		# P2: CHV number, as in VERIFY CHV for PIN, and as in UNBLOCK CHV for PUK
 		# P3: 08, CHV length (curiously the PUK is also 08 length, instead of 10)
 		if p['pin_adm']:
-			pin = p['pin_adm']
+			pin = h2b(p['pin_adm'])
 		else:
 			pin = h2b("4444444444444444")
 
@@ -537,7 +562,8 @@ class SysmoSIMgr2(Card):
 		r = self._scc.select_file(['3f00', '7f10'])
 		
 		# write EF.SMSP
-		data, sw = self._scc.update_record('6f42', 1, lpad(p['smsp'], 80))
+		if p.get('smsp'):
+			data, sw = self._scc.update_record('6f42', 1, lpad(p['smsp'], 80))
 
 	def erase(self):
 		return
@@ -584,8 +610,9 @@ class SysmoUSIMSJS1(Card):
 		data, sw = self._scc.update_binary('00FF', p['ki'])
 
 		# set OPc in proprietary file
-		content = "01" + p['opc']
-		data, sw = self._scc.update_binary('00F7', content)
+		if 'opc' in p:
+			content = "01" + p['opc']
+			data, sw = self._scc.update_binary('00F7', content)
 
 		# set Service Provider Name
 		if p.get('name') is not None:
@@ -602,7 +629,7 @@ class SysmoUSIMSJS1(Card):
 		if p.get('mcc') and p.get('mnc'):
 			sw = self.update_plmnsel(p['mcc'], p['mnc'])
 			if sw != '9000':
-				rint("Programming PLMNsel failed with code %s"%sw)
+				print("Programming PLMNsel failed with code %s"%sw)
 
 		# EF.PLMNwAcT
 		if p.get('mcc') and p.get('mnc'):
@@ -629,8 +656,9 @@ class SysmoUSIMSJS1(Card):
 				print("Programming AD failed with code %s"%sw)
 
 		# EF.SMSP
-		r = self._scc.select_file(['3f00', '7f10'])
-		data, sw = self._scc.update_record('6f42', 1, lpad(p['smsp'], 104), force_len=True)
+		if p.get('smsp'):
+			r = self._scc.select_file(['3f00', '7f10'])
+			data, sw = self._scc.update_record('6f42', 1, lpad(p['smsp'], 104), force_len=True)
 
 		# EF.MSISDN
 		if p.get('msisdn') is not None:
@@ -670,7 +698,7 @@ class FairwavesSIM(Card):
 		3F00/7F20/FF02: Ki
 	"""
 
-	name = 'Fairwaves SIM'
+	name = 'Fairwaves-SIM'
 	# Propriatary files
 	_EF_num = {
 	'Ki': 'FF02',
@@ -808,7 +836,7 @@ class OpenCellsSim(Card):
 
 	"""
 
-	name = 'OpenCells SIM'
+	name = 'OpenCells-SIM'
 
 	def __init__(self, ssc):
 		super(OpenCellsSim, self).__init__(ssc)
@@ -903,7 +931,7 @@ class WavemobileSim(Card):
 			if sw != '9000':
 				print("Programming SMSP failed with code %s"%sw)
 
-				# EF.IMSI
+		# EF.IMSI
 		if p.get('imsi'):
 			sw = self.update_imsi(p['imsi'])
 			if sw != '9000':
@@ -939,7 +967,117 @@ class WavemobileSim(Card):
 			if sw != '9000':
 				print("Programming AD failed with code %s"%sw)
 
-				return None
+		return None
+
+	def erase(self):
+		return
+
+
+class SysmoISIMSJA2(Card):
+	"""
+	sysmocom sysmoISIM-SJA2
+	"""
+
+	name = 'sysmoISIM-SJA2'
+
+	def __init__(self, ssc):
+		super(SysmoISIMSJA2, self).__init__(ssc)
+		self._scc.cla_byte = "00"
+		self._scc.sel_ctrl = "0004" #request an FCP
+
+	@classmethod
+	def autodetect(kls, scc):
+		try:
+			# Try card model #1
+			atr = "3B 9F 96 80 1F 87 80 31 E0 73 FE 21 1B 67 4A 4C 75 30 34 05 4B A9"
+			if scc.get_atr() == toBytes(atr):
+				return kls(scc)
+
+			# Try card model #2
+			atr = "3B 9F 96 80 1F 87 80 31 E0 73 FE 21 1B 67 4A 4C 75 31 33 02 51 B2"
+			if scc.get_atr() == toBytes(atr):
+				return kls(scc)
+		except:
+			return None
+		return None
+
+	def program(self, p):
+		# authenticate as ADM using default key (written on the card..)
+		if not p['pin_adm']:
+			raise ValueError("Please provide a PIN-ADM as there is no default one")
+		self._scc.verify_chv(0x0A, h2b(p['pin_adm']))
+
+		# This type of card does not allow to reprogram the ICCID.
+		# Reprogramming the ICCID would mess up the card os software
+		# license management, so the ICCID must be kept at its factory
+		# setting!
+		if p.get('iccid'):
+			print("Warning: Programming of the ICCID is not implemented for this type of card.")
+
+		# select DF_GSM
+		self._scc.select_file(['7f20'])
+
+		# write EF.IMSI
+		if p.get('imsi'):
+			self._scc.update_binary('6f07', enc_imsi(p['imsi']))
+
+		# EF.PLMNsel
+		if p.get('mcc') and p.get('mnc'):
+			sw = self.update_plmnsel(p['mcc'], p['mnc'])
+			if sw != '9000':
+				print("Programming PLMNsel failed with code %s"%sw)
+
+		# EF.PLMNwAcT
+		if p.get('mcc') and p.get('mnc'):
+			sw = self.update_plmn_act(p['mcc'], p['mnc'])
+			if sw != '9000':
+				print("Programming PLMNwAcT failed with code %s"%sw)
+
+		# EF.OPLMNwAcT
+		if p.get('mcc') and p.get('mnc'):
+			sw = self.update_oplmn_act(p['mcc'], p['mnc'])
+			if sw != '9000':
+				print("Programming OPLMNwAcT failed with code %s"%sw)
+
+		# EF.AD
+		if p.get('mcc') and p.get('mnc'):
+			sw = self.update_ad(p['mnc'])
+			if sw != '9000':
+				print("Programming AD failed with code %s"%sw)
+
+		# EF.SMSP
+		if p.get('smsp'):
+			r = self._scc.select_file(['3f00', '7f10'])
+			data, sw = self._scc.update_record('6f42', 1, lpad(p['smsp'], 104), force_len=True)
+
+		# update EF-SIM_AUTH_KEY (and EF-USIM_AUTH_KEY_2G, which is
+		# hard linked to EF-USIM_AUTH_KEY)
+		self._scc.select_file(['3f00'])
+		self._scc.select_file(['a515'])
+		if p.get('ki'):
+			self._scc.update_binary('6f20', p['ki'], 1)
+		if p.get('opc'):
+			self._scc.update_binary('6f20', p['opc'], 17)
+
+		# update EF-USIM_AUTH_KEY in ADF.ISIM
+		self._scc.select_file(['3f00'])
+		aid = self.read_aid(isim = True)
+		self._scc.select_adf(aid)
+		if p.get('ki'):
+			self._scc.update_binary('af20', p['ki'], 1)
+		if p.get('opc'):
+			self._scc.update_binary('af20', p['opc'], 17)
+
+		# update EF-USIM_AUTH_KEY in ADF.USIM
+		self._scc.select_file(['3f00'])
+		aid = self.read_aid()
+		self._scc.select_adf(aid)
+		if p.get('ki'):
+			self._scc.update_binary('af20', p['ki'], 1)
+		if p.get('opc'):
+			self._scc.update_binary('af20', p['opc'], 17)
+
+		return
 
 	def erase(self):
 		return
@@ -948,7 +1086,7 @@ class WavemobileSim(Card):
 # In order for autodetection ...
 _cards_classes = [ FakeMagicSim, SuperSim, MagicSim, GrcardSim,
 		   SysmoSIMgr1, SysmoSIMgr2, SysmoUSIMgr1, SysmoUSIMSJS1,
-		   FairwavesSIM, OpenCellsSim, WavemobileSim ]
+		   FairwavesSIM, OpenCellsSim, WavemobileSim, SysmoISIMSJA2 ]
 
 def card_autodetect(scc):
 	for kls in _cards_classes:
