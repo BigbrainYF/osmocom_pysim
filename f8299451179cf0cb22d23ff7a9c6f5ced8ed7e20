@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "be953c29_96e849ab",
+        "filename": "pysim-testdata/sysmoISIM-SJA2.ok",
+        "patchSetId": 7
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2020-01-21T16:21:10Z",
+      "side": 1,
+      "message": "Maybe print something like \"(not set)\" if the SPN is not set. I always find it a bit confusing when there is just an empty field.",
+      "revId": "f8299451179cf0cb22d23ff7a9c6f5ced8ed7e20",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
