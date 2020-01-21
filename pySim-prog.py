@@ -276,6 +276,12 @@ def gen_parameters(opts):
 	# Digitize MCC/MNC (5 or 6 digits)
 	plmn_digits = _mcc_mnc_digits(mcc, mnc)
 
+	name = None
+	if opts.name is not None:
+		if len(opts.name) > 16:
+			raise ValueError('Service Provider Name must max 16 characters!');
+		name = opts.name
+
 	msisdn = None
 	if opts.msisdn is not None:
 		if len(opts.msisdn) > 10*2:
@@ -424,7 +430,7 @@ def gen_parameters(opts):
 
 	# Return that
 	return {
-		'name'	: opts.name,
+		'name'	: name,
 		'iccid'	: iccid,
 		'mcc'	: mcc,
 		'mnc'	: mnc,
