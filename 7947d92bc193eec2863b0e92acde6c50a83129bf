@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8617a1ba_99ccf34f",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 616,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-01-21T12:50:33Z",
+      "side": 1,
+      "message": "since this is a standard file, I would actually argue that this should be done in the \"Card\" base class.",
+      "revId": "7947d92bc193eec2863b0e92acde6c50a83129bf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    }
+  ]
+}
