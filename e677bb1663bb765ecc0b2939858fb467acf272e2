@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "caff4340_3e4297e7",
+        "filename": "pySim-prog.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 433,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-01-21T23:21:59Z",
+      "side": 1,
+      "message": "You can still pass opts.name because you\u0027re not changing it. No need to have this alias.",
+      "range": {
+        "startLine": 433,
+        "startChar": 11,
+        "endLine": 433,
+        "endChar": 15
+      },
+      "revId": "e677bb1663bb765ecc0b2939858fb467acf272e2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
