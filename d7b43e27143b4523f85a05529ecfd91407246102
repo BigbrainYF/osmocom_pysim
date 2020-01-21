@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "44714838_c12678c4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-01-21T23:24:12Z",
+      "side": 1,
+      "message": "The test output has not changed, so what this change is aimed to fix?\nPlease add more details (at least one line) to the commit message. Thanks!",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 5
+      },
+      "revId": "d7b43e27143b4523f85a05529ecfd91407246102",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "004ed006_96af4efa",
         "filename": "pySim/cards.py",
         "patchSetId": 5
