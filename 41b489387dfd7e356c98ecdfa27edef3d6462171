@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ded1b277_1126a30c",
+        "filename": "pySim-read.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-01-21T22:00:26Z",
+      "side": 1,
+      "message": "It would be cool to have a value-string dictionary for all possible service names, and a function that would give you a list of enabled services. For example:\n\n  # This would give us a list of supported services\n  sst \u003d foo.parse_sst(res)\n\n  # Print those we\u0027re interested in\n  for i in (96, 95, 93, 21, 34, 35):\n    print(\u0027Service %d - %s: %s\u0027 % (i, sst_dict[i], i in sst))",
+      "range": {
+        "startLine": 123,
+        "startChar": 3,
+        "endLine": 123,
+        "endChar": 47
+      },
+      "revId": "41b489387dfd7e356c98ecdfa27edef3d6462171",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
