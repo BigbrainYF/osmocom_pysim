@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c1b6c2c8_9865b0f6",
+        "filename": "pySim-read.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-01-21T22:57:10Z",
+      "side": 1,
+      "message": "I am sorry, but this code is hard to read.\n\nAFAIU, the format here is LHV:\n\nOCT0  Length of BCD encoded number (excluding ToN/NPI byte)\nOCT1  X... .... \u003d Extension bit\nOCT1  .XXX .... \u003d ToN (Type of Number)\nOCT1  .... XXXX \u003d NPI (Numbering Plan Identification)\nOCT2...  Called Party BCD Number: 1230000091\n\nso the code can be:\n\n  bcd_len \u003d int(res[0])\n  bcd_ton \u003d (int(res[1]) \u003e\u003e 4) \u0026 0x07\n  bcd_npi \u003d int(res[1]) \u0026 0x0f\n  # TODO: extension bit indicates presence of an additional header\n  # TODO: we may want to check the length: assert(bcd_len \u003d\u003d len(res[2:]))\n  msisdn_res \u003d swap_nibbles(res[2:]).rstrip(\u0027f\u0027)\n\nCorrect me if I am wrong.",
+      "revId": "69b50873c381e25613083b435b4effd8bfa2ef61",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "118443a1_92bf3c57",
+        "filename": "pySim-read.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-01-21T22:57:10Z",
+      "side": 1,
+      "message": "Makes sense to print ToN / NPI here too.",
+      "range": {
+        "startLine": 220,
+        "startChar": 4,
+        "endLine": 220,
+        "endChar": 9
+      },
+      "revId": "69b50873c381e25613083b435b4effd8bfa2ef61",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
