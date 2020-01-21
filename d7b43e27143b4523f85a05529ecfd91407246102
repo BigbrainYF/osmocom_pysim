@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "004ed006_96af4efa",
+        "filename": "pySim/cards.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-01-21T20:41:12Z",
+      "side": 1,
+      "message": "let\u0027s remove the old, commented out code. If people want to see how it was done before this patch, they can look at the git history.",
+      "revId": "d7b43e27143b4523f85a05529ecfd91407246102",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    }
+  ]
+}
