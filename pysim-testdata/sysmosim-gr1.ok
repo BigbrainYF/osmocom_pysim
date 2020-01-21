@@ -7,7 +7,7 @@ Service 21 - MSISDN: True
 Service 34 - Enabled Services Table: False
 Service 35 - APN Control List (ACL): False
 SMSP: ffffffffffffffffffffffffe1ffffffffffffffffffffffff0581005155f5ffffffffffff000000
-SPN: 
+SPN: Not available
 Display HPLMN: False
 Display OPLMN: False
 PLMNsel: fff11fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
