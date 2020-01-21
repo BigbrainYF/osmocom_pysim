@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "59093e77_a726a268",
+        "filename": "pySim-read.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-01-21T23:31:53Z",
+      "side": 1,
+      "message": "This can be done much simpler:\n\n  spn \u003d spn_res[0] or \"Not available\"\n\nsince \u0027\u0027 evaluates to None / False / 0.",
+      "range": {
+        "startLine": 158,
+        "startChar": 61,
+        "endLine": 158,
+        "endChar": 76
+      },
+      "revId": "8c5a0c95f149fa7bc94eba02865b0f9cd27b912f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
