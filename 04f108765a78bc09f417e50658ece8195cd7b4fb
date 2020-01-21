@@ -49,6 +49,29 @@
     },
     {
       "key": {
+        "uuid": "14b2fa30_33b07b2e",
+        "filename": "pySim-prog.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-01-21T23:20:41Z",
+      "side": 1,
+      "message": "I also don\u0027t see a reason to have this alias. You\u0027re not changing opts.msisdn, so just return it (in the end) \u0027as-is\u0027.",
+      "range": {
+        "startLine": 279,
+        "startChar": 1,
+        "endLine": 279,
+        "endChar": 14
+      },
+      "revId": "04f108765a78bc09f417e50658ece8195cd7b4fb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "99a77071_f1f2f502",
         "filename": "pySim-read.py",
         "patchSetId": 4
