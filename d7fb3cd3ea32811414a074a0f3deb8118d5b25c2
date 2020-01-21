@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6720056c_c4951bb1",
+        "filename": "pySim/utils.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-01-21T22:10:56Z",
+      "side": 1,
+      "message": "This can also be a function like dec_mncc() or parse_mncc().",
+      "revId": "d7fb3cd3ea32811414a074a0f3deb8118d5b25c2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
