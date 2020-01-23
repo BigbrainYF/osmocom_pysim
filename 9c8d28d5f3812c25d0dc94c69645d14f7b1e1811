@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6b1e2ec1_298c7108",
+        "filename": "pySim-prog.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-01-23T23:28:11Z",
+      "side": 1,
+      "message": "Why are you stripping \u0027+\u0027 here? I believe it\u0027s needed by Card.program() to determine NPI/ToN.",
+      "range": {
+        "startLine": 282,
+        "startChar": 3,
+        "endLine": 282,
+        "endChar": 22
+      },
+      "revId": "9c8d28d5f3812c25d0dc94c69645d14f7b1e1811",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
