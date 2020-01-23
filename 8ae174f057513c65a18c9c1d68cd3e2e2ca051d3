@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "09b161e2_de516331",
+        "filename": "pySim-read.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-01-23T23:24:08Z",
+      "side": 1,
+      "message": "Yes, you basically habe an optional variable-sized buffer followed by several mandatory fields.",
+      "parentUuid": "808a853d_221b480c",
+      "revId": "8ae174f057513c65a18c9c1d68cd3e2e2ca051d3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "87bc7069_4504cd92",
         "filename": "pySim-read.py",
         "patchSetId": 15
@@ -53,6 +71,24 @@
     },
     {
       "key": {
+        "uuid": "6bed203f_6d41f879",
+        "filename": "pySim-read.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-01-23T23:24:08Z",
+      "side": 1,
+      "message": "A comment with the spec. reference would be the best explanation ;)",
+      "parentUuid": "87bc7069_4504cd92",
+      "revId": "8ae174f057513c65a18c9c1d68cd3e2e2ca051d3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "792a7f9a_3e821fdc",
         "filename": "pySim-read.py",
         "patchSetId": 15
@@ -64,6 +100,24 @@
       "writtenOn": "2020-01-23T22:28:32Z",
       "side": 1,
       "message": "\"int(\u0027ff\u0027, 16)\": rather just write 255 or 0xff",
+      "revId": "8ae174f057513c65a18c9c1d68cd3e2e2ca051d3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "06c95865_30457eec",
+        "filename": "pySim-read.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-01-23T23:24:08Z",
+      "side": 1,
+      "message": "ACK.",
+      "parentUuid": "792a7f9a_3e821fdc",
       "revId": "8ae174f057513c65a18c9c1d68cd3e2e2ca051d3",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
