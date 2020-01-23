@@ -22,6 +22,30 @@
       "revId": "9c8d28d5f3812c25d0dc94c69645d14f7b1e1811",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b26b75a0_1d4a0b7e",
+        "filename": "pySim-prog.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-01-23T23:29:43Z",
+      "side": 1,
+      "message": "Ah, nevermind. I just realized that you pass opts.msisdn as-is anyway, and this is only needed for two following checks.",
+      "parentUuid": "6b1e2ec1_298c7108",
+      "range": {
+        "startLine": 282,
+        "startChar": 3,
+        "endLine": 282,
+        "endChar": 22
+      },
+      "revId": "9c8d28d5f3812c25d0dc94c69645d14f7b1e1811",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
