@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9a0fc2b9_36aca23b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 15
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2020-01-23T22:28:32Z",
+      "side": 1,
+      "message": "would be nice to add a brief explanation that this adds MSISDN parsing, and what kinds of MSISDN are fixed by this patch",
+      "revId": "8ae174f057513c65a18c9c1d68cd3e2e2ca051d3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "808a853d_221b480c",
+        "filename": "pySim-read.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2020-01-23T22:28:32Z",
+      "side": 1,
+      "message": "(is it always exactly 14?)",
+      "revId": "8ae174f057513c65a18c9c1d68cd3e2e2ca051d3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "87bc7069_4504cd92",
+        "filename": "pySim-read.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2020-01-23T22:28:32Z",
+      "side": 1,
+      "message": "(a comment to explain how and why this splits the data would be nice)",
+      "revId": "8ae174f057513c65a18c9c1d68cd3e2e2ca051d3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "792a7f9a_3e821fdc",
+        "filename": "pySim-read.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2020-01-23T22:28:32Z",
+      "side": 1,
+      "message": "\"int(\u0027ff\u0027, 16)\": rather just write 255 or 0xff",
+      "revId": "8ae174f057513c65a18c9c1d68cd3e2e2ca051d3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
