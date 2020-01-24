@@ -28,7 +28,8 @@ import os
 import random
 import re
 import sys
-from pySim.ts_51_011 import EF, DF
+from pySim.ts_51_011 import EF, DF, EF_SST_map
+from pySim.ts_31_102 import EF_UST_map
 
 try:
 	import json
@@ -37,7 +38,7 @@ except ImportError:
 	import simplejson as json
 
 from pySim.commands import SimCardCommands
-from pySim.utils import h2b, swap_nibbles, rpad, dec_imsi, dec_iccid, dec_msisdn, format_xplmn_w_act, dec_spn
+from pySim.utils import h2b, swap_nibbles, rpad, dec_imsi, dec_iccid, dec_msisdn, format_xplmn_w_act, dec_spn, parse_st
 
 
 def parse_options():
@@ -113,6 +114,38 @@ if __name__ == '__main__':
 		print("IMSI: %s" % (dec_imsi(res),))
 	else:
 		print("IMSI: Can't read, response code = %s" % (sw,))
+
+	# Determine whether we deal with just SIM or SIM+USIM or SIM+USIM+ISIM
+	# First (known) halves of the AID
+	aid_usim = "a0000000871002"
+	aid_isim = "a0000000871004"
+
+	sim_type = []
+	# Find out how many records the EF.DIR has
+	aid_record_count = scc.record_count(['3f00', '2F00'])
+	for i in range(0, aid_record_count):
+		record = scc.read_record(['3f00', '2F00'], i + 1)
+		if aid_isim in record[0]:
+			sim_type.append("ISIM")
+		elif aid_usim in record[0]:
+			sim_type.append("USIM")
+		else:
+			sim_type.append("SIM")
+
+	# EF.SST/EF.UST - Base on SIM type
+	# Both EF.SST and EF.UST have same identifier - 6F38
+	(res, sw) = scc.read_binary(EF['SST'])
+	if sw == '9000':
+		# Get list of available services
+		avail_srvcs = parse_st(res)
+		srvc_map = EF_SST_map
+		if "USIM" in sim_type:
+			srvc_map = EF_UST_map
+		 # Print those we're interested in
+		for s in (96, 95, 93, 21, 34, 35):
+			print('Service %d - %s: %s' % (s, srvc_map[s], s in avail_srvcs))
+	else:
+		print("Service Table: Can't read, response code = %s" % (sw,))
 
 	# EF.SMSP
 	(res, sw) = scc.read_record(['3f00', '7f10', '6f42'], 1)
