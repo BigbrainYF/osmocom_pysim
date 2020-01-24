@@ -2,7 +2,7 @@ Using PC/SC reader (dev=0) interface
 Reading ...
 ICCID: 8988211900000000004
 IMSI: 001010000000102
-USIM Service Table: ff33fffff300f3f003c00f3c0f0000
+Service Table: ff33fffff300f3f003c00f3c0f0000
 Service 96 - Non-Access Stratum configuration by USIM: False
 Service 95 - Support of UICC access to IMS: False
 Service 93 - Communication Control for IMS by USIM: True

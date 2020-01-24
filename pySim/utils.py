@@ -253,3 +253,23 @@ def derive_mcc(digit1, digit2, digit3):
 	if digit3 != 0XF:
 		mcc += digit3
 	return mcc
+
+def parse_st(st):
+	"""
+	Parses the EF S/UST and returns available/supported services
+	"""
+	swapped = swap_nibbles(st)
+	print("Service Table: %s" % swapped)
+	swapped_bytes = [swapped[i:i+2] for i in range(0, len(swapped), 2) ]
+	avail_srvc = []
+	# Get each byte and check for available services
+	for i in range(0, len(swapped_bytes)):
+		byte = int(swapped_bytes[i], 16)
+		for j in range(1, 9):
+			if byte&0x01 == 0x01:
+				# Byte X contains info about Services num (8X-7) to num (8X)
+				# bit = 1: service available
+				# bit = 0: service not available
+				avail_srvc.append((8*i) + j)
+			byte = byte >> 1
+	return avail_srvc
