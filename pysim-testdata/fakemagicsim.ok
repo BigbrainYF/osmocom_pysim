@@ -13,5 +13,9 @@ HPLMNAcT: Can't read file -- SW match failed! Expected 9000 and got 9404.
 ACC: ffff
 MSISDN: Not available
 AD: 000000
+Service Table: fff3fff030000f3000c0
+Service 21 - VGCS Group Identifier List (EFVGCS and EFVGCSS): True
+Service 34 - Co-operative Network List: False
+Service 35 - Short Message Status Reports: False
 Done !
 
