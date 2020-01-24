@@ -47,5 +47,12 @@ HPLMNAcT: Can't read file -- SW match failed! Expected 9000 and got 9404.
 ACC: abce
 MSISDN: Not available
 AD: 00ffff02
+Service Table: ff33fff0c300fff000c00f0c0f300000
+Service 96 - Non-Access Stratum configuration by USIM: False
+Service 95 - Support of UICC access to IMS: False
+Service 93 - Communication Control for IMS by USIM: False
+Service 21 - MSISDN: True
+Service 34 - Enabled Services Table: True
+Service 35 - APN Control List (ACL): False
 Done !
 

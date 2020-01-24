@@ -13,5 +13,9 @@ HPLMNAcT: Can't read file -- SW match failed! Expected 9000 and got 9404.
 ACC: ffff
 MSISDN: Not available
 AD: 000000
+Service Table: fff3fff030000f3000c0
+Service 21 - MSISDN: True
+Service 34 - Enabled Services Table: False
+Service 35 - APN Control List (ACL): False
 Done !
 

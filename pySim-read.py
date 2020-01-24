@@ -28,10 +28,11 @@ import os
 import random
 import re
 import sys
-from pySim.ts_51_011 import EF, DF
+from pySim.ts_51_011 import EF, DF, EF_SST_map
+from pySim.ts_31_102 import EF_UST_map
 
 from pySim.commands import SimCardCommands
-from pySim.utils import h2b, swap_nibbles, rpad, dec_imsi, dec_iccid, dec_msisdn, format_xplmn_w_act, dec_spn
+from pySim.utils import h2b, swap_nibbles, rpad, dec_imsi, dec_iccid, dec_msisdn, format_xplmn_w_act, dec_spn, parse_st
 
 
 def parse_options():
@@ -197,6 +198,43 @@ if __name__ == '__main__':
 		print("AD: %s" % (res,))
 	else:
 		print("AD: Can't read, response code = %s" % (sw,))
+
+	# Determine whether the has just SIM or SIM+USIM or SIM+USIM+ISIM
+	# First (known) halves of the AID
+	aid_usim = "a0000000871002"
+	aid_isim = "a0000000871004"
+
+	sim_type = {}
+	# Find out how many records the EF.DIR has
+	aid_record_count = scc.record_count(['3f00', '2f00'])
+	for i in range(0, aid_record_count):
+		record = scc.read_record(['3f00', '2f00'], i + 1)
+		if aid_isim in record[0]:
+			aid_len = int(record[0][6:8], 16)
+			sim_type["ISIM"] = record[0][8:8 + aid_len * 2]
+		elif aid_usim in record[0]:
+			aid_len = int(record[0][6:8], 16)
+			sim_type["USIM"] = record[0][8:8 + aid_len * 2]
+
+	# List of Available Services - EF.UST
+	if "USIM" in sim_type:
+		# Set class and control byte for USIM
+		scc._cla_byte = "00"
+		scc.sel_ctrl = "0004"
+
+		# Select ADF.USIM by its AID
+		aidlen = ("0" + format(len(sim_type["USIM"]) // 2, 'x'))[-2:]
+		sl.send_apdu("00" + "a4" + "04" + "00" + aidlen + sim_type["USIM"])
+		# Read EF.UST
+		(res, sw) = scc.read_binary(EF['SST'])
+		if sw == '9000':
+			# Get list of available services
+			avail_srvcs = parse_st(res)
+			 # Print those we're interested in
+			for s in (21, 34, 35, 93, 95, 96):
+				print('Service %d - %s: %s' % (s, EF_UST_map[s], s in avail_srvcs))
+		else:
+			print("USIM Service Table: Can't read, response code = %s" % (sw,))
 
 	# Done for this card and maybe for everything ?
 	print("Done !\n")
