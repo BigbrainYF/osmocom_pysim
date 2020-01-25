@@ -34,6 +34,29 @@
       "revId": "7947d92bc193eec2863b0e92acde6c50a83129bf",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d08cc95a_2e16e77e",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 616,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-01-25T20:14:59Z",
+      "side": 1,
+      "message": "Can we make these flags configurable? Currently you\u0027re not only programming SPN, but also enabling display of HPLMN and OPLMN.",
+      "range": {
+        "startLine": 616,
+        "startChar": 31,
+        "endLine": 616,
+        "endChar": 41
+      },
+      "revId": "7947d92bc193eec2863b0e92acde6c50a83129bf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
