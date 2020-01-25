@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f40650dc_348ca0d5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-01-25T19:42:10Z",
+      "side": 1,
+      "message": "Just for clarity:\nEF.SST and EF.UST or EF.IST are not exclusive at all.  You can have an ISIM that has ISIM, USIM and SIM apps present.  In that case those three files exist in parallel, and they have different contents.  And depending on which type of phone you insert the card, either one or multiple of those files will be used by the phone.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 1
+      },
+      "revId": "c3bee998d845ff2658e98c52390da4c5c4c86d7c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
