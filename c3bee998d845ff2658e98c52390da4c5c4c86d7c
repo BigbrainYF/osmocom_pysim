@@ -22,6 +22,30 @@
       "revId": "c3bee998d845ff2658e98c52390da4c5c4c86d7c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0c7a73f6_92a8210d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-01-26T11:24:14Z",
+      "side": 1,
+      "message": "You are right, i didn\u0027t think of possibility of having EF.SST and EF.UST at the same time. EF.IST is fine with me as it has a different identifier than EF.SST and EF.UST, but differentiating between EF.SST and EF.UST is a bit confusing. If in a USIM+SIM i want to read the Service table and if i read EF.SST  will i get EF.UST or EF:SST (both have the same identifier)?",
+      "parentUuid": "f40650dc_348ca0d5",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 1
+      },
+      "revId": "c3bee998d845ff2658e98c52390da4c5c4c86d7c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
