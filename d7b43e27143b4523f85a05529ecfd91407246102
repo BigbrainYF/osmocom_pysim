@@ -57,6 +57,24 @@
       "revId": "d7b43e27143b4523f85a05529ecfd91407246102",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c4ccef5f_80b08327",
+        "filename": "pySim/cards.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-01-26T11:27:02Z",
+      "side": 1,
+      "message": "oops!! I will address that and re-submit the patch",
+      "parentUuid": "2bd2549b_a6ec8800",
+      "revId": "d7b43e27143b4523f85a05529ecfd91407246102",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
