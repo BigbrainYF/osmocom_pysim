@@ -39,6 +39,24 @@
       "revId": "d7b43e27143b4523f85a05529ecfd91407246102",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2bd2549b_a6ec8800",
+        "filename": "pySim/cards.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-01-26T10:47:27Z",
+      "side": 1,
+      "message": "this doesn\u0027t seem to have been adressed yet.",
+      "parentUuid": "004ed006_96af4efa",
+      "revId": "d7b43e27143b4523f85a05529ecfd91407246102",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
