@@ -46,6 +46,30 @@
       "revId": "c3bee998d845ff2658e98c52390da4c5c4c86d7c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6aebfe1e_8a8be9c2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-01-26T14:05:27Z",
+      "side": 1,
+      "message": "you cannot just rely on the fileID.  You have to take teh entire path into account.  The same FileId can exist in every directory (DF), but could have a completely different meaning.  In case of files belonging to applications, you have to first select the application by its AID, ... - I\u0027m quite confident sysmo-usim-util is already doing that for sysmoISIM-SJA2 when writing e.g. key material (to ensure the same key is written for SIM, USIM and ISIM).",
+      "parentUuid": "0c7a73f6_92a8210d",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 1
+      },
+      "revId": "c3bee998d845ff2658e98c52390da4c5c4c86d7c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
