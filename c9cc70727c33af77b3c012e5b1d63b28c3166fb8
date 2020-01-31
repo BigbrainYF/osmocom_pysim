@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7ada719a_28dd6da7",
+        "filename": "pySim-read.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-01-31T15:13:58Z",
+      "side": 1,
+      "message": "this can be removed",
+      "range": {
+        "startLine": 212,
+        "startChar": 9,
+        "endLine": 212,
+        "endChar": 12
+      },
+      "revId": "c9cc70727c33af77b3c012e5b1d63b28c3166fb8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
