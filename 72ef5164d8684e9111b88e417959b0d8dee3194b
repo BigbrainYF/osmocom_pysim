@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2e350c86_3e843a74",
+        "filename": "pySim/utils.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-02-11T07:32:08Z",
+      "side": 1,
+      "message": "i agree",
+      "parentUuid": "043c9967_95e0a6ed",
+      "range": {
+        "startLine": 225,
+        "startChar": 31,
+        "endLine": 225,
+        "endChar": 37
+      },
+      "revId": "72ef5164d8684e9111b88e417959b0d8dee3194b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ebcf331c_f935dd74",
         "filename": "pySim/utils.py",
         "patchSetId": 6
@@ -36,6 +60,30 @@
       "writtenOn": "2020-01-22T12:09:29Z",
       "side": 1,
       "message": "This condition is redundant, feel free to remove it. Moreover, both functions can be merged into a single derive_mncc() as they do pretty much the same things.",
+      "range": {
+        "startLine": 230,
+        "startChar": 1,
+        "endLine": 230,
+        "endChar": 18
+      },
+      "revId": "72ef5164d8684e9111b88e417959b0d8dee3194b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "454c3e63_3273c3e5",
+        "filename": "pySim/utils.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-02-11T07:32:08Z",
+      "side": 1,
+      "message": "i agree here as well. This way the number of if else condition will reduce.",
+      "parentUuid": "ebcf331c_f935dd74",
       "range": {
         "startLine": 230,
         "startChar": 1,
