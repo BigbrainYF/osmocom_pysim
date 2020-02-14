@@ -1,4 +1,4 @@
-#!/usr/bin/env python2
+#!/usr/bin/env python3
 
 #
 # Utility to deal with sim cards and program the 'magic' ones easily
@@ -31,12 +31,7 @@ import random
 import re
 import sys
 import traceback
-
-try:
-	import json
-except ImportError:
-	# Python < 2.5
-	import simplejson as json
+import json
 
 from pySim.commands import SimCardCommands
 from pySim.cards import _cards_classes
