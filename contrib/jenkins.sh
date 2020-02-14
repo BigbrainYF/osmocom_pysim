@@ -9,10 +9,11 @@ if [ ! -d "./pysim-testdata/" ] ; then
 	exit 1
 fi
 
-virtualenv -p python2 venv --system-site-packages
+virtualenv -p python3 venv --system-site-packages
 . venv/bin/activate
-pip install pytlv
-pip install pyyaml
+pip3 install pytlv
+pip3 install pyyaml
+pip3 install pyscard
 
 cd pysim-testdata
 ../tests/pysim-test.sh

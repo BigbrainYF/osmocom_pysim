@@ -41,7 +41,7 @@ pysim requires:
 Example for Debian:
 
 	apt-get install python-pyscard python-serial python-pip
-	pip install pytlv
+	pip3 install pytlv
 
 
 Mailing List
