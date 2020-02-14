@@ -11,8 +11,8 @@ fi
 
 virtualenv -p python3 venv --system-site-packages
 . venv/bin/activate
-pip install pytlv
-pip install pyyaml
+pip3 install pytlv
+pip3 install pyyaml
 
 cd pysim-testdata
 ../tests/pysim-test.sh
