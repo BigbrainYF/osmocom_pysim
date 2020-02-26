@@ -40,7 +40,7 @@ class PcscSimLink(LinkBase):
 		self._con = self._reader.createConnection()
 
 	def __del__(self):
-		self._con.disconnect()
+		del self._con
 		return
 
 	def wait_for_card(self, timeout=None, newcardonly=False):
