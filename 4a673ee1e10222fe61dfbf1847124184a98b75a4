@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "917a7f31_4289ed66",
+        "filename": "README.md",
+        "patchSetId": 16
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-03-04T07:08:52Z",
+      "side": 1,
+      "message": "Why did you change this?",
+      "range": {
+        "startLine": 43,
+        "startChar": 1,
+        "endLine": 43,
+        "endChar": 59
+      },
+      "revId": "4a673ee1e10222fe61dfbf1847124184a98b75a4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
