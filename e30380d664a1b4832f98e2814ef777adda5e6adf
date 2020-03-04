@@ -22,6 +22,30 @@
       "revId": "e30380d664a1b4832f98e2814ef777adda5e6adf",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4fa9c755_aeb05591",
+        "filename": "contrib/jenkins.sh",
+        "patchSetId": 17
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-03-04T07:10:12Z",
+      "side": 1,
+      "message": "See https://git.osmocom.org/osmo-ci/tree/ansible/setup-simtest.yml#n22.",
+      "parentUuid": "b3dcd2de_ba55e6ec",
+      "range": {
+        "startLine": 16,
+        "startChar": 13,
+        "endLine": 16,
+        "endChar": 20
+      },
+      "revId": "e30380d664a1b4832f98e2814ef777adda5e6adf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
