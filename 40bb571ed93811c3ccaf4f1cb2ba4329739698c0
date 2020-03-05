@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6c63b87a_1f287a29",
+        "filename": "pySim-read.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-03-05T15:48:18Z",
+      "side": 1,
+      "message": "I think this should be factored out in a separate function which knows all the AIDs (not just USIM and ISIM but at least also HPSIM?) and which simply returns the sim_type dict.\n\nAs there may be other [unknown] applications on the card, a different data format fo the return value might be best, where the [possibly unknown] application name is not the key? Just thiking aloud here.",
+      "revId": "40bb571ed93811c3ccaf4f1cb2ba4329739698c0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
