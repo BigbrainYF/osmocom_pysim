@@ -116,6 +116,13 @@ if __name__ == '__main__':
 	else:
 		print("GID1: Can't read, response code = %s" % (sw,))
 
+	# EF.GID2
+	(res, sw) = scc.read_binary(EF['GID2'])
+	if sw == '9000':
+		print("GID2: %s" % (res,))
+	else:
+		print("GID2: Can't read, response code = %s" % (sw,))
+
 	# EF.SMSP
 	(res, sw) = scc.read_record(['3f00', '7f10', '6f42'], 1)
 	if sw == '9000':
