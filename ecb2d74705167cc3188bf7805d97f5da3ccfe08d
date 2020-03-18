@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ca50fcdb_bd7f9497",
+        "filename": "pysim-testdata/Wavemobile-SIM.ok",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-03-18T14:42:19Z",
+      "side": 1,
+      "message": "huh, this is not supposed to be changed...",
+      "range": {
+        "startLine": 1,
+        "startChar": 19,
+        "endLine": 1,
+        "endChar": 26
+      },
+      "revId": "ecb2d74705167cc3188bf7805d97f5da3ccfe08d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7f689065_687c5a2c",
+        "filename": "pysim-testdata/Wavemobile-SIM.ok",
+        "patchSetId": 3
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-03-18T14:42:19Z",
+      "side": 1,
+      "message": "same here, any ideas why the response code changes?",
+      "range": {
+        "startLine": 6,
+        "startChar": 64,
+        "endLine": 6,
+        "endChar": 68
+      },
+      "revId": "ecb2d74705167cc3188bf7805d97f5da3ccfe08d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
