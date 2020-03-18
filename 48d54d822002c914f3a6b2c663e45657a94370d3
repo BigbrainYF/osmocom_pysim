@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "545ac1ae_1c737077",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-03-18T14:39:06Z",
+      "side": 1,
+      "message": "Rather print(\"Can\u0027t read AIDs from SIM -- %s\" % (str(e),))",
+      "range": {
+        "startLine": 184,
+        "startChar": 3,
+        "endLine": 184,
+        "endChar": 7
+      },
+      "revId": "48d54d822002c914f3a6b2c663e45657a94370d3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
