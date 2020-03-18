@@ -31,7 +31,26 @@ import sys
 from pySim.ts_51_011 import EF, DF
 
 from pySim.commands import SimCardCommands
+from pySim.cards import Card, _cards_classes
 from pySim.utils import h2b, swap_nibbles, rpad, dec_imsi, dec_iccid, dec_msisdn, format_xplmn_w_act, dec_spn
+
+def card_detect(scc):
+
+	# Detect type if needed
+	card = None
+	ctypes = dict([(kls.name, kls) for kls in _cards_classes])
+
+	for kls in _cards_classes:
+		card = kls.autodetect(scc)
+		if card:
+			print("Autodetected card type: %s" % card.name)
+			card.reset()
+			break
+
+	if card is None:
+		print("Autodetection failed")
+
+	return card
 
 
 def parse_options():
@@ -93,6 +112,9 @@ if __name__ == '__main__':
 
 	# Program the card
 	print("Reading ...")
+
+	# Initialize Card object
+	card = card_detect(scc) or Card(scc)
 
 	# EF.ICCID
 	(res, sw) = scc.read_binary(EF['ICCID'])
