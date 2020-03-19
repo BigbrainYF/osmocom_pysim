@@ -110,6 +110,30 @@
       "revId": "ecb2d74705167cc3188bf7805d97f5da3ccfe08d",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "29ea594a_2ed48fcb",
+        "filename": "pysim-testdata/Wavemobile-SIM.ok",
+        "patchSetId": 3
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-03-19T08:59:10Z",
+      "side": 1,
+      "message": "I believe 6a82 is like File not found, please correct me if i am wrong.\n\nReference link : https://www.eftlab.com/knowledge-base/complete-list-of-apdu-responses/",
+      "parentUuid": "c86bc4e9_0625d9df",
+      "range": {
+        "startLine": 6,
+        "startChar": 64,
+        "endLine": 6,
+        "endChar": 68
+      },
+      "revId": "ecb2d74705167cc3188bf7805d97f5da3ccfe08d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
