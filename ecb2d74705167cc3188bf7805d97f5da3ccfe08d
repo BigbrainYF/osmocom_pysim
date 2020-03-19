@@ -152,6 +152,30 @@
       "revId": "ecb2d74705167cc3188bf7805d97f5da3ccfe08d",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8a45746b_84b5c5f8",
+        "filename": "pysim-testdata/Wavemobile-SIM.ok",
+        "patchSetId": 3
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-03-19T14:45:43Z",
+      "side": 1,
+      "message": "thanks for finding the correct interpretation of the code. However, it\u0027s still not clear to me why we had 9404 before and now 6a82...",
+      "parentUuid": "29ea594a_2ed48fcb",
+      "range": {
+        "startLine": 6,
+        "startChar": 64,
+        "endLine": 6,
+        "endChar": 68
+      },
+      "revId": "ecb2d74705167cc3188bf7805d97f5da3ccfe08d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
