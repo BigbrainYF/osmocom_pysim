@@ -62,6 +62,13 @@ class Card(object):
 		data, sw = self._scc.update_binary(EF['IMSI'], enc_imsi(imsi))
 		return sw
 
+	def read_acc(self):
+		(res, sw) = self._scc.read_binary(EF['ACC'])
+		if sw == '9000':
+			return (res, sw)
+		else:
+			return (None, sw)
+
 	def update_acc(self, acc):
 		data, sw = self._scc.update_binary(EF['ACC'], lpad(acc, 4))
 		return sw
