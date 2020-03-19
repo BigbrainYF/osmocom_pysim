@@ -115,6 +115,13 @@ class Card(object):
 		data, sw = self._scc.update_binary(EF['PLMNsel'], hplmn + 'ff' * (size-3))
 		return sw
 
+	def read_smsp(self):
+		(res, sw) = self._scc.read_record(['3f00', '7f10', '6f42'], 1)
+		if sw == '9000':
+			return (res, sw)
+		else:
+			return (None, sw)
+
 	def update_smsp(self, smsp):
 		data, sw = self._scc.update_record(EF['SMSP'], 1, rpad(smsp, 84))
 		return sw
