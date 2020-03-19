@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "2b288cdc_2bf65b25",
+        "filename": "pySim-read.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-03-19T08:59:54Z",
+      "side": 1,
+      "message": "I was thinking the same. Maybe utils could be the right place for this?",
+      "parentUuid": "9036b849_e19f1b60",
+      "revId": "ecb2d74705167cc3188bf7805d97f5da3ccfe08d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ca50fcdb_bd7f9497",
         "filename": "pysim-testdata/Wavemobile-SIM.ok",
         "patchSetId": 3
