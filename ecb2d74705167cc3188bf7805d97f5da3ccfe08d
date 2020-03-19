@@ -176,6 +176,30 @@
       "revId": "ecb2d74705167cc3188bf7805d97f5da3ccfe08d",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a3bcfecf_f1dd69a5",
+        "filename": "pysim-testdata/Wavemobile-SIM.ok",
+        "patchSetId": 3
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-03-19T17:32:55Z",
+      "side": 1,
+      "message": "Previously when scc object was used for reading SIM parameters the value of CLA byte and sel_ctrl was a0 and 0000 (typically UICC containing SIM only), but with the new addition of card detection Wavemobile Card subclass object is initialized in which CLA byte and sel_ctrl are overriden to 00 and 0004 (typically UICC containing SIM+USIM atleast). This could be the reason, although I am not 100% sure.\n\nAs per the reference link above for error codes\n9404 - FID not found, record not found or comparison pattern not found\n6a82 - File not found (More precise reason than 9404 error code)",
+      "parentUuid": "8a45746b_84b5c5f8",
+      "range": {
+        "startLine": 6,
+        "startChar": 64,
+        "endLine": 6,
+        "endChar": 68
+      },
+      "revId": "ecb2d74705167cc3188bf7805d97f5da3ccfe08d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
