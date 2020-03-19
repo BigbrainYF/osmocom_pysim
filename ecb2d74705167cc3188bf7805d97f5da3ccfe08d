@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "9036b849_e19f1b60",
+        "filename": "pySim-read.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-03-19T08:57:09Z",
+      "side": 1,
+      "message": "doesn\u0027t  it make sense to have the function once in some library and then use that libray from both programs?",
+      "revId": "ecb2d74705167cc3188bf7805d97f5da3ccfe08d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ca50fcdb_bd7f9497",
         "filename": "pysim-testdata/Wavemobile-SIM.ok",
         "patchSetId": 3
@@ -60,6 +77,30 @@
       "writtenOn": "2020-03-18T14:42:19Z",
       "side": 1,
       "message": "same here, any ideas why the response code changes?",
+      "range": {
+        "startLine": 6,
+        "startChar": 64,
+        "endLine": 6,
+        "endChar": 68
+      },
+      "revId": "ecb2d74705167cc3188bf7805d97f5da3ccfe08d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c86bc4e9_0625d9df",
+        "filename": "pysim-testdata/Wavemobile-SIM.ok",
+        "patchSetId": 3
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-03-19T08:57:09Z",
+      "side": 1,
+      "message": "this doesn\u0027t look good.  6a82 is - AFAIR - the code for \"you have entered the wrong PIN and now have 2 tries left?",
+      "parentUuid": "7f689065_687c5a2c",
       "range": {
         "startLine": 6,
         "startChar": 64,
