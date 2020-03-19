@@ -161,6 +161,13 @@ class Card(object):
 		data, sw = self._scc.update_record(EF['SMSP'], 1, rpad(smsp, 84))
 		return sw
 
+	def read_ad(self):
+		(res, sw) = self._scc.read_binary(EF['AD'])
+		if sw == '9000':
+			return (res, sw)
+		else:
+			return (None, sw)
+
 	def update_ad(self, mnc):
 		#See also: 3GPP TS 31.102, chapter 4.2.18
 		mnclen = len(str(mnc))
