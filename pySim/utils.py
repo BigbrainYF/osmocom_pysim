@@ -347,3 +347,34 @@ def parse_st(st):
 				avail_srvc.append((8*i) + j)
 			byte = byte >> 1
 	return avail_srvc
+
+def dec_epdgid(hexstr):
+	"""
+	Decode ePDG Id to get EF.ePDGId or EF.ePDGIdEm.
+	See 3GPP TS 31.102 version 13.4.0 Release 13, section 4.2.102 and 4.2.104.
+	"""
+
+	# Convert from hex str to (kind of) 'bytes'
+	epdgid_bytes = h2b(hexstr)
+
+	s = ""
+	l = 0
+
+	while l < len(epdgid_bytes):
+		# Tag value of this TLV data object: '80'
+		if ord(epdgid_bytes[l]) != 0x80:
+			break
+		l += 1
+		# Then, extract length of ePDGId from first byte after tag
+		con_len = ord(epdgid_bytes[l])
+		l += 1
+		# Address Type: 0x00 (FQDN), 0x01 (IPv4), 0x02 (IPv6), other (Reserved)
+		addr_type = ord(epdgid_bytes[l])
+		l += 1
+		# ePDG Identifier
+		# TODO: Support parsing of IPv4 and IPv6
+		if addr_type == 0x00:
+			content = epdgid_bytes[l:l+con_len]
+			s = "\t%s # %s\n" % (b2h(content), content)
+		l += con_len
+	return s
