@@ -148,5 +148,10 @@ USIM Service Table: beff9f9de73e0408400170730000002e00000000
 	Service 93 - Communication Control for IMS by USIM: True
 	Service 94 - Extended Terminal Applications: True
 	Service 95 - Support of UICC access to IMS: True
+ISIM Service Table: 190200
+	Service 1 - P-CSCF address: True
+	Service 4 - GBA-based Local Key Establishment Mechanism: True
+	Service 5 - Support of P-CSCF discovery for IMS Local Break Out: True
+	Service 10 - Support of UICC access to IMS: True
 Done !
 
