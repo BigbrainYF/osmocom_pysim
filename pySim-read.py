@@ -29,6 +29,7 @@ import random
 import re
 import sys
 from pySim.ts_51_011 import EF, DF, EF_SST_map
+from pySim.ts_31_102 import EF_UST_map
 
 from pySim.commands import SimCardCommands
 from pySim.cards import card_detect, Card
@@ -244,6 +245,18 @@ if __name__ == '__main__':
 
 	# Reconnect is needed after changing the CLA, P1 and P2 bytes
 	sl.reset_card()
+
+	# Check whether we have th AID of USIM, if so select it by its AID
+	# EF.UST - File Id in ADF USIM : 6f38
+	if '9000' == card.select_adf_by_aid():
+		# EF.UST
+		(res, sw) = card.read_binary('6f38')
+		if sw == '9000':
+			print("USIM Service Table: %s" % res)
+			# Print those which are available
+			print("%s" % dec_st(res, table="usim"))
+		else:
+			print("USIM Service Table: Can't read, response code = %s" % (sw,))
 
 	# Done for this card and maybe for everything ?
 	print("Done !\n")
