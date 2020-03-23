@@ -236,6 +236,19 @@ if __name__ == '__main__':
 	else:
 		print("SIM Service Table: Can't read, response code = %s" % (sw,))
 
+	# In order to select by AID, APDU must contain
+	# Cla: 00, Ins: A4, P1: 04, P2: 00, Data: AID
+	# Check whether card has U/ISIM application
+	for aid in card._aids:
+		# First (known) halves of the U/ISIM AID
+		if "a0000000871002" in aid or \
+			"a0000000871004" in aid :
+			scc._cla_byte = "00"
+			scc.sel_ctrl = "0004"
+			break
+
+	# Reconnect is needed after changing the CLA, P1 and P2 bytes
+	sl.reset_card()
 
 	# Done for this card and maybe for everything ?
 	print("Done !\n")
