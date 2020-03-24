@@ -36,6 +36,7 @@ from pySim.commands import SimCardCommands
 from pySim.cards import card_detect, Card
 from pySim.utils import h2b, swap_nibbles, rpad, dec_imsi, dec_iccid, dec_msisdn
 from pySim.utils import format_xplmn_w_act, dec_spn, dec_st, init_reader, dec_epdgid
+from pySim.utils import h2s, format_ePDGSelection
 
 def parse_options():
 
@@ -281,6 +282,18 @@ if __name__ == '__main__':
 					print("ePDGId: Can't read, response code = %s" % (sw,))
 		except Exception as e:
 			print("ePDGId: Can't read file -- " + str(e))
+
+	# Select USIM application by its AID
+	if '9000' == card.select_adf_by_aid():
+		#EF.ePDGSelection - ePDG Selection Information
+		try:
+			(res, sw) = card._scc.read_binary(['6ff4'])
+			if sw == '9000':
+				print("ePDGSelection: \n %s" % (format_ePDGSelection(res),))
+			else:
+				print("ePDGSelection: Can't read, response code = %s" % (sw,))
+		except Exception as e:
+			print("ePDGSelection: Can't read file -- " + str(e))
 
 	# Check whether we have th AID of ISIM, if so select it by its AID
 	# EF.IST - File Id in ADF ISIM : 6f07
