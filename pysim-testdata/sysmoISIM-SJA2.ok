@@ -166,7 +166,7 @@ ePDGId:
 	Not available
 
 ePDGSelection:
-	ffffffffffff # unused
+	00f110000100 # MCC: 001 MNC: 001 ePDG Priority: 0001 ePDG FQDN format: Operator Identifier FQDN
 	ffffffffffff # unused
 	ffffffffffff # unused
 	ffffffffffff # unused
