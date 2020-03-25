@@ -274,7 +274,8 @@ class UsimCard(Card):
 			return (None, sw)
 
 	def update_epdgid(self, epdgid):
-		epdgid_tlv = enc_addr_tlv(epdgid)
+		size = self._scc.binary_size(EF_USIM_ADF_map['ePDGId']) * 2
+		epdgid_tlv = rpad(enc_addr_tlv(epdgid), size)
 		data, sw = self._scc.update_binary(
 						EF_USIM_ADF_map['ePDGId'], epdgid_tlv)
 		return sw
