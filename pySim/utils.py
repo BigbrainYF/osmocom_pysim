@@ -680,3 +680,45 @@ def format_ePDGSelection(hexstr):
 					(rec_info['mcc'], rec_info['mnc'], rec_info['epdg_priority'], rec_info['epdg_fqdn_format'])
 		s += "\t%s # %s\n" % (rec_data, rec_str)
 	return s
+
+def get_addr_type(addr):
+	"""
+	Validates the given address and returns it's type (FQDN or IPv4 or IPv6)
+	Return: 0x00 (FQDN), 0x01 (IPv4), 0x02 (IPv6), None (Bad address argument given)
+
+	TODO: Handle IPv6
+	"""
+
+	# Empty address string
+	if not len(addr):
+		return None
+
+	addr_list = addr.split('.')
+
+	ipv4_flag = True
+	for i in addr_list:
+		import re
+		if not re.match('^[0-9_]+$', i):
+			ipv4_flag = False
+			break
+
+	fqdn_flag = True
+	for i in addr_list:
+		# Only Alpha-numeric characters and hyphen - RFC 1035
+		import re
+		if not re.match("^[a-zA-Z0-9]+(?:-[a-zA-Z0-9]+)?$", i):
+			fqdn_flag = False
+			break
+
+	if (len(addr_list) == 4) and ipv4_flag: # IPv4
+		try:
+			import ipaddress
+			# Throws ValueError if addr is not correct
+			ipaddress.ip_address(unicode(addr))
+			return 0x01
+		except ValueError:
+			return None
+	elif fqdn_flag: # FQDN
+		return 0x00
+
+	return None
