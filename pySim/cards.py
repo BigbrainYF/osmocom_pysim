@@ -274,8 +274,11 @@ class UsimCard(Card):
 			return (None, sw)
 
 	def update_epdgid(self, epdgid):
+		addr_type = get_addr_type(epdgid)
+		if addr_type == None:
+			raise ValueError("Unknown ePDG Id address type or invalid address provided")
 		size = self._scc.binary_size(EF_USIM_ADF_map['ePDGId']) * 2
-		epdgid_tlv = rpad(enc_addr_tlv(epdgid), size)
+		epdgid_tlv = rpad(enc_addr_tlv(epdgid, ('%02x' % addr_type)), size)
 		data, sw = self._scc.update_binary(
 						EF_USIM_ADF_map['ePDGId'], epdgid_tlv)
 		return sw
