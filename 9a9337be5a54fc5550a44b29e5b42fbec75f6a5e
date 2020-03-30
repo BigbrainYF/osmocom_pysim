@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b0ccb7ad_f0c2f3f3",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-03-30T10:05:14Z",
+      "side": 1,
+      "message": "I think many of these methods are very similar. See e.g. read_spn, read_git1, read_git2, etc. below.\n\nI think the proper way to address this is to have a generic method like card.read_binary(\u0027PLMNsel\u0027) and card.read_record(\u0027SMSP\u0027, 1) which can be used whenever no further parsing/decoding is requird.",
+      "revId": "9a9337be5a54fc5550a44b29e5b42fbec75f6a5e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
