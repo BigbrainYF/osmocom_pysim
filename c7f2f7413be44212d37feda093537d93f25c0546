@@ -34,6 +34,24 @@
       "revId": "c7f2f7413be44212d37feda093537d93f25c0546",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "59e93e71_b4c595eb",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-04-01T07:43:09Z",
+      "side": 1,
+      "message": "I am addressing this in the commit \"17697: Use read_binary function of card class to read GID2 and reduce code duplication\". The reason for addressing this is another commit is because rebasing, splitting into multiple commits, re-ordering and then pushing to Gerrit caused some issues before.",
+      "parentUuid": "5232e405_bf242d78",
+      "revId": "c7f2f7413be44212d37feda093537d93f25c0546",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
