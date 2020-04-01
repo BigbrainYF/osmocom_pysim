@@ -34,6 +34,24 @@
       "revId": "ea4e5f0c7c15ee4f688092212c2b9adf65e69b6c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e56ee2cc_5034408a",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-04-01T08:52:11Z",
+      "side": 1,
+      "message": "oh, sorry, I didin\u0027t see the format_xplmn_w_act() function. nevermind for this one then.  If you like the idea, you mihgt want to implement a dictionary of \u0027transform\u0027 functions.  So that you hav a generic methid like read(\u0027PLMNwAcT\u0027) which then does the _scc.read_binary(EF[\u0027PLMNwAcT]), contains the if-clause and in case of success (90000) checks if the dict has an entry for \u0027PLMNwAcT\u0027.  If yes, it could call the function reference in that dict, and return.  That way we save all this copy+paste boilerplate code.\n\nBut not required, this is just an idea...",
+      "parentUuid": "6cacbf4e_48fcdb59",
+      "revId": "ea4e5f0c7c15ee4f688092212c2b9adf65e69b6c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
