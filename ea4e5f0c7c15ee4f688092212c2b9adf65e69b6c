@@ -52,6 +52,24 @@
       "revId": "ea4e5f0c7c15ee4f688092212c2b9adf65e69b6c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "77b5ea3d_ea25b81b",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-04-01T09:09:01Z",
+      "side": 1,
+      "message": "thats a good idea to have compact code. I will try to implement for future after I have pushed all the backlog commits which i have in my forked repo.",
+      "parentUuid": "e56ee2cc_5034408a",
+      "revId": "ea4e5f0c7c15ee4f688092212c2b9adf65e69b6c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
