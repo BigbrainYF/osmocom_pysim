@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d8e0f45_489ed735",
+        "filename": "pysim-testdata/fakemagicsim.ok",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-04-17T13:22:44Z",
+      "side": 1,
+      "message": "I\u0027m not quite sure about this change.  Maybe pmaier can comment?",
+      "range": {
+        "startLine": 1,
+        "startChar": 19,
+        "endLine": 1,
+        "endChar": 32
+      },
+      "revId": "3bf43639ce6fff62958afb20d0d2a688193c0799",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
