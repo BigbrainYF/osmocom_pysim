@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "11b8a6fc_fca01288",
+        "filename": "pySim/commands.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-04-17T17:41:29Z",
+      "side": 1,
+      "message": "Let\u0027s rather call it \u0027chunk_len\u0027, the current name is confusing.",
+      "range": {
+        "startLine": 124,
+        "startChar": 3,
+        "endLine": 124,
+        "endChar": 13
+      },
+      "revId": "52ac046ebe09c9403f6e070a07d1dd5fc2db5481",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "557c008e_438c5d8e",
+        "filename": "pySim/commands.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-04-17T17:41:29Z",
+      "side": 1,
+      "message": "Do we really need to do (X \u0026 0xff) where X is always \u003c\u003d 0xff?",
+      "range": {
+        "startLine": 124,
+        "startChar": 43,
+        "endLine": 124,
+        "endChar": 47
+      },
+      "revId": "52ac046ebe09c9403f6e070a07d1dd5fc2db5481",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d86ef843_3c724796",
+        "filename": "pySim/commands.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-04-17T17:41:29Z",
+      "side": 1,
+      "message": "We may probably want to check sw here.",
+      "range": {
+        "startLine": 126,
+        "startChar": 8,
+        "endLine": 126,
+        "endChar": 10
+      },
+      "revId": "52ac046ebe09c9403f6e070a07d1dd5fc2db5481",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
