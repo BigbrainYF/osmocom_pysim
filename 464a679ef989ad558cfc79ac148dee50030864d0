@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c72500e9_397992f0",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-04-18T05:26:06Z",
+      "side": 1,
+      "message": "First of all, pretty function you wrote here, great job. However I would like to point out that there is already such a function called parse_st in utils.py which takes the raw S/U/I Service Table hex string and returns an array of available/activated services. Also, this function is applicable to just SST and since there is also UST and IST tables a more generic solution would be good just to avoid code duplication.",
+      "revId": "464a679ef989ad558cfc79ac148dee50030864d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
