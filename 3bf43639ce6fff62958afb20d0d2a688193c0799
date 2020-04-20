@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "29c40f2a_07f24268",
+        "filename": "pysim-testdata/fakemagicsim.ok",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-04-20T07:19:05Z",
+      "side": 1,
+      "message": "Thanks a lot.",
+      "parentUuid": "a9860769_0806ff33",
+      "range": {
+        "startLine": 1,
+        "startChar": 19,
+        "endLine": 1,
+        "endChar": 32
+      },
+      "revId": "3bf43639ce6fff62958afb20d0d2a688193c0799",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a6ff41b4_0dcdabbc",
         "filename": "pysim-testdata/fakemagicsim.ok",
         "patchSetId": 3
@@ -60,6 +84,30 @@
       "writtenOn": "2020-04-19T08:25:35Z",
       "side": 1,
       "message": "I think the error message should be more oriented towards the user.  What we want to say here in a user-friendly way is: \"Can\u0027t read AIDs from SIM; probably a classic SIM card without UICC/USIM functionailty\"? This sounds more like anormal message, rather than an error.\n\nThis can be adressed in a later patch.",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 1
+      },
+      "revId": "3bf43639ce6fff62958afb20d0d2a688193c0799",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "334c3cc4_28fd5800",
+        "filename": "pysim-testdata/fakemagicsim.ok",
+        "patchSetId": 3
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-04-20T07:19:05Z",
+      "side": 1,
+      "message": "Sure, I will put that on my to do list and address it.",
+      "parentUuid": "a6ff41b4_0dcdabbc",
       "range": {
         "startLine": 4,
         "startChar": 0,
