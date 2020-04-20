@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "95903852_46911c20",
+        "filename": "pySim/ts_31_103.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-04-20T10:20:21Z",
+      "side": 1,
+      "message": "ws",
+      "range": {
+        "startLine": 4,
+        "startChar": 3,
+        "endLine": 4,
+        "endChar": 4
+      },
+      "revId": "0f60b585733b797ec81a073eaf7b2f942c56aad9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2cb66f64_79db363f",
+        "filename": "pySim/ts_31_103.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-04-20T10:20:21Z",
+      "side": 1,
+      "message": "Missing new line at the end.",
+      "revId": "0f60b585733b797ec81a073eaf7b2f942c56aad9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
