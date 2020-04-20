@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "2d1b2512_ad5de9e8",
+        "filename": "pySim-read.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-04-20T11:09:32Z",
+      "side": 1,
+      "message": "but for this we may need check based on presence of certain EF\u0027s or not right?",
+      "parentUuid": "e561fbd4_ad7a0237",
+      "range": {
+        "startLine": 264,
+        "startChar": 4,
+        "endLine": 264,
+        "endChar": 22
+      },
+      "revId": "7cc0ab7339415f156e35b29cbc6889be8973459c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b0cbdcca_fdcc5270",
         "filename": "pySim-read.py",
         "patchSetId": 6
