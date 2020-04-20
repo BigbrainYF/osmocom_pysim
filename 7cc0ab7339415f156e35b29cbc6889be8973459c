@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b3305c0b_7b1b7814",
+        "filename": "pySim-read.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-04-20T10:37:53Z",
+      "side": 1,
+      "message": "how about printing \"Available\" and \"Not Available\" for each service number?",
+      "parentUuid": "c05606ab_c334904c",
+      "range": {
+        "startLine": 264,
+        "startChar": 4,
+        "endLine": 264,
+        "endChar": 22
+      },
+      "revId": "7cc0ab7339415f156e35b29cbc6889be8973459c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b0cbdcca_fdcc5270",
         "filename": "pySim-read.py",
         "patchSetId": 6
@@ -36,6 +60,30 @@
       "writtenOn": "2020-04-20T10:19:11Z",
       "side": 1,
       "message": "Does this really make sense? Since we do \u0027for s in avail_srvs\u0027, it will always be True...",
+      "range": {
+        "startLine": 265,
+        "startChar": 56,
+        "endLine": 265,
+        "endChar": 71
+      },
+      "revId": "7cc0ab7339415f156e35b29cbc6889be8973459c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "69f6199a_b17f3c27",
+        "filename": "pySim-read.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 265,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-04-20T10:37:53Z",
+      "side": 1,
+      "message": "True. It doesnt make sense as it will always be true.",
+      "parentUuid": "b0cbdcca_fdcc5270",
       "range": {
         "startLine": 265,
         "startChar": 56,
