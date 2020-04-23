@@ -139,6 +139,8 @@ EF_num = {
 'MMSUCP': '6FD2',
 }
 
+MF = [MF_num]
+
 DF = {
 'TELECOM':  [MF_num, DF_num['TELECOM']],
 
