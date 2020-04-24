@@ -90,6 +90,7 @@ class LinkBase(object):
 			    data : string (in hex) of returned data (ex. "074F4EFFFF")
 			    sw   : string (in hex) of status word (ex. "9000")
 		"""
+		print(pdu)
 		rv = self.send_apdu(pdu)
 
 		# Create a masked version of the returned status word
@@ -103,3 +104,10 @@ class LinkBase(object):
 		if sw.lower() != sw_masked:
 			raise RuntimeError("SW match failed! Expected %s and got %s." % (sw.lower(), rv[1]))
 		return rv
+
+	def get_atr_in_hex(self):
+		atr = ''
+		for byte in self.get_atr():
+			atr += '%02x ' % byte
+		return atr
+		
