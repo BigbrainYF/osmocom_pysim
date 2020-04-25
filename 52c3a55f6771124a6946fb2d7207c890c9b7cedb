@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a56d24cd_9a961096",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-04-25T14:00:25Z",
+      "side": 1,
+      "message": "this change is not related to the ATR. It changes the output which breaks the test suite.  If you want to add APDU debugging, please make it off by default and require the  user to enable it explicitly by an argument or an environment variable.",
+      "range": {
+        "startLine": 93,
+        "startChar": 0,
+        "endLine": 93,
+        "endChar": 3
+      },
+      "revId": "52c3a55f6771124a6946fb2d7207c890c9b7cedb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f3e2bf96_629cfcf6",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-04-25T14:00:25Z",
+      "side": 1,
+      "message": "so we add a new function but we don\u0027t use it anywhere?",
+      "range": {
+        "startLine": 108,
+        "startChar": 0,
+        "endLine": 108,
+        "endChar": 2
+      },
+      "revId": "52c3a55f6771124a6946fb2d7207c890c9b7cedb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
