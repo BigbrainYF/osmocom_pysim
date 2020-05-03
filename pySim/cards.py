@@ -247,9 +247,11 @@ class Card(object):
 
 		for aid in self._aids:
 			if aid_map[adf] in aid:
-				(res, sw) = self._scc.select_adf(aid)
-				return sw
-
+				try:
+					(res, sw) = self._scc.select_adf(aid)
+					return sw
+				except Exception as e:
+					print("Can't select AID from SIM -- %s" % (str(e),))
 		return None
 
 	# Erase the contents of a file
@@ -1156,11 +1158,61 @@ class SysmoISIMSJA2(Card):
 
 		return
 
+class GenericUSIM(Card):
+	"""
+	Generic USIM card
+	"""
+
+	name = 'GenericUSIM'
+
+	def __init__(self, ssc):
+		super(GenericUSIM, self).__init__(ssc)
+		self._scc.cla_byte = "00"
+		self._scc.sel_ctrl = "0004" #request an FCP
+
+	@classmethod
+	def autodetect(kls, scc):
+		# reset the card, and send a PDU with CLA, P1 & P2 for USIM.
+		scc.reset_card()
+		scc._tp.wait_for_card()
+		#
+		(res, sw) = scc._tp.send_apdu("00a40004023f00")
+		if sw == '9000':
+			return kls(scc)
+		#if it is not successfull, the it's not a USIM card
+		return None
+
+	# Select ADF.USIM in the Card using its full AID
+	def select_adf_by_aid(self):
+		for aid in self._aids:
+			if "a0000000871002" in aid:
+				(res, sw) = self._scc.select_adf(aid)
+				return sw
+
+		return None
+
+	# Read the (full) AID 
+	def read_aid(self):
+
+		# First (known) halves of the AID
+		aid_usim = "a0000000871002"
+
+		# Find out how many records the EF.DIR has, then go through
+		# all records and try to find the AID we are looking for
+		aid_record_count = self._scc.record_count(['2F00'])
+		for i in range(0, aid_record_count):
+			record = self._scc.read_record(['2F00'], i + 1)
+			if aid_usim in record[0]:
+				aid_len = int(record[0][6:8], 16)
+				return record[0][8:8 + aid_len * 2]
+
+		return None
+
 
 # In order for autodetection ...
 _cards_classes = [ FakeMagicSim, SuperSim, MagicSim, GrcardSim,
 		   SysmoSIMgr1, SysmoSIMgr2, SysmoUSIMgr1, SysmoUSIMSJS1,
-		   FairwavesSIM, OpenCellsSim, WavemobileSim, SysmoISIMSJA2 ]
+		   FairwavesSIM, OpenCellsSim, WavemobileSim, SysmoISIMSJA2, GenericUSIM ]
 
 def card_autodetect(scc):
 	for kls in _cards_classes:
