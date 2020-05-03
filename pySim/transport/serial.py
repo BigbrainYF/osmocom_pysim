@@ -184,6 +184,7 @@ class SerialSimLink(LinkBase):
 	def send_apdu_raw(self, pdu):
 		"""see LinkBase.send_apdu_raw"""
 
+		self._dbg_print("TX PDU: %s" % pdu)
 		pdu = h2b(pdu)
 		data_len = ord(pdu[4])	# P3
 
