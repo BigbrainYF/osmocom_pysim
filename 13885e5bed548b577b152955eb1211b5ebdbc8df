@@ -145,6 +145,30 @@
     },
     {
       "key": {
+        "uuid": "aae41308_3ed9a3fd",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-05-04T07:54:18Z",
+      "side": 1,
+      "message": "Using AGPLv3 code from GPLv2-or-later code makes the combined project effectively AGPLv3.  This works from a legal point of view, but was not really what we intended by putting pySim under the more permissive GPLv2+.\n\nI have never looked at it in detail, one idea might be TLV_utils.py from cyberflex-shell?",
+      "parentUuid": "480560e7_35da07ff",
+      "range": {
+        "startLine": 365,
+        "startChar": 0,
+        "endLine": 365,
+        "endChar": 6
+      },
+      "revId": "13885e5bed548b577b152955eb1211b5ebdbc8df",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "78441a0b_569cb63e",
         "filename": "pySim/utils.py",
         "patchSetId": 1
