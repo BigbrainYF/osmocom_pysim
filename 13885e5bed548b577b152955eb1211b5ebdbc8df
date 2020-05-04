@@ -121,6 +121,30 @@
     },
     {
       "key": {
+        "uuid": "480560e7_35da07ff",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-05-04T07:26:47Z",
+      "side": 1,
+      "message": "i tried to use pytlv for parsing TLV, which is recommended while installing pysim as per README. But, EF.ePDGId or EF.ePDGIdEm field can have more than one TLV with the same tag \u002780\u0027 and the output of tlv.parse of pytlv library is a dictionary. So pytlv maybe rendered useless in this case as most of the info is already parsed.",
+      "parentUuid": "d1bf335c_5a329349",
+      "range": {
+        "startLine": 365,
+        "startChar": 0,
+        "endLine": 365,
+        "endChar": 6
+      },
+      "revId": "13885e5bed548b577b152955eb1211b5ebdbc8df",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "78441a0b_569cb63e",
         "filename": "pySim/utils.py",
         "patchSetId": 1
