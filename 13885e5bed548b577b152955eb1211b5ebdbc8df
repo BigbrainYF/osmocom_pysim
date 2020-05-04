@@ -169,6 +169,30 @@
     },
     {
       "key": {
+        "uuid": "de150d2a_b2808b6a",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-05-04T09:04:22Z",
+      "side": 1,
+      "message": "thanks a lot for suggestion. I had a look into it and i think it may not be the one we want here. However, i found another source https://github.com/mitshell/card/blob/master/card/utils.py which has the implementation we need and also uses the same license  as pysim. Please let me know what you think about this?\n\nThe function to look out for is TLV_parser(bytelist):",
+      "parentUuid": "aae41308_3ed9a3fd",
+      "range": {
+        "startLine": 365,
+        "startChar": 0,
+        "endLine": 365,
+        "endChar": 6
+      },
+      "revId": "13885e5bed548b577b152955eb1211b5ebdbc8df",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "78441a0b_569cb63e",
         "filename": "pySim/utils.py",
         "patchSetId": 1
