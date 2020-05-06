@@ -272,6 +272,11 @@ def gen_parameters(opts):
 	mcc = opts.mcc
 	mnc = opts.mnc
 
+	# Extract MCC and MNC in case of non-batch programming case
+	if not opts.batch_mode and (opts.imsi is not None) and _isnum(opts.imsi):
+		mcc = int(opts.imsi[0:3])
+		mnc = int(opts.imsi[3:3+opts.mnclen])
+
 	if not ((0 < mcc < 999) and (0 < mnc < 999)):
 		raise ValueError('mcc & mnc must be between 0 and 999')
 
