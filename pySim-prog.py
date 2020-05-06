@@ -284,6 +284,11 @@ def gen_parameters(opts):
 	# MNC must be at least 2 digits
 	mnc = lpad(mnc, 2, "0")
 
+	# Extract MCC and MNC in case of non-batch programming case
+	if not opts.batch_mode and (opts.imsi is not None) and _isnum(opts.imsi):
+		mcc = lpad(opts.imsi[0:3], 3, "0")
+		mnc = lpad(opts.imsi[3:3+opts.mnclen], 2, "0")
+
 	# Digitize country code (2 or 3 digits)
 	cc_digits = _cc_digits(opts.country)
 
