@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "249215a3_ec16b521",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-05-11T08:22:54Z",
+      "side": 1,
+      "message": "Let\u0027s follow similar naming style as the existing functions like b2h(), h2b(). Here is a one-liner that works in both Python versions:\n\n  # List of bytes to string\n  def bl2s(bl):\n    \u0027\u0027.join([chr(x) for x in bl])",
+      "range": {
+        "startLine": 403,
+        "startChar": 4,
+        "endLine": 403,
+        "endChar": 16
+      },
+      "revId": "48e97f75f0f9cc3c1efc2a03c50ad5dabe9830a4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4be7001b_17418669",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-05-11T08:22:54Z",
+      "side": 1,
+      "message": "Erlang syntax, nice ;)",
+      "range": {
+        "startLine": 405,
+        "startChar": 1,
+        "endLine": 405,
+        "endChar": 45
+      },
+      "revId": "48e97f75f0f9cc3c1efc2a03c50ad5dabe9830a4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
