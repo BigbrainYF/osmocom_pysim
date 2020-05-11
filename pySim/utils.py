@@ -398,3 +398,20 @@ def TLV_parser(bytelist):
 		else:
 			bytelist = bytelist[ L+2 : ]
 	return ret
+
+# equivalent to the pyscard function "toASCIIString"
+def byteToString(bytelist):
+	'''
+	byteToString([116, 101, 115, 116]) -> 'test'
+
+	converts a list of bytes into a string
+	'''
+	import sys
+
+	if sys.version_info[0] < 3:
+		string = ''
+		for b in bytelist:
+			string += chr(b)
+		return string
+	else:
+		return bytes(bytelist)
