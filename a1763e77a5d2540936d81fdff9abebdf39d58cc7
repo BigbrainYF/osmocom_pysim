@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f08ea5f9_ae6d1716",
+        "filename": "pySim-prog.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 275,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2020-05-19T14:25:27Z",
+      "side": 1,
+      "message": "There is mcc and mnc validation up here, but your patch changes them again below.\nThe extraction should happen above this line instead.\n\nThen you also don\u0027t need to code-dup the lpad() calls, but simply let the mcc and mnc be left-padded as normally.",
+      "revId": "a1763e77a5d2540936d81fdff9abebdf39d58cc7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
