@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "9a376b90_6ff98ada",
+        "filename": "pySim/cards.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-05-29T11:18:26Z",
+      "side": 1,
+      "message": "Again, is this correct?\n\n  [\u00272f00\u0027] -\u003e EF[\u0027DIR\u0027]\n  [\u00273f00\u0027, \u00272f00\u0027] -\u003e EF[\u0027DIR\u0027]",
+      "range": {
+        "startLine": 228,
+        "startChar": 35,
+        "endLine": 228,
+        "endChar": 46
+      },
+      "revId": "786be8e631cd494c970653a83834ee61de7a3e43",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3785f63f_e82c3a0b",
         "filename": "pySim/ts_31_102.py",
         "patchSetId": 2
