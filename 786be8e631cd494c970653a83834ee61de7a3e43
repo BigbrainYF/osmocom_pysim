@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "0765fc7b_9ac29ced",
+        "filename": "pySim/cards.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 1000187
+      },
+      "writtenOn": "2020-05-29T12:32:58Z",
+      "side": 1,
+      "message": "EF[\u0027DIR\u0027] is coming from here (ts_51_011.py)\n\nEF \u003d {\n\u0027ICCID\u0027:  [MF_num, EF_num[\u0027ICCID\u0027]],\n\u0027ELP\u0027:    [MF_num, EF_num[\u0027ELP\u0027]],\n\u0027DIR\u0027:    [MF_num, EF_num[\u0027DIR\u0027]],\n\nwhich ends up being the same values (unless I am missing something else?)",
+      "parentUuid": "9a376b90_6ff98ada",
+      "range": {
+        "startLine": 228,
+        "startChar": 35,
+        "endLine": 228,
+        "endChar": 46
+      },
+      "revId": "786be8e631cd494c970653a83834ee61de7a3e43",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3785f63f_e82c3a0b",
         "filename": "pySim/ts_31_102.py",
         "patchSetId": 2
@@ -36,6 +60,24 @@
       "writtenOn": "2020-05-29T11:08:30Z",
       "side": 1,
       "message": "it would be great to have it renamed it as EF_USIM_ADF_map as there is also ISIM ADF as well. Nice addition btw :)",
+      "revId": "786be8e631cd494c970653a83834ee61de7a3e43",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "68a7ec60_3be6b7e4",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1000187
+      },
+      "writtenOn": "2020-05-29T12:32:58Z",
+      "side": 1,
+      "message": "shoudln\u0027t that go in the other file, as it\u0027s in a different spec?",
+      "parentUuid": "3785f63f_e82c3a0b",
       "revId": "786be8e631cd494c970653a83834ee61de7a3e43",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true

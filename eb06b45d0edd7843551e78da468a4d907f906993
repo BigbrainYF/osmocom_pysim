@@ -22,6 +22,30 @@
       "revId": "eb06b45d0edd7843551e78da468a4d907f906993",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b50ff7bb_dc88f74b",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 1000187
+      },
+      "writtenOn": "2020-05-29T12:32:58Z",
+      "side": 0,
+      "message": "yes, that\u0027s taken from the EF, which ends up being\n\u0027DIR\u0027:    [MF_num, EF_num[\u0027DIR\u0027]]\n\nso just a cosmetic change",
+      "parentUuid": "682e301a_75a10be0",
+      "range": {
+        "startLine": 228,
+        "startChar": 37,
+        "endLine": 228,
+        "endChar": 51
+      },
+      "revId": "eb06b45d0edd7843551e78da468a4d907f906993",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
