@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3785f63f_e82c3a0b",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-05-29T11:08:30Z",
+      "side": 1,
+      "message": "it would be great to have it renamed it as EF_USIM_ADF_map as there is also ISIM ADF as well. Nice addition btw :)",
+      "revId": "786be8e631cd494c970653a83834ee61de7a3e43",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
