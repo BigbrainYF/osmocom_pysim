@@ -97,6 +97,30 @@
     },
     {
       "key": {
+        "uuid": "1ad22b74_3bb324f8",
+        "filename": "pySim/cards.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 1000187
+      },
+      "writtenOn": "2020-05-29T14:09:23Z",
+      "side": 1,
+      "message": "ok, I reverted the first one, ane left the old value. Happy to submit the other once this get merged, don\u0027t just in case there is a conflict",
+      "parentUuid": "d47e0ee4_34417278",
+      "range": {
+        "startLine": 228,
+        "startChar": 35,
+        "endLine": 228,
+        "endChar": 46
+      },
+      "revId": "786be8e631cd494c970653a83834ee61de7a3e43",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3785f63f_e82c3a0b",
         "filename": "pySim/ts_31_102.py",
         "patchSetId": 2
@@ -147,6 +171,24 @@
       "revId": "786be8e631cd494c970653a83834ee61de7a3e43",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b020406a_6efaaee3",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1000187
+      },
+      "writtenOn": "2020-05-29T14:09:23Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "fc4052ee_2a8ad901",
+      "revId": "786be8e631cd494c970653a83834ee61de7a3e43",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
