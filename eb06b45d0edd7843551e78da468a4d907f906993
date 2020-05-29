@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "682e301a_75a10be0",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-05-29T10:31:42Z",
+      "side": 0,
+      "message": "Are you sure about this change? It\u0027s not just \u00272f00\u0027, but with \u00273f00\u0027.",
+      "range": {
+        "startLine": 228,
+        "startChar": 37,
+        "endLine": 228,
+        "endChar": 51
+      },
+      "revId": "eb06b45d0edd7843551e78da468a4d907f906993",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}

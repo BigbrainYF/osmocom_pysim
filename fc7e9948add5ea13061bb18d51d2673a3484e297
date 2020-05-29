@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "180097ae_1e46a264",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-05-29T10:31:42Z",
+      "side": 1,
+      "message": "Please align it with tabs:\n\n  EF_ADF_map \u003d {\n      \u0027ARR\u0027  : \u00276F06\u0027,\n      \u0027IMSI\u0027 : \u00276F07\u0027,\n      # ...\n  }",
+      "range": {
+        "startLine": 141,
+        "startChar": 0,
+        "endLine": 141,
+        "endChar": 13
+      },
+      "revId": "fc7e9948add5ea13061bb18d51d2673a3484e297",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b5535595_9c95da15",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-05-29T10:31:42Z",
+      "side": 1,
+      "message": "Unrelated change.",
+      "revId": "fc7e9948add5ea13061bb18d51d2673a3484e297",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
