@@ -129,6 +129,24 @@
       "revId": "786be8e631cd494c970653a83834ee61de7a3e43",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fc4052ee_2a8ad901",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-05-29T13:12:29Z",
+      "side": 1,
+      "message": "that\u0027s true.. but when you import in say pySim-read.py or cards.py you would have same names even though imported from different files",
+      "parentUuid": "68a7ec60_3be6b7e4",
+      "revId": "786be8e631cd494c970653a83834ee61de7a3e43",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
