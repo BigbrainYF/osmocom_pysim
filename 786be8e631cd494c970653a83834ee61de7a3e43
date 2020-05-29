@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "9099de3e_e2069ee5",
+        "filename": "pySim/cards.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 1000187
+      },
+      "writtenOn": "2020-05-29T12:50:34Z",
+      "side": 1,
+      "message": "ah, got what you mean now, you are talking about this line and line 214.\nI think 214 was probably a bug anyway, as the record is in the MF, so just doing [\u00272f00\u0027] will require the MF to be selected first to work",
+      "parentUuid": "0765fc7b_9ac29ced",
+      "range": {
+        "startLine": 228,
+        "startChar": 35,
+        "endLine": 228,
+        "endChar": 46
+      },
+      "revId": "786be8e631cd494c970653a83834ee61de7a3e43",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3785f63f_e82c3a0b",
         "filename": "pySim/ts_31_102.py",
         "patchSetId": 2
