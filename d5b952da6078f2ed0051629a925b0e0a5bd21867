@@ -16,6 +16,24 @@
       "revId": "d5b952da6078f2ed0051629a925b0e0a5bd21867",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f86031af_bafe9757",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2020-06-02T13:22:23Z",
+      "side": 1,
+      "message": "\u003e there is a problem here if cmd is not a string, as it\u0027s not initiliased.\n\nI am not getting what you mean here, sorry. If it\u0027s not a string, it should be bytes.\n\n\u003e I thought the purpouse of this was to turn the string into bytes?\n\nYes, as written in the comment above. Either it\u0027s a string, so we convert it to bytes, or it\u0027s already bytes, so we use it as-is.\n\nI guess you\u0027re still using Python 2? AFAIR, unlike Python 3, type(b\u0027\\xff\u0027) in Python 2 would be \u0027str\u0027, not \u0027bytes\u0027 as expected. If so, I am not going to fix / work around this.\n\n\u003e bcmd \u003d cmd.encode()\n\nThis does not work with Python 3 :/\n\nAttributeError: \u0027bytes\u0027 object has no attribute \u0027encode\u0027",
+      "parentUuid": "36ca27f4_add7e25d",
+      "revId": "d5b952da6078f2ed0051629a925b0e0a5bd21867",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
