@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "36ca27f4_add7e25d",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000187
+      },
+      "writtenOn": "2020-06-02T12:55:13Z",
+      "side": 1,
+      "message": "there is a problem here if cmd is not a string, as it\u0027s not initiliased.\nI solved by doing by adding to this if\n \telse:\n        \tbcmd \u003d cmd.encode()\nNot sure if it\u0027s the right way to do it, though. Don\u0027t fully get why you used str.encode instead of cmd, I thought the purpouse of this was to turn the string into bytes?",
+      "revId": "d5b952da6078f2ed0051629a925b0e0a5bd21867",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
