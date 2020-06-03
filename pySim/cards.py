@@ -24,6 +24,7 @@
 #
 
 from pySim.ts_51_011 import EF, DF
+from pySim.ts_31_102 import EF_USIM_ADF_map
 from pySim.utils import *
 from smartcard.util import toBytes
 
@@ -76,6 +77,20 @@ class Card(object):
 			return (format_xplmn_w_act(res), sw)
 		else:
 			return (None, sw)
+
+	def read_ehplmn(self):
+		(res, sw) = self._scc.read_binary(EF_USIM_ADF_map['EHPLMN'])
+		if sw == '9000':
+			return (format_xplmn(res), sw)
+		else:
+			return (None, sw)
+
+	def update_ehplmn(self, mcc, mnc):
+		data = self._scc.read_binary(EF_USIM_ADF_map['EHPLMN'], length=None, offset=0)
+		size = len(data[0]) // 2
+		ehplmn = enc_plmn(mcc, mnc)
+		data, sw = self._scc.update_binary(EF_USIM_ADF_map['EHPLMN'], ehplmn)
+		return sw
 
 	def update_hplmn_act(self, mcc, mnc, access_tech='FFFF'):
 		"""
@@ -1144,16 +1159,20 @@ class SysmoISIMSJA2(Card):
 			if p.get('opc'):
 				self._scc.update_binary('af20', p['opc'], 17)
 
-		# update EF-USIM_AUTH_KEY in ADF.USIM
 		self._scc.select_file(['3f00'])
 		aid = self.read_aid()
 		if (aid):
+			# update EF-USIM_AUTH_KEY in ADF.USIM
 			self._scc.select_adf(aid)
 			if p.get('ki'):
 				self._scc.update_binary('af20', p['ki'], 1)
 			if p.get('opc'):
 				self._scc.update_binary('af20', p['opc'], 17)
 
+			# update EF.EHPLMN in ADF.USIM
+			if p.get('mcc') and p.get('mnc'):
+				sw = self.update_ehplmn(p['mcc'], p['mnc'])
+				# igoring any error as the file may not be present depending on the profile.
 		return
 
 
