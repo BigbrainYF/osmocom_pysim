@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "52c35d08_654b42a7",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1000187
+      },
+      "writtenOn": "2020-06-06T20:26:56Z",
+      "side": 1,
+      "message": "is it ok to put this USIM specific things in the generic Card class?\n\nI was thinking in adding a \"genericUSIM\" card type, at the end of the card specific type list, to pack all the USIM specific things, wouldn\u0027t that be a tidier approach?\n\nAlso, are you OK by adding functions to read other fields, despite not being used in pySim-read? At the moment, I am using another script to read things like LOCI, PSLOCI, and others, not sure if submitting the change or not",
+      "revId": "6355745c69f442cef8ef7c72d25f0154749c2507",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
