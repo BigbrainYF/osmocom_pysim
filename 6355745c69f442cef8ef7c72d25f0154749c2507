@@ -16,6 +16,24 @@
       "revId": "6355745c69f442cef8ef7c72d25f0154749c2507",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b5883cd1_61486f94",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-06-07T19:02:37Z",
+      "side": 1,
+      "message": "yes, I prefer your approach with an USIM card type.  Would you have time to submit that as  a follow-up patch? We\u0027d probably have to do the same with ISIM.\n\nAnd yes, you can add other functions here, even if they\u0027re not used [yet] by pySim-read.",
+      "parentUuid": "52c35d08_654b42a7",
+      "revId": "6355745c69f442cef8ef7c72d25f0154749c2507",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
