@@ -34,6 +34,24 @@
       "revId": "e3ce9abd0cea150543ba4641cba5ddda98837fee",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c0b3e899_da010651",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2020-09-14T10:07:46Z",
+      "side": 1,
+      "message": "Thanks for your explaination. However, it would be good to leave a short note in the commit message.",
+      "parentUuid": "454b5269_b3ffd0bf",
+      "revId": "e3ce9abd0cea150543ba4641cba5ddda98837fee",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
