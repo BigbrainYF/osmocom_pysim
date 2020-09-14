@@ -16,6 +16,24 @@
       "revId": "e3ce9abd0cea150543ba4641cba5ddda98837fee",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "454b5269_b3ffd0bf",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-09-14T09:52:45Z",
+      "side": 1,
+      "message": "Yes, rather than read_aid() (consisted of reading AIDs from UICC and then select) which was called everytime we wanted to select an ADF, i have split that into two functions: read_aids() reads the AIDs on the UICC and stores then on a list of AIDs once in for all, then select_adf_by_aid() refers to the already populated AIDs list and selects ADFs if an AID is present. Please let me know if it doesnt make sense to split them in this fashion\n\nAnd, btw I have replaced all the occurrences of read_aid() by the above logic (read_aids() + select_adf_by_aid()) so its safe to remove this function",
+      "parentUuid": "25be2f2f_23ac4bb0",
+      "revId": "e3ce9abd0cea150543ba4641cba5ddda98837fee",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
