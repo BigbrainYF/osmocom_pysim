@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c71f8c40_2ab39092",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 463,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-09-17T15:44:26Z",
+      "side": 1,
+      "message": "I don\u0027t find the type of arguments obviousy  from looking at it, this might benefit from some documentation what the expected arguments are.",
+      "range": {
+        "startLine": 463,
+        "startChar": 0,
+        "endLine": 463,
+        "endChar": 1
+      },
+      "revId": "da026fde30afaecf2ea4d4aaaeb0ef63ba9b0137",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
