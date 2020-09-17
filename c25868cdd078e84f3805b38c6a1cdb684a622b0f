@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7bb31df1_bd473b91",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-09-17T15:45:42Z",
+      "side": 1,
+      "message": "one might generalize those three functions into a hexstr-to_Nbytearr(s, nbytes).   Either call that directly, or make the five/three ones wrappers around the Nbytearr one.",
+      "range": {
+        "startLine": 125,
+        "startChar": 0,
+        "endLine": 132,
+        "endChar": 50
+      },
+      "revId": "c25868cdd078e84f3805b38c6a1cdb684a622b0f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
