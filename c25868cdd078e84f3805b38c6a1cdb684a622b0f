@@ -22,6 +22,30 @@
       "revId": "c25868cdd078e84f3805b38c6a1cdb684a622b0f",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e92efe67_611faf66",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1000184
+      },
+      "writtenOn": "2020-09-18T07:49:00Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "7bb31df1_bd473b91",
+      "range": {
+        "startLine": 125,
+        "startChar": 0,
+        "endLine": 132,
+        "endChar": 50
+      },
+      "revId": "c25868cdd078e84f3805b38c6a1cdb684a622b0f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
