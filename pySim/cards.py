@@ -23,6 +23,9 @@
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #
 
+from __future__ import print_function
+import sys
+
 from pySim.ts_51_011 import EF, DF
 from pySim.ts_31_102 import EF_USIM_ADF_map
 from pySim.utils import *
@@ -1162,16 +1165,22 @@ class SysmoISIMSJA2(UsimCard):
 			# update EF.EHPLMN in ADF.USIM
 			if self.file_exists(EF_USIM_ADF_map['EHPLMN']):
 				if p.get('mcc') and p.get('mnc'):
-					sw = self.update_ehplmn(p['mcc'], p['mnc'])
-					if sw != '9000':
-						print("Programming EHPLMN failed with code %s"%sw)
+					try:
+						sw = self.update_ehplmn(p['mcc'], p['mnc'])
+						if sw != '9000':
+							print("Programming EHPLMN failed with code %s"%sw, file=sys.stderr)
+					except Exception as e:
+						print("EHPLMN: Can't update file -- " + str(e), file=sys.stderr)
 
 			# update EF.ePDGId in ADF.USIM
 			if self.file_exists(EF_USIM_ADF_map['ePDGId']):
 				if p.get('epdgid'):
-					sw = self.update_epdgid(p['epdgid'])
-					if sw != '9000':
-						print("Programming ePDGId failed with code %s"%sw)
+					try:
+						sw = self.update_epdgid(p['epdgid'])
+						if sw != '9000':
+							print("Programming ePDGId failed with code %s"%sw, file=sys.stderr)
+					except Exception as e:
+						print("ePDGId: Can't update file -- " + str(e), file=sys.stderr)
 
 		return
 
