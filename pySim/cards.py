@@ -328,9 +328,13 @@ class IsimCard(Card):
 		return pcscf_recs
 
 	def update_pcscf(self, pcscf):
-		content = enc_addr_tlv(pcscf)
+		addr_type = get_addr_type(pcscf)
+		if addr_type == None:
+			raise ValueError("Unknown PCSCF address type or invalid address provided")
+
 		rec_size_bytes = self._scc.record_size(EF_ISIM_ADF_map['PCSCF'])
-		data, sw = self._scc.update_record(EF_ISIM_ADF_map['PCSCF'], 1, rpad(content, rec_size_bytes*2))
+		pcscf_tlv = rpad(enc_addr_tlv(pcscf, ('%02x' % addr_type)), rec_size_bytes*2)
+		data, sw = self._scc.update_record(EF_ISIM_ADF_map['PCSCF'], 1, pcscf_tlv)
 		return sw
 
 	def read_domain(self):
