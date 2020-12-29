@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "076074f9_29cf94e9",
+        "filename": "pySim/cards.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1253,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2020-12-29T20:24:17Z",
+      "side": 1,
+      "message": "here it\u0027s again a question if we should update/overwrite the file by default, even if the user doesn\u0027t tell us to do so at the command line...",
+      "range": {
+        "startLine": 1252,
+        "startChar": 4,
+        "endLine": 1253,
+        "endChar": 56
+      },
+      "revId": "14aaad71cd5370c4cc38ae840faf8b1c5b25e10e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
