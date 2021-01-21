@@ -33,7 +33,7 @@ from pySim.ts_31_102 import EF_UST_map, EF_USIM_ADF_map
 from pySim.ts_31_103 import EF_IST_map, EF_ISIM_ADF_map
 
 from pySim.commands import SimCardCommands
-from pySim.cards import card_detect, Card
+from pySim.cards import card_detect, Card, UsimCard, IsimCard
 from pySim.utils import h2b, swap_nibbles, rpad, dec_imsi, dec_iccid, dec_msisdn
 from pySim.utils import format_xplmn_w_act, dec_spn, dec_st, init_reader, dec_addr_tlv
 from pySim.utils import h2s, format_ePDGSelection
@@ -250,6 +250,9 @@ if __name__ == '__main__':
 	# Check whether we have th AID of USIM, if so select it by its AID
 	# EF.UST - File Id in ADF USIM : 6f38
 	if '9000' == card.select_adf_by_aid():
+		# Select USIM profile
+		card = UsimCard(scc)
+
 		# EF.EHPLMN
 		if card.file_exists(EF_USIM_ADF_map['EHPLMN']):
 			(res, sw) = card.read_ehplmn()
@@ -296,6 +299,9 @@ if __name__ == '__main__':
 
 	# Select ISIM application by its AID
 	if '9000' == card.select_adf_by_aid(adf="isim"):
+		# Select USIM profile
+		card = IsimCard(scc)
+
 		#EF.P-CSCF - P-CSCF Address
 		try:
 			if card.file_exists(EF_ISIM_ADF_map['PCSCF']):
