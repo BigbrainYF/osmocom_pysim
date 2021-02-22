@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "edbfc004_d214f47d",
+        "filename": "pySim-prog.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 723,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-02-22T18:36:11Z",
+      "side": 1,
+      "message": "Coding style:\n\n  if sl is None:\n    ...\n\nhttps://stackoverflow.com/questions/14247373/python-none-comparison-should-i-use-is-or/14247419#14247419",
+      "revId": "cd6e35d636a527b4ddcf3df62b1b60c1423c3004",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ea702952_806cae96",
+        "filename": "pySim-read.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-02-22T18:36:11Z",
+      "side": 1,
+      "message": "Coding style:\n\n  if sl is None:\n    ...\n\nhttps://stackoverflow.com/questions/14247373/python-none-comparison-should-i-use-is-or/14247419#14247419",
+      "revId": "cd6e35d636a527b4ddcf3df62b1b60c1423c3004",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
