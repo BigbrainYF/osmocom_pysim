@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "205d412d_2c14e796",
+        "filename": "pySim/transport/serial.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-02-25T15:32:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "45ed61b4_e5ee3214",
+      "revId": "f4a328521fbe5161dee0c37eacda016f2d9d14c5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c272dece_5a6978d2",
         "filename": "pySim/transport/serial.py",
         "patchSetId": 2
@@ -39,6 +57,30 @@
       "revId": "f4a328521fbe5161dee0c37eacda016f2d9d14c5",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0899972d_8a5a068b",
+        "filename": "pySim/transport/serial.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-02-25T15:32:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c272dece_5a6978d2",
+      "range": {
+        "startLine": 39,
+        "startChar": 19,
+        "endLine": 39,
+        "endChar": 20
+      },
+      "revId": "f4a328521fbe5161dee0c37eacda016f2d9d14c5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
