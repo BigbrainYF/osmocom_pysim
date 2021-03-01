@@ -16,6 +16,24 @@
       "revId": "f2a568e13914e39e7bd6a33bc5faa1c0a293157b",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "43750bd6_7aeb098d",
+        "filename": "pySim/transport/pcsc.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-03-01T17:42:03Z",
+      "side": 1,
+      "message": "This sounds like a good option.\n\nI am wondering, do we really need this destructor?\nI guess self._con has its own destructor, and it would do the cleanup anyway...",
+      "parentUuid": "1aadc628_02438006",
+      "revId": "f2a568e13914e39e7bd6a33bc5faa1c0a293157b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
