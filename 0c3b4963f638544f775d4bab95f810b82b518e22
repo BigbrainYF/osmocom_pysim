@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9df1053c_5edc2447",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-02T07:17:03Z",
+      "side": 1,
+      "message": "this is missing the actuall call site.",
+      "revId": "0c3b4963f638544f775d4bab95f810b82b518e22",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
