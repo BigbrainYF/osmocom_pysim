@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7b82fd96_12aec677",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-03T08:23:57Z",
+      "side": 1,
+      "message": "are we sure this is the right thing to do?  Which spec states that the root of any card will provide SELECT responses in-line with the old SIM specs?\n\nI would argue that on an UICC (i.e. USIM, ISIM, ...) this is actually wrong, as it always will use ETS 102 221 (UICC) - maybe _unless_ you start using old GSM command with CLA\u003dA0.\n\nWhich card did you test? Were the results conclusive?\n\nI think this definitely would have to be configurable, i.e. the card pfofile should have control over this, and not hard-coded in the filesystem.py module.",
+      "range": {
+        "startLine": 247,
+        "startChar": 0,
+        "endLine": 247,
+        "endChar": 6
+      },
+      "revId": "c4a170506b61ad6a1ed41e69a8b19c62ef9e1743",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
