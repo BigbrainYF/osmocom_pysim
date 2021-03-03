@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a1e94b2f_f0ee3de5",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 784,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-03T08:16:57Z",
+      "side": 1,
+      "message": "In general I\u0027m surprised we have to implement this ourselves rather than using some kind of existing module. Did you check out https://cmd2.readthedocs.io/en/latest/features/table_creation.html ?\n\nIn any case, if implemented ourselves, this could benefit in terms of future compatibility from the use of cmd2.ansi.style_aware_wcswidth()\n\nhttps://cmd2.readthedocs.io/en/latest/features/generating_output.html#columnar-output",
+      "revId": "4c8f321c9dd047446b565ada29a259fdecbe7494",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
