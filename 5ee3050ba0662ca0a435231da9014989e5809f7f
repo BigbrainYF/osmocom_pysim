@@ -16,6 +16,24 @@
       "revId": "5ee3050ba0662ca0a435231da9014989e5809f7f",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b2ccb677_335606d7",
+        "filename": "pySim/transport/pcsc.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-03-03T18:00:19Z",
+      "side": 1,
+      "message": "This will break the unit tests that literally match everything printed.",
+      "parentUuid": "23dcfea7_fc40ed08",
+      "revId": "5ee3050ba0662ca0a435231da9014989e5809f7f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
