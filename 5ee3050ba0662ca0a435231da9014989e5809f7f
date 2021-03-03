@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "23dcfea7_fc40ed08",
+        "filename": "pySim/transport/pcsc.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000074
+      },
+      "writtenOn": "2021-03-03T17:58:35Z",
+      "side": 1,
+      "message": "May be worth printing some message like \"Omit disconnect() exception\"",
+      "revId": "5ee3050ba0662ca0a435231da9014989e5809f7f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
