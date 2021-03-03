@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d70ff677_2e1a8b06",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 381,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-03T08:03:15Z",
+      "side": 1,
+      "message": "I\u0027d call this something like --count --record-count --record-quantity --record-qty --num-of-records or the like to make it self-explanatory.\n\n--count is probably the simplest option.",
+      "range": {
+        "startLine": 381,
+        "startChar": 40,
+        "endLine": 381,
+        "endChar": 47
+      },
+      "revId": "1027ff56f329a405be1770ddc30d56c55ab2b36d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
