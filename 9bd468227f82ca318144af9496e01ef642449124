@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "baa65abc_4b2a0176",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-03T08:26:19Z",
+      "side": 1,
+      "message": "we should use poutput rather than print, IMHO? (also below for the update_record).",
+      "range": {
+        "startLine": 167,
+        "startChar": 4,
+        "endLine": 167,
+        "endChar": 9
+      },
+      "revId": "9bd468227f82ca318144af9496e01ef642449124",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
