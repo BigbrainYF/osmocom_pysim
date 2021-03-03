@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5885d07b_29e3f23e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-03T08:27:59Z",
+      "side": 1,
+      "message": "well, it follows the spec which states that D0 and onwards are reserved for proprietary tags ;)",
+      "range": {
+        "startLine": 13,
+        "startChar": 14,
+        "endLine": 13,
+        "endChar": 33
+      },
+      "revId": "b4b59bfdf7235a90c7c3f6f378807cf25385c699",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "350d5308_dd17d777",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-03T08:27:59Z",
+      "side": 1,
+      "message": "I think the real solution here is to move away from pytlv, rather than adding moer and more hacks to twist it to what we need.",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 1
+      },
+      "revId": "b4b59bfdf7235a90c7c3f6f378807cf25385c699",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
