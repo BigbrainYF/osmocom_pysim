@@ -22,6 +22,30 @@
       "revId": "c4a170506b61ad6a1ed41e69a8b19c62ef9e1743",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "13aa5be7_760d31a9",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-03-11T16:56:57Z",
+      "side": 1,
+      "message": "Oh, I did not know that. I just thought that the MF would behave like any other EF in this case. I used sysmo-usim-sjs1 and sysmo-isim-sja2 so far.",
+      "parentUuid": "7b82fd96_12aec677",
+      "range": {
+        "startLine": 247,
+        "startChar": 0,
+        "endLine": 247,
+        "endChar": 6
+      },
+      "revId": "c4a170506b61ad6a1ed41e69a8b19c62ef9e1743",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
