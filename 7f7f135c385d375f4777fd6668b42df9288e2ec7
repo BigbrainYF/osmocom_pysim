@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f1ba0fcd_7e6f8013",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 580,
+      "author": {
+        "id": 1000074
+      },
+      "writtenOn": "2021-03-11T14:10:18Z",
+      "side": 1,
+      "message": "firs time I see this \"-\u003e bool\" syntax lol.",
+      "revId": "7f7f135c385d375f4777fd6668b42df9288e2ec7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
