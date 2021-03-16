@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0184525d_2716be34",
+        "filename": "pySim-shell.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-16T17:36:47Z",
+      "side": 1,
+      "message": "should we really just ignore erros in reading files? I think we need to check _why_ reading/selecting fails.  If the file doesn\u0027t exist, fine, let\u0027s ignore it and simply write \"# file not found: %s\".\n\nBut what if selecting failed due to insufficient privileges?  or the card actually reports an error while reading (for whatever reason)?\n\nI think in those situations we should actually throw the exception, or alteernativel first save all other files and then raise an exception at the end.",
+      "range": {
+        "startLine": 178,
+        "startChar": 0,
+        "endLine": 178,
+        "endChar": 10
+      },
+      "revId": "9f35d60a051d91a6840cc80212be0213ef204119",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
