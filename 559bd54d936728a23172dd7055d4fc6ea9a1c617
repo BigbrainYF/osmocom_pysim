@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "228aa4b2_3e687c18",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-16T17:39:55Z",
+      "side": 1,
+      "message": "I wouldn\u0027t enforce this name prefix.  I think it\u0027s more a convention than \"law\".\n\nI also thin it is legitimate for files not to have a human-readable name.  Let\u0027s say we encounter some card model with some proprietary files of which we don\u0027t know the name.\n\nThe check for the FID looks reasonable to me.   However, as the FID is 16bits, I\u0027m not sure why we accept any length !\u003d 4 hex nibbles?",
+      "revId": "559bd54d936728a23172dd7055d4fc6ea9a1c617",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
