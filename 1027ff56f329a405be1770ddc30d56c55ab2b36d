@@ -22,6 +22,30 @@
       "revId": "1027ff56f329a405be1770ddc30d56c55ab2b36d",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1bb07abf_db932b1c",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 381,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-16T17:33:01Z",
+      "side": 1,
+      "message": "comment was not addressed",
+      "parentUuid": "d70ff677_2e1a8b06",
+      "range": {
+        "startLine": 381,
+        "startChar": 40,
+        "endLine": 381,
+        "endChar": 47
+      },
+      "revId": "1027ff56f329a405be1770ddc30d56c55ab2b36d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
