@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7be3fc6b_285db968",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 389,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-03-17T14:34:03Z",
+      "side": 1,
+      "message": "Why 3 spaces? (I would expect Python to complain about inconsistent spacing, usually it does)",
+      "range": {
+        "startLine": 389,
+        "startChar": 16,
+        "endLine": 389,
+        "endChar": 19
+      },
+      "revId": "50a89af2e8f30e4223abc1fd52415913ef5b21f7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
