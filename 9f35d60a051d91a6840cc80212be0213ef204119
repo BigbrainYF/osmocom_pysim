@@ -22,6 +22,30 @@
       "revId": "9f35d60a051d91a6840cc80212be0213ef204119",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2915b122_c859689b",
+        "filename": "pySim-shell.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-03-18T22:03:51Z",
+      "side": 1,
+      "message": "The errors are ignored, but the exception string is printed, so the user can inspect the script afterwards to see which files are problematic and also gets the reason from the execption string. The idea is to read as much data as possible.\n\nThis is what I get when a file is not found:\n6a82: Wrong parameters - File not found\n\nThis is what I get when I try to read from a file that requires ADM permissions:\nFailed to read (offset 0)\n\nAlso I am now collecting the exception strings along with the filenames to print a summary at the end, so the errors can not hide anymore somewhere in the script comments.\n\nIf there were errors I now also raise an exception that tells the user that some files could not be exported so he can check the logs if required.",
+      "parentUuid": "0184525d_2716be34",
+      "range": {
+        "startLine": 178,
+        "startChar": 0,
+        "endLine": 178,
+        "endChar": 10
+      },
+      "revId": "9f35d60a051d91a6840cc80212be0213ef204119",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
