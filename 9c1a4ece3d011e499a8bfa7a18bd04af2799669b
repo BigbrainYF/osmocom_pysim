@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "227c9d25_a0083a59",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 259,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-23T17:54:28Z",
+      "side": 0,
+      "message": "the fixme probably still applies to DF_TELECOM and DF_GSM, where it\u0027s currently unclear how to do that better.",
+      "range": {
+        "startLine": 259,
+        "startChar": 0,
+        "endLine": 259,
+        "endChar": 2
+      },
+      "revId": "9c1a4ece3d011e499a8bfa7a18bd04af2799669b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}

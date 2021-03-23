@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f2508889_3c59cc90",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 266,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-23T17:54:28Z",
+      "side": 1,
+      "message": "I would move this entire new block into a function / method, rather than only having it in \u0027main\u0027.  This way it can be used in the future from possibly other parts of the code.\n\nAlso, please avoid hard-coding some specific AIDs here.  The CardApplication classes should themselves \"know\" their AID and register somewhere with common infrastructure (either by explicit code or by some kind of syntactic sugar).\n\nThis loop then should iterate over the AIDs in the EF_DIR and try to find an application registered for the AID.\n\nThis way we can always easily add support for new applications by simply creating another [instance of] a derived class of CardApplication, and not have to change some kind of hard-coded duplicated aid list in this iterator function.",
+      "revId": "84b0d16434ccefe72e012598cbea708f39fbd06e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
