@@ -27,7 +27,6 @@ from pySim.ts_31_102 import EF_USIM_ADF_map
 from pySim.ts_31_103 import EF_ISIM_ADF_map
 from pySim.utils import *
 from smartcard.util import toBytes
-from pytlv.TLV import *
 
 class Card(object):
 
@@ -367,8 +366,7 @@ class IsimCard(Card):
 			hex_str = s2h('ims.' + plmn_str + '.3gppnetwork.org')
 
 		# Build TLV
-		tlv = TLV(['80'])
-		content = tlv.build({'80': hex_str})
+		content = ("80%02x%s" % (len(hex_str)//2, hex_str)).upper()
 
 		bin_size_bytes = self._scc.binary_size(EF_ISIM_ADF_map['DOMAIN'])
 		data, sw = self._scc.update_binary(EF_ISIM_ADF_map['DOMAIN'], rpad(content, bin_size_bytes*2))
@@ -389,8 +387,7 @@ class IsimCard(Card):
 		if impi:
 			hex_str = s2h(impi)
 		# Build TLV
-		tlv = TLV(['80'])
-		content = tlv.build({'80': hex_str})
+		content = ("80%02x%s" % (len(hex_str)//2, hex_str)).upper()
 
 		bin_size_bytes = self._scc.binary_size(EF_ISIM_ADF_map['IMPI'])
 		data, sw = self._scc.update_binary(EF_ISIM_ADF_map['IMPI'], rpad(content, bin_size_bytes*2))
@@ -415,8 +412,7 @@ class IsimCard(Card):
 		if impu:
 			hex_str = s2h(impu)
 		# Build TLV
-		tlv = TLV(['80'])
-		content = tlv.build({'80': hex_str})
+		content = ("80%02x%s" % (len(hex_str)//2, hex_str)).upper()
 
 		rec_size_bytes = self._scc.record_size(EF_ISIM_ADF_map['IMPU'])
 		impu_tlv = rpad(content, rec_size_bytes*2)
