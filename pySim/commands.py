@@ -21,7 +21,7 @@
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #
 
-from pySim.utils import rpad, b2h
+from pySim.utils import rpad, b2h, h2b
 
 class SimCardCommands(object):
 	def __init__(self, transport):
@@ -33,11 +33,10 @@ class SimCardCommands(object):
 	def __parse_fcp(self, fcp):
 		# see also: ETSI TS 102 221, chapter 11.1.1.3.1 Response for MF,
 		# DF or ADF
-		from pytlv.TLV import TLV
-		tlvparser = TLV(['82', '83', '84', 'a5', '8a', '8b', '8c', '80', 'ab', 'c6', '81', '88'])
-
-		# pytlv is case sensitive!
-		fcp = fcp.lower()
+		from uttlv import TLV
+		tlvparser = TLV()
+		tlvparser.tag_size = 1
+		tlvparser.len_size = 1
 
 		if fcp[0:2] != '62':
 			raise ValueError('Tag of the FCP template does not match, expected 62 but got %s'%fcp[0:2])
@@ -57,7 +56,8 @@ class SimCardCommands(object):
 
 		# Skip FCP tag and length
 		tlv = fcp[skip:]
-		return tlvparser.parse(tlv)
+		tlvparser.parse_array(bytes(h2b(tlv)))
+		return tlvparser
 
 	# Tell the length of a record by the card response
 	# USIMs respond with an FCP template, which is different
@@ -67,7 +67,7 @@ class SimCardCommands(object):
 	def __record_len(self, r):
 		if self.sel_ctrl == "0004":
 			tlv_parsed = self.__parse_fcp(r[-1])
-			file_descriptor = tlv_parsed['82']
+			file_descriptor = b2h(tlv_parsed[0x82])
 			# See also ETSI TS 102 221, chapter 11.1.1.4.3 File Descriptor
 			return int(file_descriptor[4:8], 16)
 		else:
@@ -78,7 +78,7 @@ class SimCardCommands(object):
 	def __len(self, r):
 		if self.sel_ctrl == "0004":
 			tlv_parsed = self.__parse_fcp(r[-1])
-			return int(tlv_parsed['80'], 16)
+			return int(b2h(tlv_parsed[0x80]), 16)
 		else:
 			return int(r[-1][4:8], 16)
 

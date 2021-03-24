@@ -27,7 +27,7 @@ from pySim.ts_31_102 import EF_USIM_ADF_map
 from pySim.ts_31_103 import EF_ISIM_ADF_map
 from pySim.utils import *
 from smartcard.util import toBytes
-from pytlv.TLV import *
+from uttlv import TLV
 
 class Card(object):
 
@@ -367,8 +367,11 @@ class IsimCard(Card):
 			hex_str = s2h('ims.' + plmn_str + '.3gppnetwork.org')
 
 		# Build TLV
-		tlv = TLV(['80'])
-		content = tlv.build({'80': hex_str})
+		tlv = TLV()
+		tlv.tag_size = 1
+		tlv.len_size = 1
+		tlv[0x80] = bytes(h2b(hex_str))
+		content = b2h(tlv.to_byte_array())
 
 		bin_size_bytes = self._scc.binary_size(EF_ISIM_ADF_map['DOMAIN'])
 		data, sw = self._scc.update_binary(EF_ISIM_ADF_map['DOMAIN'], rpad(content, bin_size_bytes*2))

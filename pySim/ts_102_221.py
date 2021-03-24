@@ -17,7 +17,7 @@ You should have received a copy of the GNU General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 """
 
-from pytlv.TLV import *
+from uttlv import TLV
 from struct import pack, unpack
 from pySim.utils import *
 from pySim.filesystem import *
@@ -122,18 +122,6 @@ FCP_prorietary_interpreter_map = {
     '83': lambda x: int(x, 16),
     }
 
-# pytlv unfortunately doesn't have a setting using which we can make it
-# accept unknown tags.  It also doesn't raise a specific exception type but
-# just the generic ValueError, so we cannot ignore those either.  Instead,
-# we insert a dict entry for every possible proprietary tag permitted
-def fixup_fcp_proprietary_tlv_map(tlv_map):
-    if 'D0' in tlv_map:
-        return
-    for i in range(0xd0, 0xff):
-        i_hex = i2h([i]).upper()
-        tlv_map[i_hex] = 'proprietary_' + i_hex
-
-
 def tlv_key_replace(inmap, indata):
     def newkey(inmap, key):
         if key in inmap:
@@ -153,22 +141,39 @@ def tlv_val_interpret(inmap, indata):
 
 # ETSI TS 102 221 Section 11.1.1.3
 def decode_select_response(resp_hex):
-    fixup_fcp_proprietary_tlv_map(FCP_Proprietary_TLV_MAP)
-    resp_hex = resp_hex.upper()
     # outer layer
-    fcp_base_tlv = TLV(['62'])
-    fcp_base = fcp_base_tlv.parse(resp_hex)
+    fcp_base_tlv = TLV()
+    fcp_base_tlv.tag_size = 1
+    fcp_base_tlv.len_size = 1
+    fcp_base_tlv.parse_array(bytes(h2b(resp_hex)))
+
     # actual FCP
-    fcp_tlv = TLV(FCP_TLV_MAP)
-    fcp = fcp_tlv.parse(fcp_base['62'])
+    fcp_tlv = TLV()
+    fcp_tlv.tag_size = 1
+    fcp_tlv.len_size = 1
+    fcp_tlv.parse_array(fcp_base_tlv[0x62])
+
     # further decode the proprietary information
-    if fcp['A5']:
-        prop_tlv = TLV(FCP_Proprietary_TLV_MAP)
-        prop = prop_tlv.parse(fcp['A5'])
-        fcp['A5'] = tlv_val_interpret(FCP_prorietary_interpreter_map, prop)
-        fcp['A5'] = tlv_key_replace(FCP_Proprietary_TLV_MAP, fcp['A5'])
+    if fcp_tlv[0xA5]:
+        prop_tlv = TLV()
+        prop_tlv.tag_size = 1
+        prop_tlv.len_size = 1
+        prop_tlv.parse_array(fcp_tlv[0xA5])
+
+        fcp = fcp_tlv._items
+        prop = prop_tlv._items
+
+        fcp_str = {}
+        for key in fcp:
+                fcp_str.update({("%02X" % key):b2h(fcp[key])})
+        prop_str = {}
+        for key in prop:
+                prop_str.update({("%02X" % key):b2h(prop[key])})
+
+        fcp_str['A5'] = tlv_val_interpret(FCP_prorietary_interpreter_map, prop_str)
+        fcp_str['A5'] = tlv_key_replace(FCP_Proprietary_TLV_MAP, fcp_str['A5'])
     # finally make sure we get human-readable keys in the output dict
-    r = tlv_val_interpret(FCP_interpreter_map, fcp)
+    r = tlv_val_interpret(FCP_interpreter_map, fcp_str)
     return tlv_key_replace(FCP_TLV_MAP, r)
 
 
@@ -178,14 +183,24 @@ class EF_DIR(LinFixedEF):
         super().__init__(fid, sfid=sfid, name=name, desc=desc, rec_len={5,54})
 
     def _decode_record_hex(self, raw_hex_data):
-        raw_hex_data = raw_hex_data.upper()
-        atempl_base_tlv = TLV(['61'])
-        atempl_base = atempl_base_tlv.parse(raw_hex_data)
-        atempl_TLV_MAP = {'4F': 'aid_value', 50:'label'}
-        atempl_tlv = TLV(atempl_TLV_MAP)
-        atempl = atempl_tlv.parse(atempl_base['61'])
+        atempl_base_tlv = TLV()
+        atempl_base_tlv.tag_size = 1
+        atempl_base_tlv.len_size = 1
+        atempl_base_tlv.parse_array(bytes(h2b(raw_hex_data)))
+
+        atempl_tlv = TLV()
+        atempl_tlv.tag_size = 1
+        atempl_tlv.len_size = 1
+        atempl_tlv.parse_array(atempl_base_tlv[0x61])
+
+        atempl = atempl_tlv._items
+        atempl_str = {}
+        for key in atempl:
+                atempl_str.update({("%02X" % key):b2h(atempl[key])})
+
         # FIXME: "All other Dos are according to ISO/IEC 7816-4"
-        return tlv_key_replace(atempl_TLV_MAP, atempl)
+        atempl_TLV_MAP = {'4F': 'aid_value', 50:'label'}
+        return tlv_key_replace(atempl_TLV_MAP, atempl_str)
 
 # TS 102 221 Section 13.2
 class EF_ICCID(TransparentEF):
