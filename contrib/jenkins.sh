@@ -11,7 +11,7 @@ fi
 
 virtualenv -p python3 venv --system-site-packages
 . venv/bin/activate
-pip install pytlv
+pip install uttlv
 pip install pyyaml
 pip install cmd2
 
