@@ -36,13 +36,13 @@ pysim requires:
 
 - pyscard
 - serial
-- pytlv (for specific card types)
+- uttlv (for specific card types)
 - cmd2 (for pySim-shell.py)
 
 Example for Debian:
 
 	apt-get install python3-pyscard python3-serial python3-cmd2 python3-pip python3-yaml
-	pip3 install pytlv
+	pip3 install uttlv
 
 Alternatively, everything can be installed using pip:
 
