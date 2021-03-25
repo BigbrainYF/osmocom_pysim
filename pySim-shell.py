@@ -109,7 +109,8 @@ class Iso7816Commands(CommandSet):
 	@cmd2.with_argparser(verify_chv_parser)
 	def do_verify_chv(self, opts):
 		"""Verify (authenticate) using specified CHV (PIN)"""
-		(data, sw) = self._cmd.card._scc.verify_chv(opts.chv_nr, opts.code)
+		chv = sanitize_pin_adm(opts.code)
+		(data, sw) = self._cmd.card._scc.verify_chv(opts.chv_nr, h2b(chv))
 		self._cmd.poutput(data)
 
 	dir_parser = argparse.ArgumentParser()
