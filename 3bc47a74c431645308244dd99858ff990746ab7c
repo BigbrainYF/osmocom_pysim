@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d63bacdc_a8c8fdcc",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-03-25T21:49:30Z",
+      "side": 1,
+      "message": "Does the same set of limitations apply to CHV-PIN as for ADM-PIN?\nMaybe the function can be generalized to handle all kinds of PIN...",
+      "range": {
+        "startLine": 112,
+        "startChar": 8,
+        "endLine": 112,
+        "endChar": 24
+      },
+      "revId": "3bc47a74c431645308244dd99858ff990746ab7c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
