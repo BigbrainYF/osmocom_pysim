@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2bc718f3_f4caa0df",
+        "filename": "pySim-shell.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-03-27T00:56:40Z",
+      "side": 1,
+      "message": "consistency: no spaces needed here",
+      "range": {
+        "startLine": 52,
+        "startChar": 36,
+        "endLine": 52,
+        "endChar": 39
+      },
+      "revId": "681bc7ba7242e5237afa5ebb6e90c2413dad97c8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
