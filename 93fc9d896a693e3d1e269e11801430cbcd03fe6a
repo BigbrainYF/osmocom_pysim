@@ -22,6 +22,29 @@
       "revId": "93fc9d896a693e3d1e269e11801430cbcd03fe6a",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "02e0daa2_5fb458dc",
+        "filename": "pySim/commands.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-27T18:37:23Z",
+      "side": 1,
+      "message": "there\u0027s at least 5 instances of \"... \u003d TLV() tag_size\u003d1, len_size\u003d1\" in the code.  That\u0027s copy+paste and it will only grow more.\n\nWE could simply inherit our own class from TLV() and set the right kind of defaults.\n\nbtw: tag_size\u003d1 is default in uttlv, so we can skip it\n\nFinally, even while uttlv might be much nicer: I doubt it really implements the BER-TLV semantics that are required in many parts of smart cards.  For example, the length is not a fixed one byte length, but it\u0027s a variable-length length field.\n\nSo sooner or later we will have to (write if we cannot find) and switch to a proper implementation that really implements what we require.  WE shoud study tools like cyberflex-shell, mitshell, pycrate, etc. and see if there really isn\u0027t anything that implements what\u0027s needed.",
+      "range": {
+        "startLine": 36,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 8
+      },
+      "revId": "93fc9d896a693e3d1e269e11801430cbcd03fe6a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
