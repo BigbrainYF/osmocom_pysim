@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c02765e9_dcb6a8e8",
+        "filename": "pySim-shell.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-27T18:19:59Z",
+      "side": 1,
+      "message": "this should probably be done automagically, but I can look at this separately in a follow-up patch.",
+      "revId": "1e896f3d8cfbc3c5103a54ec8414f830aee9e5d5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ac6ca53a_3e62f52d",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 566,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-27T18:19:59Z",
+      "side": 1,
+      "message": "not sure if we should directly print here, instaed of going through either cmd2 or logging.  But can be modified later as needed.",
+      "range": {
+        "startLine": 566,
+        "startChar": 0,
+        "endLine": 566,
+        "endChar": 3
+      },
+      "revId": "1e896f3d8cfbc3c5103a54ec8414f830aee9e5d5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d8a79471_89aee6f7",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 577,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-27T18:19:59Z",
+      "side": 1,
+      "message": "I guess we\u0027d rather want to raise some kind of exception here, if this is an error?  IMHO it is actually not an error, but simply shows that we\u0027re dealing with a non-UICC card (i.e. a classic SIM without EF.DIR)?",
+      "range": {
+        "startLine": 577,
+        "startChar": 0,
+        "endLine": 577,
+        "endChar": 3
+      },
+      "revId": "1e896f3d8cfbc3c5103a54ec8414f830aee9e5d5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
