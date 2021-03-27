@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1dec5fcf_29a9f208",
+        "filename": "pySim/commands.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-27T18:31:35Z",
+      "side": 1,
+      "message": "I think we should move this to the top of the file. pySim will require uttlv installed anyway for various parts of the code, so there\u0027s no point in movign the import/from statement into a specific method.  That only makes sense if most of the functionality / use cases work without uttlv, and hence the dependency is optional.",
+      "range": {
+        "startLine": 36,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 8
+      },
+      "revId": "93fc9d896a693e3d1e269e11801430cbcd03fe6a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
