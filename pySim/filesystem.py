@@ -704,7 +704,7 @@ class CardProfile(object):
     def __init__(self, name, **kw):
         self.name = name
         self.desc = kw.get("desc", None)
-	self.files_in_mf = kw.get("files_in_mf", [])
+        self.files_in_mf = kw.get("files_in_mf", [])
         self.sw = kw.get("sw", [])
         self.applications = kw.get("applications", [])
         self.shell_cmdsets = kw.get("shell_cmdsets", [])
