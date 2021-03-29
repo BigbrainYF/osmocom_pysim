@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4e7f02bb_153d1c90",
+        "filename": "pySim/commands.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-29T20:55:45Z",
+      "side": 1,
+      "message": "I\u0027m seeing so many repetitions of this line and the arguments, and the functions converting the arguments.  It may make sense to create a derived ChvRuntimeError class, to which you simply pass arguments without conversion, like\n    raise ChvRuntimeError(\u0027change\u0027, chv_no, pin_code, sw)\n\nand leaving all the conversion and string formatting to the Exception class. Looks much more structured, IMHO.\n\nActually, all of the surrounding code (if sw_match ... elsif 9000, ...) is copy+pasted, too.  So rather than the above (or in addition to it) you can create a function that does all of this  something like \n\ndef _chv_process_sw(chv_no, pin_code, sw):\n   if sw_match(sw, \u002763xcx\u0027):\n       ....\n   elif (sw !\u003d \u00279000\u0027):\n       raise ...\n   return (data, sw)\n\nAnd then use return _chv_process_sw(chv_no, pin_code, sw) in all of these functions.",
+      "range": {
+        "startLine": 245,
+        "startChar": 9,
+        "endLine": 245,
+        "endChar": 132
+      },
+      "revId": "56a7f94422ec5736f88a91edac8db0dbbcf2e64d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
