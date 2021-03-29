@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "36a3c8b1_18174a8d",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-29T20:39:06Z",
+      "side": 1,
+      "message": "is that  a random sub-string match? I think that is dangerous, as it could match at any point, not just from the start.\n\nIMHO the only acceptable match is a substring match from the start of the long AID, but not anywhere else within it.",
+      "range": {
+        "startLine": 230,
+        "startChar": 4,
+        "endLine": 230,
+        "endChar": 18
+      },
+      "revId": "ac1d4f9a92de7b9418286432455ee2c19decce1c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
