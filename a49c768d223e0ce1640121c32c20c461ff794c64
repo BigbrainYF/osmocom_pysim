@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "362df364_7000a5d0",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-03-29T20:43:04Z",
+      "side": 1,
+      "message": "I would go for something like ~/.osmocom/pysim/card_data.csv\n* ~/.osmocom is already used by OsmocomBB\n* the filename doesn\u0027t need to contain \u0027shell\u0027 as this CSV file might actually end up being used by other pysim tools later on, too.",
+      "range": {
+        "startLine": 368,
+        "startChar": 0,
+        "endLine": 368,
+        "endChar": 5
+      },
+      "revId": "a49c768d223e0ce1640121c32c20c461ff794c64",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
