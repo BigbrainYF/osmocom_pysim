@@ -45,6 +45,54 @@
       "revId": "93fc9d896a693e3d1e269e11801430cbcd03fe6a",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e175964e_350e4656",
+        "filename": "pySim/commands.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-03-30T14:45:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1dec5fcf_29a9f208",
+      "range": {
+        "startLine": 36,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 8
+      },
+      "revId": "93fc9d896a693e3d1e269e11801430cbcd03fe6a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4744b6d4_5ee8f822",
+        "filename": "pySim/commands.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-03-30T14:45:24Z",
+      "side": 1,
+      "message": "I have had a look at cyberfle-shell and the card repo from mitshell. mitshell has a BER-TLV parser. I have tried it out with some testcode and it seems to work. uttlv is MIT license (I don\u0027t know how compatible that is). Mitshell uses GPL.",
+      "parentUuid": "02e0daa2_5fb458dc",
+      "range": {
+        "startLine": 36,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 8
+      },
+      "revId": "93fc9d896a693e3d1e269e11801430cbcd03fe6a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
