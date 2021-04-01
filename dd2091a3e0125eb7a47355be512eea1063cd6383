@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0e24d880_828ef316",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 626,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-01T19:57:19Z",
+      "side": 0,
+      "message": "isn\u0027t this unregister-block now a useless copy of the new one you introduce above?",
+      "revId": "dd2091a3e0125eb7a47355be512eea1063cd6383",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
