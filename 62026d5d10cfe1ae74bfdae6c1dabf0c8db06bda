@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "268a025a_8a332a36",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-01T15:19:42Z",
+      "side": 1,
+      "message": "this manual TLV encoding/decoding works, but is of course quite a bit of a hack.  we traditionally used pytlv for decoding, but @dexter has been proposing to move to uttlv.  However, even that is not a proper BER-TLV encoder/decoder.\n\nWe can merge this as-is, but in case you are working on more related code, I think now would be a good time to settle on a new TLV encoder/decoder before introducing more hand-crafted hacks.",
+      "revId": "62026d5d10cfe1ae74bfdae6c1dabf0c8db06bda",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bbf98e92_a5f2b01d",
         "filename": "tests/test_utils.py",
         "patchSetId": 1
