@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bbf98e92_a5f2b01d",
+        "filename": "tests/test_utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-01T14:43:47Z",
+      "side": 1,
+      "message": "I would move this and the other key into separate [class] variables, so there would be no need to repeat it here and there:\n\n  HNET_PUBKEY27 \u003d \u0027...\u0027\n  HNET_PUBKEY30 \u003d \u0027...\u0027\n  FILE \u003d \u0027...\u0027 + HNET_PUBKEY27 + \u0027...\u0027 + HNET_PUBKEY30\n\n  def testFoo(self):\n    ...\n\n  def testBar(self):\n    ...",
+      "range": {
+        "startLine": 95,
+        "startChar": 51,
+        "endLine": 95,
+        "endChar": 117
+      },
+      "revId": "62026d5d10cfe1ae74bfdae6c1dabf0c8db06bda",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
