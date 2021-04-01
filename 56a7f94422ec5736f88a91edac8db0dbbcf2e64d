@@ -69,6 +69,30 @@
       "revId": "56a7f94422ec5736f88a91edac8db0dbbcf2e64d",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d12b7476_1f4cc45e",
+        "filename": "pySim/commands.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-01T20:10:10Z",
+      "side": 1,
+      "message": "not yet addressed",
+      "parentUuid": "4e7f02bb_153d1c90",
+      "range": {
+        "startLine": 245,
+        "startChar": 9,
+        "endLine": 245,
+        "endChar": 132
+      },
+      "revId": "56a7f94422ec5736f88a91edac8db0dbbcf2e64d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
