@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "feae3888_ed15547b",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-04-01T15:44:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "362df364_7000a5d0",
+      "range": {
+        "startLine": 368,
+        "startChar": 0,
+        "endLine": 368,
+        "endChar": 5
+      },
+      "revId": "a49c768d223e0ce1640121c32c20c461ff794c64",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4eaf3068_30f5b0da",
         "filename": "pySim-shell.py",
         "patchSetId": 1
@@ -39,6 +63,24 @@
       "revId": "a49c768d223e0ce1640121c32c20c461ff794c64",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c36bc6d6_76aed18e",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 372,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-04-01T15:44:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4eaf3068_30f5b0da",
+      "revId": "a49c768d223e0ce1640121c32c20c461ff794c64",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     },
     {
       "key": {
@@ -59,6 +101,24 @@
     },
     {
       "key": {
+        "uuid": "1be840f8_928e39a2",
+        "filename": "pySim/card_data.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-04-01T15:44:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b415d75_563b954c",
+      "revId": "a49c768d223e0ce1640121c32c20c461ff794c64",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "12988d53_17898008",
         "filename": "pySim/card_data.py",
         "patchSetId": 1
@@ -70,6 +130,24 @@
       "writtenOn": "2021-03-29T20:46:38Z",
       "side": 1,
       "message": "This way you open, read, parse and search the CSV file on every get().  Not sure if that was intentional.  I would have loaded the file once int he constructor and then simply iterated through that in-memory representation.  Not critical.",
+      "revId": "a49c768d223e0ce1640121c32c20c461ff794c64",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4de912e5_633699e1",
+        "filename": "pySim/card_data.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-04-01T15:44:55Z",
+      "side": 1,
+      "message": "As far as I remember there were problems. I believe it was the CSV DictReader which can not jump to the beginning of the file again. I will keep it like this. Also reading all at once into memory has disadvantage. It would not be possible to update/edit the CSV without restarting pysim.",
+      "parentUuid": "12988d53_17898008",
       "revId": "a49c768d223e0ce1640121c32c20c461ff794c64",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
