@@ -48,6 +48,30 @@
     },
     {
       "key": {
+        "uuid": "4e0387cf_7ec85b5b",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-02T14:57:16Z",
+      "side": 1,
+      "message": "Thanks a lot. However:\n\n  File \"/space/home/laforge/projects/git/pysim/pySim/filesystem.py\", line 47, in CardFile\n    parent:Optional(\u0027CardDF\u0027)\u003dNone):\n  File \"/usr/lib/python3.9/typing.py\", line 335, in __call__\n    raise TypeError(f\"Cannot instantiate {self!r}\")\nTypeError: Cannot instantiate typing.Optional",
+      "parentUuid": "894b9f79_8d718b4e",
+      "range": {
+        "startLine": 45,
+        "startChar": 17,
+        "endLine": 45,
+        "endChar": 37
+      },
+      "revId": "c2ff426a30cbff9c1f614008982c505a8f41fb0e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b15416a4_5a3414bd",
         "filename": "pySim/filesystem.py",
         "patchSetId": 2
