@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7187a7da_a6cb64c5",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-02T11:54:23Z",
+      "side": 1,
+      "message": "please note this file uses \u00274 spaces\u0027 indent, while your new code all uses tab-indent.   I know it\u0027s sort-of weird that different files in pySim use different indent, and that needs to be cleaned up.  Hoewevre, I think it\u0027s best to keep the indent within a file consistent.\n\nOther than that, I would merge your patch for now, and then resolve the tlv bits iteratively once we settle on some general new TLV parser for all of the code.",
+      "revId": "d2b5e5a7d55f78ec45e993be2f95d75987136d66",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
