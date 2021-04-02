@@ -72,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "1396b912_70c530b1",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-02T15:00:18Z",
+      "side": 1,
+      "message": "Ah, sorry for confusion. I gave you a wrong example. It should be:\n\nparent: Optional[\u0027CardDF\u0027] \u003d None # with square brackets",
+      "parentUuid": "4e0387cf_7ec85b5b",
+      "range": {
+        "startLine": 45,
+        "startChar": 17,
+        "endLine": 45,
+        "endChar": 37
+      },
+      "revId": "c2ff426a30cbff9c1f614008982c505a8f41fb0e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b15416a4_5a3414bd",
         "filename": "pySim/filesystem.py",
         "patchSetId": 2
