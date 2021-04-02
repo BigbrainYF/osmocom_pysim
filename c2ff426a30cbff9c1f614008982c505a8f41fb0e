@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5e452ba7_1b0c459a",
+        "filename": "pySim/commands.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-02T13:36:14Z",
+      "side": 1,
+      "message": "Python is weird:\n\n* for arguments without type hints their PEP recommends no spaces around \u0027\u003d\u0027;\n* for arguments with type hints they recommend: length: int \u003d None.\n\nJust a cosmetic note.",
+      "range": {
+        "startLine": 141,
+        "startChar": 27,
+        "endLine": 141,
+        "endChar": 42
+      },
+      "revId": "c2ff426a30cbff9c1f614008982c505a8f41fb0e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "894b9f79_8d718b4e",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-02T13:36:14Z",
+      "side": 1,
+      "message": "The linters won\u0027t be happy about this, you need\n\n  from typing import Optional\n  parent: Optional(\u0027CardDF\u0027) \u003d None\n\nif None is permitted.",
+      "range": {
+        "startLine": 45,
+        "startChar": 17,
+        "endLine": 45,
+        "endChar": 37
+      },
+      "revId": "c2ff426a30cbff9c1f614008982c505a8f41fb0e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b15416a4_5a3414bd",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-02T13:36:14Z",
+      "side": 1,
+      "message": "Same here, it\u0027s Optional.",
+      "range": {
+        "startLine": 106,
+        "startChar": 36,
+        "endLine": 106,
+        "endChar": 50
+      },
+      "revId": "c2ff426a30cbff9c1f614008982c505a8f41fb0e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f9f5248f_1ac99b7c",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-02T13:36:14Z",
+      "side": 1,
+      "message": "Optional, there can be None",
+      "range": {
+        "startLine": 235,
+        "startChar": 47,
+        "endLine": 235,
+        "endChar": 55
+      },
+      "revId": "c2ff426a30cbff9c1f614008982c505a8f41fb0e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5e6e9bd0_77e2297f",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-02T13:36:14Z",
+      "side": 1,
+      "message": "Unrelated: if they all are optional, then using **kw may be a good idea.",
+      "range": {
+        "startLine": 410,
+        "startChar": 23,
+        "endLine": 410,
+        "endChar": 95
+      },
+      "revId": "c2ff426a30cbff9c1f614008982c505a8f41fb0e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
