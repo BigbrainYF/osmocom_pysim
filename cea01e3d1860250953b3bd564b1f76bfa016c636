@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7afe4590_b1b0d711",
+        "filename": "pySim/card_handler.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:38:35Z",
+      "side": 1,
+      "message": "Let\u0027s please use Python\u0027s API for abstract classes: https://docs.python.org/3/library/abc.html.",
+      "range": {
+        "startLine": 34,
+        "startChar": 4,
+        "endLine": 34,
+        "endChar": 12
+      },
+      "revId": "cea01e3d1860250953b3bd564b1f76bfa016c636",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
