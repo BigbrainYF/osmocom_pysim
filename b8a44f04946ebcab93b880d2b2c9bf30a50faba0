@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b98d6c16_c1e37ee9",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:45:19Z",
+      "side": 1,
+      "message": "Not sure what\u0027s the purpose of this method if it\u0027s just possible to assign \u0027sw_interpreter\u0027 of an instance directly.",
+      "range": {
+        "startLine": 33,
+        "startChar": 5,
+        "endLine": 33,
+        "endChar": 23
+      },
+      "revId": "b8a44f04946ebcab93b880d2b2c9bf30a50faba0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
