@@ -1,0 +1,308 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7f8b939e_46049fd6",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:33:22Z",
+      "side": 1,
+      "message": "\"a string of hex nibbles\" - Hexstr?",
+      "range": {
+        "startLine": 31,
+        "startChar": 24,
+        "endLine": 31,
+        "endChar": 27
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "080a2004_71b05868",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:33:22Z",
+      "side": 1,
+      "message": "\"a string of hex nibbles\" - Hexstr?",
+      "range": {
+        "startLine": 39,
+        "startChar": 24,
+        "endLine": 39,
+        "endChar": 27
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "64e4e360_c96f7efe",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:33:22Z",
+      "side": 1,
+      "message": "unrelated: this comment is out of sync with the docstring below:\n\n  \"List of bytes\" vs \"list of integers\"",
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "53535481_d2ab4ed5",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:33:22Z",
+      "side": 1,
+      "message": "A proper Pythonic approach would be to raise exceptions here... So either it returns something, or it fails. Also unrelated, of course.",
+      "range": {
+        "startLine": 113,
+        "startChar": 2,
+        "endLine": 113,
+        "endChar": 13
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "349f7703_b165f291",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:33:22Z",
+      "side": 1,
+      "message": "Hexstr",
+      "range": {
+        "startLine": 157,
+        "startChar": 22,
+        "endLine": 157,
+        "endChar": 26
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "49264c2b_c7fe4d46",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:33:22Z",
+      "side": 1,
+      "message": "Hexstr",
+      "range": {
+        "startLine": 166,
+        "startChar": 22,
+        "endLine": 166,
+        "endChar": 26
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d3b67c30_c6c257cd",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:33:22Z",
+      "side": 1,
+      "message": "I still find it odd that we (ab)use strings to represent bytes in a language where we have a special type for that...",
+      "range": {
+        "startLine": 192,
+        "startChar": 20,
+        "endLine": 192,
+        "endChar": 39
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "265675d5_89f26e70",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:33:22Z",
+      "side": 1,
+      "message": "cosmetic: missing space",
+      "range": {
+        "startLine": 278,
+        "startChar": 23,
+        "endLine": 278,
+        "endChar": 28
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "29ecf7f2_56d61e9f",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 290,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:33:22Z",
+      "side": 1,
+      "message": "Your type hint renders this check useless. I would remove it because it\u0027s wrong to pass None and expect this function to decode something. Looks like over-defensive programming to me.",
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1947a16a_08caa872",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:33:22Z",
+      "side": 1,
+      "message": "bool",
+      "range": {
+        "startLine": 298,
+        "startChar": 28,
+        "endLine": 298,
+        "endChar": 32
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "033b4cd3_ae8a8451",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:33:22Z",
+      "side": 1,
+      "message": "Same here.",
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1951eac9_df3ad45c",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 350,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:33:22Z",
+      "side": 1,
+      "message": "Hexstr?",
+      "range": {
+        "startLine": 350,
+        "startChar": 15,
+        "endLine": 350,
+        "endChar": 24
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8fb42c72_b85c76d5",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:33:22Z",
+      "side": 1,
+      "message": "I think we should rather \u0027raise ValueError\u0027 here and drop the \u0027Optional\u0027 from the returned value. Mixing a value, None, and exceptions is one of the worst things that I saw... Just an idea for a separate patch.",
+      "range": {
+        "startLine": 371,
+        "startChar": 2,
+        "endLine": 371,
+        "endChar": 13
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "30e8c518_b7c613df",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 417,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:33:22Z",
+      "side": 1,
+      "message": "Hexstr? (not sure here, some magic happens on line 432)",
+      "range": {
+        "startLine": 417,
+        "startChar": 11,
+        "endLine": 417,
+        "endChar": 13
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
