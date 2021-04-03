@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "465727a7_4d913fcd",
+        "filename": "pySim/card_key_provider.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:04:16Z",
+      "side": 1,
+      "message": "Unrelated: if it\u0027s an *abstract* class, why is it inherited from \u0027object\u0027 instead of \u0027abc.ABC\u0027? Why do abstract methods lack \u0027@abc.abstractmethod\u0027? See https://docs.python.org/3/library/abc.html.",
+      "range": {
+        "startLine": 38,
+        "startChar": 4,
+        "endLine": 38,
+        "endChar": 12
+      },
+      "revId": "339f68783965f0d194c5dbba1d100fcbb1bdaf8a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "40097916_40d39b46",
+        "filename": "pySim/card_key_provider.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:04:16Z",
+      "side": 1,
+      "message": "unrelated?",
+      "range": {
+        "startLine": 94,
+        "startChar": 38,
+        "endLine": 94,
+        "endChar": 46
+      },
+      "revId": "339f68783965f0d194c5dbba1d100fcbb1bdaf8a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "84281b71_d13ec267",
+        "filename": "pySim/card_key_provider.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:04:16Z",
+      "side": 1,
+      "message": "unrelated?",
+      "range": {
+        "startLine": 143,
+        "startChar": 44,
+        "endLine": 143,
+        "endChar": 51
+      },
+      "revId": "339f68783965f0d194c5dbba1d100fcbb1bdaf8a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b81296e1_fc0646e1",
+        "filename": "pySim/card_key_provider.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:04:16Z",
+      "side": 1,
+      "message": "unrelated?",
+      "range": {
+        "startLine": 163,
+        "startChar": 44,
+        "endLine": 163,
+        "endChar": 51
+      },
+      "revId": "339f68783965f0d194c5dbba1d100fcbb1bdaf8a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
