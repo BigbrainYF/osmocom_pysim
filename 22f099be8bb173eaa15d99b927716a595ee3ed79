@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e05aa136_77a3dfb7",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-03T23:09:12Z",
+      "side": 1,
+      "message": "This is not going to work in EOL Python 3.5. I am personally fine with that, just letting you know since you do care about compatibility with Debian 9. To make it work, use the old syntax:\n\n  sl \u003d None # type: Optional[LinkBase]\n\nLooks ugly, but all code linters support this too.",
+      "range": {
+        "startLine": 113,
+        "startChar": 1,
+        "endLine": 113,
+        "endChar": 29
+      },
+      "revId": "22f099be8bb173eaa15d99b927716a595ee3ed79",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
