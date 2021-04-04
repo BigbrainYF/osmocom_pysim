@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e2cf780a_d621ea56",
+        "filename": "pySim/card_key_provider.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-04T08:29:20Z",
+      "side": 1,
+      "message": "I was not aware of python having a well-defined meaning of what an \"abstract base class\" ist.  I was just using terminology that seemed to make sense to me as a non-python-developer.  Will rename the comments.",
+      "parentUuid": "465727a7_4d913fcd",
+      "range": {
+        "startLine": 38,
+        "startChar": 4,
+        "endLine": 38,
+        "endChar": 12
+      },
+      "revId": "339f68783965f0d194c5dbba1d100fcbb1bdaf8a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "40097916_40d39b46",
         "filename": "pySim/card_key_provider.py",
         "patchSetId": 1
