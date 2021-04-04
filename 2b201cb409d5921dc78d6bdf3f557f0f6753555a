@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "4284698c_5fb6a151",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-04T08:48:27Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "7f8b939e_46049fd6",
+      "range": {
+        "startLine": 31,
+        "startChar": 24,
+        "endLine": 31,
+        "endChar": 27
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "080a2004_71b05868",
         "filename": "pySim/utils.py",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f5b8775c_c4c11dbc",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-04T08:48:27Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "080a2004_71b05868",
+      "range": {
+        "startLine": 39,
+        "startChar": 24,
+        "endLine": 39,
+        "endChar": 27
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     },
     {
       "key": {
@@ -111,6 +159,30 @@
     },
     {
       "key": {
+        "uuid": "64c332c7_98762311",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-04T08:48:27Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "349f7703_b165f291",
+      "range": {
+        "startLine": 157,
+        "startChar": 22,
+        "endLine": 157,
+        "endChar": 26
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "49264c2b_c7fe4d46",
         "filename": "pySim/utils.py",
         "patchSetId": 2
@@ -134,6 +206,30 @@
     },
     {
       "key": {
+        "uuid": "458ea687_eca5f416",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-04T08:48:27Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "49264c2b_c7fe4d46",
+      "range": {
+        "startLine": 166,
+        "startChar": 22,
+        "endLine": 166,
+        "endChar": 26
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d3b67c30_c6c257cd",
         "filename": "pySim/utils.py",
         "patchSetId": 2
@@ -145,6 +241,30 @@
       "writtenOn": "2021-04-03T23:33:22Z",
       "side": 1,
       "message": "I still find it odd that we (ab)use strings to represent bytes in a language where we have a special type for that...",
+      "range": {
+        "startLine": 192,
+        "startChar": 20,
+        "endLine": 192,
+        "endChar": 39
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e0aca982_e7fbd1a1",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-04T08:48:27Z",
+      "side": 1,
+      "message": "This is my single biggest pain with pySim basically ever since I started working on it.  This \"let\u0027s work with hexstrings\" seems to have some kind of history in projects related to smart cards (in any programming language) for no known reason.\n\nI\u0027ve started to use bytearray and bytes a lot more in the pySim-shell code and related infrastructure and I hope step by step we can migrate away from hex strings for anything except the input/output on the terminal.",
+      "parentUuid": "d3b67c30_c6c257cd",
       "range": {
         "startLine": 192,
         "startChar": 20,
@@ -180,6 +300,30 @@
     },
     {
       "key": {
+        "uuid": "5ebb891d_cbe195a9",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-04T08:48:27Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "265675d5_89f26e70",
+      "range": {
+        "startLine": 278,
+        "startChar": 23,
+        "endLine": 278,
+        "endChar": 28
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "29ecf7f2_56d61e9f",
         "filename": "pySim/utils.py",
         "patchSetId": 2
@@ -191,6 +335,24 @@
       "writtenOn": "2021-04-03T23:33:22Z",
       "side": 1,
       "message": "Your type hint renders this check useless. I would remove it because it\u0027s wrong to pass None and expect this function to decode something. Looks like over-defensive programming to me.",
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9f29b9c0_e05ff800",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 290,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-04T08:48:27Z",
+      "side": 1,
+      "message": "i\u0027m not sure whihc parts of the code rely on the current behavior, so I\u0027d rather keep the implementation as-is for now.",
+      "parentUuid": "29ecf7f2_56d61e9f",
       "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
@@ -217,6 +379,30 @@
       "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "50d0db73_35c507df",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-04T08:48:27Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "1947a16a_08caa872",
+      "range": {
+        "startLine": 298,
+        "startChar": 28,
+        "endLine": 298,
+        "endChar": 32
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     },
     {
       "key": {
@@ -260,6 +446,30 @@
     },
     {
       "key": {
+        "uuid": "28fdafd0_fc5bd5b2",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 350,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-04T08:48:27Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "1951eac9_df3ad45c",
+      "range": {
+        "startLine": 350,
+        "startChar": 15,
+        "endLine": 350,
+        "endChar": 24
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8fb42c72_b85c76d5",
         "filename": "pySim/utils.py",
         "patchSetId": 2
@@ -283,6 +493,30 @@
     },
     {
       "key": {
+        "uuid": "facdf882_a8b67da0",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-04T08:48:27Z",
+      "side": 1,
+      "message": "I don\u0027t expect most of this code to be used for muhc longer anyway, when everything moves towards the object oriented pysim-shell approach of each file providing its encode/decode methods.",
+      "parentUuid": "8fb42c72_b85c76d5",
+      "range": {
+        "startLine": 371,
+        "startChar": 2,
+        "endLine": 371,
+        "endChar": 13
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "30e8c518_b7c613df",
         "filename": "pySim/utils.py",
         "patchSetId": 2
@@ -294,6 +528,30 @@
       "writtenOn": "2021-04-03T23:33:22Z",
       "side": 1,
       "message": "Hexstr? (not sure here, some magic happens on line 432)",
+      "range": {
+        "startLine": 417,
+        "startChar": 11,
+        "endLine": 417,
+        "endChar": 13
+      },
+      "revId": "2b201cb409d5921dc78d6bdf3f557f0f6753555a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1b59b8d7_d1f9c69c",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 417,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-04T08:48:27Z",
+      "side": 1,
+      "message": "In case of doubt, I just left the code as-is.",
+      "parentUuid": "30e8c518_b7c613df",
       "range": {
         "startLine": 417,
         "startChar": 11,
