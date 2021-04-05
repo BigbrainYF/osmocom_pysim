@@ -36,7 +36,7 @@ from typing import cast, Optional, Iterable, List, Any, Dict, Tuple
 from pySim.utils import sw_match, h2b, b2h, is_hex
 from pySim.exceptions import *
 
-class CardFile(object):
+class CardFile:
     """Base class for all objects in the smart card filesystem.
     Serve as a common ancestor to all other file types; rarely used directly.
     """
@@ -799,7 +799,7 @@ class TransRecEF(TransparentEF):
 
 
 
-class RuntimeState(object):
+class RuntimeState:
     """Represent the runtime state of a session with a card."""
     def __init__(self, card, profile:'CardProfile'):
         """
@@ -1050,7 +1050,7 @@ class RuntimeState(object):
 
 
 
-class FileData(object):
+class FileData:
     """Represent the runtime, on-card data."""
     def __init__(self, fdesc):
         self.desc = fdesc
@@ -1076,7 +1076,7 @@ def interpret_sw(sw_data:dict, sw:str):
                 return (class_str, descr)
     return None
 
-class CardApplication(object):
+class CardApplication:
     """A card application is represented by an ADF (with contained hierarchy) and optionally
        some SW definitions."""
     def __init__(self, name, adf:Optional[CardADF]=None, aid:str=None, sw:dict=None):
@@ -1109,7 +1109,7 @@ class CardApplication(object):
         """
         return interpret_sw(self.sw, sw)
 
-class CardProfile(object):
+class CardProfile:
     """A Card Profile describes a card, it's filessystem hierarchy, an [initial] list of
        applications as well as profile-specific SW and shell commands.  Every card has
        one card profile, but there may be multiple applications within that profile."""

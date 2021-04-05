@@ -24,7 +24,7 @@
 from pySim.utils import rpad, b2h, sw_match
 from pySim.exceptions import SwMatchError
 
-class SimCardCommands(object):
+class SimCardCommands:
 	def __init__(self, transport):
 		self._tp = transport
 		self._cla_byte = "a0"
