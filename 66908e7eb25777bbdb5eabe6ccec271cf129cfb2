@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "88fd4fec_a35836b3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-05T11:50:32Z",
+      "side": 1,
+      "message": "Do you think it is advisable for all SIM cards of all users to be programmed for \u0027type approval\u0027 at all times?  I think that is a flag which should only be set upon explicit request of the user, under certain circumstances.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 1
+      },
+      "revId": "66908e7eb25777bbdb5eabe6ccec271cf129cfb2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
