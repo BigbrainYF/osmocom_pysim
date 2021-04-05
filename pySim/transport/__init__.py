@@ -23,7 +23,7 @@ from pySim.utils import sw_match
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #
 
-class LinkBase(object):
+class LinkBase:
 	"""Base class for link/transport to card."""
 
 	def wait_for_card(self, timeout:int=None, newcardonly:bool=False):

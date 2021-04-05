@@ -29,7 +29,7 @@ from pySim.utils import *
 from smartcard.util import toBytes
 from pytlv.TLV import *
 
-class Card(object):
+class Card:
 
 	def __init__(self, scc):
 		self._scc = scc

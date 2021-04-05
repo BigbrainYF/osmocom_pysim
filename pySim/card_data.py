@@ -24,7 +24,7 @@ import csv
 
 card_data_provider = []
 
-class CardData(object):
+class CardData:
 
 	VALID_FIELD_NAMES = ['ICCID', 'ADM1', 'IMSI', 'PIN1', 'PIN2', 'PUK1', 'PUK2']
 
