@@ -22,6 +22,30 @@
       "revId": "66908e7eb25777bbdb5eabe6ccec271cf129cfb2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "01e3e731_0746124b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000203
+      },
+      "writtenOn": "2021-04-05T19:36:55Z",
+      "side": 1,
+      "message": "Good question. The default value depends on the targeted group that uses this software. I was thinking of research and development here. The explicit request is the best option - full agreement. However, I wanted to be minimally invasive in my initial contributions and I didn\u0027t want to make offensive changes to the method signatures with possibly unexpected side effects.\n(Apparently this single line change was already too much either. https://osmocom.org/issues/4383 Sorry for that.)\n\nI\u0027m happy to prepare a version with parameters, soon.",
+      "parentUuid": "88fd4fec_a35836b3",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 1
+      },
+      "revId": "66908e7eb25777bbdb5eabe6ccec271cf129cfb2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
