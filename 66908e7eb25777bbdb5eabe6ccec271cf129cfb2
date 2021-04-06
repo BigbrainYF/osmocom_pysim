@@ -46,6 +46,30 @@
       "revId": "66908e7eb25777bbdb5eabe6ccec271cf129cfb2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "76dd95a4_afa2e59b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-06T15:59:22Z",
+      "side": 1,
+      "message": "The best option today would probably be not to overload pySim-prog with more cryptic command line flags but to support this form pySim-shell, if it\u0027s not already supported there.\n\nPreliminary docs: https://people.osmocom.org/laforge/tmp/pysim-doc-test/html/shell.html\n\nIt looks like ts_51_011.py already has an AF_AD() class that can do a decode.  All that\u0027s missing is the corresponding encode method, and then you should be able to interactively change that file with read_binary_decoded and update_binary_decoded from pySim-shell.\n\nApi docs: https://people.osmocom.org/laforge/tmp/pysim-doc-test/html/library.html#module-pySim.filesystem\n\nAnd don\u0027t worry about the fall-out. You just hit a long-known problem in our CI system with real sim cards: The need to do proper backup-restore of all cards to have a well-defined initial state ahead of executing a test.  The related functionality has just been added to pySim-shell (the \"export\" command which creates a script of update_binary / update_record commands which can be executed by pySim-shell itself again.",
+      "parentUuid": "01e3e731_0746124b",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 1
+      },
+      "revId": "66908e7eb25777bbdb5eabe6ccec271cf129cfb2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
