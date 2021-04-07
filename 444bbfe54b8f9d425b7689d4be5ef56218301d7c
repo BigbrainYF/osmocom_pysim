@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2752404c_b202ffdb",
+        "filename": "pySim/jsonpath.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-07T12:51:39Z",
+      "side": 1,
+      "message": "The copyright header is missing.",
+      "revId": "444bbfe54b8f9d425b7689d4be5ef56218301d7c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "730ba88b_67269855",
+        "filename": "pySim/jsonpath.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-07T12:51:39Z",
+      "side": 1,
+      "message": "Looks like it\u0027s imported, but not used?",
+      "range": {
+        "startLine": 4,
+        "startChar": 24,
+        "endLine": 4,
+        "endChar": 32
+      },
+      "revId": "444bbfe54b8f9d425b7689d4be5ef56218301d7c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "205da5c9_c7dbe01e",
+        "filename": "pySim/jsonpath.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-07T12:51:39Z",
+      "side": 1,
+      "message": "typo",
+      "range": {
+        "startLine": 6,
+        "startChar": 12,
+        "endLine": 6,
+        "endChar": 19
+      },
+      "revId": "444bbfe54b8f9d425b7689d4be5ef56218301d7c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
