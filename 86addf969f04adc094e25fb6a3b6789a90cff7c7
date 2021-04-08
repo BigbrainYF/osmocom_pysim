@@ -22,6 +22,30 @@
       "revId": "86addf969f04adc094e25fb6a3b6789a90cff7c7",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "075c5dd5_3d34ad16",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 455,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-08T21:14:26Z",
+      "side": 1,
+      "message": "if there\u0027s an os.path.isreadable() then of course something like that could also be used instead of actually opening and reading it.",
+      "parentUuid": "23eeba61_aca4f37d",
+      "range": {
+        "startLine": 455,
+        "startChar": 0,
+        "endLine": 455,
+        "endChar": 10
+      },
+      "revId": "86addf969f04adc094e25fb6a3b6789a90cff7c7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
