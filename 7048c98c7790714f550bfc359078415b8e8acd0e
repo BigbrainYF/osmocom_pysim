@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a9a4da76_653d20dc",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1000011
+      },
+      "writtenOn": "2021-04-08T21:33:17Z",
+      "side": 1,
+      "message": "with tempfile.TemporaryDirectory() as dirname:\n   # ....\n\nIs probably more pythonic and will handle cleanup of the directory and its content when exiting the context.",
+      "revId": "7048c98c7790714f550bfc359078415b8e8acd0e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
