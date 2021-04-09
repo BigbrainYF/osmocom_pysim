@@ -1448,6 +1448,29 @@ class SysmoISIMSJA2(UsimCard, IsimCard):
 		return
 
 
+class GenericUsimIsim(UsimCard, IsimCard):
+	"""
+	GenericUsimIsim
+	"""
+
+	name = 'GenericUsimIsim'
+
+	def __init__(self, ssc):
+		super(GenericUsimIsim, self).__init__(ssc)
+		self._scc.cla_byte = "00"
+		self._scc.sel_ctrl = "0004" #request an FCP
+
+	@classmethod
+	def autodetect(kls, scc):
+		return kls(scc)
+
+	def verify_adm(self, key):
+		return "9000"
+
+	def program(self, p):
+		return
+
+
 # In order for autodetection ...
 _cards_classes = [ FakeMagicSim, SuperSim, MagicSim, GrcardSim,
 		   SysmoSIMgr1, SysmoSIMgr2, SysmoUSIMgr1, SysmoUSIMSJS1,

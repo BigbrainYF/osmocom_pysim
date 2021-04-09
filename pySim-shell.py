@@ -38,7 +38,7 @@ from pySim.ts_31_103 import EF_IST_map, EF_ISIM_ADF_map
 from pySim.exceptions import *
 from pySim.commands import SimCardCommands
 from pySim.transport import init_reader
-from pySim.cards import card_detect, Card
+from pySim.cards import card_detect, Card, GenericUsimIsim
 from pySim.utils import h2b, swap_nibbles, rpad, h2s
 from pySim.utils import dec_st, sanitize_pin_adm, tabulate_str_list, is_hex
 from pySim.card_handler import card_handler
@@ -431,6 +431,9 @@ def parse_options():
 	parser.add_option("-A", "--pin-adm-hex", dest="pin_adm_hex",
 			help="ADM PIN used for provisioning, as hex string (16 characters long",
 		)
+	parser.add_option("-U", "--generic-usim", dest="generic_usim", default=False, action='store_true',
+			help="Use a generic ISIM/USIM class instead of a specific (autodetected) card class",
+		)
 
 	(options, args) = parser.parse_args()
 
@@ -458,10 +461,13 @@ if __name__ == '__main__':
 
 	card_handler = card_handler(sl)
 
-	card = card_detect("auto", scc)
-	if card is None:
-		print("No card detected!")
-		sys.exit(2)
+	if opts.generic_usim:
+		card = GenericUsimIsim(scc)
+	else:
+		card = card_detect("auto", scc)
+		if card is None:
+			print("No card detected!")
+			sys.exit(2)
 
 	profile = CardProfileUICC()
 	profile.add_application(CardApplicationUSIM)
