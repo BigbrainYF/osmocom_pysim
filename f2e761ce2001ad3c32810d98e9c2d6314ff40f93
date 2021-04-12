@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ea0f99d1_8f662b24",
+        "filename": "pysim-testdata/Fairwaves-SIM.ok",
+        "patchSetId": 2
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-12T17:37:42Z",
+      "side": 0,
+      "message": "Unrelated change?",
+      "range": {
+        "startLine": 46,
+        "startChar": 27,
+        "endLine": 46,
+        "endChar": 36
+      },
+      "revId": "f2e761ce2001ad3c32810d98e9c2d6314ff40f93",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}

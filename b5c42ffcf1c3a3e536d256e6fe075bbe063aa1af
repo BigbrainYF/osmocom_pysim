@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a09113d7_fe222e14",
+        "filename": "pySim-read.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-12T17:37:42Z",
+      "side": 1,
+      "message": "You can optionally simplify this to:\n\n  data \u003d EF_AD().decode_hex(res)\n\nAlso, I would call it \u0027parsed\u0027 or \u0027decoded\u0027 instead.",
+      "revId": "b5c42ffcf1c3a3e536d256e6fe075bbe063aa1af",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f1848ede_4b37210a",
+        "filename": "pySim/construct.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-12T17:37:42Z",
+      "side": 1,
+      "message": "cosmetic: inconsistent formatting",
+      "revId": "b5c42ffcf1c3a3e536d256e6fe075bbe063aa1af",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
