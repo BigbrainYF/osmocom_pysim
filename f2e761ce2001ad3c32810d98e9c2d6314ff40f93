@@ -22,6 +22,30 @@
       "revId": "f2e761ce2001ad3c32810d98e9c2d6314ff40f93",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c5aa3844_f5d8c810",
+        "filename": "pysim-testdata/Fairwaves-SIM.ok",
+        "patchSetId": 2
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000203
+      },
+      "writtenOn": "2021-04-13T09:02:37Z",
+      "side": 0,
+      "message": "This comes from removing redundant dictionary \"EF_AD_mode_map\" in pySim/ts_51_011.py by switching to enum \"OP_MODE\" with more compact naming of the members (without \"operation\")",
+      "parentUuid": "ea0f99d1_8f662b24",
+      "range": {
+        "startLine": 46,
+        "startChar": 27,
+        "endLine": 46,
+        "endChar": 36
+      },
+      "revId": "f2e761ce2001ad3c32810d98e9c2d6314ff40f93",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
