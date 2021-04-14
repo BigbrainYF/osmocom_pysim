@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "383df097_d69c0e21",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-04-14T10:45:24Z",
+      "side": 1,
+      "message": "Since this line also ends up in the results we use to compare when we are running the tests this is is a problem. We had this line before, but we decided to remove it.\n\n(We could also keep it but then we need to regenerate the .ok files and take care that the reader enumeration keeps always the same. Also we must not swap cards then.)",
+      "revId": "84724f567c337b11df0f82a46ce660149f5c5a6b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
