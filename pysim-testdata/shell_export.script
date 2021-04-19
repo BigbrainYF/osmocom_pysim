@@ -1,0 +1,5 @@
+# export command at toplevel
+export
+
+# Test is done, make sure pySim-shell exists
+quit
