@@ -288,6 +288,12 @@ class PySimCommands(CommandSet):
 			self.export(opts.filename, context)
 		else:
 			self.walk(0, self.export, context)
+
+		self._cmd.poutput("#" * 80)
+		headline  = "Export summary" + " " * 80
+		self._cmd.poutput("# " + headline[0:77] + "#")
+		self._cmd.poutput("#" * 80)
+
 		self._cmd.poutput("# total files visited: %u" % context['COUNT'])
 		self._cmd.poutput("# bad files:           %u" % context['ERR'])
 		for b in context['BAD']:
