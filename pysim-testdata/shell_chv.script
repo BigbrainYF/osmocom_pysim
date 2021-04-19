@@ -1,0 +1,20 @@
+# Execute a few CHV operations
+unblock_chv PUK1 PIN1
+verify_chv PIN1
+disable_chv PIN1
+enable_chv PIN1
+change_chv PIN1 1234
+change_chv 1234 PIN1
+
+unblock_chv 42936344 5563
+verify_chv 5563
+disable_chv 5563
+enable_chv 5563
+change_chv 5563 1234
+change_chv 1234 5563
+
+# Make sure CHV is disabled, this is the factory default of the testcard
+disable_chv PIN1
+
+# Test is done, make sure pySim-shell exists
+quit
