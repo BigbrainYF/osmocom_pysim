@@ -1,0 +1,16 @@
+# desc command at toplevel
+select MF > /dev/null
+desc
+
+# desc command from inside a dedicated file
+select DF.GSM > /dev/null
+desc
+select MF > /dev/null
+
+# desc command from inside an application file
+select ADF.USIM > /dev/null
+desc
+select MF > /dev/null
+
+# Test is done, make sure pySim-shell exists
+quit
