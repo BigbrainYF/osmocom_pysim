@@ -1,0 +1,27 @@
+Using PC/SC reader interface
+Autodetected card type: sysmoISIM-SJA2
+AIDs on card:
+ USIM: a0000000871002ffffffff8907090000
+ ISIM: a0000000871004ffffffff8907090000
+Welcome to pySim-shell!
+found PIN1 '35353633ffffffff' for ICCID '8988211000000467343'
+found PUK1 '3432393336333434' for ICCID '8988211000000467343'
+CHV unblock successful
+found PIN1 '35353633ffffffff' for ICCID '8988211000000467343'
+CHV verification successful
+found PIN1 '35353633ffffffff' for ICCID '8988211000000467343'
+CHV disable successful
+found PIN1 '35353633ffffffff' for ICCID '8988211000000467343'
+CHV enable successful
+found PIN1 '35353633ffffffff' for ICCID '8988211000000467343'
+CHV change successful
+found PIN1 '35353633ffffffff' for ICCID '8988211000000467343'
+CHV change successful
+CHV unblock successful
+CHV verification successful
+CHV disable successful
+CHV enable successful
+CHV change successful
+CHV change successful
+found PIN1 '35353633ffffffff' for ICCID '8988211000000467343'
+CHV disable successful

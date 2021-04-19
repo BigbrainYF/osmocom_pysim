@@ -1,0 +1,37 @@
+# Pick a random record oriented file and exercise some R/W operations
+select MF > /dev/null
+select DF.TELECOM > /dev/null
+select EF.MSISDN > /dev/null
+
+verify_adm
+
+#ensure a defined state at the beginning
+update_record 1 ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+read_record 1
+
+update_record_decoded 1 '{"msisdn": "+4916012345678"}'
+read_record_decoded 1
+read_record 1
+
+update_record_decoded 1 '{"msisdn": ""}'
+read_record_decoded 1
+read_record 1
+
+
+# Pick a random transparent file and exercise some R/W operations
+select MF > /dev/null
+select DF.GSM > /dev/null
+select EF.ACC > /dev/null
+
+update_binary ffff
+read_binary
+
+update_binary_decoded '{ "acc": 250 }'
+read_binary_decoded
+
+update_binary_decoded '{ "acc": 256 }'
+read_binary_decoded
+
+
+# Test is done, make sure pySim-shell exists
+quit
