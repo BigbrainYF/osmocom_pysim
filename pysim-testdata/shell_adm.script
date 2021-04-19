@@ -1,0 +1,8 @@
+# First without ADM (ADM will come from CSV file)
+verify_adm
+
+# Try with correct ADM directly
+verify_adm 11111111
+
+# Test is done, make sure pySim-shell exists
+quit

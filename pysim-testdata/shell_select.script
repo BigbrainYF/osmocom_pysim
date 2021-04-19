@@ -1,0 +1,70 @@
+# The MF should be selected on startup
+select
+
+# Select an EF at top level
+select EF.ARR
+select
+select ..
+select
+
+# Select an ADF.USIM
+select ADF.USIM
+select
+select ..
+select
+select a0000000871002
+select
+select ..
+select
+
+# Select an ADF.ISIM
+select ADF.ISIM
+select
+select ..
+select
+select a0000000871004
+select
+select MF
+select
+
+# Select an EF from within an DF
+select DF.GSM
+select
+select EF.AD
+select
+select ..
+select ..
+select
+select 7F20
+select
+select 6FAD
+select
+select MF
+select
+
+# Select an EF from within an ADF
+select ADF.USIM
+select
+select EF.IMSI
+select
+select ..
+select ..
+select
+select a0000000871002
+select
+select 6F07
+select
+select MF
+select
+
+# Select an undocumented file
+select ADF.USIM
+select AF20
+select
+select ..
+# The undocumented file should appear now in the directory listing
+dir
+select MF
+
+# Test is done, make sure pySim-shell exists
+quit
