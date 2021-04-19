@@ -35,6 +35,7 @@ pip3 install -e 'git+https://github.com/osmocom/sphinx-argparse@master#egg=sphin
 # run the test with physical cards
 cd pysim-testdata
 ../tests/pysim-test.sh
+../tests/pysim-shell-test.sh
 
 if [ "$WITH_MANUALS" = "1" ] && [ "$PUBLISH" = "1" ]; then
 	make -C "$base/docs" publish
