@@ -1,0 +1,213 @@
+Using PC/SC reader interface
+Autodetected card type: sysmoISIM-SJA2
+AIDs on card:
+ USIM: a0000000871002ffffffff8907090000
+ ISIM: a0000000871004ffffffff8907090000
+Welcome to pySim-shell!
+EF.DIR                    2f00 Application Directory
+EF.ICCID                  2fe2 ICC Identification
+EF.PL                     2f05 Preferred Languages
+EF.ARR                    2f06 Access Rule Reference
+EF.UMPC                   2f08 UICC Maximum Power Consumption
+DF.TELECOM                7f10 None
+  EF.ADN                  6f3a Abbreviated Dialing Numbers
+  EF_FDN                  6f3b Fixed dialling numbers
+  EF.SMS                  6f3c Short messages
+  EF.CCP                  6f3d Capability Configuration Parameters
+  EF.ECCP                 6f4f Extended Capability Configuration Parameters
+  EF.MSISDN               6f40 MSISDN
+  EF.SMSP                 6f42 Short message service parameters
+  EF.SMSS                 6f43 SMS status
+  EF.EXT1                 6f4a Extension1 (ADN/SSC)
+  EF.EXT2                 6f4b Extension2 (FDN/SSC)
+  EF.EXT3                 6f4c Extension3 (SDN)
+  EF.BDN                  6f4d Barred Dialling Numbers
+  EF.EXT4                 6f4e Extension4 (BDN/SSC)
+  EF.SMSR                 6f47 SMS status reports
+  EF.CMI                  6f58 Comparison Method Information
+DF.GSM                    7f20 GSM Network related files
+  EF.LP                   6f05 Language Preference
+  EF.IMSI                 6f07 IMSI
+  EF.Kc                   6f20 Ciphering key Kc
+  EF.PLMNsel              6f30 PLMN selector
+  EF.HPPLMN               6f31 Higher Priority PLMN search period
+  EF.ACMmax               6f37 ACM maximum value
+  EF.SST                  6f38 SIM service table
+  EF.ACM                  6f39 Accumulated call meter
+  EF.GID1                 6f3e Group Identifier Level 1
+  EF.GID2                 6f3f Group Identifier Level 2
+  EF.SPN                  6f46 Service Provider Name
+  EF.PUCT                 6f41 Price per unit and currency table
+  EF.CBMI                 6f45 Cell Broadcast message identifier selection
+  EF.BCCH                 6f7f Broadcast control channels
+  EF.ACC                  6f78 Access Control Class
+  EF.FPLMN                6f7b Forbidden PLMNs
+  EF.LOCI                 6f7e Location Information
+  EF.AD                   6fad Administrative Data
+  EF.Phase                6fa3 Phase identification
+  EF.VGCS                 6fb1 Voice Group Call Service
+  EF.VGCSS                6fb2 Voice Group Call Service Status
+  EF.VBS                  6fb3 Voice Group Call Service
+  EF.VBSS                 6fb4 Voice Group Call Service Status
+  EF.eMLPP                6fb5 enhanced Multi Level Pre-emption and Priority
+  EF.AAeM                 6fb6 Automatic Answer for eMLPP Service
+  EF.CBMID                6f48 Cell Broadcast Message Identifier for Data Download
+  EF.ECC                  6fb7 Emergency Call Codes
+  EF.CBMIR                6f50 Cell Broadcast message identifier range selection
+  EF.DCK                  6f2c Depersonalisation Control Keys
+  EF.CNL                  6f32 Co-operative Network List
+  EF.NIA                  6f51 Network's Indication of Alerting
+  EF.KcGPRS               6f52 GPRS Ciphering key KcGPRS
+  EF.LOCIGPRS             6f53 GPRS Location Information
+  EF.SUME                 6f54 SetUpMenu Elements
+  EF.PLMNwAcT             6f60 User controlled PLMN Selector with Access Technology
+  EF.OPLMNwAcT            6f61 Operator controlled PLMN Selector with Access Technology
+  EF.HPLMNwAcT            6f62 HPLMN Selector with Access Technology
+  EF.CPBCCH               6f63 CPBCCH Information
+  EF.InvScan              6f64 IOnvestigation Scan
+  EF.PNN                  6fc5 PLMN Network Name
+  EF.OPL                  6fc6 Operator PLMN List
+  EF.MBDN                 6fc7 Mailbox Dialling Numbers
+  EF.MBI                  6fc9 Mailbox Identifier
+  EF.MWIS                 6fca Message Waiting Indication Status
+  EF.CFIS                 6fcb Call Forwarding Indication Status
+  EF.EXT6                 6fc8 Externsion6 (MBDN)
+  EF.EXT7                 6fcc Externsion7 (CFIS)
+  EF.SPDI                 6fcd Service Provider Display Information
+  EF.MMSN                 6fce MMS Notification
+  EF.EXT8                 6fcf Extension8 (MMSN)
+  EF.MMSICP               6fd0 MMS Issuer Connectivity Parameters
+  EF.MMSUP                6fd1 MMS User Preferences
+  EF.MMSUCP               6fd2 MMS User Connectivity Parameters
+ADF.USIM                  a0000000871002 USIM Application
+  EF.LI                   6f05 Language Indication
+  EF.IMSI                 6f07 IMSI
+  EF.Keys                 6f08 Ciphering and Integrity Keys
+  EF.KeysPS               6f09 Ciphering and Integrity Keys for PS domain
+  EF.PLMNwAcT             6f60 User controlled PLMN Selector with Access Technology
+  EF.HPPLMN               6f31 Higher Priority PLMN search period
+  EF.ACMmax               6f37 ACM maximum value
+  EF.UST                  6f38 USIM Service Table
+  EF.ACM                  6f39 Accumulated call meter
+  EF.GID1                 6f3e Group Identifier Level 1
+  EF.GID2                 6f3f Group Identifier Level 2
+  EF.SPN                  6f46 Service Provider Name
+  EF.PUCT                 6f41 Price per unit and currency table
+  EF.CBMI                 6f45 Cell Broadcast message identifier selection
+  EF.ACC                  6f78 Access Control Class
+  EF.FPLMN                6f7b Forbidden PLMNs
+  EF.LOCI                 6f7e Location information
+  EF.AD                   6fad Administrative Data
+  EF.CBMID                6f48 Cell Broadcast Message Identifier for Data Download
+  EF.ECC                  6fb7 Emergency Call Codes
+  EF.CBMIR                6f50 Cell Broadcast message identifier range selection
+  EF.PSLOCI               6f73 PS Location information
+  EF.FDN                  6f3b Fixed Dialling Numbers
+  EF.SMS                  6f3c Short messages
+  EF.MSISDN               6f40 MSISDN
+  EF.SMSP                 6f42 Short message service parameters
+  EF.SMSS                 6f43 SMS status
+  EF.SDN                  6f49 Service Dialling Numbers
+  EF.EXT2                 6f4b Extension2 (FDN)
+  EF.EXT3                 6f4c Extension2 (SDN)
+  EF.SMSR                 6f47 SMS status reports
+  EF.ICI                  6f80 Incoming Call Information
+  EF.OCI                  6f81 Outgoing Call Information
+  EF.ICT                  6f82 Incoming Call Timer
+  EF.OCT                  6f83 Incoming Call Timer
+  EF.EXT5                 6f4e Extension5 (ICI/OCI/MSISDN)
+  EF.CCP2                 6f4f Capability Configuration Parameters 2
+  EF.eMLPP                6fb5 enhanced Multi Level Pre-emption and Priority
+  EF.AAeM                 6fb6 Automatic Answer for eMLPP Service
+  EF.BDN                  6f4d Barred Dialling Numbers
+  EF.EXT4                 6f55 Extension4 (BDN/SSC)
+  EF.CMI                  6f58 Comparison Method Information
+  EF.EST                  6f56 Enabled Services Table
+  EF.ACL                  6f57 Access Point Name Control List
+  EF.DCK                  6f2c Depersonalisation Control Keys
+  EF.CNL                  6f32 Co-operative Network List
+  EF.START-HFN            6f5b Initialisation values for Hyperframe number
+  EF.THRESHOLD            6f5c Maximum value of START
+  EF.OPLMNwAcT            6f61 User controlled PLMN Selector with Access Technology
+  EF.ARR                  6f06 Access Rule Reference
+  EF.NETPAR               6fc4 Network Parameters
+  EF.PNN                  6fc5 PLMN Network Name
+  EF.OPL                  6fc6 Operator PLMN List
+  EF.MBDN                 6fc7 Mailbox Dialling Numbers
+  EF.MBI                  6fc9 Mailbox Identifier
+  EF.MWIS                 6fca Message Waiting Indication Status
+  EF.CFIS                 6fcb Call Forwarding Indication Status
+  EF.EXT7                 6fcc Extension7 (CFIS)
+  EF.SPDI                 6fcd Service Provider Display Information
+  EF.MMSN                 6fce MMS Notification
+  EF.EXT8                 6fcf Extension8 (MMSN)
+  EF.MMSICP               6fd0 MMS Issuer Connectivity Parameters
+  EF.MMSUP                6fd1 MMS User Preferences
+  EF.MMSUCP               6fd2 MMS User Connectivity Parameters
+  EF.NIA                  6f51 Network's Indication of Alerting
+  EF.VGCS                 6fb1 Voice Group Call Service
+  EF.VGCSS                6fb2 Voice Group Call Service Status
+  EF.VBS                  6fb3 Voice Group Call Service
+  EF.VBSS                 6fb4 Voice Group Call Service Status
+  EF.VGCSCA               6fd4 Voice Group Call Service Ciphering Algorithm
+  EF.VBCSCA               6fd5 Voice Group Call Service Ciphering Algorithm
+  EF.GBABP                6fd6 GBA Bootstrapping parameters
+  EF.MSK                  6fd7 MBMS Service Key List
+  EF.MUK                  6fd8 MBMS User Key
+  EF.GBANL                6fda GBA NFA List
+  EF.EHPLMN               6fd9 Equivalent HPLMN
+  EF.EHPLMNPI             6fdb Equivalent HPLMN Presentation Indication
+  EF.NAFKCA               6fdd NAF Key Centre Address
+  EF.SPNI                 6fde Service Provider Name Icon
+  EF.PNNI                 6fdf PLMN Network Name Icon
+  EF.NCP-IP               6fe2 Network Connectivity Parameters for USIM IP connections
+  EF.EPSLOCI              6fe3 EPS Location Information
+  EF.EPSNSC               6fe4 EPS NAS Security Context
+  EF.UFC                  6fe6 USAT Facility Control
+  EF.NASCONFIG            6fe8 Non Access Stratum Configuration
+  EF.PWS                  6fec Public Warning System
+  EF.FDNURI               6fed Fixed Dialling Numbers URI
+  EF.BDNURI               6fee Barred Dialling Numbers URI
+  EF.SDNURI               6fef Service Dialling Numbers URI
+  EF.IPS                  6ff1 IMEI(SV) Pairing Status
+  DF.5GS                  5fc0 5GS related files
+    EF.5GS3GPPLOCI        4f01 5S 3GP location information
+    EF.5GSN3GPPLOCI       4f02 5S 3GP location information
+    EF.5GS3GPPNSC         4f03 5GS 3GPP Access NAS Security Context
+    EF.5GSN3GPPNSC        4f04 5GS non-3GPP Access NAS Security Context
+    EF.5GAUTHKEYS         4f05 5G authentication keys
+    EF.UAC_AIC            4f06 UAC Access Identities Configuration
+    EF.SUCI_Calc_Info     4f07 SUCI Calc Info
+    EF.OPL5G              6f08 5GS Operator PLMN List
+    EF.NSI                4f09 Network Specific Identifier
+    EF.Routing_Indicator  4f0a Routing Indicator
+ADF.ISIM                  a0000000871004 ISIM Application
+  EF.IMPI                 6f02 IMS private user identity
+  EF.DOMAIN               6f05 Home Network Domain Name
+  EF.IMPU                 6f04 IMS public user identity
+  EF.AD                   6fad Administrative Data
+  EF.ARR                  6f06 Access Rule Reference
+  EF.IST                  6f07 ISIM Service Table
+  EF.P-CSCF               6f09 P-CSCF Address
+  EF.GBABP                6fd5 GBA Bootstrapping
+  EF.GBANL                6fd7 GBA NAF List
+  EF.NAFKCA               6fdd NAF Key Centre Address
+  EF.UICCIARI             6fe7 UICC IARI
+  EF.IMSConfigData        6ff8 IMS Configuration Data
+  EF.XCAPConfigData       6ffc XCAP Configuration Data
+  EF.WebRTCURI            6ffa WebRTC URI
+EF.ADN                    6f3a Abbreviated Dialing Numbers
+EF_FDN                    6f3b Fixed dialling numbers
+EF.SMS                    6f3c Short messages
+EF.CCP                    6f3d Capability Configuration Parameters
+EF.ECCP                   6f4f Extended Capability Configuration Parameters
+EF.MSISDN                 6f40 MSISDN
+EF.SMSP                   6f42 Short message service parameters
+EF.SMSS                   6f43 SMS status
+EF.EXT1                   6f4a Extension1 (ADN/SSC)
+EF.EXT2                   6f4b Extension2 (FDN/SSC)
+EF.EXT3                   6f4c Extension3 (SDN)
+EF.BDN                    6f4d Barred Dialling Numbers
+EF.EXT4                   6f4e Extension4 (BDN/SSC)
+EF.SMSR                   6f47 SMS status reports
+EF.CMI                    6f58 Comparison Method Information
