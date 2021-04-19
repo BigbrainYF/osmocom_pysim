@@ -1,0 +1,324 @@
+Using PC/SC reader interface
+Autodetected card type: sysmoISIM-SJA2
+AIDs on card:
+ USIM: a0000000871002ffffffff8907090000
+ ISIM: a0000000871004ffffffff8907090000
+Welcome to pySim-shell!
+currently selected file: MF (3f00)
+"622282054221006e0583022f06a506d00120d201038a01058b032f060480020226880130"
+currently selected file: MF/EF.ARR (3f00/2f06)
+"622d8202782183023f00a509800171830400018d088a01058c04261a0000c60f90017083010183018183010a83010b"
+currently selected file: MF (3f00)
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "df",
+        "structure": "no_info_given"
+    },
+    "df_name": "A0000000871002FFFFFFFF8907090000",
+    "proprietary_info": {
+        "uicc_characteristics": "71",
+        "available_memory": 101640
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_compact": "00",
+    "pin_status_template_do": "90017083010183018183010A83010B"
+}
+currently selected file: MF/ADF.USIM (3f00/a0000000871002)
+"622d8202782183023f00a509800171830400018d088a01058c04261a0000c60f90017083010183018183010a83010b"
+currently selected file: MF (3f00)
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "df",
+        "structure": "no_info_given"
+    },
+    "df_name": "A0000000871002FFFFFFFF8907090000",
+    "proprietary_info": {
+        "uicc_characteristics": "71",
+        "available_memory": 101640
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_compact": "00",
+    "pin_status_template_do": "90017083010183018183010A83010B"
+}
+currently selected file: MF/ADF.USIM (3f00/a0000000871002)
+"622d8202782183023f00a509800171830400018d088a01058c04261a0000c60f90017083010183018183010a83010b"
+currently selected file: MF (3f00)
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "df",
+        "structure": "no_info_given"
+    },
+    "file_identifier": "FF01",
+    "df_name": "A0000000871004FFFFFFFF8907090000",
+    "proprietary_info": {
+        "uicc_characteristics": "71",
+        "available_memory": 101640
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_compact": "00",
+    "pin_status_template_do": "90017083010183018183010A83010B"
+}
+currently selected file: MF/ADF.ISIM (3f00/a0000000871004)
+"622d8202782183023f00a509800171830400018d088a01058c04261a0000c60f90017083010183018183010a83010b"
+currently selected file: MF (3f00)
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "df",
+        "structure": "no_info_given"
+    },
+    "file_identifier": "FF01",
+    "df_name": "A0000000871004FFFFFFFF8907090000",
+    "proprietary_info": {
+        "uicc_characteristics": "71",
+        "available_memory": 101640
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_compact": "00",
+    "pin_status_template_do": "90017083010183018183010A83010B"
+}
+currently selected file: MF/ADF.ISIM (3f00/a0000000871004)
+"622d8202782183023f00a509800171830400018d088a01058c04261a0000c60f90017083010183018183010a83010b"
+currently selected file: MF (3f00)
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "df",
+        "structure": "no_info_given"
+    },
+    "file_identifier": "7F20",
+    "proprietary_info": {
+        "uicc_characteristics": "71",
+        "available_memory": 101640
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_ref_expanded": "2F0601",
+    "pin_status_template_do": "90017083010183018183010A83010B"
+}
+currently selected file: MF/DF.GSM (3f00/7f20)
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "working_ef",
+        "structure": "transparent"
+    },
+    "file_identifier": "6FAD",
+    "proprietary_info": {
+        "proprietary_D0": "30",
+        "proprietary_D2": "0F"
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_ref_expanded": "6F0606",
+    "file_size": 4,
+    "short_file_id": ""
+}
+currently selected file: MF/DF.GSM/EF.AD (3f00/7f20/6fad)
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "df",
+        "structure": "no_info_given"
+    },
+    "file_identifier": "7F20",
+    "proprietary_info": {
+        "uicc_characteristics": "71",
+        "available_memory": 101640
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_ref_expanded": "2F0601",
+    "pin_status_template_do": "90017083010183018183010A83010B"
+}
+"622d8202782183023f00a509800171830400018d088a01058c04261a0000c60f90017083010183018183010a83010b"
+currently selected file: MF (3f00)
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "df",
+        "structure": "no_info_given"
+    },
+    "file_identifier": "7F20",
+    "proprietary_info": {
+        "uicc_characteristics": "71",
+        "available_memory": 101640
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_ref_expanded": "2F0601",
+    "pin_status_template_do": "90017083010183018183010A83010B"
+}
+currently selected file: MF/DF.GSM (3f00/7f20)
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "working_ef",
+        "structure": "transparent"
+    },
+    "file_identifier": "6FAD",
+    "proprietary_info": {
+        "proprietary_D0": "30",
+        "proprietary_D2": "0F"
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_ref_expanded": "6F0606",
+    "file_size": 4,
+    "short_file_id": ""
+}
+currently selected file: MF/DF.GSM/EF.AD (3f00/7f20/6fad)
+"622d8202782183023f00a509800171830400018d088a01058c04261a0000c60f90017083010183018183010a83010b"
+currently selected file: MF (3f00)
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "df",
+        "structure": "no_info_given"
+    },
+    "df_name": "A0000000871002FFFFFFFF8907090000",
+    "proprietary_info": {
+        "uicc_characteristics": "71",
+        "available_memory": 101640
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_compact": "00",
+    "pin_status_template_do": "90017083010183018183010A83010B"
+}
+currently selected file: MF/ADF.USIM (3f00/a0000000871002)
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "working_ef",
+        "structure": "transparent"
+    },
+    "file_identifier": "6F07",
+    "proprietary_info": {
+        "proprietary_D0": "20",
+        "proprietary_D2": "0F"
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_ref_expanded": "6F0603",
+    "file_size": 9,
+    "short_file_id": "38"
+}
+currently selected file: MF/ADF.USIM/EF.IMSI (3f00/a0000000871002/6f07)
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "df",
+        "structure": "no_info_given"
+    },
+    "df_name": "A0000000871002FFFFFFFF8907090000",
+    "proprietary_info": {
+        "uicc_characteristics": "71",
+        "available_memory": 101640
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_compact": "00",
+    "pin_status_template_do": "90017083010183018183010A83010B"
+}
+"622d8202782183023f00a509800171830400018d088a01058c04261a0000c60f90017083010183018183010a83010b"
+currently selected file: MF (3f00)
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "df",
+        "structure": "no_info_given"
+    },
+    "df_name": "A0000000871002FFFFFFFF8907090000",
+    "proprietary_info": {
+        "uicc_characteristics": "71",
+        "available_memory": 101640
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_compact": "00",
+    "pin_status_template_do": "90017083010183018183010A83010B"
+}
+currently selected file: MF/ADF.USIM (3f00/a0000000871002)
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "working_ef",
+        "structure": "transparent"
+    },
+    "file_identifier": "6F07",
+    "proprietary_info": {
+        "proprietary_D0": "20",
+        "proprietary_D2": "0F"
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_ref_expanded": "6F0603",
+    "file_size": 9,
+    "short_file_id": "38"
+}
+currently selected file: MF/ADF.USIM/EF.IMSI (3f00/a0000000871002/6f07)
+"622d8202782183023f00a509800171830400018d088a01058c04261a0000c60f90017083010183018183010a83010b"
+currently selected file: MF (3f00)
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "df",
+        "structure": "no_info_given"
+    },
+    "df_name": "A0000000871002FFFFFFFF8907090000",
+    "proprietary_info": {
+        "uicc_characteristics": "71",
+        "available_memory": 101640
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_compact": "00",
+    "pin_status_template_do": "90017083010183018183010A83010B"
+}
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "working_ef",
+        "structure": "transparent"
+    },
+    "file_identifier": "AF20",
+    "proprietary_info": {
+        "proprietary_D0": "30"
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_compact": "031A1A",
+    "file_size": 33,
+    "short_file_id": ""
+}
+currently selected file: MF/ADF.USIM/EF.AF20 (3f00/a0000000871002/af20)
+{
+    "file_descriptor": {
+        "shareable": true,
+        "file_type": "df",
+        "structure": "no_info_given"
+    },
+    "df_name": "A0000000871002FFFFFFFF8907090000",
+    "proprietary_info": {
+        "uicc_characteristics": "71",
+        "available_memory": 101640
+    },
+    "life_cycle_status_int": "operational_activated",
+    "security_attrib_compact": "00",
+    "pin_status_template_do": "90017083010183018183010A83010B"
+}
+MF/ADF.USIM
+3f00/a0000000871002
+ ..            EF.AD         EF.CCP2       EF.MWIS       EF.GBANL      
+ MF            EF.CBMID      EF.eMLPP      EF.CFIS       EF.EHPLMN     
+ EF.LI         EF.ECC        EF.AAeM       EF.EXT7       EF.EHPLMNPI   
+ EF.IMSI       EF.CBMIR      EF.BDN        EF.SPDI       EF.NAFKCA     
+ EF.Keys       EF.PSLOCI     EF.EXT4       EF.MMSN       EF.SPNI       
+ EF.KeysPS     EF.FDN        EF.CMI        EF.EXT8       EF.PNNI       
+ EF.PLMNwAcT   EF.SMS        EF.EST        EF.MMSICP     EF.NCP-IP     
+ EF.HPPLMN     EF.MSISDN     EF.ACL        EF.MMSUP      EF.EPSLOCI    
+ EF.ACMmax     EF.SMSP       EF.DCK        EF.MMSUCP     EF.EPSNSC     
+ EF.UST        EF.SMSS       EF.CNL        EF.NIA        EF.UFC        
+ EF.ACM        EF.SDN        EF.START-HFN  EF.VGCS       EF.NASCONFIG  
+ EF.GID1       EF.EXT2       EF.THRESHOLD  EF.VGCSS      EF.PWS        
+ EF.GID2       EF.EXT3       EF.OPLMNwAcT  EF.VBS        EF.FDNURI     
+ EF.SPN        EF.SMSR       EF.ARR        EF.VBSS       EF.BDNURI     
+ EF.PUCT       EF.ICI        EF.NETPAR     EF.VGCSCA     EF.SDNURI     
+ EF.CBMI       EF.OCI        EF.PNN        EF.VBCSCA     EF.IPS        
+ EF.ACC        EF.ICT        EF.OPL        EF.GBABP      DF.5GS        
+ EF.FPLMN      EF.OCT        EF.MBDN       EF.MSK        EF.AF20       
+ EF.LOCI       EF.EXT5       EF.MBI        EF.MUK        
+94 files
+"622d8202782183023f00a509800171830400018d088a01058c04261a0000c60f90017083010183018183010a83010b"
