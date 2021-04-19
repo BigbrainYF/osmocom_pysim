@@ -1,0 +1,34 @@
+# dir command at toplevel
+select MF > /dev/null
+dir
+dir --fids
+dir --names
+dir --apps
+dir --all
+dir --names --apps
+dir --fids --apps
+
+# dir command from inside a dedicated file
+select DF.GSM > /dev/null
+dir
+dir --fids
+dir --names
+dir --apps
+dir --all
+dir --names --apps
+dir --fids --apps
+select MF > /dev/null
+
+# dir command from inside an application file
+select ADF.USIM > /dev/null
+dir
+dir --fids
+dir --names
+dir --apps
+dir --all
+dir --names --apps
+dir --fids --apps
+select MF > /dev/null
+
+# Test is done, make sure pySim-shell exists
+quit

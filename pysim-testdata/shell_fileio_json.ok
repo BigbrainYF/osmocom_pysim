@@ -1,0 +1,27 @@
+Using PC/SC reader interface
+Autodetected card type: sysmoISIM-SJA2
+AIDs on card:
+ USIM: a0000000871002ffffffff8907090000
+ ISIM: a0000000871004ffffffff8907090000
+Welcome to pySim-shell!
+found ADM-PIN '11111111' for ICCID '8988211900000000025'
+001 ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+{
+    "msisdn": [
+        1,
+        1,
+        "+4916012345678"
+    ]
+}
+001 ffffffffffffffffffffffffffffffffffffffff0891946110325476f8ffffffffff
+{
+    "msisdn": null
+}
+001 ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffff
+{
+    "acc": 250
+}
+{
+    "acc": 256
+}

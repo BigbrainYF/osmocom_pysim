@@ -1,0 +1,11 @@
+# Tree from toplevel
+select MF > /dev/null
+tree
+
+# Tree from a DF
+select MF > /dev/null
+select DF.TELECOM > /dev/null
+tree
+
+# Test is done, make sure pySim-shell exists
+quit

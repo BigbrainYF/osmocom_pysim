@@ -1,0 +1,287 @@
+Using PC/SC reader interface
+Autodetected card type: sysmoISIM-SJA2
+AIDs on card:
+ USIM: a0000000871002ffffffff8907090000
+ ISIM: a0000000871004ffffffff8907090000
+Welcome to pySim-shell!
+MF
+3f00
+ ..          EF.DIR      EF.PL       EF.UMPC     DF.GSM      ADF.ISIM    
+ MF          EF.ICCID    EF.ARR      DF.TELECOM  ADF.USIM    
+11 files
+MF
+3f00
+ ..              2fe2            2f08            a0000000871002  
+ 3f00            2f05            7f10            a0000000871004  
+ 2f00            2f06            7f20            
+11 files
+MF
+3f00
+ ..          EF.DIR      EF.PL       EF.UMPC     DF.GSM      ADF.ISIM    
+ MF          EF.ICCID    EF.ARR      DF.TELECOM  ADF.USIM    
+11 files
+MF
+3f00
+ ..              a0000000871004  ADF.ISIM        
+ a0000000871002  ADF.USIM        
+5 files
+MF
+3f00
+ ..              ADF.ISIM        7f10            EF.UMPC         
+ 3f00            2f00            7f20            DF.TELECOM      
+ MF              2fe2            EF.DIR          DF.GSM          
+ a0000000871002  2f05            EF.ICCID        
+ a0000000871004  2f06            EF.PL           
+ ADF.USIM        2f08            EF.ARR          
+21 files
+MF
+3f00
+ ..              EF.PL           DF.GSM          ADF.ISIM        
+ MF              EF.ARR          a0000000871002  
+ EF.DIR          EF.UMPC         a0000000871004  
+ EF.ICCID        DF.TELECOM      ADF.USIM        
+13 files
+MF
+3f00
+ ..              2f05            7f20            ADF.ISIM        
+ 3f00            2f06            a0000000871002  
+ 2f00            2f08            a0000000871004  
+ 2fe2            7f10            ADF.USIM        
+13 files
+MF/DF.GSM
+3f00/7f20
+ ..            EF.GID2       EF.VGCSS      EF.KcGPRS     EF.MBI        
+ MF            EF.SPN        EF.VBS        EF.LOCIGPRS   EF.MWIS       
+ EF.LP         EF.PUCT       EF.VBSS       EF.SUME       EF.CFIS       
+ EF.IMSI       EF.CBMI       EF.eMLPP      EF.PLMNwAcT   EF.EXT6       
+ EF.Kc         EF.BCCH       EF.AAeM       EF.OPLMNwAcT  EF.EXT7       
+ EF.PLMNsel    EF.ACC        EF.CBMID      EF.HPLMNwAcT  EF.SPDI       
+ EF.HPPLMN     EF.FPLMN      EF.ECC        EF.CPBCCH     EF.MMSN       
+ EF.ACMmax     EF.LOCI       EF.CBMIR      EF.InvScan    EF.EXT8       
+ EF.SST        EF.AD         EF.DCK        EF.PNN        EF.MMSICP     
+ EF.ACM        EF.Phase      EF.CNL        EF.OPL        EF.MMSUP      
+ EF.GID1       EF.VGCS       EF.NIA        EF.MBDN       EF.MMSUCP     
+55 files
+MF/DF.GSM
+3f00/7f20
+ ..    6f30  6f3e  6f7f  6fa3  6fb5  6f2c  6f54  6f64  6fca  6fce  
+ 3f00  6f31  6f3f  6f78  6fb1  6fb6  6f32  6f60  6fc5  6fcb  6fcf  
+ 6f05  6f37  6f46  6f7b  6fb2  6f48  6f51  6f61  6fc6  6fc8  6fd0  
+ 6f07  6f38  6f41  6f7e  6fb3  6fb7  6f52  6f62  6fc7  6fcc  6fd1  
+ 6f20  6f39  6f45  6fad  6fb4  6f50  6f53  6f63  6fc9  6fcd  6fd2  
+55 files
+MF/DF.GSM
+3f00/7f20
+ ..            EF.GID2       EF.VGCSS      EF.KcGPRS     EF.MBI        
+ MF            EF.SPN        EF.VBS        EF.LOCIGPRS   EF.MWIS       
+ EF.LP         EF.PUCT       EF.VBSS       EF.SUME       EF.CFIS       
+ EF.IMSI       EF.CBMI       EF.eMLPP      EF.PLMNwAcT   EF.EXT6       
+ EF.Kc         EF.BCCH       EF.AAeM       EF.OPLMNwAcT  EF.EXT7       
+ EF.PLMNsel    EF.ACC        EF.CBMID      EF.HPLMNwAcT  EF.SPDI       
+ EF.HPPLMN     EF.FPLMN      EF.ECC        EF.CPBCCH     EF.MMSN       
+ EF.ACMmax     EF.LOCI       EF.CBMIR      EF.InvScan    EF.EXT8       
+ EF.SST        EF.AD         EF.DCK        EF.PNN        EF.MMSICP     
+ EF.ACM        EF.Phase      EF.CNL        EF.OPL        EF.MMSUP      
+ EF.GID1       EF.VGCS       EF.NIA        EF.MBDN       EF.MMSUCP     
+55 files
+MF/DF.GSM
+3f00/7f20
+ ..  
+1 files
+MF/DF.GSM
+3f00/7f20
+ ..              6fb4            6fd1            EF.CBMIR        
+ 3f00            6fb5            6fd2            EF.DCK          
+ MF              6fb6            EF.LP           EF.CNL          
+ a0000000871002  6f48            EF.IMSI         EF.NIA          
+ a0000000871004  6fb7            EF.Kc           EF.KcGPRS       
+ ADF.USIM        6f50            EF.PLMNsel      EF.LOCIGPRS     
+ ADF.ISIM        6f2c            EF.HPPLMN       EF.SUME         
+ 6f05            6f32            EF.ACMmax       EF.PLMNwAcT     
+ 6f07            6f51            EF.SST          EF.OPLMNwAcT    
+ 6f20            6f52            EF.ACM          EF.HPLMNwAcT    
+ 6f30            6f53            EF.GID1         EF.CPBCCH       
+ 6f31            6f54            EF.GID2         EF.InvScan      
+ 6f37            6f60            EF.SPN          EF.PNN          
+ 6f38            6f61            EF.PUCT         EF.OPL          
+ 6f39            6f62            EF.CBMI         EF.MBDN         
+ 6f3e            6f63            EF.BCCH         EF.MBI          
+ 6f3f            6f64            EF.ACC          EF.MWIS         
+ 6f46            6fc5            EF.FPLMN        EF.CFIS         
+ 6f41            6fc6            EF.LOCI         EF.EXT6         
+ 6f45            6fc7            EF.AD           EF.EXT7         
+ 6f7f            6fc9            EF.Phase        EF.SPDI         
+ 6f78            6fca            EF.VGCS         EF.MMSN         
+ 6f7b            6fcb            EF.VGCSS        EF.EXT8         
+ 6f7e            6fc8            EF.VBS          EF.MMSICP       
+ 6fad            6fcc            EF.VBSS         EF.MMSUP        
+ 6fa3            6fcd            EF.eMLPP        EF.MMSUCP       
+ 6fb1            6fce            EF.AAeM         
+ 6fb2            6fcf            EF.CBMID        
+ 6fb3            6fd0            EF.ECC          
+113 files
+MF/DF.GSM
+3f00/7f20
+ ..            EF.GID2       EF.VGCSS      EF.KcGPRS     EF.MBI        
+ MF            EF.SPN        EF.VBS        EF.LOCIGPRS   EF.MWIS       
+ EF.LP         EF.PUCT       EF.VBSS       EF.SUME       EF.CFIS       
+ EF.IMSI       EF.CBMI       EF.eMLPP      EF.PLMNwAcT   EF.EXT6       
+ EF.Kc         EF.BCCH       EF.AAeM       EF.OPLMNwAcT  EF.EXT7       
+ EF.PLMNsel    EF.ACC        EF.CBMID      EF.HPLMNwAcT  EF.SPDI       
+ EF.HPPLMN     EF.FPLMN      EF.ECC        EF.CPBCCH     EF.MMSN       
+ EF.ACMmax     EF.LOCI       EF.CBMIR      EF.InvScan    EF.EXT8       
+ EF.SST        EF.AD         EF.DCK        EF.PNN        EF.MMSICP     
+ EF.ACM        EF.Phase      EF.CNL        EF.OPL        EF.MMSUP      
+ EF.GID1       EF.VGCS       EF.NIA        EF.MBDN       EF.MMSUCP     
+55 files
+MF/DF.GSM
+3f00/7f20
+ ..    6f30  6f3e  6f7f  6fa3  6fb5  6f2c  6f54  6f64  6fca  6fce  
+ 3f00  6f31  6f3f  6f78  6fb1  6fb6  6f32  6f60  6fc5  6fcb  6fcf  
+ 6f05  6f37  6f46  6f7b  6fb2  6f48  6f51  6f61  6fc6  6fc8  6fd0  
+ 6f07  6f38  6f41  6f7e  6fb3  6fb7  6f52  6f62  6fc7  6fcc  6fd1  
+ 6f20  6f39  6f45  6fad  6fb4  6f50  6f53  6f63  6fc9  6fcd  6fd2  
+55 files
+MF/ADF.USIM
+3f00/a0000000871002
+ ..            EF.AD         EF.CCP2       EF.MWIS       EF.GBANL      
+ MF            EF.CBMID      EF.eMLPP      EF.CFIS       EF.EHPLMN     
+ EF.LI         EF.ECC        EF.AAeM       EF.EXT7       EF.EHPLMNPI   
+ EF.IMSI       EF.CBMIR      EF.BDN        EF.SPDI       EF.NAFKCA     
+ EF.Keys       EF.PSLOCI     EF.EXT4       EF.MMSN       EF.SPNI       
+ EF.KeysPS     EF.FDN        EF.CMI        EF.EXT8       EF.PNNI       
+ EF.PLMNwAcT   EF.SMS        EF.EST        EF.MMSICP     EF.NCP-IP     
+ EF.HPPLMN     EF.MSISDN     EF.ACL        EF.MMSUP      EF.EPSLOCI    
+ EF.ACMmax     EF.SMSP       EF.DCK        EF.MMSUCP     EF.EPSNSC     
+ EF.UST        EF.SMSS       EF.CNL        EF.NIA        EF.UFC        
+ EF.ACM        EF.SDN        EF.START-HFN  EF.VGCS       EF.NASCONFIG  
+ EF.GID1       EF.EXT2       EF.THRESHOLD  EF.VGCSS      EF.PWS        
+ EF.GID2       EF.EXT3       EF.OPLMNwAcT  EF.VBS        EF.FDNURI     
+ EF.SPN        EF.SMSR       EF.ARR        EF.VBSS       EF.BDNURI     
+ EF.PUCT       EF.ICI        EF.NETPAR     EF.VGCSCA     EF.SDNURI     
+ EF.CBMI       EF.OCI        EF.PNN        EF.VBCSCA     EF.IPS        
+ EF.ACC        EF.ICT        EF.OPL        EF.GBABP      DF.5GS        
+ EF.FPLMN      EF.OCT        EF.MBDN       EF.MSK        
+ EF.LOCI       EF.EXT5       EF.MBI        EF.MUK        
+93 files
+MF/ADF.USIM
+3f00/a0000000871002
+ ..    6f37  6f78  6f3b  6f47  6fb6  6f5b  6fc9  6fd1  6fd5  6fde  6fed  
+ 3f00  6f38  6f7b  6f3c  6f80  6f4d  6f5c  6fca  6fd2  6fd6  6fdf  6fee  
+ 6f05  6f39  6f7e  6f40  6f81  6f55  6f61  6fcb  6f51  6fd7  6fe2  6fef  
+ 6f07  6f3e  6fad  6f42  6f82  6f58  6f06  6fcc  6fb1  6fd8  6fe3  6ff1  
+ 6f08  6f3f  6f48  6f43  6f83  6f56  6fc4  6fcd  6fb2  6fda  6fe4  5fc0  
+ 6f09  6f46  6fb7  6f49  6f4e  6f57  6fc5  6fce  6fb3  6fd9  6fe6  
+ 6f60  6f41  6f50  6f4b  6f4f  6f2c  6fc6  6fcf  6fb4  6fdb  6fe8  
+ 6f31  6f45  6f73  6f4c  6fb5  6f32  6fc7  6fd0  6fd4  6fdd  6fec  
+93 files
+MF/ADF.USIM
+3f00/a0000000871002
+ ..            EF.AD         EF.CCP2       EF.MWIS       EF.GBANL      
+ MF            EF.CBMID      EF.eMLPP      EF.CFIS       EF.EHPLMN     
+ EF.LI         EF.ECC        EF.AAeM       EF.EXT7       EF.EHPLMNPI   
+ EF.IMSI       EF.CBMIR      EF.BDN        EF.SPDI       EF.NAFKCA     
+ EF.Keys       EF.PSLOCI     EF.EXT4       EF.MMSN       EF.SPNI       
+ EF.KeysPS     EF.FDN        EF.CMI        EF.EXT8       EF.PNNI       
+ EF.PLMNwAcT   EF.SMS        EF.EST        EF.MMSICP     EF.NCP-IP     
+ EF.HPPLMN     EF.MSISDN     EF.ACL        EF.MMSUP      EF.EPSLOCI    
+ EF.ACMmax     EF.SMSP       EF.DCK        EF.MMSUCP     EF.EPSNSC     
+ EF.UST        EF.SMSS       EF.CNL        EF.NIA        EF.UFC        
+ EF.ACM        EF.SDN        EF.START-HFN  EF.VGCS       EF.NASCONFIG  
+ EF.GID1       EF.EXT2       EF.THRESHOLD  EF.VGCSS      EF.PWS        
+ EF.GID2       EF.EXT3       EF.OPLMNwAcT  EF.VBS        EF.FDNURI     
+ EF.SPN        EF.SMSR       EF.ARR        EF.VBSS       EF.BDNURI     
+ EF.PUCT       EF.ICI        EF.NETPAR     EF.VGCSCA     EF.SDNURI     
+ EF.CBMI       EF.OCI        EF.PNN        EF.VBCSCA     EF.IPS        
+ EF.ACC        EF.ICT        EF.OPL        EF.GBABP      DF.5GS        
+ EF.FPLMN      EF.OCT        EF.MBDN       EF.MSK        
+ EF.LOCI       EF.EXT5       EF.MBI        EF.MUK        
+93 files
+MF/ADF.USIM
+3f00/a0000000871002
+ ..  
+1 files
+MF/ADF.USIM
+3f00/a0000000871002
+ ..              6f58            6ff1            EF.START-HFN    
+ 3f00            6f56            5fc0            EF.THRESHOLD    
+ MF              6f57            EF.LI           EF.OPLMNwAcT    
+ a0000000871002  6f2c            EF.IMSI         EF.ARR          
+ a0000000871004  6f32            EF.Keys         EF.NETPAR       
+ ADF.USIM        6f5b            EF.KeysPS       EF.PNN          
+ ADF.ISIM        6f5c            EF.PLMNwAcT     EF.OPL          
+ 6f05            6f61            EF.HPPLMN       EF.MBDN         
+ 6f07            6f06            EF.ACMmax       EF.MBI          
+ 6f08            6fc4            EF.UST          EF.MWIS         
+ 6f09            6fc5            EF.ACM          EF.CFIS         
+ 6f60            6fc6            EF.GID1         EF.EXT7         
+ 6f31            6fc7            EF.GID2         EF.SPDI         
+ 6f37            6fc9            EF.SPN          EF.MMSN         
+ 6f38            6fca            EF.PUCT         EF.EXT8         
+ 6f39            6fcb            EF.CBMI         EF.MMSICP       
+ 6f3e            6fcc            EF.ACC          EF.MMSUP        
+ 6f3f            6fcd            EF.FPLMN        EF.MMSUCP       
+ 6f46            6fce            EF.LOCI         EF.NIA          
+ 6f41            6fcf            EF.AD           EF.VGCS         
+ 6f45            6fd0            EF.CBMID        EF.VGCSS        
+ 6f78            6fd1            EF.ECC          EF.VBS          
+ 6f7b            6fd2            EF.CBMIR        EF.VBSS         
+ 6f7e            6f51            EF.PSLOCI       EF.VGCSCA       
+ 6fad            6fb1            EF.FDN          EF.VBCSCA       
+ 6f48            6fb2            EF.SMS          EF.GBABP        
+ 6fb7            6fb3            EF.MSISDN       EF.MSK          
+ 6f50            6fb4            EF.SMSP         EF.MUK          
+ 6f73            6fd4            EF.SMSS         EF.GBANL        
+ 6f3b            6fd5            EF.SDN          EF.EHPLMN       
+ 6f3c            6fd6            EF.EXT2         EF.EHPLMNPI     
+ 6f40            6fd7            EF.EXT3         EF.NAFKCA       
+ 6f42            6fd8            EF.SMSR         EF.SPNI         
+ 6f43            6fda            EF.ICI          EF.PNNI         
+ 6f49            6fd9            EF.OCI          EF.NCP-IP       
+ 6f4b            6fdb            EF.ICT          EF.EPSLOCI      
+ 6f4c            6fdd            EF.OCT          EF.EPSNSC       
+ 6f47            6fde            EF.EXT5         EF.UFC          
+ 6f80            6fdf            EF.CCP2         EF.NASCONFIG    
+ 6f81            6fe2            EF.eMLPP        EF.PWS          
+ 6f82            6fe3            EF.AAeM         EF.FDNURI       
+ 6f83            6fe4            EF.BDN          EF.BDNURI       
+ 6f4e            6fe6            EF.EXT4         EF.SDNURI       
+ 6f4f            6fe8            EF.CMI          EF.IPS          
+ 6fb5            6fec            EF.EST          DF.5GS          
+ 6fb6            6fed            EF.ACL          
+ 6f4d            6fee            EF.DCK          
+ 6f55            6fef            EF.CNL          
+189 files
+MF/ADF.USIM
+3f00/a0000000871002
+ ..            EF.AD         EF.CCP2       EF.MWIS       EF.GBANL      
+ MF            EF.CBMID      EF.eMLPP      EF.CFIS       EF.EHPLMN     
+ EF.LI         EF.ECC        EF.AAeM       EF.EXT7       EF.EHPLMNPI   
+ EF.IMSI       EF.CBMIR      EF.BDN        EF.SPDI       EF.NAFKCA     
+ EF.Keys       EF.PSLOCI     EF.EXT4       EF.MMSN       EF.SPNI       
+ EF.KeysPS     EF.FDN        EF.CMI        EF.EXT8       EF.PNNI       
+ EF.PLMNwAcT   EF.SMS        EF.EST        EF.MMSICP     EF.NCP-IP     
+ EF.HPPLMN     EF.MSISDN     EF.ACL        EF.MMSUP      EF.EPSLOCI    
+ EF.ACMmax     EF.SMSP       EF.DCK        EF.MMSUCP     EF.EPSNSC     
+ EF.UST        EF.SMSS       EF.CNL        EF.NIA        EF.UFC        
+ EF.ACM        EF.SDN        EF.START-HFN  EF.VGCS       EF.NASCONFIG  
+ EF.GID1       EF.EXT2       EF.THRESHOLD  EF.VGCSS      EF.PWS        
+ EF.GID2       EF.EXT3       EF.OPLMNwAcT  EF.VBS        EF.FDNURI     
+ EF.SPN        EF.SMSR       EF.ARR        EF.VBSS       EF.BDNURI     
+ EF.PUCT       EF.ICI        EF.NETPAR     EF.VGCSCA     EF.SDNURI     
+ EF.CBMI       EF.OCI        EF.PNN        EF.VBCSCA     EF.IPS        
+ EF.ACC        EF.ICT        EF.OPL        EF.GBABP      DF.5GS        
+ EF.FPLMN      EF.OCT        EF.MBDN       EF.MSK        
+ EF.LOCI       EF.EXT5       EF.MBI        EF.MUK        
+93 files
+MF/ADF.USIM
+3f00/a0000000871002
+ ..    6f37  6f78  6f3b  6f47  6fb6  6f5b  6fc9  6fd1  6fd5  6fde  6fed  
+ 3f00  6f38  6f7b  6f3c  6f80  6f4d  6f5c  6fca  6fd2  6fd6  6fdf  6fee  
+ 6f05  6f39  6f7e  6f40  6f81  6f55  6f61  6fcb  6f51  6fd7  6fe2  6fef  
+ 6f07  6f3e  6fad  6f42  6f82  6f58  6f06  6fcc  6fb1  6fd8  6fe3  6ff1  
+ 6f08  6f3f  6f48  6f43  6f83  6f56  6fc4  6fcd  6fb2  6fda  6fe4  5fc0  
+ 6f09  6f46  6fb7  6f49  6f4e  6f57  6fc5  6fce  6fb3  6fd9  6fe6  
+ 6f60  6f41  6f50  6f4b  6f4f  6f2c  6fc6  6fcf  6fb4  6fdb  6fe8  
+ 6f31  6f45  6f73  6f4c  6fb5  6f32  6fc7  6fd0  6fd4  6fdd  6fec  
+93 files
