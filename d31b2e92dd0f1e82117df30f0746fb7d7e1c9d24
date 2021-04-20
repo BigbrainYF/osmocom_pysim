@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "13134f51_0419933e",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 691,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-20T22:04:52Z",
+      "side": 1,
+      "message": "Please also change parentheses to { } then, otherwise it still looks like a tuple.",
+      "range": {
+        "startLine": 691,
+        "startChar": 29,
+        "endLine": 691,
+        "endChar": 65
+      },
+      "revId": "d31b2e92dd0f1e82117df30f0746fb7d7e1c9d24",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
