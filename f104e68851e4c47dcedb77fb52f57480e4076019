@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9c81aaf5_b9131749",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-20T22:00:27Z",
+      "side": 1,
+      "message": "It cannot be None (according to the type hint for \u0027msisdn\u0027), so both statements are equivalent. This I would remove one of them.",
+      "range": {
+        "startLine": 412,
+        "startChar": 4,
+        "endLine": 412,
+        "endChar": 30
+      },
+      "revId": "f104e68851e4c47dcedb77fb52f57480e4076019",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aceeb08b_f772e46e",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-20T22:00:27Z",
+      "side": 1,
+      "message": "I don\u0027t think it\u0027s a good idea to silently truncate something, better raise an exception here.",
+      "range": {
+        "startLine": 420,
+        "startChar": 3,
+        "endLine": 420,
+        "endChar": 27
+      },
+      "revId": "f104e68851e4c47dcedb77fb52f57480e4076019",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
