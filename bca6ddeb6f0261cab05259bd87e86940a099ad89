@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "81b00c20_0e09b0bc",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-21T06:44:59Z",
+      "side": 1,
+      "message": "so we are appending 80 spaces....\nonly to then cut out only a chunk of 77 characters from that one line below?  I find that somewhat odd, and cannot really undersatnd why.  Why are you not formatting the whole line in one? if for some reason that\u0027s not possible with string concatenation, simply use the \u0027%\u0027 operator like \u0027# %77s #\u0027 % (\u0027Export summary\u0027)\n\nAnd actually, I would move all of that to a function \"print a heading with a surrounding box\".  Or, as we are using poutput(), maybe rathe \"create a string containing a boxed heading\" so one can simply say\n\nself._cmd.poutput(format_as_box(\u0027Export summary\u0027)).",
+      "range": {
+        "startLine": 293,
+        "startChar": 0,
+        "endLine": 293,
+        "endChar": 8
+      },
+      "revId": "bca6ddeb6f0261cab05259bd87e86940a099ad89",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
