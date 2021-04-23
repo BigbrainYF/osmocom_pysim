@@ -505,6 +505,7 @@ class EF_DIR(LinFixedEF):
 
 # TS 102 221 Section 13.2
 class EF_ICCID(TransparentEF):
+    _encode_decode_testvector = ['{"iccid": "8988211000000433188"}']
     def __init__(self, fid='2fe2', sfid=0x02, name='EF.ICCID', desc='ICC Identification'):
         super().__init__(fid, sfid=sfid, name=name, desc=desc, size={10,10})
 
