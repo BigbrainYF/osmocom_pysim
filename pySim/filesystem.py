@@ -34,7 +34,7 @@ import argparse
 
 from typing import cast, Optional, Iterable, List, Any, Dict, Tuple
 
-from pySim.utils import sw_match, h2b, b2h, is_hex
+from pySim.utils import sw_match, h2b, b2h, is_hex, JsonEncoder
 from pySim.construct import filter_dict
 from pySim.exceptions import *
 from pySim.jsonpath import js_path_find, js_path_modify
@@ -378,6 +378,58 @@ class CardEF(CardFile):
         sels.update({x.name:x for x in self.parent.children.values() if x != self})
         return sels
 
+    def test_encode_decode(self, verbose=False):
+        """Unit-test to verify the encoder and decoder function of a certain
+	file. To run this, simply define a _encode_decode_testvector[] testvector
+	list inside the specific file implementation. The list shall contain at
+	least one dictionary with at least one set of abstract data.
+	"""
+
+	# Find out which encoder/decoder functions are present
+        has_dec_rec = hasattr(self.__class__, '_decode_record_hex') and callable(getattr(self.__class__, '_decode_record_hex'))
+        has_enc_rec = hasattr(self.__class__, '_encode_record_hex') and callable(getattr(self.__class__, '_encode_record_hex'))
+        has_dec = hasattr(self.__class__, '_decode_hex') and callable(getattr(self.__class__, '_decode_hex'))
+        has_enc = hasattr(self.__class__, '_encode_hex') and callable(getattr(self.__class__, '_encode_hex'))
+        has_testvec = hasattr(self.__class__, '_encode_decode_testvector')
+
+	# Check if a decoder, encoder and a testvector is present
+        if has_dec_rec and has_enc_rec:
+            print("Testing %s (record oriented)" % (self.name))
+            encode = self._encode_record_hex
+            decode = self._decode_record_hex
+            if not has_testvec:
+                print(" Cannot test: Please define _encode_decode_testvector[] in %s" % (self.name))
+                return
+        elif has_dec and has_enc:
+            print("Testing %s (transparent)" % (self.name))
+            encode = self._encode_hex
+            decode = self._decode_hex
+            if not has_testvec:
+                print(" Cannot test: Please define _encode_decode_testvector[] in %s" % (self.name))
+                return
+        else:
+            return
+
+        # Encode+Decode the test data and make sure the end result matches the
+	# input
+        for testvec_json in self.__class__._encode_decode_testvector:
+            print(" testvec_json: " + str(testvec_json))
+            testvec = json.loads(testvec_json)
+            if verbose:
+                print(" testvec:      " + str(testvec))
+            encoded = encode(testvec)
+            if verbose:
+                print(" encoded:      " + str(encoded))
+            decoded = decode(encoded)
+            if verbose:
+                print(" decoded:      " + str(decoded))
+            decoded_json = json.dumps(decoded, cls=JsonEncoder)
+            if verbose:
+                print(" decoded_json: " + str(decoded_json))
+            if testvec_json != decoded_json:
+                raise ValueError("The encoded end result (decoded_json) does not match the original input (testvec_json)")
+            else:
+                print(" Ok.")
 
 class TransparentEF(CardEF):
     """Transparent EF (Entry File) in the smart card filesystem.

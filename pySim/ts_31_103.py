@@ -117,6 +117,8 @@ class EF_IST(TransparentEF):
 
 # TS 31.103 Section 4.2.8
 class EF_PCSCF(LinFixedEF):
+    _encode_decode_testvector = ['{"addr": "192.168.100.110", "addr_type": "01"}',
+				 '{"addr": "hello,world", "addr_type": "00"}']
     def __init__(self, fid='6f09', sfid=None, name='EF.P-CSCF', desc='P-CSCF Address'):
         super().__init__(fid=fid, sfid=sfid, name=name, desc=desc)
     def _decode_record_hex(self, raw_hex):
