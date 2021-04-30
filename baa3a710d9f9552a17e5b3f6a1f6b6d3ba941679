@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "813b608c_82b69747",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 525,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-30T20:06:27Z",
+      "side": 0,
+      "message": "You could just use list/tuple expansion here (note the star symbol):\n\n  return enc_spn(*abstract[\u0027spn\u0027])",
+      "revId": "baa3a710d9f9552a17e5b3f6a1f6b6d3ba941679",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
