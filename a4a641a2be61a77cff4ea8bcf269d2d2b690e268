@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "423c862e_0ff85bb1",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-30T20:17:52Z",
+      "side": 1,
+      "message": "Mix of tabs and spaces, please do s/\\t/    /g.",
+      "revId": "a4a641a2be61a77cff4ea8bcf269d2d2b690e268",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
