@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "79a22992_494fd3ef",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-04-30T16:08:56Z",
+      "side": 0,
+      "message": "I think it should/could even be Hexstr, as we use this in other places where we expect a string of hexadecimal nibbles.",
+      "revId": "f9cbe090e47cce88f8ffd9a46fe4eaff87d9ac85",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
