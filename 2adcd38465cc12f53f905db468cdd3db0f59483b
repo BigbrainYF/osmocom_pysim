@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2c7ca2db_08241822",
+        "filename": "pySim/cards.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-30T20:12:21Z",
+      "side": 1,
+      "message": "Would be nice to always have type hints with the new API.",
+      "revId": "2adcd38465cc12f53f905db468cdd3db0f59483b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "71991991_597d4250",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 642,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-30T20:12:21Z",
+      "side": 1,
+      "message": "Shouldn\u0027t this be considered an error?",
+      "revId": "2adcd38465cc12f53f905db468cdd3db0f59483b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}

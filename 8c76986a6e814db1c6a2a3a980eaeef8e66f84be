@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "531586d4_74ab92f1",
+        "filename": "pySim/cards.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-30T20:12:21Z",
+      "side": 0,
+      "message": "Same here, let\u0027s use tuple/list expansion:\n\n  return (*dec_addr_tlv(res), sw)",
+      "revId": "8c76986a6e814db1c6a2a3a980eaeef8e66f84be",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "432bf9ff_599e159c",
+        "filename": "pySim/cards.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-04-30T20:12:21Z",
+      "side": 0,
+      "message": "Same here.",
+      "revId": "8c76986a6e814db1c6a2a3a980eaeef8e66f84be",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
