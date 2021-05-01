@@ -26,6 +26,14 @@ pip install construct
 # Execute automatically discovered unit tests first
 python -m unittest discover -v -s tests/
 
+# Run pylint to find potential errors
+# Ignore E1102: not-callable
+#   pySim/filesystem.py: E1102: method is not callable (not-callable)
+pip install pylint
+python -m pylint --errors-only \
+	--disable E1102 \
+	pySim *.py
+
 # attempt to build documentation
 pip install sphinx
 pip install sphinxcontrib-napoleon
