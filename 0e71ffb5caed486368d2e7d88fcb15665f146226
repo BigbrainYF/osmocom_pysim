@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dd15e812_e6001daf",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-02T20:59:16Z",
+      "side": 1,
+      "message": "This change looks unrelated. I would keep this line as it is or rather use lazy format-string evaluation (was not aware of it back then) for logging statements. Can be done in a separate patch :)",
+      "revId": "0e71ffb5caed486368d2e7d88fcb15665f146226",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
