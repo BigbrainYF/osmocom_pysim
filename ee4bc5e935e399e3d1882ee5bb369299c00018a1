@@ -1,0 +1,210 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d5d06330_229d37cd",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 869,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-02T20:53:34Z",
+      "side": 1,
+      "message": "Is this an abstract class?",
+      "range": {
+        "startLine": 869,
+        "startChar": 6,
+        "endLine": 869,
+        "endChar": 16
+      },
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3bf4fb7a_40fc697d",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 873,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-02T20:53:34Z",
+      "side": 1,
+      "message": "cosmetic: missing dot",
+      "range": {
+        "startLine": 873,
+        "startChar": 72,
+        "endLine": 873,
+        "endChar": 76
+      },
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "12ca2423_1471f887",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 884,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-02T20:53:34Z",
+      "side": 1,
+      "message": "One of these should be \u0027decoded\u0027 I guess, and this is why pylint complains.",
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "41689383_6275cafc",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 917,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-02T20:53:34Z",
+      "side": 1,
+      "message": "Let\u0027s please use @abc.abstractmethod for that.",
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "15db49f5_2b766dbd",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 921,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-02T20:53:34Z",
+      "side": 1,
+      "message": "Let\u0027s please use @abc.abstractmethod for that.",
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8e94cfd7_050a661d",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 972,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-02T20:53:34Z",
+      "side": 1,
+      "message": "Sounds more like from_bytes() given that it accepts \u0027bytes\u0027?",
+      "range": {
+        "startLine": 972,
+        "startChar": 8,
+        "endLine": 972,
+        "endChar": 18
+      },
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "16977ea1_236e597b",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 985,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-02T20:53:34Z",
+      "side": 1,
+      "message": "Using objects, lists, and tuples as a default argument value is dangerous because all instances of this class will basically share the same object/list/tuple. This causes weird bugs sometimes, so I would definitely avoid it.",
+      "range": {
+        "startLine": 985,
+        "startChar": 42,
+        "endLine": 985,
+        "endChar": 52
+      },
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1d1dc181_fe47e1bc",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 991,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-02T20:53:34Z",
+      "side": 1,
+      "message": "This could be done using the comprehension:\n\n  self.members_by_tag \u003d { m for m in members }\n  self.members_by_name \u003d { m for m in members }",
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "76da253a_01308361",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1097,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-02T20:53:34Z",
+      "side": 1,
+      "message": "Same here.",
+      "range": {
+        "startLine": 1097,
+        "startChar": 40,
+        "endLine": 1097,
+        "endChar": 52
+      },
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3239a18d_9d66d694",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1097,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-02T20:53:34Z",
+      "side": 1,
+      "message": "Unused?",
+      "range": {
+        "startLine": 1097,
+        "startChar": 29,
+        "endLine": 1097,
+        "endChar": 33
+      },
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
