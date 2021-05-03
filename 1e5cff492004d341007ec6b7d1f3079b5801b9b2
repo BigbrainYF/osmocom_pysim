@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c81be845_3d93c964",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-03T19:52:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c7f0f693_3c6d6e15",
+      "range": {
+        "startLine": 96,
+        "startChar": 38,
+        "endLine": 96,
+        "endChar": 51
+      },
+      "revId": "1e5cff492004d341007ec6b7d1f3079b5801b9b2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0355f711_9312ab8c",
         "filename": "pySim/utils.py",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "9264cdc9_8f16b07f",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-03T19:52:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0355f711_9312ab8c",
+      "range": {
+        "startLine": 119,
+        "startChar": 38,
+        "endLine": 119,
+        "endChar": 50
+      },
+      "revId": "1e5cff492004d341007ec6b7d1f3079b5801b9b2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2f136d21_45dbc4bb",
         "filename": "pySim/utils.py",
         "patchSetId": 1
@@ -59,6 +107,24 @@
       "writtenOn": "2021-05-03T18:07:26Z",
       "side": 1,
       "message": "Looks like both cases:\n\n  length \u003c 0x80\n\nand\n\n  length \u003c\u003d 0xff\n\ncan be handled in one statement:\n\n  if length \u003c\u003d 0xff:\n    return length.to_bytes(1, \u0027big\u0027)",
+      "revId": "1e5cff492004d341007ec6b7d1f3079b5801b9b2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0de7b0cc_8bd451ca",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-03T19:52:34Z",
+      "side": 1,
+      "message": "actually that\u0027s a bug.  Length values \u003e\u003d 128 must be encoded as two bytes already. I\u0027ll fix it.",
+      "parentUuid": "2f136d21_45dbc4bb",
       "revId": "1e5cff492004d341007ec6b7d1f3079b5801b9b2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
@@ -88,6 +154,30 @@
     },
     {
       "key": {
+        "uuid": "18c27572_170cf78a",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-03T19:52:34Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "461640fd_5c868896",
+      "range": {
+        "startLine": 150,
+        "startChar": 9,
+        "endLine": 150,
+        "endChar": 34
+      },
+      "revId": "1e5cff492004d341007ec6b7d1f3079b5801b9b2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cac5ca6f_d369144d",
         "filename": "pySim/utils.py",
         "patchSetId": 1
@@ -108,6 +198,30 @@
       "revId": "1e5cff492004d341007ec6b7d1f3079b5801b9b2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ddaa57f7_d2472b49",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-03T19:52:34Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "cac5ca6f_d369144d",
+      "range": {
+        "startLine": 152,
+        "startChar": 9,
+        "endLine": 152,
+        "endChar": 34
+      },
+      "revId": "1e5cff492004d341007ec6b7d1f3079b5801b9b2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
