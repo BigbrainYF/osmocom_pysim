@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "ecd18c0a_aa4f28a7",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 869,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-03T17:21:51Z",
+      "side": 1,
+      "message": "To be fair I also find this part of the documentation extremely confusing :) I would recommend to read this: https://pymotw.com/3/abc/. Sorter and easier to understand.\n\n\u003e Your recent examples look super simlpe in terms of what they do to the code, but I somehow am not certain enough that we\u0027re using it like it\u0027s documented.\n\nWell, this approach works for me (tm): if you forget to define an abstract method in a child class or define it with a wrong name, you immediately see this error at module load time, rather than a week later at run-time.",
+      "parentUuid": "255f8517_37e0d41d",
+      "range": {
+        "startLine": 869,
+        "startChar": 6,
+        "endLine": 869,
+        "endChar": 16
+      },
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3bf4fb7a_40fc697d",
         "filename": "pySim/utils.py",
         "patchSetId": 2
@@ -259,6 +283,30 @@
     },
     {
       "key": {
+        "uuid": "33650f5f_ac0d5b82",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 985,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-03T17:21:51Z",
+      "side": 1,
+      "message": "The only way seems to be:\n\n  def __init__(self, name, desc \u003d None, members\u003dNone):\n\nand then:\n\n  self.members \u003d members if members else []\n\nor even simpler:\n\n  self.members \u003d members or []",
+      "parentUuid": "c1d24f79_c9caeced",
+      "range": {
+        "startLine": 985,
+        "startChar": 42,
+        "endLine": 985,
+        "endChar": 52
+      },
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "1d1dc181_fe47e1bc",
         "filename": "pySim/utils.py",
         "patchSetId": 2
@@ -288,6 +336,24 @@
       "side": 1,
       "message": "but how would I select the m.tag / m.name here? \n\n self.members_by_tag \u003d { m.tag:m for m in members }",
       "parentUuid": "1d1dc181_fe47e1bc",
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2e71b905_d9e50e2f",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 991,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-03T17:21:51Z",
+      "side": 1,
+      "message": "Ah, sorry for confusing code snippet in my previous comment. Your snippet should work fine.",
+      "parentUuid": "2df21b01_f690a000",
       "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
