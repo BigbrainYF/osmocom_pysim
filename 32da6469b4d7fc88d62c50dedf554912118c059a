@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "77f37ad4_a0ae207f",
+        "filename": "pySim/utils.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1171,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-03T17:47:25Z",
+      "side": 1,
+      "message": "It\u0027s implicitly defined as Optional above (default value is None), but you\u0027re referencing it unconditionally here?",
+      "range": {
+        "startLine": 1171,
+        "startChar": 44,
+        "endLine": 1171,
+        "endChar": 52
+      },
+      "revId": "32da6469b4d7fc88d62c50dedf554912118c059a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "43f82ae1_755e0279",
+        "filename": "pySim/utils.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1201,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-03T17:47:25Z",
+      "side": 1,
+      "message": "Cosmetic (I am ok with the current approach too):\n\n  self.cmds \u003d { c.ins : c for c in cmds }",
+      "revId": "32da6469b4d7fc88d62c50dedf554912118c059a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
