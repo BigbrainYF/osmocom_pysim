@@ -16,6 +16,24 @@
       "revId": "0e71ffb5caed486368d2e7d88fcb15665f146226",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3d7e1bba_f67cc773",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1000203
+      },
+      "writtenOn": "2021-05-03T08:08:39Z",
+      "side": 1,
+      "message": "Thanks for that feedback. Hope its OK now.",
+      "parentUuid": "dd15e812_e6001daf",
+      "revId": "0e71ffb5caed486368d2e7d88fcb15665f146226",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
