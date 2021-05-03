@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4b0a9145_1fd3f6e6",
+        "filename": "README.md",
+        "patchSetId": 4
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-03T17:54:14Z",
+      "side": 1,
+      "message": "BTW, now pySim also _requires_ cmd2.",
+      "revId": "fe09e9acce3cd5f7b5df27c3bcf73d5e1a67982c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
