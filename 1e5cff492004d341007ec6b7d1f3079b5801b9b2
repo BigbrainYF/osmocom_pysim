@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c7f0f693_3c6d6e15",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-03T18:07:26Z",
+      "side": 1,
+      "message": "Tuple[dict, bytes]",
+      "range": {
+        "startLine": 96,
+        "startChar": 38,
+        "endLine": 96,
+        "endChar": 51
+      },
+      "revId": "1e5cff492004d341007ec6b7d1f3079b5801b9b2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0355f711_9312ab8c",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-03T18:07:26Z",
+      "side": 1,
+      "message": "Tuple[int, bytes]",
+      "range": {
+        "startLine": 119,
+        "startChar": 38,
+        "endLine": 119,
+        "endChar": 50
+      },
+      "revId": "1e5cff492004d341007ec6b7d1f3079b5801b9b2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2f136d21_45dbc4bb",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-03T18:07:26Z",
+      "side": 1,
+      "message": "Looks like both cases:\n\n  length \u003c 0x80\n\nand\n\n  length \u003c\u003d 0xff\n\ncan be handled in one statement:\n\n  if length \u003c\u003d 0xff:\n    return length.to_bytes(1, \u0027big\u0027)",
+      "revId": "1e5cff492004d341007ec6b7d1f3079b5801b9b2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "461640fd_5c868896",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-03T18:07:26Z",
+      "side": 1,
+      "message": "length.to_bytes(2, \u0027big\u0027)",
+      "range": {
+        "startLine": 150,
+        "startChar": 9,
+        "endLine": 150,
+        "endChar": 34
+      },
+      "revId": "1e5cff492004d341007ec6b7d1f3079b5801b9b2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cac5ca6f_d369144d",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-03T18:07:26Z",
+      "side": 1,
+      "message": "length.to_bytes(4, \u0027big\u0027)",
+      "range": {
+        "startLine": 152,
+        "startChar": 9,
+        "endLine": 152,
+        "endChar": 34
+      },
+      "revId": "1e5cff492004d341007ec6b7d1f3079b5801b9b2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
