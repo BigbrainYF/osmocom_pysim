@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "255f8517_37e0d41d",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 869,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-03T12:18:07Z",
+      "side": 1,
+      "message": "I still have my troubles understanding the \u0027abc\u0027 documentation. I read it several times during past mongs, to no help. It seems to discuss all kinds of things we\u0027re not really doing here and uses al ot of language that\u0027s hard to understand for me.\n\nYour recent examples look super simlpe in terms of what they do to the code, but I somehow am not certain enough that we\u0027re using it like it\u0027s documented.\n\nSo to answer your question: I have no fxcing clue if what I\u0027m doing here falls within the documented use cases of an abc.ABC, sorry.",
+      "parentUuid": "d5d06330_229d37cd",
+      "range": {
+        "startLine": 869,
+        "startChar": 6,
+        "endLine": 869,
+        "endChar": 16
+      },
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3bf4fb7a_40fc697d",
         "filename": "pySim/utils.py",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "d8f5e607_b5bfe2f7",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 873,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-03T12:18:07Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "3bf4fb7a_40fc697d",
+      "range": {
+        "startLine": 873,
+        "startChar": 72,
+        "endLine": 873,
+        "endChar": 76
+      },
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "12ca2423_1471f887",
         "filename": "pySim/utils.py",
         "patchSetId": 2
@@ -62,6 +110,24 @@
       "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "36e362bf_e71f0c5c",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 884,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-03T12:18:07Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "12ca2423_1471f887",
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     },
     {
       "key": {
@@ -122,6 +188,30 @@
     },
     {
       "key": {
+        "uuid": "602dadbf_10953f96",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 972,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-03T12:18:07Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "8e94cfd7_050a661d",
+      "range": {
+        "startLine": 972,
+        "startChar": 8,
+        "endLine": 972,
+        "endChar": 18
+      },
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "16977ea1_236e597b",
         "filename": "pySim/utils.py",
         "patchSetId": 2
@@ -145,6 +235,30 @@
     },
     {
       "key": {
+        "uuid": "c1d24f79_c9caeced",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 985,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-03T12:18:07Z",
+      "side": 1,
+      "message": "Ah yes, I read about this some time ago, but forgot it. \n\nHow would you work around this here? I don\u0027t want to manually call the \u0027add\u0027 operator here inf my use cases (see following patch) where I want a compact syntax to intiialize a collection/choice with various members.",
+      "parentUuid": "16977ea1_236e597b",
+      "range": {
+        "startLine": 985,
+        "startChar": 42,
+        "endLine": 985,
+        "endChar": 52
+      },
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "1d1dc181_fe47e1bc",
         "filename": "pySim/utils.py",
         "patchSetId": 2
@@ -156,6 +270,24 @@
       "writtenOn": "2021-05-02T20:53:34Z",
       "side": 1,
       "message": "This could be done using the comprehension:\n\n  self.members_by_tag \u003d { m for m in members }\n  self.members_by_name \u003d { m for m in members }",
+      "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2df21b01_f690a000",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 991,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-03T12:18:07Z",
+      "side": 1,
+      "message": "but how would I select the m.tag / m.name here? \n\n self.members_by_tag \u003d { m.tag:m for m in members }",
+      "parentUuid": "1d1dc181_fe47e1bc",
       "revId": "ee4bc5e935e399e3d1882ee5bb369299c00018a1",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
