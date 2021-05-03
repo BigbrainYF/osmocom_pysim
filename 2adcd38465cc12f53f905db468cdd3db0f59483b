@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "0bddcf8f_e4cac23c",
+        "filename": "pySim/cards.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-05-03T14:18:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2c7ca2db_08241822",
+      "revId": "2adcd38465cc12f53f905db468cdd3db0f59483b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "71991991_597d4250",
         "filename": "pySim/utils.py",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2021-04-30T20:12:21Z",
       "side": 1,
       "message": "Shouldn\u0027t this be considered an error?",
+      "revId": "2adcd38465cc12f53f905db468cdd3db0f59483b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "28a89761_8aa08f1c",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 642,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-05-03T14:18:41Z",
+      "side": 1,
+      "message": "Before the split it was returning an empty string, this is the equivalent. Also when using this for decoding the result can be directly encoded to json. However I think its worth to throw an execption when an addr_type is detected that can not be decoded. (if no addr+type can be found in the TLV hex str its ok to return None)",
+      "parentUuid": "71991991_597d4250",
       "revId": "2adcd38465cc12f53f905db468cdd3db0f59483b",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
