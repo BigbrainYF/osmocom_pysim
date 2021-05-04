@@ -16,6 +16,24 @@
       "revId": "bdcffcbfe37bb690931229a417d8dbca063848b9",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a803f1b8_689b9b51",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-04T11:25:42Z",
+      "side": 1,
+      "message": "likewise here, I think this is just an intermediate and very crude/simplistic code that will first have to evolve into a proper TLV class model, etc.  Let\u0027s keep it as utility functions until that point.",
+      "parentUuid": "a6800100_f9882cc5",
+      "revId": "bdcffcbfe37bb690931229a417d8dbca063848b9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
