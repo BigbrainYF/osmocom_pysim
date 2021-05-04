@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a6800100_f9882cc5",
+        "filename": "pySim/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-05-04T10:21:35Z",
+      "side": 1,
+      "message": "Maybe it makes sense to put this in a separate module?",
+      "revId": "bdcffcbfe37bb690931229a417d8dbca063848b9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
