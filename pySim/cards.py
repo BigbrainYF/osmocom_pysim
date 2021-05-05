@@ -1011,7 +1011,6 @@ class FairwavesSIM(UsimCard):
 		self._adm_chv_num = 0x11
 		self._adm2_chv_num = 0x12
 
-
 	@classmethod
 	def autodetect(kls, scc):
 		try:
@@ -1089,6 +1088,16 @@ class FairwavesSIM(UsimCard):
 
 
 	def program(self, p):
+		# For some reason the card programming only works when the card
+		# is handled as a classic SIM, even though it is an USIM, so we
+		# reconfigure the class byte and the select control field on
+		# the fly. When the programming is done the original values are
+		# restored.
+		cla_byte_orig = self._scc.cla_byte
+		sel_ctrl_orig = self._scc.sel_ctrl
+		self._scc.cla_byte = "a0"
+		self._scc.sel_ctrl = "0000"
+
 		# authenticate as ADM1
 		if not p['pin_adm']:
 			raise ValueError("Please provide a PIN-ADM as there is no default one")
@@ -1120,6 +1129,10 @@ class FairwavesSIM(UsimCard):
 			sw = self.update_acc(p['acc'])
 			if sw != '9000':
 				print("Programming ACC failed with code %s"%sw)
+
+		# restore original cla byte and sel ctrl
+		self._scc.cla_byte = cla_byte_orig
+		self._scc.sel_ctrl = sel_ctrl_orig
 
 class OpenCellsSim(Card):
 	"""
