@@ -503,9 +503,9 @@ class MagicSimBase(abc.ABC, Card):
 	_ki_file = None # type: Optional[str]
 
 	@classmethod
-	def autodetect(kls, scc):
+	def autodetect(self, scc):
 		try:
-			for p, l, t in kls._files.values():
+			for p, l, t in self._files.values():
 				if not t:
 					continue
 				if scc.record_size(['3f00', '7f4d', p]) != l:
@@ -513,7 +513,7 @@ class MagicSimBase(abc.ABC, Card):
 		except:
 			return None
 
-		return kls(scc)
+		return self(scc)
 
 	def _get_count(self):
 		"""
@@ -637,14 +637,14 @@ class FakeMagicSim(Card):
 	name = 'fakemagicsim'
 
 	@classmethod
-	def autodetect(kls, scc):
+	def autodetect(self, scc):
 		try:
 			if scc.record_size(['3f00', '000c']) != 0x5a:
 				return None
 		except:
 			return None
 
-		return kls(scc)
+		return self(scc)
 
 	def _get_infos(self):
 		"""
@@ -704,7 +704,7 @@ class GrcardSim(Card):
 	name = 'grcardsim'
 
 	@classmethod
-	def autodetect(kls, scc):
+	def autodetect(self, scc):
 		return None
 
 	def program(self, p):
@@ -762,11 +762,11 @@ class SysmoSIMgr1(GrcardSim):
 	name = 'sysmosim-gr1'
 
 	@classmethod
-	def autodetect(kls, scc):
+	def autodetect(self, scc):
 		try:
 			# Look for ATR
 			if scc.get_atr() == toBytes("3B 99 18 00 11 88 22 33 44 55 66 77 60"):
-				return kls(scc)
+				return self(scc)
 		except:
 			return None
 		return None
@@ -778,7 +778,7 @@ class SysmoUSIMgr1(UsimCard):
 	name = 'sysmoUSIM-GR1'
 
 	@classmethod
-	def autodetect(kls, scc):
+	def autodetect(self, scc):
 		# TODO: Access the ATR
 		return None
 
@@ -805,11 +805,11 @@ class SysmoSIMgr2(Card):
 	name = 'sysmoSIM-GR2'
 
 	@classmethod
-	def autodetect(kls, scc):
+	def autodetect(self, scc):
 		try:
 			# Look for ATR
 			if scc.get_atr() == toBytes("3B 7D 94 00 00 55 55 53 0A 74 86 93 0B 24 7C 4D 54 68"):
-				return kls(scc)
+				return self(scc)
 		except:
 			return None
 		return None
@@ -885,11 +885,11 @@ class SysmoUSIMSJS1(UsimCard):
 		self._scc.sel_ctrl = "0004" #request an FCP
 
 	@classmethod
-	def autodetect(kls, scc):
+	def autodetect(self, scc):
 		try:
 			# Look for ATR
 			if scc.get_atr() == toBytes("3B 9F 96 80 1F C7 80 31 A0 73 BE 21 13 67 43 20 07 18 00 00 01 A5"):
-				return kls(scc)
+				return self(scc)
 		except:
 			return None
 		return None
@@ -1012,11 +1012,11 @@ class FairwavesSIM(UsimCard):
 		self._adm2_chv_num = 0x12
 
 	@classmethod
-	def autodetect(kls, scc):
+	def autodetect(self, scc):
 		try:
 			# Look for ATR
 			if scc.get_atr() == toBytes("3B 9F 96 80 1F C7 80 31 A0 73 BE 21 13 67 44 22 06 10 00 00 01 A9"):
-				return kls(scc)
+				return self(scc)
 		except:
 			return None
 		return None
@@ -1148,11 +1148,11 @@ class OpenCellsSim(Card):
 
 
 	@classmethod
-	def autodetect(kls, scc):
+	def autodetect(self, scc):
 		try:
 			# Look for ATR
 			if scc.get_atr() == toBytes("3B 9F 95 80 1F C3 80 31 E0 73 FE 21 13 57 86 81 02 86 98 44 18 A8"):
-				return kls(scc)
+				return self(scc)
 		except:
 			return None
 		return None
@@ -1198,11 +1198,11 @@ class WavemobileSim(UsimCard):
 		self._scc.sel_ctrl = "0004" #request an FCP
 
 	@classmethod
-	def autodetect(kls, scc):
+	def autodetect(self, scc):
 		try:
 			# Look for ATR
 			if scc.get_atr() == toBytes("3B 9F 95 80 1F C7 80 31 E0 73 F6 21 13 67 4D 45 16 00 43 01 00 8F"):
-				return kls(scc)
+				return self(scc)
 		except:
 			return None
 		return None
@@ -1289,22 +1289,22 @@ class SysmoISIMSJA2(IsimCard):
 		self._scc.sel_ctrl = "0004" #request an FCP
 
 	@classmethod
-	def autodetect(kls, scc):
+	def autodetect(self, scc):
 		try:
 			# Try card model #1
 			atr = "3B 9F 96 80 1F 87 80 31 E0 73 FE 21 1B 67 4A 4C 75 30 34 05 4B A9"
 			if scc.get_atr() == toBytes(atr):
-				return kls(scc)
+				return self(scc)
 
 			# Try card model #2
 			atr = "3B 9F 96 80 1F 87 80 31 E0 73 FE 21 1B 67 4A 4C 75 31 33 02 51 B2"
 			if scc.get_atr() == toBytes(atr):
-				return kls(scc)
+				return self(scc)
 
 			# Try card model #3
 			atr = "3B 9F 96 80 1F 87 80 31 E0 73 FE 21 1B 67 4A 4C 52 75 31 04 51 D5"
 			if scc.get_atr() == toBytes(atr):
-				return kls(scc)
+				return self(scc)
 		except:
 			return None
 		return None
