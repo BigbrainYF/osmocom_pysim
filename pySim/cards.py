@@ -62,6 +62,17 @@ class SimCard(object):
 		(res, sw) = self._scc.verify_chv(self._adm_chv_num, key)
 		return sw
 
+	def autodetect(self, scc):
+		'''
+		Check if the inserted card is at least a SIM card by checking
+		if an EF.IMSI file exists. This is only an rough check, the
+		card may still be an USIM or even an ISIM.
+		'''
+		if file_exists(self, EF['IMSI']):
+			return self(scc)
+		else:
+			return None
+
 	def read_iccid(self):
 		(res, sw) = self._scc.read_binary(EF['ICCID'])
 		if sw == '9000':
@@ -254,6 +265,8 @@ class UsimCard(SimCard):
 
 	def __init__(self, ssc):
 		super(UsimCard, self).__init__(ssc)
+		self._scc.cla_byte = "00"
+		self._scc.sel_ctrl = "0004" #request an FCP
 
 	def read_ehplmn(self):
 		(res, sw) = self._scc.read_binary(EF_USIM_ADF_map['EHPLMN'])
