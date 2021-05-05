@@ -289,6 +289,8 @@ class UsimCard(Card):
 
 	def __init__(self, ssc):
 		super(UsimCard, self).__init__(ssc)
+		self._scc.cla_byte = "00"
+		self._scc.sel_ctrl = "0004" #request an FCP
 
 	def read_ehplmn(self):
 		(res, sw) = self._scc.read_binary(EF_USIM_ADF_map['EHPLMN'])
