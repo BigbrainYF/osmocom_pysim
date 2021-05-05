@@ -351,7 +351,7 @@ class UsimCard(Card):
 			(res, sw) = self._scc.update_binary(EF_USIM_ADF_map['UST'], content)
 		return sw
 
-class IsimCard(Card):
+class IsimCard(UsimCard):
 	def __init__(self, ssc):
 		super(IsimCard, self).__init__(ssc)
 
@@ -1255,7 +1255,7 @@ class WavemobileSim(UsimCard):
 		return None
 
 
-class SysmoISIMSJA2(UsimCard, IsimCard):
+class SysmoISIMSJA2(IsimCard):
 	"""
 	sysmocom sysmoISIM-SJA2
 	"""
