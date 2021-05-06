@@ -39,6 +39,27 @@ class Card(object):
 		self._adm_chv_num = 4
 		self._aids = []
 
+	@classmethod
+	def match_atr(kls, atr) -> bool:
+		return False
+
+	@classmethod
+	def match_iccids(kls, iccid) -> bool:
+		return iccid.startswith("98")
+
+	@classmethod
+	def match_typical_files(kls, scc) -> bool:
+		return False
+
+	@classmethod
+	def autodetect(kls, scc):
+		generic_card = Card(scc)
+		(iccid, sw) = generic_card.read_iccid()
+		if iccid is not None:
+			if kls.match_iccids(iccid):
+				return kls(scc)
+		return None
+
 	def reset(self):
 		self._scc.reset_card()
 
@@ -285,6 +306,16 @@ class UsimCard(Card):
 	def __init__(self, ssc):
 		super(UsimCard, self).__init__(ssc)
 
+	@classmethod
+	def autodetect(kls, scc):
+		try:
+			# Look for ATR
+			if kls.match_atr(scc.get_atr()):
+				return kls(scc)
+		except:
+			pass
+		return None
+
 	def read_ehplmn(self):
 		(res, sw) = self._scc.read_binary(EF_USIM_ADF_map['EHPLMN'])
 		if sw == '9000':
@@ -354,6 +385,10 @@ class UsimCard(Card):
 class IsimCard(Card):
 	def __init__(self, ssc):
 		super(IsimCard, self).__init__(ssc)
+
+	@classmethod
+	def autodetect(kls, scc):
+		return None
 
 	def read_pcscf(self):
 		rec_cnt = self._scc.record_count(EF_ISIM_ADF_map['PCSCF'])
@@ -770,9 +805,9 @@ class SysmoUSIMgr1(UsimCard):
 	name = 'sysmoUSIM-GR1'
 
 	@classmethod
-	def autodetect(kls, scc):
+	def match_atr(kls, atr) -> bool:
 		# TODO: Access the ATR
-		return None
+		return False
 
 	def program(self, p):
 		# TODO: check if verify_chv could be used or what it needs
@@ -877,13 +912,27 @@ class SysmoUSIMSJS1(UsimCard):
 		self._scc.sel_ctrl = "0004" #request an FCP
 
 	@classmethod
+	def match_atr(kls, atr) -> bool:
+		return atr == toBytes("3B 9F 96 80 1F C7 80 31 A0 73 BE 21 13 67 43 20 07 18 00 00 01 A5")
+
+	@classmethod
+	def match_iccids(kls, iccid) -> bool:
+		return iccid.startswith("89882110000003")	# to be verified by sysmocom
+
+	@classmethod
 	def autodetect(kls, scc):
 		try:
 			# Look for ATR
-			if scc.get_atr() == toBytes("3B 9F 96 80 1F C7 80 31 A0 73 BE 21 13 67 43 20 07 18 00 00 01 A5"):
+			if kls.match_atr(scc.get_atr()):
 				return kls(scc)
 		except:
-			return None
+			pass
+		# Look for known ICCIDs
+		generic_card = Card(scc)
+		(iccid, sw) = generic_card.read_iccid()
+		if iccid is not None:
+			if kls.match_iccids(iccid):
+				return kls(scc)
 		return None
 
 	def verify_adm(self, key):
@@ -1003,17 +1052,9 @@ class FairwavesSIM(UsimCard):
 		self._adm_chv_num = 0x11
 		self._adm2_chv_num = 0x12
 
-
 	@classmethod
-	def autodetect(kls, scc):
-		try:
-			# Look for ATR
-			if scc.get_atr() == toBytes("3B 9F 96 80 1F C7 80 31 A0 73 BE 21 13 67 44 22 06 10 00 00 01 A9"):
-				return kls(scc)
-		except:
-			return None
-		return None
-
+	def match_atr(kls, atr) -> bool:
+		return atr == toBytes("3B 9F 96 80 1F C7 80 31 A0 73 BE 21 13 67 44 22 06 10 00 00 01 A9")
 
 	def verify_adm2(self, key):
 		'''
@@ -1177,14 +1218,8 @@ class WavemobileSim(UsimCard):
 		self._scc.sel_ctrl = "0004" #request an FCP
 
 	@classmethod
-	def autodetect(kls, scc):
-		try:
-			# Look for ATR
-			if scc.get_atr() == toBytes("3B 9F 95 80 1F C7 80 31 E0 73 F6 21 13 67 4D 45 16 00 43 01 00 8F"):
-				return kls(scc)
-		except:
-			return None
-		return None
+	def match_atr(kls, atr) -> bool:
+		return atr == toBytes("3B 9F 95 80 1F C7 80 31 E0 73 F6 21 13 67 4D 45 16 00 43 01 00 8F")
 
 	def program(self, p):
 		if not p['pin_adm']:
@@ -1268,25 +1303,57 @@ class SysmoISIMSJA2(UsimCard, IsimCard):
 		self._scc.sel_ctrl = "0004" #request an FCP
 
 	@classmethod
+	def match_atr(kls, atr) -> bool:
+		atrs = [
+			# Try card model #1
+			"3B 9F 96 80 1F 87 80 31 E0 73 FE 21 1B 67 4A 4C 75 30 34 05 4B A9",
+			# Try card model #2
+			"3B 9F 96 80 1F 87 80 31 E0 73 FE 21 1B 67 4A 4C 75 31 33 02 51 B2",
+			# Try card model #3
+			"3B 9F 96 80 1F 87 80 31 E0 73 FE 21 1B 67 4A 4C 52 75 31 04 51 D5"
+		]
+		return atr in [toBytes(a) for a in atrs]
+
+	@classmethod
+	def match_iccids(kls, iccid) -> bool:
+		return iccid.startswith("89882110000004")	# to be verified by sysmocom
+
+	@classmethod
 	def autodetect(kls, scc):
 		try:
-			# Try card model #1
-			atr = "3B 9F 96 80 1F 87 80 31 E0 73 FE 21 1B 67 4A 4C 75 30 34 05 4B A9"
-			if scc.get_atr() == toBytes(atr):
-				return kls(scc)
-
-			# Try card model #2
-			atr = "3B 9F 96 80 1F 87 80 31 E0 73 FE 21 1B 67 4A 4C 75 31 33 02 51 B2"
-			if scc.get_atr() == toBytes(atr):
-				return kls(scc)
-
-			# Try card model #3
-			atr = "3B 9F 96 80 1F 87 80 31 E0 73 FE 21 1B 67 4A 4C 52 75 31 04 51 D5"
-			if scc.get_atr() == toBytes(atr):
+			# Look for ATR
+			if kls.match_atr(scc.get_atr()):
 				return kls(scc)
 		except:
-			return None
+			pass
+		# Look for known ICCIDs
+		generic_card = Card(scc)
+		(iccid, sw) = generic_card.read_iccid()
+		if iccid is not None:
+			if kls.match_iccids(iccid):
+				return kls(scc)
 		return None
+
+	# @classmethod
+	# def autodetect(kls, scc):
+	# 	try:
+	# 		# Try card model #1
+	# 		atr = "3B 9F 96 80 1F 87 80 31 E0 73 FE 21 1B 67 4A 4C 75 30 34 05 4B A9"
+	# 		if scc.get_atr() == toBytes(atr):
+	# 			return kls(scc)
+
+	# 		# Try card model #2
+	# 		atr = "3B 9F 96 80 1F 87 80 31 E0 73 FE 21 1B 67 4A 4C 75 31 33 02 51 B2"
+	# 		if scc.get_atr() == toBytes(atr):
+	# 			return kls(scc)
+
+	# 		# Try card model #3
+	# 		atr = "3B 9F 96 80 1F 87 80 31 E0 73 FE 21 1B 67 4A 4C 52 75 31 04 51 D5"
+	# 		if scc.get_atr() == toBytes(atr):
+	# 			return kls(scc)
+	# 	except:
+	# 		return None
+	# 	return None
 
 	def verify_adm(self, key):
 		# authenticate as ADM using default key (written on the card..)
