@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "57688df7_09af9a6c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-06T18:43:46Z",
+      "side": 1,
+      "message": "Well, there is a reason: it\u0027s defined as a \u0027@classmethod\u0027. This means that you can call it directly without insinuating MagicSimBase, i.e. MagicSimBase.autodetect(). As far as I can see, this is what the code is supposed to do and this method returns an instance itself. So your change is wrong, there is no \u0027self\u0027 in classmethods (you can still use any arbitrary name though).",
+      "range": {
+        "startLine": 10,
+        "startChar": 38,
+        "endLine": 10,
+        "endChar": 56
+      },
+      "revId": "b79e76881558331fcc809a83076043d9d036fb63",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
