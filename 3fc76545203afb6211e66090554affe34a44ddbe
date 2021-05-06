@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "21205481_59c4337c",
+        "filename": "pySim/cards.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 392,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-06T19:50:58Z",
+      "side": 1,
+      "message": "Does it really make sense to pass (None, None) to this function?",
+      "range": {
+        "startLine": 392,
+        "startChar": 14,
+        "endLine": 392,
+        "endChar": 25
+      },
+      "revId": "3fc76545203afb6211e66090554affe34a44ddbe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
