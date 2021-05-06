@@ -656,6 +656,9 @@ def process_card(opts, first, card_handler):
 		card_handler.get(first)
 
 	if opts.dry_run is False:
+		# Testing for Classic SIM or UICC
+		scc.detect_card_type()
+
 		# Get card
 		card = card_detect(opts.type, scc)
 		if card is None:

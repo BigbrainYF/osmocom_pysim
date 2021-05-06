@@ -29,7 +29,7 @@ from pySim.exceptions import SwMatchError
 class SimCardCommands(object):
 	def __init__(self, transport):
 		self._tp = transport
-		self._cla_byte = "a0"
+		self._cla_byte = "a0"	# Non-UICC GSM SIM (see 3GPP TS 11.11, chapter 4.4.1)
 		self.sel_ctrl = "0000"
 
 	# Extract a single FCP item from TLV
@@ -102,6 +102,25 @@ class SimCardCommands(object):
 	@sel_ctrl.setter
 	def sel_ctrl(self, value):
 		self._sel_ctrl = value
+
+	def detect_card_type(self):
+		"""
+		Detect whether we have UICC or classic SIM and
+		adjust CLA/CTRL bytes accordingly.
+		 """
+		# Assume UICC SIM first
+		self.cla_byte = "00"
+		self.sel_ctrl = "0004"
+
+		# Try to access MF via UICC command class
+		(res, sw) = self._tp.send_apdu(self.cla_byte + "a4" + self.sel_ctrl + "02" + "3f00")
+		if sw == '6e00':
+			# Didn't work, try command class for Classic SIM
+			self.cla_byte = "a0"	# Non-UICC GSM SIM (see 3GPP TS 11.11, chapter 4.4.1)
+			self.sel_ctrl = "0000"
+			(res, sw) = self._tp.send_apdu(self.cla_byte + "a4" + self.sel_ctrl + "02" + "3f00")
+			if sw == '6e00':
+				raise ProtocolError("Card is neither UICC nor Classic SIM")
 
 	def try_select_path(self, dir_list):
 		""" Try to select a specified path given as list of hex-string FIDs"""
