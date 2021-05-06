@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "32f7db1c_462f292b",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-06T16:19:09Z",
+      "side": 1,
+      "message": "I would argue if anything counts as debug, it\u0027s the low-level dumping of every AT command.  So I\u0027d go for log.debug here.",
+      "range": {
+        "startLine": 140,
+        "startChar": 6,
+        "endLine": 140,
+        "endChar": 10
+      },
+      "revId": "0daf19e7f4aadbdc3798dd0ad6f3a822e1c6e8b2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
