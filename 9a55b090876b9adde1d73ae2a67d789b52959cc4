@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a92d558b_f5c65e05",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1103,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-06T18:49:45Z",
+      "side": 1,
+      "message": "If an exception happens, then you never reach the end of function and thus never revert your USIM-\u003eSIM protocol change. I suggest to rename the original method to \u0027_program\u0027, and add a \u0027program\u0027 wrapper that would basically do:\n\n  def program(self, p):\n    # Change from USIM to SIM\n    try:\n      self._program(p)\n    finally:\n      # restore original cla byte and sel ctrl",
+      "revId": "9a55b090876b9adde1d73ae2a67d789b52959cc4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}

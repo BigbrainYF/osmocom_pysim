@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5acc84ae_a6b104cd",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1014,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-06T18:49:45Z",
+      "side": 0,
+      "message": "unrelated ws change (I wish we had some git commit hook warning about that)",
+      "revId": "3235a92fc017d0bc279505260d55567dc8b68bea",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
