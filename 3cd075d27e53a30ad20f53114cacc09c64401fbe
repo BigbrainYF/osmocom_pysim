@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d2c1cb20_165040e4",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1000203
+      },
+      "writtenOn": "2021-05-06T18:37:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "40995766_885f9861",
+      "range": {
+        "startLine": 74,
+        "startChar": 9,
+        "endLine": 74,
+        "endChar": 14
+      },
+      "revId": "3cd075d27e53a30ad20f53114cacc09c64401fbe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "092fdd64_c00cf072",
         "filename": "pySim/transport/modem_atcmd.py",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "3cd075d27e53a30ad20f53114cacc09c64401fbe",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0ff2a8a0_24d45d89",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1000203
+      },
+      "writtenOn": "2021-05-06T18:37:47Z",
+      "side": 1,
+      "message": "Done in I303506a751b4a34d83c18bc097e0cfb0517ee82c",
+      "parentUuid": "092fdd64_c00cf072",
+      "range": {
+        "startLine": 78,
+        "startChar": 8,
+        "endLine": 78,
+        "endChar": 13
+      },
+      "revId": "3cd075d27e53a30ad20f53114cacc09c64401fbe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
