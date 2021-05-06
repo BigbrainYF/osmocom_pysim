@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "40995766_885f9861",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-06T16:20:24Z",
+      "side": 1,
+      "message": "I would log it as debug for OK but definitely as something higher (error?) when it fails.",
+      "range": {
+        "startLine": 74,
+        "startChar": 9,
+        "endLine": 74,
+        "endChar": 14
+      },
+      "revId": "3cd075d27e53a30ad20f53114cacc09c64401fbe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "092fdd64_c00cf072",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-06T16:20:24Z",
+      "side": 1,
+      "message": "nothing you touched in your patch, but just noticing this: A timeout should at least be notice/warning, IMHO.  It shouldn\u0027t be hidden in  a debug log.",
+      "range": {
+        "startLine": 78,
+        "startChar": 8,
+        "endLine": 78,
+        "endChar": 13
+      },
+      "revId": "3cd075d27e53a30ad20f53114cacc09c64401fbe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
