@@ -475,6 +475,8 @@ if __name__ == '__main__':
 
 	sl.wait_for_card();
 
+	scc.detect_card_type()
+
 	card_handler = card_handler(sl)
 
 	card = card_detect("auto", scc)
