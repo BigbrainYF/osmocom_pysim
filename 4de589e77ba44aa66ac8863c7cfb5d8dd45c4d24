@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e0b2c02c_f100b96e",
+        "filename": "pySim-prog.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 661,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-05-06T10:11:34Z",
+      "side": 1,
+      "message": "This is dangerous. Have a look at the test output from jenkins. You will see that the FairwavesSIM fails. I ran into the same problem recently. This card seems to have a problem when trying to adm-authenticate+program with UICC APDUs.\n\nIn cards.py we consciously decide whether to use UICC or the old SIM APDUs. This should be retained - especially for pySim-prog.py",
+      "revId": "4de589e77ba44aa66ac8863c7cfb5d8dd45c4d24",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "14417f04_9589495a",
+        "filename": "pySim/commands.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-05-06T10:11:34Z",
+      "side": 1,
+      "message": "I think it would be a good idea to restore the cla_byte and sel_ctrl after the detection is done. The change should be a conscious decision by the API user.",
+      "revId": "4de589e77ba44aa66ac8863c7cfb5d8dd45c4d24",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
