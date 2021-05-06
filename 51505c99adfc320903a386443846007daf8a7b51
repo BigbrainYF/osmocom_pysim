@@ -67,6 +67,200 @@
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c6605d31_64d6022e",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-06T19:44:04Z",
+      "side": 1,
+      "message": "As I pointed out below, this function should become a method of DecTestCase.",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e37d3302_dc22f8c9",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-06T19:44:04Z",
+      "side": 1,
+      "message": "It\u0027s not a good idea to use print() directly in unit tests. Usually you get a brief summary printed by unittest itself, and now imagine if you have lots of test cases printing some internal stuff... Just use Python\u0027s logging framework with DEBUG or INFO level. If something goes wrong, you can always increase the default logging level and see what happens.\n\n  import logging\n  ...\n  logging.info(\u0027foo %s\u0027, foo)\n  logging.debug(\u0027bar %d\u0027, bar)",
+      "range": {
+        "startLine": 39,
+        "startChar": 2,
+        "endLine": 39,
+        "endChar": 7
+      },
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "354b05b9_14373830",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-06T19:44:04Z",
+      "side": 1,
+      "message": "This condition looks common for both branches, I would move it below.",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "19421af8_17b651df",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-06T19:44:04Z",
+      "side": 1,
+      "message": "Probably makes sense to wrap each vector into self.subTest too.",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "26ec5457_f35ee758",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-06T19:44:04Z",
+      "side": 1,
+      "message": "Again, logging.debug() would do this for you.",
+      "range": {
+        "startLine": 60,
+        "startChar": 2,
+        "endLine": 60,
+        "endChar": 13
+      },
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b8eb20ba_e146ed54",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-06T19:44:04Z",
+      "side": 1,
+      "message": "Not sure if it\u0027s a good idea to have the test vectors in JSON and match strings. You can execute self.assertEqual on Python objects, and if something does not match, it would give you a very precise diff on fields that differ. After all, imagine JSON library slightly changes the ordering some day...",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0b7ef9b9_45708c76",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-06T19:44:04Z",
+      "side": 1,
+      "message": "Is it only decoding or encoding and decoding together? The name looks confusing.",
+      "range": {
+        "startLine": 82,
+        "startChar": 6,
+        "endLine": 82,
+        "endChar": 17
+      },
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7143d015_71aeba44",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-06T19:44:04Z",
+      "side": 1,
+      "message": "Using garbage collector for finding all instances of CardEF is an option, but how can you be sure that you cover _all_ classes? There should be a more elegant solution, like using a meta-class, similar to what unittest framework does: you inherit your test-case class from \u0027unittest.TestCase\u0027 and unittest knows about existence of your inherited class.\n\nThere is also built-in property \u0027__subclasses__()\u0027, but you would need to expand the returned value recursively.",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "788597b6_231a380e",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-06T19:44:04Z",
+      "side": 1,
+      "message": "Would be nice to implement the concept of sub-tests here for each file:\n\n  for obj in gc.get_objects():\n    if not isinstance(obj, CardEF):\n      continue\n    with self.subTest(obj.__class__.__name__):\n      test_encode_decode(self, obj)\n\nThis would improve the test execution output.",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6ce86206_2e99fa4d",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-06T19:44:04Z",
+      "side": 1,
+      "message": "So you have a function that accepts a reference to the test case instance, but for some reason it\u0027s not a method of \u0027DecTestCase\u0027 class? This looks very odd to me, why this way?",
+      "range": {
+        "startLine": 101,
+        "startChar": 3,
+        "endLine": 101,
+        "endChar": 21
+      },
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
