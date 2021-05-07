@@ -22,6 +22,30 @@
       "revId": "b79e76881558331fcc809a83076043d9d036fb63",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7381e64a_422ee807",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-05-07T14:58:04Z",
+      "side": 1,
+      "message": "ok, thats at least a valid explanation.",
+      "parentUuid": "57688df7_09af9a6c",
+      "range": {
+        "startLine": 10,
+        "startChar": 38,
+        "endLine": 10,
+        "endChar": 56
+      },
+      "revId": "b79e76881558331fcc809a83076043d9d036fb63",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
