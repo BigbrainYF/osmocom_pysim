@@ -22,6 +22,30 @@
       "revId": "7cb7c78ca84f9cf5872f0f907f06f04af55d9aa2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fd1b5359_8ab188ea",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-07T21:49:11Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "b4824894_5b113f20",
+      "range": {
+        "startLine": 77,
+        "startChar": 8,
+        "endLine": 77,
+        "endChar": 12
+      },
+      "revId": "7cb7c78ca84f9cf5872f0f907f06f04af55d9aa2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
