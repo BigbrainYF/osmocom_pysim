@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "a9bb2707_04f79472",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-07T21:56:03Z",
+      "side": 1,
+      "message": "one could use a dict and then json-serialize that.  however, that\u0027s not actually covering the full end-to-end-test.  I think it makes sense to have actual JSON string documents as the tests, as that is the exact user-visible format we carea about.",
+      "parentUuid": "ba0189c0_7def7303",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "138a9b09_b58b4feb",
         "filename": "pySim/ts_31_103.py",
         "patchSetId": 4
