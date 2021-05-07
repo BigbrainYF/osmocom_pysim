@@ -16,6 +16,24 @@
       "revId": "dddcc60f2deac4eadd029c22e9a0cd3c2f1636ca",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1b4f50ee_e29fa085",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1000203
+      },
+      "writtenOn": "2021-05-07T13:34:55Z",
+      "side": 1,
+      "message": "Well, this may break the time check below if the modem does not (yet) respond anything.",
+      "parentUuid": "701d6d14_e3894151",
+      "revId": "dddcc60f2deac4eadd029c22e9a0cd3c2f1636ca",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
