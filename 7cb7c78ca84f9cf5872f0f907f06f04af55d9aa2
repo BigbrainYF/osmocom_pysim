@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b4824894_5b113f20",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-07T13:12:38Z",
+      "side": 1,
+      "message": "Isn\u0027t this also an error?",
+      "range": {
+        "startLine": 77,
+        "startChar": 8,
+        "endLine": 77,
+        "endChar": 12
+      },
+      "revId": "7cb7c78ca84f9cf5872f0f907f06f04af55d9aa2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
