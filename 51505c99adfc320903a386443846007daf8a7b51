@@ -128,6 +128,30 @@
     },
     {
       "key": {
+        "uuid": "b1d7271a_5211a375",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-07T22:02:21Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "e37d3302_dc22f8c9",
+      "range": {
+        "startLine": 39,
+        "startChar": 2,
+        "endLine": 39,
+        "endChar": 7
+      },
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "354b05b9_14373830",
         "filename": "tests/test_files.py",
         "patchSetId": 4
@@ -185,6 +209,30 @@
     },
     {
       "key": {
+        "uuid": "9d29c8b5_23ed5ea6",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-07T22:02:21Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "26ec5457_f35ee758",
+      "range": {
+        "startLine": 60,
+        "startChar": 2,
+        "endLine": 60,
+        "endChar": 13
+      },
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b8eb20ba_e146ed54",
         "filename": "tests/test_files.py",
         "patchSetId": 4
@@ -196,6 +244,24 @@
       "writtenOn": "2021-05-06T19:44:04Z",
       "side": 1,
       "message": "Not sure if it\u0027s a good idea to have the test vectors in JSON and match strings. You can execute self.assertEqual on Python objects, and if something does not match, it would give you a very precise diff on fields that differ. After all, imagine JSON library slightly changes the ordering some day...",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fa4a02f2_1958a335",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-05-07T22:02:21Z",
+      "side": 1,
+      "message": "there\u0027s pros and cons.  As stated in the other comment, I somehow think testing the JSON document is the right thing to do here, not comparing python dicts.  But I don\u0027t have a very strong opinion about it.",
+      "parentUuid": "b8eb20ba_e146ed54",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
