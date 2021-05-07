@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "701d6d14_e3894151",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-07T13:16:08Z",
+      "side": 1,
+      "message": "You can actually reduce nesting here by doing:\n\n  if len(lines) \u003c 2:\n    continue",
+      "revId": "dddcc60f2deac4eadd029c22e9a0cd3c2f1636ca",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
