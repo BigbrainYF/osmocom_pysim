@@ -105,6 +105,24 @@
     },
     {
       "key": {
+        "uuid": "a3a3b42d_a24edc67",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 529,
+      "author": {
+        "id": 1000203
+      },
+      "writtenOn": "2021-05-09T18:41:13Z",
+      "side": 1,
+      "message": "Here I have a definition of EF_SPN using construct (with RFU bits):\n\nChange: Ia1d3a3835933bac0002b7c52511481dd8094b994",
+      "parentUuid": "43d8ab60_9269cf38",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c6605d31_64d6022e",
         "filename": "tests/test_files.py",
         "patchSetId": 4
