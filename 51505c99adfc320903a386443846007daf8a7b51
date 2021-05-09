@@ -88,6 +88,23 @@
     },
     {
       "key": {
+        "uuid": "43d8ab60_9269cf38",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 529,
+      "author": {
+        "id": 1000203
+      },
+      "writtenOn": "2021-05-09T18:37:09Z",
+      "side": 1,
+      "message": "Here we have an example for a file that contains reserved-for-future-use (RFU) fields. A test that encodes and decodes a dict may not discover false handling of RFU fields or correct padding. In the opposite direction we have at least the chance to construct a test with RFU bits set to a specific pattern that should be maintained if decoded and encoded again.",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c6605d31_64d6022e",
         "filename": "tests/test_files.py",
         "patchSetId": 4
