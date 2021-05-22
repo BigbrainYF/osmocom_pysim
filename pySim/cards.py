@@ -298,6 +298,8 @@ class UsimCard(Card):
 
 	def __init__(self, ssc):
 		super(UsimCard, self).__init__(ssc)
+		self._scc.cla_byte = "00"
+		self._scc.sel_ctrl = "0004" #request an FCP
 
 	def read_ehplmn(self):
 		(res, sw) = self._scc.read_binary(EF_USIM_ADF_map['EHPLMN'])
@@ -890,8 +892,6 @@ class SysmoUSIMSJS1(UsimCard):
 
 	def __init__(self, ssc):
 		super(SysmoUSIMSJS1, self).__init__(ssc)
-		self._scc.cla_byte = "00"
-		self._scc.sel_ctrl = "0004" #request an FCP
 
 	@classmethod
 	def autodetect(kls, scc):
@@ -1016,6 +1016,8 @@ class FairwavesSIM(UsimCard):
 
 	def __init__(self, ssc):
 		super(FairwavesSIM, self).__init__(ssc)
+		self._scc.cla_byte = "a0"
+		self._scc.sel_ctrl = "0000"
 		self._adm_chv_num = 0x11
 		self._adm2_chv_num = 0x12
 
@@ -1189,8 +1191,6 @@ class WavemobileSim(UsimCard):
 	def __init__(self, ssc):
 		super(WavemobileSim, self).__init__(ssc)
 		self._adm_chv_num = 0x0A
-		self._scc.cla_byte = "00"
-		self._scc.sel_ctrl = "0004" #request an FCP
 
 	@classmethod
 	def autodetect(kls, scc):
@@ -1280,8 +1280,6 @@ class SysmoISIMSJA2(UsimCard, IsimCard):
 
 	def __init__(self, ssc):
 		super(SysmoISIMSJA2, self).__init__(ssc)
-		self._scc.cla_byte = "00"
-		self._scc.sel_ctrl = "0004" #request an FCP
 
 	@classmethod
 	def autodetect(kls, scc):
