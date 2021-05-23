@@ -24,9 +24,10 @@ pip install jsonpath-ng
 pip install construct
 pip install bidict
 pip install gsm0338
+pip install nose
 
 # Execute automatically discovered unit tests first
-python -m unittest discover -v -s tests/
+python -m ./setup.py test
 
 # Run pylint to find potential errors
 # Ignore E1102: not-callable

@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-
 import unittest
 from pySim import utils
 from pySim.ts_31_102 import EF_SUCI_Calc_Info
@@ -179,6 +177,3 @@ class TestBerTlv(unittest.TestCase):
         res = utils.bertlv_parse_one(b'\x81\x01\x01');
         self.assertEqual(res, ({'tag':1, 'constructed':False, 'class':2}, 1, b'\x01', b''))
 
-
-if __name__ == "__main__":
-	unittest.main()
