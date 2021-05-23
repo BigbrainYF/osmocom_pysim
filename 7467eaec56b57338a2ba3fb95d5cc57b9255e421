@@ -1,0 +1,135 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "59e59152_705c894b",
+        "filename": "contrib/sim-rest-client.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-23T15:20:21Z",
+      "side": 1,
+      "message": "I guess you could do this without using struct at all:\n\n  int.from_bytes(x, byteorder\u003d\u0027big\u0027)",
+      "revId": "7467eaec56b57338a2ba3fb95d5cc57b9255e421",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "13bdaec9_662c523c",
+        "filename": "contrib/sim-rest-client.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-23T15:20:21Z",
+      "side": 1,
+      "message": "Also here:\n\n  x.to_bytes(48 // 8, byteorder\u003d\u0027big\u0027)",
+      "revId": "7467eaec56b57338a2ba3fb95d5cc57b9255e421",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "169f3526_3ec8c919",
+        "filename": "contrib/sim-rest-client.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-23T15:20:21Z",
+      "side": 1,
+      "message": "If all values in this dict() are bytes, then:\n\n  Dict[str, bytes]",
+      "range": {
+        "startLine": 48,
+        "startChar": 79,
+        "endLine": 48,
+        "endChar": 83
+      },
+      "revId": "7467eaec56b57338a2ba3fb95d5cc57b9255e421",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "68b0124a_ea98874f",
+        "filename": "contrib/sim-rest-client.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-23T15:20:21Z",
+      "side": 1,
+      "message": "I would raise a RuntimeError directly from here, or alternatively:\n\n  -\u003e Optional[bytes]",
+      "revId": "7467eaec56b57338a2ba3fb95d5cc57b9255e421",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "93480445_160b3529",
+        "filename": "contrib/sim-rest-client.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-23T15:20:21Z",
+      "side": 1,
+      "message": "js:Optional[dict]",
+      "range": {
+        "startLine": 84,
+        "startChar": 26,
+        "endLine": 84,
+        "endChar": 40
+      },
+      "revId": "7467eaec56b57338a2ba3fb95d5cc57b9255e421",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "db354b5a_c0d6917a",
+        "filename": "contrib/sim-rest-client.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-23T15:20:21Z",
+      "side": 1,
+      "message": "What about log.debug()?",
+      "revId": "7467eaec56b57338a2ba3fb95d5cc57b9255e421",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "487e7339_71eff23e",
+        "filename": "contrib/sim-rest-client.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-05-23T15:20:21Z",
+      "side": 1,
+      "message": "I would just pass \u0027args\u0027 to build_url(), but not critical.",
+      "revId": "7467eaec56b57338a2ba3fb95d5cc57b9255e421",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
