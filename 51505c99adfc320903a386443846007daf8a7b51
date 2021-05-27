@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "11683986_e7c4852e",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-05-27T09:55:33Z",
+      "side": 1,
+      "message": "The json line is what would also work in the shell. I think it is important to use the same format that would also work in the shell. (I was starting with dict format as test vector but quickly noticed that the dict not always matched the json I had in mind)\n\nI agree that this line is not easy to read but you can copy+paste it into pySim-shell and it will work. I don\u0027t think there is much won when I now start to split up the strings to match any coding style cosmetics",
+      "parentUuid": "a9bb2707_04f79472",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "138a9b09_b58b4feb",
         "filename": "pySim/ts_31_103.py",
         "patchSetId": 4
@@ -140,6 +158,24 @@
     },
     {
       "key": {
+        "uuid": "59d5430c_fcf0cec4",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-05-27T09:55:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c6605d31_64d6022e",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e37d3302_dc22f8c9",
         "filename": "tests/test_files.py",
         "patchSetId": 4
@@ -204,6 +240,24 @@
     },
     {
       "key": {
+        "uuid": "b7634779_edaf3dd4",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-05-27T09:55:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "354b05b9_14373830",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "19421af8_17b651df",
         "filename": "tests/test_files.py",
         "patchSetId": 4
@@ -215,6 +269,24 @@
       "writtenOn": "2021-05-06T19:44:04Z",
       "side": 1,
       "message": "Probably makes sense to wrap each vector into self.subTest too.",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ad03354a_d0083a75",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-05-27T09:55:33Z",
+      "side": 1,
+      "message": "I do not understand what you mean. Do you mean to define a testvector class which then contains the encode_decode_testvector[] list?",
+      "parentUuid": "19421af8_17b651df",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
@@ -303,6 +375,24 @@
     },
     {
       "key": {
+        "uuid": "7eeb30c4_be1b0d3f",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-05-27T09:55:33Z",
+      "side": 1,
+      "message": "In my opinion matching the strings is the best way possible. There should not be any difference between the original input and the output.",
+      "parentUuid": "fa4a02f2_1958a335",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0b7ef9b9_45708c76",
         "filename": "tests/test_files.py",
         "patchSetId": 4
@@ -323,6 +413,30 @@
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8ca26b64_daaca94f",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-05-27T09:55:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0b7ef9b9_45708c76",
+      "range": {
+        "startLine": 82,
+        "startChar": 6,
+        "endLine": 82,
+        "endChar": 17
+      },
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     },
     {
       "key": {
@@ -380,6 +494,30 @@
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b6f8e2df_6accf270",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-05-27T09:55:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6ce86206_2e99fa4d",
+      "range": {
+        "startLine": 101,
+        "startChar": 3,
+        "endLine": 101,
+        "endChar": 21
+      },
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
