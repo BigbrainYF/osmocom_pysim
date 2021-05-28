@@ -115,6 +115,7 @@ class IE(Transcodable, metaclass=TlvMeta):
     of IEs on top of the Transcodable class."""
     # this is overridden by the TlvMeta metaclass, if it is used to create subclasses
     nested_collection_cls = None
+    tag = None
 
     def __init__(self, **kwargs):
         super().__init__()
@@ -311,10 +312,10 @@ class TLV_IE_Collection(metaclass=TlvCollectionMeta):
 
     def __add__(self, other):
         """Extending TLV_IE_Collections with other TLV_IE_Collections or TLV_IEs."""
-        if isinstance(other, DataObjectCollection):
+        if isinstance(other, TLV_IE_Collection):
             # adding one collection to another
             members = self.members + other.members
-            return DataObjectCollection(self.name, self.desc, members)
+            return TLV_IE_Collection(self.desc, members)
         elif inspect.isclass(other) and issubclass(other, TLV_IE):
             # adding a member to a collection
             return TLV_IE_Collection(self.desc, self.members + [other])
@@ -369,7 +370,7 @@ class TLV_IE_Collection(metaclass=TlvCollectionMeta):
                     inst = cls(decoded=i[k])
                     res.append(inst)
                 else:
-                    raise ValueErorr('%s: Unknown TLV Class %s in %s; expected %s' %
+                    raise ValueError('%s: Unknown TLV Class %s in %s; expected %s' %
                                      (self, i[0], decoded, self.members_by_name.keys()))
         self.children = res
         return res
