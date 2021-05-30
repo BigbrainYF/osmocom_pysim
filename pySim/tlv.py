@@ -315,10 +315,10 @@ class TLV_IE_Collection(metaclass=TlvCollectionMeta):
         if isinstance(other, TLV_IE_Collection):
             # adding one collection to another
             members = self.members + other.members
-            return TLV_IE_Collection(self.desc, members)
+            return TLV_IE_Collection(self.desc, nested=members)
         elif inspect.isclass(other) and issubclass(other, TLV_IE):
             # adding a member to a collection
-            return TLV_IE_Collection(self.desc, self.members + [other])
+            return TLV_IE_Collection(self.desc, nested = self.members + [other])
         else:
             raise TypeError
 
