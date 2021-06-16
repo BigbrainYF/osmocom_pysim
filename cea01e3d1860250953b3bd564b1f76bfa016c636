@@ -22,6 +22,30 @@
       "revId": "cea01e3d1860250953b3bd564b1f76bfa016c636",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "73cd76c0_ef731db9",
+        "filename": "pySim/card_handler.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-06-16T11:32:02Z",
+      "side": 1,
+      "message": "I do not think that this is a mandatory requirement. I agree it would be good to use the python API, but lets not get this blocked by this since it is more or less a cosmetic thing.",
+      "parentUuid": "7afe4590_b1b0d711",
+      "range": {
+        "startLine": 34,
+        "startChar": 4,
+        "endLine": 34,
+        "endChar": 12
+      },
+      "revId": "cea01e3d1860250953b3bd564b1f76bfa016c636",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
