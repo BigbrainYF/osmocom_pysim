@@ -741,9 +741,9 @@ if __name__ == '__main__':
 	init_batch(opts)
 
 	if opts.card_handler:
-		card_handler = card_handler_auto(sl, opts.card_handler)
+		card_handler = CardHandlerAuto(sl, opts.card_handler)
 	else:
-		card_handler = card_handler(sl)
+		card_handler = CardHandler(sl)
 
 	# Iterate
 	first = True
