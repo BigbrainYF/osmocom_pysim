@@ -484,7 +484,7 @@ if __name__ == '__main__':
 
 	sl.wait_for_card();
 
-	card_handler = card_handler(sl)
+	card_handler = Card_handler(sl)
 
 	card = card_detect("auto", scc)
 	if card is None:
