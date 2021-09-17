@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e8320e1f_c6c9f61b",
+        "filename": "pySim-prog.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-17T15:20:31Z",
+      "side": 1,
+      "message": "I\u0027m not familiar at all with the pySim codebase. But FWIW, I would find it much more readable if the option here has dest\u003d\"card_handler_config\". Maybe make that as additional patch?",
+      "revId": "417a880b6fbd6ca178b52b4eb62724d6bbc76a31",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
