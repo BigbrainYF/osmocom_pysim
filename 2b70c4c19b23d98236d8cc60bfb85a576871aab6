@@ -1,0 +1,84 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "06d90b03_aad59bfa",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-09-19T17:45:35Z",
+      "side": 1,
+      "message": "A more Python\u0027ish way would be to raise exceptions from this function, so you always get nice backtrace output and line numbers together with the error message.",
+      "revId": "2b70c4c19b23d98236d8cc60bfb85a576871aab6",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6a1ec8f8_4f5bceff",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-09-19T17:45:35Z",
+      "side": 1,
+      "message": "Same here, rather throw an exception.",
+      "revId": "2b70c4c19b23d98236d8cc60bfb85a576871aab6",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "34c65bd2_410fecc5",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 535,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-09-19T17:45:35Z",
+      "side": 1,
+      "message": "is",
+      "range": {
+        "startLine": 535,
+        "startChar": 8,
+        "endLine": 535,
+        "endChar": 10
+      },
+      "revId": "2b70c4c19b23d98236d8cc60bfb85a576871aab6",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bb82067b_000fd778",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 535,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-09-19T17:45:35Z",
+      "side": 1,
+      "message": "is",
+      "range": {
+        "startLine": 535,
+        "startChar": 24,
+        "endLine": 535,
+        "endChar": 26
+      },
+      "revId": "2b70c4c19b23d98236d8cc60bfb85a576871aab6",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
