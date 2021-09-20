@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0ea9704f_f247c78e",
+        "filename": "pySim-prog.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-20T08:36:14Z",
+      "side": 1,
+      "message": "I would keep \"--card_handler\" as argument name, just change the dest. Then people don\u0027t need to get used to the new name. IMHO the slightly confusing part was later with\n\n  ch \u003d CardHandlerAuto(sl, opts.card_handler)\n\nvs the more readable\n\n  ch \u003d CardHandlerAuto(sl, opts.card_handler_config)",
+      "revId": "ab590383ea789ac49503ce9fc5816e428c2de569",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
