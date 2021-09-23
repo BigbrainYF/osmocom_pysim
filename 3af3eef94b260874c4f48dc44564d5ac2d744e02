@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "932fde2a_c73565eb",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-23T12:55:07Z",
+      "side": 1,
+      "message": "this variable can be removed",
+      "revId": "3af3eef94b260874c4f48dc44564d5ac2d744e02",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c7129c35_896d39c6",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-23T12:55:07Z",
+      "side": 1,
+      "message": "looks like unrelated moving around of variables, -\u003e extra commit?",
+      "revId": "3af3eef94b260874c4f48dc44564d5ac2d744e02",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ea85790e_0d7ddf63",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 587,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-23T12:55:07Z",
+      "side": 1,
+      "message": "exception",
+      "range": {
+        "startLine": 587,
+        "startChar": 44,
+        "endLine": 587,
+        "endChar": 53
+      },
+      "revId": "3af3eef94b260874c4f48dc44564d5ac2d744e02",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
