@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "364060ec_09b4aff4",
+        "filename": "pySim-shell.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-23T12:47:09Z",
+      "side": 1,
+      "message": "readable",
+      "range": {
+        "startLine": 69,
+        "startChar": 18,
+        "endLine": 69,
+        "endChar": 25
+      },
+      "revId": "48df7965a8f9ffc093b5ed2d6f08e643baff307f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d0e8cf7e_310b0353",
+        "filename": "pySim-shell.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 529,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-23T12:47:09Z",
+      "side": 1,
+      "message": "is",
+      "range": {
+        "startLine": 529,
+        "startChar": 8,
+        "endLine": 529,
+        "endChar": 10
+      },
+      "revId": "48df7965a8f9ffc093b5ed2d6f08e643baff307f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}

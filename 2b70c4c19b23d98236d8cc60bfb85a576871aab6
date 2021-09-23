@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "cd9a58eb_716d9488",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-23T12:47:09Z",
+      "side": 1,
+      "message": "(still unresolved)",
+      "parentUuid": "06d90b03_aad59bfa",
+      "revId": "2b70c4c19b23d98236d8cc60bfb85a576871aab6",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6a1ec8f8_4f5bceff",
         "filename": "pySim-shell.py",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2021-09-19T17:45:35Z",
       "side": 1,
       "message": "Same here, rather throw an exception.",
+      "revId": "2b70c4c19b23d98236d8cc60bfb85a576871aab6",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3e0e7faf_6e6fb2da",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-23T12:47:09Z",
+      "side": 1,
+      "message": "(still unresolved)",
+      "parentUuid": "6a1ec8f8_4f5bceff",
       "revId": "2b70c4c19b23d98236d8cc60bfb85a576871aab6",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
