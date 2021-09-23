@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8c8c6509_5cf9d415",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 401,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-23T12:56:42Z",
+      "side": 1,
+      "message": "maybe omit the \"error: \" here, since it\u0027s implied by raising ValueError? It would make it consistent with the above ValueError",
+      "range": {
+        "startLine": 401,
+        "startChar": 21,
+        "endLine": 401,
+        "endChar": 28
+      },
+      "revId": "21cdee6f0a4a52ce6e5bc84044bb4b9cd2226138",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
