@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a6d2397f_12210ead",
+        "filename": "pySim/card_handler.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-23T12:44:48Z",
+      "side": 1,
+      "message": "Does it make sense to print this message, when sl is not set? It looks like it makes more sense to move it into the \"if self.sl\".\n\nI\u0027m not sure how this will be used without the sl, but maybe it also makes sense to add \"else\" and print a message that this got skipped?\n\nSame below for CardHandlerAuto.",
+      "revId": "bf452cd04762301da7fbe18accb0432d495d438c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
