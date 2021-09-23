@@ -1,0 +1,159 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1d1876e8_e9c1342c",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-23T13:07:42Z",
+      "side": 1,
+      "message": "Early",
+      "range": {
+        "startLine": 241,
+        "startChar": 4,
+        "endLine": 241,
+        "endChar": 10
+      },
+      "revId": "f9042b429117bf1b349754f2b32f2832037ef338",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "55c6458a_97e6c4a7",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-23T13:07:42Z",
+      "side": 1,
+      "message": "exception",
+      "range": {
+        "startLine": 247,
+        "startChar": 52,
+        "endLine": 247,
+        "endChar": 61
+      },
+      "revId": "f9042b429117bf1b349754f2b32f2832037ef338",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "253b3d73_e574686a",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 275,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-23T13:07:42Z",
+      "side": 1,
+      "message": "Can\u0027t you use the usual try ... except logic instead?",
+      "revId": "f9042b429117bf1b349754f2b32f2832037ef338",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f632ed4a_64a7e0f9",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-23T13:07:42Z",
+      "side": 1,
+      "message": "exception",
+      "range": {
+        "startLine": 282,
+        "startChar": 83,
+        "endLine": 282,
+        "endChar": 91
+      },
+      "revId": "f9042b429117bf1b349754f2b32f2832037ef338",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "41ac6fb9_d6d5227c",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-23T13:07:42Z",
+      "side": 1,
+      "message": "this is implemented below, not a TODO anymore",
+      "range": {
+        "startLine": 306,
+        "startChar": 5,
+        "endLine": 306,
+        "endChar": 11
+      },
+      "revId": "f9042b429117bf1b349754f2b32f2832037ef338",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7b51105f_a3bedc5c",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 352,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-23T13:07:42Z",
+      "side": 1,
+      "message": "exception",
+      "range": {
+        "startLine": 352,
+        "startChar": 6,
+        "endLine": 352,
+        "endChar": 15
+      },
+      "revId": "f9042b429117bf1b349754f2b32f2832037ef338",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5c9fc62a_2f39cbc3",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 360,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-23T13:07:42Z",
+      "side": 1,
+      "message": "exception",
+      "range": {
+        "startLine": 360,
+        "startChar": 47,
+        "endLine": 360,
+        "endChar": 56
+      },
+      "revId": "f9042b429117bf1b349754f2b32f2832037ef338",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
