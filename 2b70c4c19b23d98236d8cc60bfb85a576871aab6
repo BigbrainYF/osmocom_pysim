@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "93f86793_824931c3",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-29T14:24:25Z",
+      "side": 1,
+      "message": "(I would lean towards using proper exceptions, but then again I haven\u0027t used pysim-shell yet, just reviewing patches. so if you say this makes more sense then fine with me.)",
+      "parentUuid": "c809b605_23d2f10d",
+      "revId": "2b70c4c19b23d98236d8cc60bfb85a576871aab6",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6a1ec8f8_4f5bceff",
         "filename": "pySim-shell.py",
         "patchSetId": 2

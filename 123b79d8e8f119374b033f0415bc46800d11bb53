@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a630a211_14448795",
+        "filename": "pySim-shell.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-29T14:24:25Z",
+      "side": 1,
+      "message": "; is not needed at the end of commands in python, same below",
+      "range": {
+        "startLine": 64,
+        "startChar": 21,
+        "endLine": 64,
+        "endChar": 22
+      },
+      "revId": "123b79d8e8f119374b033f0415bc46800d11bb53",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9c1c9934_fda08729",
+        "filename": "pySim-shell.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 529,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-09-29T14:24:25Z",
+      "side": 1,
+      "message": "() around conditions not needed",
+      "range": {
+        "startLine": 529,
+        "startChar": 1,
+        "endLine": 529,
+        "endChar": 16
+      },
+      "revId": "123b79d8e8f119374b033f0415bc46800d11bb53",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
