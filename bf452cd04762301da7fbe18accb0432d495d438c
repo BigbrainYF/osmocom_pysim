@@ -16,6 +16,24 @@
       "revId": "bf452cd04762301da7fbe18accb0432d495d438c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "48d567be_99c0d985",
+        "filename": "pySim/card_handler.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-09-29T14:01:31Z",
+      "side": 1,
+      "message": "the CardHandler class suffers a bit from design problems. When we use the normal CardHandler, ther is indeed no reason why not giving it an sl object. I just thought i could make it optional here as well, just for completeness but I think we should drop that.\n\nFor CardHandlerAuto pySim-shell is not using the sl object and pySim-prog is using it. There we need this feature. In any case, there at least the message printing makes sense since it executes the get command (self.__exec_cmd(self.cmds[\u0027get\u0027])) so I think everything is fine here.\n\nOne big problem is that the mechanically automated reader we are using has technical problems with its built in reader. If the built in reader would behave like any other reader things would be much more straight forward.",
+      "parentUuid": "a6d2397f_12210ead",
+      "revId": "bf452cd04762301da7fbe18accb0432d495d438c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
