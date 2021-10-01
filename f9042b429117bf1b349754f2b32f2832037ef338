@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "dc5c3808_56c2408c",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-10-01T16:12:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1d1876e8_e9c1342c",
+      "range": {
+        "startLine": 241,
+        "startChar": 4,
+        "endLine": 241,
+        "endChar": 10
+      },
+      "revId": "f9042b429117bf1b349754f2b32f2832037ef338",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "55c6458a_97e6c4a7",
         "filename": "pySim-shell.py",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "f9042b429117bf1b349754f2b32f2832037ef338",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5b360343_03aecee8",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-10-01T16:12:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "55c6458a_97e6c4a7",
+      "range": {
+        "startLine": 247,
+        "startChar": 52,
+        "endLine": 247,
+        "endChar": 61
+      },
+      "revId": "f9042b429117bf1b349754f2b32f2832037ef338",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     },
     {
       "key": {
@@ -111,6 +159,30 @@
     },
     {
       "key": {
+        "uuid": "a7c679a2_31393754",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-10-01T16:12:46Z",
+      "side": 1,
+      "message": "No it is not, it counts the overall failures. The TODO is different. We need to count consecutive failures and reset the counter when we see a good card again. The idea is to make sure that we do not get into a situation where we pass hundredths of cards into the bad-bin when a reader-failure occurs. At the moment we cannot process large amounts of cards anyway, so we do not need this right now, but we also shouldn\u0027t forget about it.",
+      "parentUuid": "41ac6fb9_d6d5227c",
+      "range": {
+        "startLine": 306,
+        "startChar": 5,
+        "endLine": 306,
+        "endChar": 11
+      },
+      "revId": "f9042b429117bf1b349754f2b32f2832037ef338",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7b51105f_a3bedc5c",
         "filename": "pySim-shell.py",
         "patchSetId": 2
@@ -134,6 +206,30 @@
     },
     {
       "key": {
+        "uuid": "4518c27f_112d1196",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 352,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-10-01T16:12:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7b51105f_a3bedc5c",
+      "range": {
+        "startLine": 352,
+        "startChar": 6,
+        "endLine": 352,
+        "endChar": 15
+      },
+      "revId": "f9042b429117bf1b349754f2b32f2832037ef338",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5c9fc62a_2f39cbc3",
         "filename": "pySim-shell.py",
         "patchSetId": 2
@@ -154,6 +250,30 @@
       "revId": "f9042b429117bf1b349754f2b32f2832037ef338",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "105d4b36_2c228366",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 360,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-10-01T16:12:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5c9fc62a_2f39cbc3",
+      "range": {
+        "startLine": 360,
+        "startChar": 47,
+        "endLine": 360,
+        "endChar": 56
+      },
+      "revId": "f9042b429117bf1b349754f2b32f2832037ef338",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
