@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3e5e8efa_2497f4b2",
+        "filename": "pySim-shell.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-10-07T10:45:14Z",
+      "side": 1,
+      "message": "A more elegant solution would be:\n\n  if not cmd_set:\n    self.unregister_command_set(cmd_set[0])\n\nNot critical though.",
+      "revId": "44bbba71d8f531c3fe7f733b0fada93ce8761384",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d51bdc9f_157c2c2d",
+        "filename": "pySim-shell.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-10-07T10:45:14Z",
+      "side": 1,
+      "message": "Same here. See https://stackoverflow.com/questions/53513/how-do-i-check-if-a-list-is-empty.",
+      "revId": "44bbba71d8f531c3fe7f733b0fada93ce8761384",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
