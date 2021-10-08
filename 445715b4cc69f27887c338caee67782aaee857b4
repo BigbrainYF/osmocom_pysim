@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "18ae828b_4506dbef",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-10-08T05:34:00Z",
+      "side": 1,
+      "message": "is there a specific reason to use print directly rather than the poutput function of cmd2?  cmd2 also has the ability to output color sequences, so it would be possible to print the good/bad ascii-art in green/red.",
+      "revId": "445715b4cc69f27887c338caee67782aaee857b4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
