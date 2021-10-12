@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "97d73283_f0170678",
+        "filename": "pySim/cards.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1567,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-10-12T09:31:54Z",
+      "side": 1,
+      "message": "How about:\n\n  if ctype \u003d\u003d \"auto\":",
+      "revId": "61bd0333712b599c92d91a966dcc6ad5b677f1a4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
