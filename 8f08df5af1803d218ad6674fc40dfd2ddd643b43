@@ -46,6 +46,30 @@
       "revId": "8f08df5af1803d218ad6674fc40dfd2ddd643b43",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7df384c3_b3f515ea",
+        "filename": "pySim-shell.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-10-12T16:13:17Z",
+      "side": 0,
+      "message": "but what kind of implications does this have? Doesn\u0027t it mean that a user config file specifying this conserve_write would now no longer be active, as it is only added later, outside of the constructor?\n\nWe should make sure  that all variables/settables can be set from startup scripts / config files.",
+      "parentUuid": "5a44caa3_0515b1dd",
+      "range": {
+        "startLine": 109,
+        "startChar": 0,
+        "endLine": 109,
+        "endChar": 9
+      },
+      "revId": "8f08df5af1803d218ad6674fc40dfd2ddd643b43",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
