@@ -16,6 +16,24 @@
       "revId": "f44256c7dff6d24f1f940d4ca71219abbb0c7e34",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5879fe58_6ec787cb",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-10-14T15:43:50Z",
+      "side": 1,
+      "message": "there is some magic going on in the CardModel class: All subclasses (such as the one defined in sysmocom_sja2) are automatically checked if they match the inserted card, and their files added to the directory tree.  I\u0027ll add a comment.",
+      "parentUuid": "ca5ed15b_e70a4e23",
+      "revId": "f44256c7dff6d24f1f940d4ca71219abbb0c7e34",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
