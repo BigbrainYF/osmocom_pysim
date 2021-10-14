@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7eb34519_c7fca7d5",
+        "filename": "pySim/cat.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-10-14T15:07:19Z",
+      "side": 1,
+      "message": "The commit message states that you\u0027re adding new entries, while you also fix typos in the existing ones... I would do this in a separate commit. Not critical.",
+      "range": {
+        "startLine": 175,
+        "startChar": 22,
+        "endLine": 175,
+        "endChar": 30
+      },
+      "revId": "f235954ebb6c7cf51d5d0ab99df1814b719d4f4a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
