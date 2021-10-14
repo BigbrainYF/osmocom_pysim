@@ -70,6 +70,30 @@
       "revId": "8f08df5af1803d218ad6674fc40dfd2ddd643b43",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e07ed800_6a3b9c02",
+        "filename": "pySim-shell.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-10-14T10:05:14Z",
+      "side": 0,
+      "message": "I think I get what you mean. The conserve_write flag should be settable from the beginning, even in the unequipped state. Also card changes should not reset the flag. I have fixed now. apdu_trace also had similar problems.",
+      "parentUuid": "7df384c3_b3f515ea",
+      "range": {
+        "startLine": 109,
+        "startChar": 0,
+        "endLine": 109,
+        "endChar": 9
+      },
+      "revId": "8f08df5af1803d218ad6674fc40dfd2ddd643b43",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
