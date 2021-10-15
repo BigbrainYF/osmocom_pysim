@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d5f5b8e6_dc648f57",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 611,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-10-15T18:21:47Z",
+      "side": 1,
+      "message": "the ATR should also be printed",
+      "range": {
+        "startLine": 611,
+        "startChar": 16,
+        "endLine": 611,
+        "endChar": 17
+      },
+      "revId": "913d54c9b5b53191932050c757a034d68c735897",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
