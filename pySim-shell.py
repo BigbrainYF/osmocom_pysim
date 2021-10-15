@@ -78,14 +78,32 @@ def init_card(sl):
 
 	card = card_detect("auto", scc)
 	if card is None:
-		print("Could not detect card type!")
-		return None, None;
+		print("Warning: Could not detect card type, assuming generic SIM card type!")
+		card = SimCard(scc);
+
+	# Until no USIM or ISIM application is selected, we will use only
+	# classic 3GPP TS 51.011 class APDUs.
+	scc.cla_byte = "a0"
+	scc.sel_ctrl = "0000"
 
 	# Create runtime state with card profile
 	profile = CardProfileUICC()
 	profile.add_application(CardApplicationUSIM)
 	profile.add_application(CardApplicationISIM)
 	rs = RuntimeState(card, profile)
+
+	# Select the first application on the card.
+	aids_card = card.read_aids()
+	apps_profile = profile.applications
+	app_name = None
+	for f in apps_profile:
+		if f.aid in aids_card[0]:
+			app_name = f.name
+	if app_name:
+		print("Selecting first application on card: " + app_name)
+		card._scc.cla_byte = "00"
+		card._scc.sel_ctrl = "0004" #request an FCP
+		rs.select("ADF." + app_name)
 
 	# FIXME: do this dynamically
 	rs.mf.add_file(DF_TELECOM())
@@ -95,6 +113,9 @@ def init_card(sl):
 
 	# inform the transport that we can do context-specific SW interpretation
 	sl.set_sw_interpreter(rs)
+
+	# Make sure the MF is selected after the initialization is done.
+	rs.select('MF')
 
 	return rs, card
 
