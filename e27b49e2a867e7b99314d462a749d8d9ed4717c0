@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3099955c_1d728af1",
+        "filename": "pySim-shell.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-10-19T11:08:38Z",
+      "side": 1,
+      "message": "I would have expected to use cmd2.ansi rather than hard-coded sequences here (https://cmd2.readthedocs.io/en/latest/api/ansi.html#module-cmd2.ansi) but this is not a blocker.",
+      "revId": "e27b49e2a867e7b99314d462a749d8d9ed4717c0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
