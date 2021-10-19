@@ -169,6 +169,7 @@ class PysimApp(cmd2.Cmd):
 			self._onchange_conserve_write('conserve_write', False, self.conserve_write)
 			self._onchange_apdu_trace('apdu_trace', False, self.apdu_trace)
 			self.register_command_set(Iso7816Commands())
+			self.register_command_set(Ts102221Commands())
 			self.register_command_set(PySimCommands())
 			self.iccid, sw = self.card.read_iccid()
 			rs.select('MF', self)
@@ -623,6 +624,51 @@ class PySimCommands(CommandSet):
 			self._cmd.card.verify_adm(h2b(pin_adm))
 		else:
 			raise ValueError("error: cannot authenticate, no adm-pin!")
+
+@with_default_category('TS 102 222 Commands')
+class Ts102221Commands(CommandSet):
+	"""Administrative commands for telecommunication aplpications."""
+	def __init__(self):
+		super().__init__()
+
+	def do_delete_file(self, opts):
+		"""Delete the specified file. DANGEROUS!"""
+		path = opts.arg_list[0]
+		f = self._cmd.rs.get_file_for_selectable(path)
+		(data, sw) = self._cmd.card._scc.delete_file(f.fid)
+
+	def complete_delete_file(self, text, line, begidx, endidx) -> List[str]:
+		"""Command Line tab completion for DELETE FILE"""
+		index_dict = { 1: self._cmd.rs.selected_file.get_selectable_names() }
+		return self._cmd.index_based_complete(text, line, begidx, endidx, index_dict=index_dict)
+
+	def do_terminate_df(self, opts):
+		"""Terminate the specified DF. DANGEROUS!"""
+		path = opts.arg_list[0]
+		f = self._cmd.rs.get_file_for_selectable(path)
+		(data, sw) = self._cmd.card._scc.terminate_df(f.fid)
+
+	def complete_terminate_df(self, text, line, begidx, endidx) -> List[str]:
+		"""Command Line tab completion for TERMINATE DF"""
+		index_dict = { 1: self._cmd.rs.selected_file.get_selectable_names() }
+		return self._cmd.index_based_complete(text, line, begidx, endidx, index_dict=index_dict)
+
+	def do_terminate_ef(self, opts):
+		"""Terminate the specified EF. DANGEROUS!"""
+		path = opts.arg_list[0]
+		f = self._cmd.rs.get_file_for_selectable(path)
+		(data, sw) = self._cmd.card._scc.terminate_ef(f.fid)
+
+	def complete_terminate_ef(self, text, line, begidx, endidx) -> List[str]:
+		"""Command Line tab completion for TERMINATE EF"""
+		index_dict = { 1: self._cmd.rs.selected_file.get_selectable_names() }
+		return self._cmd.index_based_complete(text, line, begidx, endidx, index_dict=index_dict)
+
+	def do_terminate_card_usage(self, opts):
+		"""Terminate the Card. SUPER DANGEROUS!"""
+		(data, sw) = self._cmd.card._scc.terminate_card_usage()
+
+
 
 @with_default_category('ISO7816 Commands')
 class Iso7816Commands(CommandSet):
