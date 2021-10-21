@@ -282,22 +282,17 @@ class SimCard(object):
 			self._aids = []
 		return self._aids
 
-	# Select ADF.U/ISIM in the Card using its full AID
+	# Select ADF.U/ISIM in the Card using its AID
 	def select_adf_by_aid(self, adf="usim"):
-		# Find full AID by partial AID:
 		if is_hex(adf):
-			for aid in self._aids:
-				if len(aid) >= len(adf) and adf == aid[0:len(adf)]:
-					return self._scc.select_adf(aid)
+			return self._scc.select_adf(adf)
 		# Find full AID by application name:
 		elif adf in ["usim", "isim"]:
 			# First (known) halves of the U/ISIM AID
 			aid_map = {}
 			aid_map["usim"] = "a0000000871002"
 			aid_map["isim"] = "a0000000871004"
-			for aid in self._aids:
-				if aid_map[adf] in aid:
-					return self._scc.select_adf(aid)
+			return self._scc.select_adf(aid_map[adf])
 		return (None, None)
 
 	# Erase the contents of a file
