@@ -58,6 +58,8 @@ import pySim.sysmocom_sja2
 
 from pySim.card_key_provider import CardKeyProviderCsv, card_key_provider_register, card_key_provider_get_field
 
+from pySim.probe import probe_card
+
 def init_card(sl):
 	"""
 	Detect card in reader and setup card profile and runtime state. This
@@ -79,19 +81,36 @@ def init_card(sl):
 
 	card = card_detect("auto", scc)
 	if card is None:
-		print("Could not detect card type!")
-		return None, None;
+		print("Warning: Could not detect card type - assuming a generic card type...")
+		card = SimCard(scc);
+
+	card_is_uicc = probe_card(card, ['UICC'])
+	card_is_sim = probe_card(card, ['SIM'])
+
+	if card_is_uicc:
+		if card_is_sim:
+			print("Info: Card is of type SIM and UICC")
+		else:
+			print("Info: Card is of type UICC")
+		profile = CardProfileUICC()
+		profile.add_application(CardApplicationUSIM())
+		profile.add_application(CardApplicationISIM())
+	elif card_is_sim:
+		print("Info: Card is of type SIM")
+		profile = CardProfileSIM()
+	else:
+		print("Unsupported card type!")
+		return None, None
 
 	# Create runtime state with card profile
-	profile = CardProfileUICC()
-	profile.add_application(CardApplicationUSIM())
-	profile.add_application(CardApplicationISIM())
 	rs = RuntimeState(card, profile)
 
-	# FIXME: do this dynamically
-	rs.mf.add_file(DF_TELECOM())
-	rs.mf.add_file(DF_GSM())
-	rs.mf.add_file(DF_EIRENE())
+	# The card is an UICC, but can also be used a 2G SIM, so we must add the SIM
+	# SIM related bits manaully because they are not part of the UICC profile
+	if card_is_uicc and card_is_sim:
+		rs.mf.add_file(DF_TELECOM())
+		rs.mf.add_file(DF_GSM())
+		rs.mf.add_file(DF_EIRENE())
 
 	CardModel.apply_matching_models(scc, rs)
 
