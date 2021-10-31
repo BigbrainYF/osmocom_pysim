@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2135007e_ecf0b531",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-10-31T07:27:14Z",
+      "side": 1,
+      "message": "why does the \u0027UICC\u0027 get passed in a list?\n\nAlso, why not simply have probe_card() return a list of card models/profiles?  This way  we would have something like:\n\nprobe_result \u003d probe_card(card)\nif \u0027SIM\u0027 in probe_result:\n    ...\nif \u0027USIM\u0027 in probe_result:\n    ...\n\n\nFurthermore, I think the entire \u0027card\u0027 model needs a more fundamental reform.  It made sense for pySim-prog supporting only a few very specific models of programmable cards.  But it makes no sense at all for pysim-shell.",
+      "range": {
+        "startLine": 87,
+        "startChar": 1,
+        "endLine": 87,
+        "endChar": 42
+      },
+      "revId": "63376f5e50ca9b198d07fcf8fb89e322bed32773",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
