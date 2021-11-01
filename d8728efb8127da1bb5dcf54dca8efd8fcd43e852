@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9932a564_344e87b5",
+        "filename": "pySim/commands.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-01T18:29:59Z",
+      "side": 1,
+      "message": "I would wrap this block into additional try/catch:\n\n  try:\n    data, sw \u003d self._tp.send_apdu_checksw(pdu)\n    total_data +\u003d data\n    chunk_offset +\u003d chunk_len\n  except Exception as e:\n    raise ValueError(\u0027Failed to read (offset %d)\u0027 % (offset)) from e\n\nNote \u0027from e\u0027 in the last line. This way, if send_apdu_checksw() raises an exception, it would get equipped with the contextual information. See https://docs.python.org/3/tutorial/errors.html#exception-chaining.",
+      "revId": "d8728efb8127da1bb5dcf54dca8efd8fcd43e852",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fd686ad6_9ecac087",
+        "filename": "pySim/commands.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-01T18:29:59Z",
+      "side": 1,
+      "message": "Same here.",
+      "revId": "d8728efb8127da1bb5dcf54dca8efd8fcd43e852",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
