@@ -22,6 +22,30 @@
       "revId": "63376f5e50ca9b198d07fcf8fb89e322bed32773",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b9037bb7_5d919340",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-01T13:38:50Z",
+      "side": 1,
+      "message": "It gets passed in a list because in theory the function can do more than one test in one go. Its also possible to ask [\u0027UICC\u0027, \u0027SIM\u0027] \u003d Is this a UICC card with SIM functionality? Unfortunately I noticed that I did not need the possibility to ask for both at once.\n\nRegarding the card model I think we should try to drop it - we could keep the file as compatibility layer for pySim-prog and pySim-read, but in pySim-shell we should try to use the SimCardCommands class directly. Thats what we already do by using the private _scc object in the card object, which is not nice because _scc is ment to be a private property of the card.\n\nI think the only special functions of the card object we use is the verify_adm method, which may be different for each card. This is not much and can separated, so that the pySim-shell and the old code can use it.",
+      "parentUuid": "2135007e_ecf0b531",
+      "range": {
+        "startLine": 87,
+        "startChar": 1,
+        "endLine": 87,
+        "endChar": 42
+      },
+      "revId": "63376f5e50ca9b198d07fcf8fb89e322bed32773",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
