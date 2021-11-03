@@ -333,6 +333,7 @@ import enum
 
 from pySim.filesystem import *
 import pySim.ts_102_221
+import pySim.ts_102_221_select
 
 ######################################################################
 # DF.TELECOM
@@ -942,7 +943,7 @@ class DF_GSM(CardDF):
 def decode_select_response(resp_hex):
     resp_bin = h2b(resp_hex)
     if resp_bin[0] == 0x62:
-        return pySim.ts_102_221.decode_select_response(resp_hex)
+        return pySim.ts_102_221_select.decode_select_response(resp_hex)
     struct_of_file_map = {
         0: 'transparent',
         1: 'linear_fixed',
