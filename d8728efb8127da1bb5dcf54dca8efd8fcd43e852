@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "f5efa874_0569d650",
+        "filename": "pySim/commands.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-03T10:53:20Z",
+      "side": 1,
+      "message": "I wasn\u0027t sure if the context info about offset and len is useful at all. Its now added again. The line is bit long now. In this particular case it is important that all exception info is represented in one line since the text of the last expectation used as error message in the log of the export command.",
+      "parentUuid": "9932a564_344e87b5",
+      "revId": "d8728efb8127da1bb5dcf54dca8efd8fcd43e852",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fd686ad6_9ecac087",
         "filename": "pySim/commands.py",
         "patchSetId": 2
@@ -33,6 +51,24 @@
       "revId": "d8728efb8127da1bb5dcf54dca8efd8fcd43e852",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "18db609c_30925f30",
+        "filename": "pySim/commands.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-03T10:53:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fd686ad6_9ecac087",
+      "revId": "d8728efb8127da1bb5dcf54dca8efd8fcd43e852",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
