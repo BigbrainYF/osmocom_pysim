@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "b69a2b12_6686788d",
+        "filename": "pySim/commands.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-11-03T11:58:47Z",
+      "side": 1,
+      "message": "side note: I think if the export command relies on no CR/LF in an exception text, then it should itself make sure to filter out such line breaks to make sure it is not generating unreadable export scripts.",
+      "parentUuid": "f5efa874_0569d650",
+      "revId": "d8728efb8127da1bb5dcf54dca8efd8fcd43e852",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fd686ad6_9ecac087",
         "filename": "pySim/commands.py",
         "patchSetId": 2
