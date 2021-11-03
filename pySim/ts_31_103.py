@@ -28,6 +28,7 @@ from pySim.tlv import *
 from pySim.ts_51_011 import EF_AD, EF_SMS, EF_SMSS, EF_SMSR, EF_SMSP
 from pySim.ts_31_102 import ADF_USIM, EF_FromPreferred
 import pySim.ts_102_221
+import pySim.ts_102_221_select
 from pySim.ts_102_221 import EF_ARR
 
 # Mapping between ISIM Service Number and its description
@@ -213,7 +214,7 @@ class ADF_ISIM(CardADF):
         self.shell_commands += [ADF_USIM.AddlShellCommands()]
 
     def decode_select_response(self, data_hex):
-        return pySim.ts_102_221.decode_select_response(data_hex)
+        return pySim.ts_102_221_select.decode_select_response(data_hex)
 
 # TS 31.103 Section 7.1
 sw_isim = {

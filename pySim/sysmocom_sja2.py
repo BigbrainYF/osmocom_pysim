@@ -22,6 +22,7 @@ from struct import pack, unpack
 from pySim.utils import *
 from pySim.filesystem import *
 from pySim.ts_102_221 import CardProfileUICC
+from pySim.ts_102_221_select import decode_select_response
 from pySim.construct import *
 from construct import *
 import pySim
@@ -154,7 +155,7 @@ class DF_SYSTEM(CardDF):
         self.add_files(files)
 
     def decode_select_response(self, resp_hex):
-        return pySim.ts_102_221.decode_select_response(resp_hex)
+        return pySim.ts_102_221_select.decode_select_response(resp_hex)
 
 class EF_USIM_SQN(TransparentEF):
     def __init__(self, fid='af30', name='EF.USIM_SQN'):
