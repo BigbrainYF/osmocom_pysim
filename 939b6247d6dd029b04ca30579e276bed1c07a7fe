@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d19118d_b375262f",
+        "filename": "pySim-shell.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-11-03T14:38:10Z",
+      "side": 1,
+      "message": "lines don\u0027t end with \";\" in python",
+      "range": {
+        "startLine": 85,
+        "startChar": 21,
+        "endLine": 85,
+        "endChar": 22
+      },
+      "revId": "939b6247d6dd029b04ca30579e276bed1c07a7fe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6e193857_b82eb1a2",
+        "filename": "pySim-shell.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-11-03T14:38:10Z",
+      "side": 1,
+      "message": "word repeated",
+      "range": {
+        "startLine": 109,
+        "startChar": 3,
+        "endLine": 109,
+        "endChar": 6
+      },
+      "revId": "939b6247d6dd029b04ca30579e276bed1c07a7fe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
