@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "e581cbd1_9798a8b7",
+        "filename": "pySim/commands.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-04T16:56:36Z",
+      "side": 1,
+      "message": "Are multi line exception strings even possible? I don\u0027t know, I have never seen any.",
+      "parentUuid": "b69a2b12_6686788d",
+      "revId": "d8728efb8127da1bb5dcf54dca8efd8fcd43e852",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fd686ad6_9ecac087",
         "filename": "pySim/commands.py",
         "patchSetId": 2
