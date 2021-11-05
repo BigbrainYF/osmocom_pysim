@@ -16,6 +16,24 @@
       "revId": "fe5354d106039607f53d631276b70f27ad660df2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "074add54_4c218338",
+        "filename": "pySim/commands.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-05T16:00:09Z",
+      "side": 1,
+      "message": "I have put it in utils. Its probably not the last time we need to sanitize a string",
+      "parentUuid": "c4241fc1_9af45e09",
+      "revId": "fe5354d106039607f53d631276b70f27ad660df2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
