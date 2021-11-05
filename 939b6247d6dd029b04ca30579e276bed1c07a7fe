@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "82ada3e3_e2789f42",
+        "filename": "pySim-shell.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-11-05T12:34:47Z",
+      "side": 1,
+      "message": "you can install flake8 and put something like this in your pre-commit hook:\n\n  flake8 --select E703 $(find -name \u0027*.py\u0027)\n\nit will test for this, e.g.:\n  ./test.py:15:74: E703 statement ends with a semicolon\n\n\nto add it to the linter that runs in gerrit, I\u0027ve created: https://osmocom.org/issues/5292",
+      "parentUuid": "e27180cc_cad21128",
+      "range": {
+        "startLine": 85,
+        "startChar": 21,
+        "endLine": 85,
+        "endChar": 22
+      },
+      "revId": "939b6247d6dd029b04ca30579e276bed1c07a7fe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6e193857_b82eb1a2",
         "filename": "pySim-shell.py",
         "patchSetId": 4
