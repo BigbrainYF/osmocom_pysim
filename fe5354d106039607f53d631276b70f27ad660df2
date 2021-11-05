@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c4241fc1_9af45e09",
+        "filename": "pySim/commands.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-11-05T12:12:20Z",
+      "side": 1,
+      "message": "cosmetics: this is used twice, maybe move it to a function and make this more readable?",
+      "revId": "fe5354d106039607f53d631276b70f27ad660df2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
