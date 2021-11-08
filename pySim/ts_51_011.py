@@ -974,8 +974,35 @@ def _decode_select_response(resp_hex):
 
     return ret
 
+def _match_witch_card(scc:SimCardCommands) -> bool:
+    """ Try to access MF via 2G APDUs (3GPP TS 11.11), if this works, the
+    card is considered a SIM card. This test will also succeed on UICC
+    cards that also have SIM card functionality for compatibility with
+    older MS
+    """
+    cla_byte_bak = scc.cla_byte
+    sel_ctrl_bak = scc.sel_ctrl
+    scc.reset_card()
+
+    scc.cla_byte = "a0"
+    scc.sel_ctrl = "0000"
+    rc = True
+    try:
+        scc.select_file('3f00')
+    except:
+        rc = False
+
+    scc.reset_card()
+    scc.cla_byte = cla_byte_bak
+    scc.sel_ctrl = sel_ctrl_bak
+    return rc
+
 class CardProfileSIM(CardProfile):
     def __init__(self):
         super().__init__('SIM', desc='GSM SIM Card', cla="a0", sel_ctrl="0000", files_in_mf=[DF_TELECOM(), DF_GSM()])
     def decode_select_response(self, data_hex:str) -> Any:
 	    return _decode_select_response(data_hex)
+
+    @staticmethod
+    def match_witch_card(scc:SimCardCommands) -> bool:
+	    return  _match_witch_card(scc)

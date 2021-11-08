@@ -1502,6 +1502,21 @@ class CardProfile(object):
         """
         return data_hex
 
+    @staticmethod
+    def match_witch_card(scc:SimCardCommands) -> bool:
+        """Check if the specific profile matches the card. This method is a
+        placeholder that is overloaded by specific dirived classes. The method
+        actively probes the card to make sure the profile class matches the
+        physical card. This usually also means that the card is reset during
+        the process, so this method must not be called at random times. It may
+        only be called on startup.
+
+        Args:
+            scc: SimCardCommands class
+        Returns:
+            match = True, no match = False
+        """
+        return False
 
 class CardModel(abc.ABC):
     """A specific card model, typically having some additional vendor-specific files. All
