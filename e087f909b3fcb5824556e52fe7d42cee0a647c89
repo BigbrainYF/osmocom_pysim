@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "614f583e_5699b5ec",
+        "filename": "pySim/gsm_r.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 256,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-10T12:28:18Z",
+      "side": 0,
+      "message": "There is no need anymore to define a decode_select_response here. In any case, we should probably consider to define a GSM-R profile class.\n\nAlso I woder: Which select response decoder is used when the GSM-R sim is a UICC?",
+      "revId": "e087f909b3fcb5824556e52fe7d42cee0a647c89",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
