@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ddb730c9_5a943fa0",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-10T12:47:32Z",
+      "side": 1,
+      "message": "https://cmd2.readthedocs.io/en/latest/api/cmd.html#cmd2.Cmd.do_eof",
+      "revId": "9764de202b2da25517b8da76dcfe0c34a295df70",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
