@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "aec873ba_7d241863",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-11-11T08:37:39Z",
+      "side": 1,
+      "message": "I guess the message should state this is only related to the \"export\" command and not some general problem.",
+      "revId": "6ce606d23bc4fd98db47957be02a8b3171c2cbcc",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2f466851_cf465479",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-11-11T08:37:39Z",
+      "side": 1,
+      "message": "This is flawed:\n* a record containing 0xfffff... is an existing record, and not the end of the file\n* it is perfectly legal to have records filled with ffff e.g. at position 5 and then records filled with valid data in records 6...25.  This is what happens if you delete phone book entries or SMS from a card.\n* end of the file can implicitly only be  detected by reading the first invalid record, which will return with a related status word.  You then know the last valid record number is one lower than the first failing one.",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 1
+      },
+      "revId": "6ce606d23bc4fd98db47957be02a8b3171c2cbcc",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
