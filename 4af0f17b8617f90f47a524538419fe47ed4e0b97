@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "9fbc625c_3d80c336",
+        "filename": "pySim/profile.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-11-11T18:27:49Z",
+      "side": 1,
+      "message": "Ok, then it\u0027s not that simple, I stand corrected.\n\nI still think there should be more elegant ways than manually maintaining a list of those classes, but we can revisit that at a later point, and shouldn\u0027t postpone this patch for this.",
+      "parentUuid": "62a902c4_76040803",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 1
+      },
+      "revId": "4af0f17b8617f90f47a524538419fe47ed4e0b97",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5742bfb3_0793ed45",
         "filename": "pySim/ts_102_221.py",
         "patchSetId": 3
@@ -128,6 +152,24 @@
       "revId": "4af0f17b8617f90f47a524538419fe47ed4e0b97",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "06b9c35b_14035dae",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 977,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-11-11T18:27:49Z",
+      "side": 1,
+      "message": "sorry, but this argument doesn\u0027t hold up.  In this line of thinking, every method of every class would first be defined as a global/public function, and then called from the class.\n\nI would argue that in OO programming you want to avoid any global/public functions in general, and everything should be methods (normal, staticemthod, classmethod).  In reality you may need some functions, but unless there is a clear-cut use case for a non-OO function, the code should be a method.",
+      "parentUuid": "3b6065c0_53d17ac9",
+      "revId": "4af0f17b8617f90f47a524538419fe47ed4e0b97",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
