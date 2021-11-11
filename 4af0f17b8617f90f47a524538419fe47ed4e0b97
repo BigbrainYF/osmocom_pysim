@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "62a902c4_76040803",
+        "filename": "pySim/profile.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-11T11:43:58Z",
+      "side": 1,
+      "message": "I don\u0027t think that it is so simple. The order matches. With __subclasses__() we get a random order. Also it seems to return only classes directly inherited from CardProfile, but the CardProfileUICCSIM is inherited from CardProfileUICC and does not appear in the list.\n\nimport pySim.ts_102_221 did not work, but from pySim.ts_102_221 import * worked. However, if using __subclasses__() does not work its probably better to list the classes individually anyway.",
+      "parentUuid": "a6318ec2_c609167e",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 1
+      },
+      "revId": "4af0f17b8617f90f47a524538419fe47ed4e0b97",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5742bfb3_0793ed45",
         "filename": "pySim/ts_102_221.py",
         "patchSetId": 3
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "d365bcf8_36727dea",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 751,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-11T11:43:58Z",
+      "side": 1,
+      "message": "oops. I ment \"with\"",
+      "parentUuid": "5742bfb3_0793ed45",
+      "range": {
+        "startLine": 751,
+        "startChar": 8,
+        "endLine": 751,
+        "endChar": 24
+      },
+      "revId": "4af0f17b8617f90f47a524538419fe47ed4e0b97",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "67065844_8016715b",
         "filename": "pySim/ts_51_011.py",
         "patchSetId": 3
@@ -62,6 +110,24 @@
       "revId": "4af0f17b8617f90f47a524538419fe47ed4e0b97",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3b6065c0_53d17ac9",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 977,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-11T11:43:58Z",
+      "side": 1,
+      "message": "I thought that this would help to make the actual class more readable because it is shorter then.",
+      "parentUuid": "67065844_8016715b",
+      "revId": "4af0f17b8617f90f47a524538419fe47ed4e0b97",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
