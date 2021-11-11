@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a6318ec2_c609167e",
+        "filename": "pySim/profile.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-11-11T08:33:42Z",
+      "side": 1,
+      "message": "you can simply use CardProfile.__subclasses__() which returns a list of all derived classes of CardProfile.  This way it works automatically without having to manually maintain a list here.  You also don\u0027t even need to import the CardProfileUICC... but a simple \"import pySim.ts_102_221\" should be sufficient, as then the code is loaded and the subclass is known.",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 1
+      },
+      "revId": "4af0f17b8617f90f47a524538419fe47ed4e0b97",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5742bfb3_0793ed45",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 751,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-11-11T08:33:42Z",
+      "side": 1,
+      "message": "still no witches or witchcraft involved :)  I guess you meant \"which\"",
+      "range": {
+        "startLine": 751,
+        "startChar": 8,
+        "endLine": 751,
+        "endChar": 24
+      },
+      "revId": "4af0f17b8617f90f47a524538419fe47ed4e0b97",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "67065844_8016715b",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 977,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-11-11T08:33:42Z",
+      "side": 1,
+      "message": "why have this as a separate method outside of the class, only to wrap it into a @staticmethod below?  You could just move this completely inside the @staticmethod below.",
+      "revId": "4af0f17b8617f90f47a524538419fe47ed4e0b97",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}

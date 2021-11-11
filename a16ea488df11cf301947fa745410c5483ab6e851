@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a504b366_42de660f",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1509,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-11-11T08:33:42Z",
+      "side": 1,
+      "message": "which, not witch.  Halloween is over :P",
+      "range": {
+        "startLine": 1509,
+        "startChar": 8,
+        "endLine": 1509,
+        "endChar": 24
+      },
+      "revId": "a16ea488df11cf301947fa745410c5483ab6e851",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bb879197_2e7d8bb3",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1511,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-11-11T08:33:42Z",
+      "side": 1,
+      "message": "derived",
+      "range": {
+        "startLine": 1511,
+        "startChar": 51,
+        "endLine": 1511,
+        "endChar": 58
+      },
+      "revId": "a16ea488df11cf301947fa745410c5483ab6e851",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
