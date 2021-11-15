@@ -34,6 +34,7 @@ from pySim.ts_31_103 import EF_IST_map, EF_ISIM_ADF_map
 
 from pySim.commands import SimCardCommands
 from pySim.transport import init_reader, argparse_add_reader_args
+from pySim.exceptions import SwMatchError
 from pySim.cards import card_detect, SimCard, UsimCard, IsimCard
 from pySim.utils import h2b, swap_nibbles, rpad, dec_imsi, dec_iccid, dec_msisdn
 from pySim.utils import format_xplmn_w_act, dec_st
@@ -219,7 +220,19 @@ if __name__ == '__main__':
 
 	# Check whether we have th AID of USIM, if so select it by its AID
 	# EF.UST - File Id in ADF USIM : 6f38
-	data, sw = card.select_adf_by_aid(adf="usim")
+	try:
+		sw = 0
+		if card._scc.cla_byte == "00":
+			data, sw = card.select_adf_by_aid(adf="usim")
+	except SwMatchError as e:
+		if e.sw_actual == "6a82":
+			# If we can't select the file because it does not exist, we just remain silent since it means
+			# that this card just does not have an USIM application installed, which is not an error.
+			pass
+		else:
+			print("ADF.USIM: Can't select application -- " + str(e))
+	except Exception as e:
+		print("ADF.USIM: Can't select application -- " + str(e))
 	if sw == '9000':
 		# Select USIM profile
 		usim_card = UsimCard(scc)
@@ -269,7 +282,18 @@ if __name__ == '__main__':
 			print("ePDGSelection: Can't read file -- " + str(e))
 
 	# Select ISIM application by its AID
-	data, sw = card.select_adf_by_aid(adf="isim")
+	try:
+		sw = 0
+		if card._scc.cla_byte == "00":
+			data, sw = card.select_adf_by_aid(adf="isim")
+	except SwMatchError as e:
+		if e.sw_actual == "6a82":
+			# (see comment above)
+			pass
+		else:
+			print("ADF.ISIM: Can't select application -- " + str(e))
+	except Exception as e:
+		print("ADF.ISIM: Can't select application -- " + str(e))
 	if sw == '9000':
 		# Select USIM profile
 		isim_card = IsimCard(scc)
