@@ -219,7 +219,11 @@ if __name__ == '__main__':
 
 	# Check whether we have th AID of USIM, if so select it by its AID
 	# EF.UST - File Id in ADF USIM : 6f38
-	data, sw = card.select_adf_by_aid(adf="usim")
+	try:
+		sw = 0
+		data, sw = card.select_adf_by_aid(adf="usim")
+	except Exception as e:
+		print("ADF.USIM: Can't select application -- " + str(e))
 	if sw == '9000':
 		# Select USIM profile
 		usim_card = UsimCard(scc)
@@ -269,7 +273,11 @@ if __name__ == '__main__':
 			print("ePDGSelection: Can't read file -- " + str(e))
 
 	# Select ISIM application by its AID
-	data, sw = card.select_adf_by_aid(adf="isim")
+	try:
+		sw = 0
+		data, sw = card.select_adf_by_aid(adf="isim")
+	except Exception as e:
+		print("ADF.ISIM: Can't select application -- " + str(e))
 	if sw == '9000':
 		# Select USIM profile
 		isim_card = IsimCard(scc)
