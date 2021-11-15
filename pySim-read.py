@@ -223,7 +223,8 @@ if __name__ == '__main__':
 		sw = 0
 		data, sw = card.select_adf_by_aid(adf="usim")
 	except Exception as e:
-		print("ADF.USIM: Can't select application -- " + str(e))
+		pass
+#		print("ADF.USIM: Can't select application -- " + str(e))
 	if sw == '9000':
 		# Select USIM profile
 		usim_card = UsimCard(scc)
@@ -277,7 +278,8 @@ if __name__ == '__main__':
 		sw = 0
 		data, sw = card.select_adf_by_aid(adf="isim")
 	except Exception as e:
-		print("ADF.ISIM: Can't select application -- " + str(e))
+		pass
+#		print("ADF.ISIM: Can't select application -- " + str(e))
 	if sw == '9000':
 		# Select USIM profile
 		isim_card = IsimCard(scc)
