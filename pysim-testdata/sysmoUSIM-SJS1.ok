@@ -140,5 +140,6 @@ USIM Service Table: 9e6b1dfc67f6580000
 	Service 53 - Extension 8
 	Service 55 - MMS User Connectivity Parameters
 
+ADF.ISIM: Can't select application -- SW match failed! Expected 9000 and got 6a82.
 Done !
 
