@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0376728b_4cffa9ff",
+        "filename": "pySim-read.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-16T19:43:24Z",
+      "side": 0,
+      "message": "Why are you removing this invocation of select_adf_by_aid()?",
+      "revId": "2338363b5ef41be22234296bbf2bf48d873d9829",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
