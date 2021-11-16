@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "67e55b92_953621d9",
+        "filename": "pysim-testdata/fakemagicsim.ok",
+        "patchSetId": 9
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-16T19:47:47Z",
+      "side": 1,
+      "message": "Hmm, do we really want to have these warning/error messages printed for cards containing on USIM and/or ISUM apps? They might confuse the user. I mean, there is nothing wrong if let\u0027s say a SIM card is a pure SIM and has neither USIM nor ISIM apps.",
+      "revId": "812e9cf021cec2c9a60517eabc6b8ab0c20c3ebb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
