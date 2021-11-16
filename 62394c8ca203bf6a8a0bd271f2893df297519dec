@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "4caf314a_e7aea1f7",
+        "filename": "pySim-shell.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-16T14:54:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0e3471fb_95f5ee2d",
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4f813185_810982e7",
         "filename": "pySim/filesystem.py",
         "patchSetId": 5
@@ -42,6 +60,30 @@
     },
     {
       "key": {
+        "uuid": "017adb32_2c6bec72",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 1508,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-16T14:54:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f813185_810982e7",
+      "range": {
+        "startLine": 1508,
+        "startChar": 20,
+        "endLine": 1508,
+        "endChar": 66
+      },
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "750d56bf_9bed1617",
         "filename": "pySim/profile.py",
         "patchSetId": 5
@@ -56,6 +98,24 @@
       "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "97b8b5ae_790a1b1e",
+        "filename": "pySim/profile.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-16T14:54:57Z",
+      "side": 1,
+      "message": "Yes. You must first test for UICCSIM, then for UICC (without SIM) and the you can test for SIM. For example: When you test for SIM first, then you would e.g. recognize an UICCSIM as plain old SIM (which would even work, as they are compatible, but you would not be able to access its UICC features.)",
+      "parentUuid": "750d56bf_9bed1617",
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     },
     {
       "key": {
@@ -99,6 +159,48 @@
     },
     {
       "key": {
+        "uuid": "3dd237b1_c4d766cf",
+        "filename": "pySim/profile.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-16T14:54:57Z",
+      "side": 1,
+      "message": "My plan was to implement it with a staticmethod, but I ran into problems with circular imports. I have tried it now again. Thanks to all_subcluasses function you provided it is not necessary to import the subclasses, so I managed to get around the problems and it worked this time.",
+      "parentUuid": "e0c4565d_61e86712",
+      "range": {
+        "startLine": 32,
+        "startChar": 4,
+        "endLine": 32,
+        "endChar": 18
+      },
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f37c2af9_c2301144",
+        "filename": "pySim/profile.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-16T14:54:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b109758_19101491",
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2458e260_03aa4adc",
         "filename": "pySim/profile.py",
         "patchSetId": 5
@@ -113,6 +215,24 @@
       "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9aa07b77_f6c89950",
+        "filename": "pySim/profile.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-16T14:54:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2458e260_03aa4adc",
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     },
     {
       "key": {
@@ -139,6 +259,30 @@
     },
     {
       "key": {
+        "uuid": "5dac9bc9_ce6db2d3",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 631,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-16T14:54:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c344868b_b3b146c7",
+      "range": {
+        "startLine": 631,
+        "startChar": 4,
+        "endLine": 631,
+        "endChar": 14
+      },
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b135cd05_473d5252",
         "filename": "pySim/ts_102_221.py",
         "patchSetId": 5
@@ -153,6 +297,24 @@
       "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c0af1b20_6f87c4fc",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 746,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-16T14:54:57Z",
+      "side": 1,
+      "message": "There is a huge problem with tabs vs spaces in this project. Someone created parts with an editor that used 4 space wide tabs. I wonder if there is some tool like indent for python out there.",
+      "parentUuid": "b135cd05_473d5252",
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
