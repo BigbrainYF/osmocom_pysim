@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1386839e_ebb8f679",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-16T18:12:13Z",
+      "side": 1,
+      "message": "Missing type definition (not critical):\n\n  -\u003e str",
+      "revId": "2338363b5ef41be22234296bbf2bf48d873d9829",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6a677843_626f7b57",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-16T18:12:13Z",
+      "side": 1,
+      "message": "Same here:\n\n  -\u003e str",
+      "revId": "2338363b5ef41be22234296bbf2bf48d873d9829",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
