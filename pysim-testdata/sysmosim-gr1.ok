@@ -53,5 +53,7 @@ SIM Service Table: ff3fff0f0f0000030000
 	Service 57 - Multimedia Messaging Service (MMS)
 	Service 58 - Extension 8
 
+ADF.USIM: Can't select application -- SW match failed! Expected 9000 and got 6b00.
+ADF.ISIM: Can't select application -- SW match failed! Expected 9000 and got 6b00.
 Done !
 
