@@ -1,0 +1,158 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0e3471fb_95f5ee2d",
+        "filename": "pySim-shell.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-16T02:12:46Z",
+      "side": 1,
+      "message": "In terms of readability, this is a better approach:\n\n  if type(profile) in (CardProfileUICC, CardProfileUICCSIM):\n\nbut given that CardProfileUICCSIM is a child of CardProfileUICC, you better do:\n\n  if isinstance(profile, CardProfileUICC):\n\nwhich is the right way taking inheritance into account. See https://stackoverflow.com/questions/1549801/what-are-the-differences-between-type-and-isinstance.",
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4f813185_810982e7",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 1508,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-16T02:12:46Z",
+      "side": 1,
+      "message": "If I understand correctly, this is an *abstract* static method. In Python you should mark it as such using the \u0027@abc.abstractmethod\u0027, so it would be impossible to inherit this class without defining the child-specific implementation of this method. See examples below, e.g. CardModel.add_files(), which is an abstract class method.",
+      "range": {
+        "startLine": 1508,
+        "startChar": 20,
+        "endLine": 1508,
+        "endChar": 66
+      },
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "750d56bf_9bed1617",
+        "filename": "pySim/profile.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-16T02:12:46Z",
+      "side": 1,
+      "message": "So AFAIU, the order is important here. And this is why you\u0027re not using __subclasses__().",
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e0c4565d_61e86712",
+        "filename": "pySim/profile.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-16T02:12:46Z",
+      "side": 1,
+      "message": "I find it confusing that you create a new module called \u0027profile\u0027, which itself does not define class CardProfile, but provides some API for this class. Ideally, I would expect to see this API as a @classmethod of the CardProfile.\n\nIf we go for this, then we can do something like:\n\n  profile \u003d CardProfile.pick(scc)\n\nand it looks logical: CardProfile (being an abstract class) picks a suitable child for the given card. Indeed, we would have to use the __subclasses__(). The problem with sub-classes of sub-classes you mentioned can be solved by doing recursion:\n\n  def all_subclasses(cls):\n      return set(cls.__subclasses__()).union(\n          [s for c in cls.__subclasses__() for s in all_subclasses(c)])\n\nThe problem with specific ordering is more critical, because this is an implementation specific detail of Python; thus it may (actually does) vary from one version to another. You can solve it by assigning some kind of priority to all children of the CardProfile, so that would then allow you to sort() them.",
+      "range": {
+        "startLine": 32,
+        "startChar": 4,
+        "endLine": 32,
+        "endChar": 18
+      },
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5b109758_19101491",
+        "filename": "pySim/profile.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-16T02:12:46Z",
+      "side": 1,
+      "message": "Missing type definition for returned value:\n\n  -\u003e Optional[CardProfile]",
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2458e260_03aa4adc",
+        "filename": "pySim/profile.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-16T02:12:46Z",
+      "side": 1,
+      "message": "ws",
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c344868b_b3b146c7",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 631,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-16T02:12:46Z",
+      "side": 1,
+      "message": "So this is basically a copy of CardProfileSIM.match_with_card()?\nAlso, the only difference from _match_uicc() here seems to be the CTRL byte?\nYou need to generalize this somehow to avoid copy-paste...",
+      "range": {
+        "startLine": 631,
+        "startChar": 4,
+        "endLine": 631,
+        "endChar": 14
+      },
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b135cd05_473d5252",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 746,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-16T02:12:46Z",
+      "side": 1,
+      "message": "tabs vs spaces",
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}

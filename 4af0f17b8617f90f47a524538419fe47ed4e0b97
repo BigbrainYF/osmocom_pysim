@@ -188,6 +188,24 @@
       "revId": "4af0f17b8617f90f47a524538419fe47ed4e0b97",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "258b530b_6ff34f51",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 977,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-16T02:12:46Z",
+      "side": 1,
+      "message": "I agree with Harald here. This principle applies to functions: it\u0027s easier to read shorter ones doing one specific thing. But for classes... I don\u0027t think you win anything; rather loose in terms of the code structure.",
+      "parentUuid": "902e2ff1_799be135",
+      "revId": "4af0f17b8617f90f47a524538419fe47ed4e0b97",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
