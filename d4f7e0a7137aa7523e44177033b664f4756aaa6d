@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e93f7fb6_16505017",
+        "filename": "pySim/profile.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-16T17:38:50Z",
+      "side": 1,
+      "message": "I still don\u0027t like this code duplication. Both functions are basically doing the same thing: trying to select \u00273f00\u0027 using the given CLA/SEL bytes. I suggest to add a more generic method to CardProfile and call it e.g. try_select_3f00() or so. Then in child classes you could use it this way:\n\n  if self.try_select_3f00(): # will use self.cla and self.sel_ctrl\n\nor even this way in CardProfileUICCSIM:\n\n  if self.try_select_3f00() and self.try_select_3f00(sel_ctrl\u003d\u00270000\u0027):",
+      "range": {
+        "startLine": 52,
+        "startChar": 4,
+        "endLine": 52,
+        "endChar": 13
+      },
+      "revId": "d4f7e0a7137aa7523e44177033b664f4756aaa6d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2449f7f0_02901941",
+        "filename": "pySim/profile.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-16T17:38:50Z",
+      "side": 1,
+      "message": "Alternatively: key\u003dlambda cls: cls.order",
+      "range": {
+        "startLine": 154,
+        "startChar": 16,
+        "endLine": 154,
+        "endChar": 48
+      },
+      "revId": "d4f7e0a7137aa7523e44177033b664f4756aaa6d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "181e44fd_e379b98d",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 615,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2021-11-16T17:38:50Z",
+      "side": 1,
+      "message": "Cosmetic: class properties are usually upper case.",
+      "range": {
+        "startLine": 615,
+        "startChar": 4,
+        "endLine": 615,
+        "endChar": 9
+      },
+      "revId": "d4f7e0a7137aa7523e44177033b664f4756aaa6d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
