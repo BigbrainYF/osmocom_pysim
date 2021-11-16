@@ -315,6 +315,24 @@
       "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fdb8a85f_621bf913",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 746,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-11-16T14:59:52Z",
+      "side": 1,
+      "message": "python projects usually use spaces:\n\nhttps://www.python.org/dev/peps/pep-0008/#tabs-or-spaces\n\npysim is using pylint for linting, so you could add a patch that enables checking for proper indentation, similar to this patch: https://gerrit.osmocom.org/c/pysim/+/26123",
+      "parentUuid": "c0af1b20_6f87c4fc",
+      "revId": "62394c8ca203bf6a8a0bd271f2893df297519dec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
