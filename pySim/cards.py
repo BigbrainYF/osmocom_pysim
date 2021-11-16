@@ -278,13 +278,13 @@ class SimCard(object):
 			self._aids = []
 		return self._aids
 
-	def select_adf_by_aid(self, adf="usim"):
-		"""Select ADF.U/ISIM in the Card using its full AID"""
+	def _complete_aid(self, adf="usim"):
+		"""find the complete version of an ADF.U/ISIM AID"""
 		# Find full AID by partial AID:
 		if is_hex(adf):
 			for aid in self._aids:
 				if len(aid) >= len(adf) and adf == aid[0:len(adf)]:
-					return self._scc.select_adf(aid)
+					return aid
 		# Find full AID by application name:
 		elif adf in ["usim", "isim"]:
 			# First (known) halves of the U/ISIM AID
@@ -293,7 +293,14 @@ class SimCard(object):
 			aid_map["isim"] = "a0000000871004"
 			for aid in self._aids:
 				if aid_map[adf] in aid:
-					return self._scc.select_adf(aid)
+					return aid
+		return None
+
+	def select_adf_by_aid(self, adf="usim"):
+		"""Select ADF.U/ISIM in the Card using its full AID"""
+		aid = _complete_aid(self, adf="usim")
+		if aid:
+			return self._scc.select_adf(aid)
 		return (None, None)
 
 	def erase_binary(self, ef):
