@@ -16,6 +16,24 @@
       "revId": "812e9cf021cec2c9a60517eabc6b8ab0c20c3ebb",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5a237a5f_5973163b",
+        "filename": "pysim-testdata/fakemagicsim.ok",
+        "patchSetId": 9
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-11-17T20:17:20Z",
+      "side": 1,
+      "message": "indeed this is a bit odd.",
+      "parentUuid": "67e55b92_953621d9",
+      "revId": "812e9cf021cec2c9a60517eabc6b8ab0c20c3ebb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
