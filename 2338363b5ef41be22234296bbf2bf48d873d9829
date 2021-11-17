@@ -16,6 +16,24 @@
       "revId": "2338363b5ef41be22234296bbf2bf48d873d9829",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f228f312_f731ed53",
+        "filename": "pySim-read.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-11-17T20:16:05Z",
+      "side": 0,
+      "message": "I guess because it is selected alrady around line 271/275, and no other ADF is selected meanwhile.  Looks abit like an unrelated cleanup",
+      "parentUuid": "0376728b_4cffa9ff",
+      "revId": "2338363b5ef41be22234296bbf2bf48d873d9829",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
