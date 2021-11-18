@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f574af59_d1c61333",
+        "filename": "pySim-read.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2021-11-18T11:56:03Z",
+      "side": 1,
+      "message": "Maybe put this in a function, since the code block is almost the same twice?",
+      "revId": "0fd2681801d95144d36cb0cb1dbaccefb6069893",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
