@@ -34,6 +34,24 @@
       "revId": "2338363b5ef41be22234296bbf2bf48d873d9829",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5c5e5120_2fa5a213",
+        "filename": "pySim-read.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-18T09:39:54Z",
+      "side": 0,
+      "message": "Yes, this is indeed the case. It is already selected, so there is no need to select it again.",
+      "parentUuid": "f228f312_f731ed53",
+      "revId": "2338363b5ef41be22234296bbf2bf48d873d9829",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
