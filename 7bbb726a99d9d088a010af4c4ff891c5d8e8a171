@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6281d921_30c6761e",
+        "filename": "pySim-read.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-11-22T15:47:07Z",
+      "side": 1,
+      "message": "I think \u0027card\u0027 should be passed as an argument to the function and not rely on a global variable",
+      "revId": "7bbb726a99d9d088a010af4c4ff891c5d8e8a171",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
+    }
+  ]
+}
