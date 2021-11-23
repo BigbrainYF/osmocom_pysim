@@ -16,6 +16,24 @@
       "revId": "7bbb726a99d9d088a010af4c4ff891c5d8e8a171",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "32df0625_35ab2fee",
+        "filename": "pySim-read.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2021-11-23T10:39:03Z",
+      "side": 1,
+      "message": "Sorry for the bike shedding, but I agree. Doesn\u0027t it make sense to have this as a method on the Card class and then call card.select_app()?",
+      "parentUuid": "6281d921_30c6761e",
+      "revId": "7bbb726a99d9d088a010af4c4ff891c5d8e8a171",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
