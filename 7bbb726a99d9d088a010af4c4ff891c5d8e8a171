@@ -34,6 +34,24 @@
       "revId": "7bbb726a99d9d088a010af4c4ff891c5d8e8a171",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c8e343da_0ac77d27",
+        "filename": "pySim-read.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2021-11-23T10:45:28Z",
+      "side": 1,
+      "message": "method on card class likely makes even more sense, yes.",
+      "parentUuid": "32df0625_35ab2fee",
+      "revId": "7bbb726a99d9d088a010af4c4ff891c5d8e8a171",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": true
     }
   ]
 }
