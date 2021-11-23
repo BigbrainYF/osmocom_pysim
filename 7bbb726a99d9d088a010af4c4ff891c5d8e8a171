@@ -52,6 +52,24 @@
       "revId": "7bbb726a99d9d088a010af4c4ff891c5d8e8a171",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9f101370_707821c6",
+        "filename": "pySim-read.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2021-11-23T17:41:19Z",
+      "side": 1,
+      "message": "I don\u0027t get why this even works without card as parameter. This is now fixed.\n\nI won\u0027t put this into the card class, the card class is already a kitchen sink for a lot of stuff. Also this function contains print statements which are tuned to this program.",
+      "parentUuid": "c8e343da_0ac77d27",
+      "revId": "7bbb726a99d9d088a010af4c4ff891c5d8e8a171",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
+      "unresolved": false
     }
   ]
 }
