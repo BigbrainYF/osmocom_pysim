@@ -16,6 +16,24 @@
       "message": "ha, I just did exactly the same in https://gerrit.osmocom.org/c/pysim/+/26961 with the difference that I\u0027m printing those situations as error.  I guess we should print it only as an error if the AID was listed in EF.DIR but not if it was a random probe.",
       "revId": "da57ef15290a359ee40d71b9de3024af8bd20658",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b911f43_39306dae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-01-21T11:14:41Z",
+      "side": 1,
+      "message": "nevermind, the ADF selectin is only done for those not listed in EF.DIR, so your patch is more correct.",
+      "parentUuid": "09b4ba72_c88a25cf",
+      "revId": "da57ef15290a359ee40d71b9de3024af8bd20658",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
