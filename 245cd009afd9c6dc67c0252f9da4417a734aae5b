@@ -16,6 +16,24 @@
       "message": "As can be seen from https://jenkins.osmocom.org/jenkins/job/gerrit-pysim/1653/a1\u003ddefault,a2\u003ddefault,a3\u003ddefault,a4\u003ddefault,label\u003dsimtester/console, you also need to update DecTestCase.testDecAct_allSet() in tests/test_utils.py. Just add the missing entry to the array.",
       "revId": "245cd009afd9c6dc67c0252f9da4417a734aae5b",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e6c6a828_2245d1a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000218
+      },
+      "writtenOn": "2022-01-21T21:34:09Z",
+      "side": 1,
+      "message": "thanks for pointing me to this file. I now also added an additional test for NG-RAN only.",
+      "parentUuid": "6060a072_c22f2601",
+      "revId": "245cd009afd9c6dc67c0252f9da4417a734aae5b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
