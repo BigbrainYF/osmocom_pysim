@@ -1113,10 +1113,13 @@ class RuntimeState(object):
         # Some card applications may not be registered in EF.DIR, we will actively
         # probe for those applications
         for f in set(apps_profile) - set(apps_taken):
-            data, sw = self.card.select_adf_by_aid(f.aid)
-            if sw == "9000":
-                print(" %s: %s" % (f.name, f.aid))
-                apps_taken.append(f)
+            try:
+                data, sw = self.card.select_adf_by_aid(f.aid)
+                if sw == "9000":
+                    print(" %s: %s" % (f.name, f.aid))
+                    apps_taken.append(f)
+            except SwMatchError as e:
+                print(" ERROR: %s: %s: Unable to select: %s" % (f.name, f.aid, e))
 
         return apps_taken
 
