@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "45ef6d20_f497cbe7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000218
+      },
+      "writtenOn": "2022-01-21T11:17:18Z",
+      "side": 1,
+      "message": "fixed both issues in the patchset2",
+      "revId": "15d3ad5a32a5dfedd168259bb4c9ca0f75d5358c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
