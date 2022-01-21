@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6060a072_c22f2601",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-01-21T12:10:55Z",
+      "side": 1,
+      "message": "As can be seen from https://jenkins.osmocom.org/jenkins/job/gerrit-pysim/1653/a1\u003ddefault,a2\u003ddefault,a3\u003ddefault,a4\u003ddefault,label\u003dsimtester/console, you also need to update DecTestCase.testDecAct_allSet() in tests/test_utils.py. Just add the missing entry to the array.",
+      "revId": "245cd009afd9c6dc67c0252f9da4417a734aae5b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
