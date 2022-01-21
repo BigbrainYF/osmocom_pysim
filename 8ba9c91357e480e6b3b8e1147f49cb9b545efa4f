@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "50c159e6_b7ed9473",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-01-21T11:00:22Z",
+      "side": 1,
+      "message": "Duplicate of https://gerrit.osmocom.org/c/pysim/+/26958.",
+      "revId": "8ba9c91357e480e6b3b8e1147f49cb9b545efa4f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
