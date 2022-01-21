@@ -51,6 +51,24 @@
       "parentUuid": "1eefa012_e0025998",
       "revId": "006c17b0cc377c78c5385b4183195a3fb61defac",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "50d2f09a_a6e20a30",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-01-21T11:44:04Z",
+      "side": 1,
+      "message": "You can do the following:\n\n * In Gerrit UI: Abandon 26957 (use a button on the top right corner).\n * In your local repository, merge both patches into a single one:\n  * git reset --soft HEAD^\n  * git commit --amend --no-edit\n  * git push gerrit HEAD:refs/for/master",
+      "parentUuid": "5856a016_32236b7a",
+      "revId": "006c17b0cc377c78c5385b4183195a3fb61defac",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
