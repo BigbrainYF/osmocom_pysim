@@ -16,6 +16,23 @@
       "message": "fixed both issues in the patchset2",
       "revId": "15d3ad5a32a5dfedd168259bb4c9ca0f75d5358c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d823ecb0_7621c569",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000218
+      },
+      "writtenOn": "2022-01-31T11:34:05Z",
+      "side": 1,
+      "message": "is this an desirable feature? if yes how do we continue, is there anything i should change?\ni was in need of such a functionality, however if it is not wanted by the majority here i keep it in a private fork.",
+      "revId": "15d3ad5a32a5dfedd168259bb4c9ca0f75d5358c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
