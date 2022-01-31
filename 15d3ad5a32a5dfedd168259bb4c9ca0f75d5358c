@@ -33,6 +33,24 @@
       "message": "is this an desirable feature? if yes how do we continue, is there anything i should change?\ni was in need of such a functionality, however if it is not wanted by the majority here i keep it in a private fork.",
       "revId": "15d3ad5a32a5dfedd168259bb4c9ca0f75d5358c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ca63816_8861c967",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-01-31T11:41:26Z",
+      "side": 1,
+      "message": "I don\u0027t use pySim that often, so I don\u0027t have a strong opinion here. Not sure why would one need to change the PLMN part but keep the rest unchanged? I guess you\u0027re brute-forcing some hard-coded MNC/MNC lists in order to unlock some functionality in the UE? Let\u0027s see what the others think.",
+      "parentUuid": "d823ecb0_7621c569",
+      "revId": "15d3ad5a32a5dfedd168259bb4c9ca0f75d5358c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
