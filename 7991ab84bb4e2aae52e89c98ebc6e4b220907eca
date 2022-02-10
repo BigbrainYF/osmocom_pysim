@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "554738c8_5bb690fb",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 536,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-10T13:36:22Z",
+      "side": 1,
+      "message": "This looks wrong. Should be:\n\n  Tuple[int, int]\n\n(make sure that you have Tuple imported from typing)",
+      "range": {
+        "startLine": 536,
+        "startChar": 53,
+        "endLine": 536,
+        "endChar": 63
+      },
+      "revId": "7991ab84bb4e2aae52e89c98ebc6e4b220907eca",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
