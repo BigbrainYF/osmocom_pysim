@@ -1,0 +1,78 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "381ed79c_cb60b550",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-10T13:22:56Z",
+      "side": 1,
+      "message": "CR-1 due to non-existing \u0027++\u0027 operator.",
+      "revId": "6d20a3bb5c3e08f6894957802c6a8b13e9593597",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd3716c5_a707e707",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 479,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-10T13:22:56Z",
+      "side": 1,
+      "message": "Missing type hint:\n\n  -\u003e list",
+      "revId": "6d20a3bb5c3e08f6894957802c6a8b13e9593597",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0930b7e7_ca64a633",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 486,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-10T13:22:56Z",
+      "side": 1,
+      "message": "Missing type hint:\n\n  -\u003e bytes",
+      "revId": "6d20a3bb5c3e08f6894957802c6a8b13e9593597",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "acfaf1d3_640866c6",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 489,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-10T13:22:56Z",
+      "side": 1,
+      "message": "Looks like you meant \u0027+\u003d\u0027 here? This could be done simpler:\n\n  encoded \u003d [self.children.encode(e) for e in self.decoded]\n  return b\u0027\u0027.join(encoded)",
+      "range": {
+        "startLine": 489,
+        "startChar": 16,
+        "endLine": 489,
+        "endChar": 18
+      },
+      "revId": "6d20a3bb5c3e08f6894957802c6a8b13e9593597",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
