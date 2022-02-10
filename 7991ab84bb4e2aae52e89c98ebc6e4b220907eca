@@ -46,6 +46,30 @@
       },
       "revId": "7991ab84bb4e2aae52e89c98ebc6e4b220907eca",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cfcf1ab5_5ec191e6",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 536,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-10T14:59:34Z",
+      "side": 1,
+      "message": "At least mypy is not happy about this:\n\n  test.py:1: error: Syntax error in type annotation\n  test.py:1: note: Suggestion: Use Tuple[T1, ..., Tn] instead of (T1, ..., Tn)\n  Found 1 error in 1 file (checked 1 source file)\n\nSo I think yes. pylint does not complain though.",
+      "parentUuid": "b078df5f_bd31840c",
+      "range": {
+        "startLine": 536,
+        "startChar": 53,
+        "endLine": 536,
+        "endChar": 63
+      },
+      "revId": "7991ab84bb4e2aae52e89c98ebc6e4b220907eca",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
