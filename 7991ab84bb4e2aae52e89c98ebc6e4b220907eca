@@ -22,6 +22,30 @@
       },
       "revId": "7991ab84bb4e2aae52e89c98ebc6e4b220907eca",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b078df5f_bd31840c",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 536,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-02-10T13:52:51Z",
+      "side": 1,
+      "message": "I just copid this from ts_51_001.EF_ServiceTable._bit_byte_offset_for_service - I guess it\u0027s wrong there, too?",
+      "parentUuid": "554738c8_5bb690fb",
+      "range": {
+        "startLine": 536,
+        "startChar": 53,
+        "endLine": 536,
+        "endChar": 63
+      },
+      "revId": "7991ab84bb4e2aae52e89c98ebc6e4b220907eca",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
