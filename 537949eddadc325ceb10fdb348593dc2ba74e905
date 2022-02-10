@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "738c8c3d_3454501c",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1173,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-02-10T18:31:32Z",
+      "side": 1,
+      "message": "I\u0027m addressing those in a later commit as I\u0027ve meanwhile re-formatted the entire code base.",
+      "parentUuid": "e7a96607_60e117bb",
+      "range": {
+        "startLine": 1173,
+        "startChar": 33,
+        "endLine": 1173,
+        "endChar": 64
+      },
+      "revId": "537949eddadc325ceb10fdb348593dc2ba74e905",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f1622905_d34979ec",
         "filename": "pySim/utils.py",
         "patchSetId": 1
