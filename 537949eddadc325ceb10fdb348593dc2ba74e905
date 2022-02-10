@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e7a96607_60e117bb",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1173,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-10T16:39:35Z",
+      "side": 1,
+      "message": "Optional[str], Optional[int] respectively.",
+      "range": {
+        "startLine": 1173,
+        "startChar": 33,
+        "endLine": 1173,
+        "endChar": 64
+      },
+      "revId": "537949eddadc325ceb10fdb348593dc2ba74e905",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1622905_d34979ec",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1292,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-10T16:39:35Z",
+      "side": 1,
+      "message": "Optional[str]",
+      "range": {
+        "startLine": 1292,
+        "startChar": 38,
+        "endLine": 1292,
+        "endChar": 41
+      },
+      "revId": "537949eddadc325ceb10fdb348593dc2ba74e905",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e054aa3_b0a7a05f",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1403,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-10T16:39:35Z",
+      "side": 1,
+      "message": "Optional[str]",
+      "range": {
+        "startLine": 1403,
+        "startChar": 38,
+        "endLine": 1403,
+        "endChar": 41
+      },
+      "revId": "537949eddadc325ceb10fdb348593dc2ba74e905",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
