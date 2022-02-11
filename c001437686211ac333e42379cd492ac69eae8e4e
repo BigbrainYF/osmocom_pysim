@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7431ad0b_711e5333",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-11T07:18:31Z",
+      "side": 1,
+      "message": "So pylint complains that this variable is undefined:\n\n  pySim/ts_102_221.py:512:63: E0602: Undefined variable \u0027ApplicationLabel\u0027 (undefined-variable)\n\nAnd this is the sad side of using sub-classes in Python. For some reason, referencing them in lists and tuples does not work, I also faced this kind of an error while working with pycrate. Perhaps because tuples and lists are evaluated in some other scope?",
+      "range": {
+        "startLine": 512,
+        "startChar": 63,
+        "endLine": 512,
+        "endChar": 79
+      },
+      "revId": "c001437686211ac333e42379cd492ac69eae8e4e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
