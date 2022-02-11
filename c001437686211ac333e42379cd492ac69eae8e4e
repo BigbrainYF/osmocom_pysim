@@ -22,6 +22,30 @@
       },
       "revId": "c001437686211ac333e42379cd492ac69eae8e4e",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6758db7c_7f1cdea0",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-02-11T11:45:27Z",
+      "side": 1,
+      "message": "the code actually works as expected, it is just pylint that complains about it.",
+      "parentUuid": "7431ad0b_711e5333",
+      "range": {
+        "startLine": 512,
+        "startChar": 63,
+        "endLine": 512,
+        "endChar": 79
+      },
+      "revId": "c001437686211ac333e42379cd492ac69eae8e4e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
