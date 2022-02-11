@@ -794,7 +794,7 @@ class CardProfileUICC(CardProfile):
         """ETSI TS 102 221 Section 11.1.1.3"""
         t = FcpTemplate()
         t.from_tlv(h2b(resp_hex))
-        return t.to_dict()
+        return flatten_dict_lists(t.to_dict())
 
     @staticmethod
     def match_with_card(scc: SimCardCommands) -> bool:
