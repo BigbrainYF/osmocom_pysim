@@ -46,6 +46,30 @@
       },
       "revId": "c001437686211ac333e42379cd492ac69eae8e4e",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "19633b3f_a7ed3f42",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-11T11:56:38Z",
+      "side": 1,
+      "message": "Good to know it works when passed to the metaclass (or whatever it\u0027s called).\nThen adding a special comment should do the trick (untested):\n\n  class ApplicationTemplate(BER_TLV_IE, tag\u003d0x61, \u0027# pylint: disable\u003dE0602\u0027\n                            nested\u003d[ ... ])",
+      "parentUuid": "6758db7c_7f1cdea0",
+      "range": {
+        "startLine": 512,
+        "startChar": 63,
+        "endLine": 512,
+        "endChar": 79
+      },
+      "revId": "c001437686211ac333e42379cd492ac69eae8e4e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
