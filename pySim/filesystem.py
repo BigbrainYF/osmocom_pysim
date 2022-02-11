@@ -372,6 +372,9 @@ class CardMF(CardDF):
         install specific decoding.
         """
 
+        if data_hex == None or data_hex == '':
+            return data_hex
+
         profile = self.get_profile()
 
         if profile:
