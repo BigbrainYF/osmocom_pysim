@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dde8b947_542a97f7",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 375,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-13T17:42:57Z",
+      "side": 1,
+      "message": "Use \u0027is\u0027 when comparing against None. But wait, how can it be None if it\u0027s declared as \u0027str\u0027 above (not \u0027Optional[str]\u0027)? In any case, you can simply do:\n\n  if not data_hex:\n    return data_hex",
+      "range": {
+        "startLine": 375,
+        "startChar": 20,
+        "endLine": 375,
+        "endChar": 22
+      },
+      "revId": "62436719ec5a7a181e880230393f3e9e807358bf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
