@@ -16,6 +16,24 @@
       "message": "Makes sense to turn these comments into proper docstrings (in a separate patch).",
       "revId": "137ee78727cc291ae47a153b92088aaf7ca1cc53",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59c43bae_57223c3f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-02-13T23:52:29Z",
+      "side": 1,
+      "message": "I intentionally have those comments not in docstrings. Those are spec references, and not documentation that should end up in the user manual.",
+      "parentUuid": "003f7298_0e86dcf1",
+      "revId": "137ee78727cc291ae47a153b92088aaf7ca1cc53",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
