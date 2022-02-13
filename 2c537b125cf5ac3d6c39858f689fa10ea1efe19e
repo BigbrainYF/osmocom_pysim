@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ed6e3ff_92c1f42e",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-13T17:50:57Z",
+      "side": 0,
+      "message": "Is there a reason why you moving this bidict from here?",
+      "revId": "2c537b125cf5ac3d6c39858f689fa10ea1efe19e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
