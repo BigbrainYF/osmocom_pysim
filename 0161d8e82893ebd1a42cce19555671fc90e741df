@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4f1b2e72_bece50ad",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-13T17:56:58Z",
+      "side": 1,
+      "message": "Optional[CardFileService]",
+      "range": {
+        "startLine": 61,
+        "startChar": 26,
+        "endLine": 61,
+        "endChar": 41
+      },
+      "revId": "0161d8e82893ebd1a42cce19555671fc90e741df",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "96c875b9_bb954388",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-13T17:56:58Z",
+      "side": 1,
+      "message": "No need for ternary operator, \u0027in\u0027 alone returns True/False.",
+      "range": {
+        "startLine": 223,
+        "startChar": 27,
+        "endLine": 223,
+        "endChar": 51
+      },
+      "revId": "0161d8e82893ebd1a42cce19555671fc90e741df",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
