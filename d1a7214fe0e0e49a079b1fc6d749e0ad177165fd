@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f930a682_c5565bfa",
+        "filename": "pySim/construct.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-13T17:36:11Z",
+      "side": 1,
+      "message": "I would use NotImplementedError here.",
+      "range": {
+        "startLine": 208,
+        "startChar": 18,
+        "endLine": 208,
+        "endChar": 30
+      },
+      "revId": "d1a7214fe0e0e49a079b1fc6d749e0ad177165fd",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
