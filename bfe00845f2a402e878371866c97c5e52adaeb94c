@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a717c158_85e85438",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-13T18:21:33Z",
+      "side": 1,
+      "message": "No need for list comprehension here, just do:\n\n  return list(self.applications.values())",
+      "revId": "bfe00845f2a402e878371866c97c5e52adaeb94c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
