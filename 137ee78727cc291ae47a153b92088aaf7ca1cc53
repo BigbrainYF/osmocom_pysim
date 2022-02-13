@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "003f7298_0e86dcf1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-02-13T18:11:05Z",
+      "side": 1,
+      "message": "Makes sense to turn these comments into proper docstrings (in a separate patch).",
+      "revId": "137ee78727cc291ae47a153b92088aaf7ca1cc53",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
