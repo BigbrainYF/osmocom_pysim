@@ -176,13 +176,59 @@ class EF_UICCIARI(LinFixedEF):
 
 # TS 31.103 Section 4.2.18
 class EF_IMSConfigData(BerTlvEF):
+    def ImsConfigDataEncoding(BER_TLV_IE, tag=0x80):
+        _construct = HexAdapter(Bytes(1))
+    def ImsConfigData(BER_TLV_IE, tag=0x81):
+        _construct = GreedyString
+    def ImsConfigDataCollection(TLV_IE_Collection, neted=[ImsConfigDataEncoding, ImsConfigData]):
+        pass
     def __init__(self, fid='6ff8', sfid=None, name='EF.IMSConfigData', desc='IMS Configuration Data', **kwargs):
         super().__init__(fid=fid, sfid=sfid, name=name, desc=desc, **kwargs)
+        self._tlv = EF_IMSConfigData.ImsConfigDataCollection
 
 # TS 31.103 Section 4.2.19
 class EF_XCAPConfigData(BerTlvEF):
+    def Access(BER_TLV_IE, tag=0x81):
+        pass
+    def ApplicationName(BER_TLV_IE, tag=0x82):
+        pass
+    def ProviderID(BER_TLV_IE, tag=0x83):
+        pass
+    def URI(BER_TLV_IE, tag=0x84):
+        pass
+    def XcapAuthenticationUserName(BER_TLV_IE, tag=0x85):
+        pass
+    def XcapAuthenticationPassword(BER_TLV_IE, tag=0x86):
+        pass
+    def XcapAuthenticationType(BER_TLV_IE, tag=0x87):
+        pass
+    def AddressType(BER_TLV_IE, tag=0x88):
+        pass
+    def Address(BER_TLV_IE, tag=0x89):
+        pass
+    def PDPAuthenticationType(BER_TLV_IE, tag=0x8a):
+        pass
+    def PDPAuthenticationName(BER_TLV_IE, tag=0x8b):
+        pass
+    def PDPAuthenticationSecret(BER_TLV_IE, tag=0x8c):
+        pass
+
+    def AccessForXCAP(BER_TLV_IE, tag=0x81):
+        pass
+    def NumberOfXcapConnParPolicy(BER_TLV_IE, tag=0x82):
+        _construct = Int8ub
+    def XcapConnParamsPolicyPart(BER_TLV_IE, tag=0xa1, nested=[Access, ApplicationName, ProviderID, URI,
+                                 XcapAuthenticationUserName, XcapAuthenticationPassword,
+                                 XcapAuthenticationType, AddressType, Address, PDPAuthenticationType,
+                                 PDPAuthenticationName, PDPAuthenticationSecret]):
+        pass
+    def XcapConnParamsPolicy(BER_TLV_IE, tag=0xa0, nested=[AccessForXCAP, NumberOfXcapConnParPolicy, XcapConnParamsPolicyPart]):
+        pass
+    def XcapConnParamsPolicyDO(BER_TLV_IE, tag=0x80, nested=[XcapConnParamsPolicy]):
+        pass
     def __init__(self, fid='6ffc', sfid=None, name='EF.XCAPConfigData', desc='XCAP Configuration Data', **kwargs):
         super().__init__(fid=fid, sfid=sfid, name=name, desc=desc, **kwargs)
+        self._tlv = EF_XCAPConfigData.XcapConnParamsPolicy
 
 # TS 31.103 Section 4.2.20
 class EF_WebRTCURI(TransparentEF):
@@ -195,9 +241,16 @@ class EF_WebRTCURI(TransparentEF):
 
 # TS 31.103 Section 4.2.21
 class EF_MuDMiDConfigData(BerTlvEF):
+    def MudMidConfigDataEncoding(BER_TLV_IE, tag=0x80):
+        _construct = HexAdapter(Bytes(1))
+    def MudMidConfigData(BER_TLV_IE, tag=0x81):
+        _construct = GreedyString
+    def MudMidConfigDataCollection(TLV_IE_Collection, neted=[MudMidConfigDataEncoding, MudMidConfigData]):
+        pass
     def __init__(self, fid='6ffe', sfid=None, name='EF.MuDMiDConfigData',
                  desc='MuD and MiD Configuration Data', **kwargs):
         super().__init__(fid=fid, sfid=sfid, name=name, desc=desc, **kwargs)
+        self._tlv = EF_MuDMiDConfigData.MudMidConfigDataCollection
 
 
 class ADF_ISIM(CardADF):
