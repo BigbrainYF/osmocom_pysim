@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc0a36c3_14fbe2ae",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 892,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-02-25T14:44:00Z",
+      "side": 1,
+      "message": "typo!",
+      "range": {
+        "startLine": 892,
+        "startChar": 47,
+        "endLine": 892,
+        "endChar": 54
+      },
+      "revId": "da36bc75ab99d360584f4de3b85c03fbbdfcb2e9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
