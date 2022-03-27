@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "441313f5_c2f3ffba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000220
+      },
+      "writtenOn": "2022-03-27T06:50:12Z",
+      "side": 1,
+      "message": "I suspect that the sysmoISIM-SJA2 in the testbed has an EF.DOMAIN file that is something other than \"Not available\", but I don\u0027t have access to see what\u0027s in it.",
+      "revId": "83d95abf6a104b47163844105ef99e9fb8fe7836",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
