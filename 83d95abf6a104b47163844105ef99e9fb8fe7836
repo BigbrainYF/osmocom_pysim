@@ -16,6 +16,24 @@
       "message": "I suspect that the sysmoISIM-SJA2 in the testbed has an EF.DOMAIN file that is something other than \"Not available\", but I don\u0027t have access to see what\u0027s in it.",
       "revId": "83d95abf6a104b47163844105ef99e9fb8fe7836",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21b5496f_9b18cff0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-03-27T10:35:30Z",
+      "side": 1,
+      "message": "The actual error from the log file is\n\n************* Module pySim.ts_31_102\npySim/ts_31_102.py:621:100: E0601: Using variable \u0027sw\u0027 before assignment (used-before-assignment)\n\nSo it appears that the most recent pylint is detecting a false positive here.  I\u0027m tryng to fix this in https://gerrit.osmocom.org/c/pysim/+/27576 and we can rebase your patch afterwards.",
+      "parentUuid": "441313f5_c2f3ffba",
+      "revId": "83d95abf6a104b47163844105ef99e9fb8fe7836",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
