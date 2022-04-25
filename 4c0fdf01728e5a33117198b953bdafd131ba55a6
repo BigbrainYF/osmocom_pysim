@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2300b69f_ca3ec794",
+        "filename": "pySim/transport/pcsc.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-04-25T14:59:03Z",
+      "side": 1,
+      "message": "language-wise \"No reader found for number X\" would make more sense, IMHO.",
+      "range": {
+        "startLine": 37,
+        "startChar": 47,
+        "endLine": 37,
+        "endChar": 51
+      },
+      "revId": "4c0fdf01728e5a33117198b953bdafd131ba55a6",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
