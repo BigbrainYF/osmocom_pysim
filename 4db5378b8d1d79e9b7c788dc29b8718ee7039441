@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "93276a0d_b95df8cc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-04-28T06:14:08Z",
+      "side": 1,
+      "message": "@dexter: is this patch still needed? if yes, please update. If not, please abandon.",
+      "revId": "4db5378b8d1d79e9b7c788dc29b8718ee7039441",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
