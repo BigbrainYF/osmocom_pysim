@@ -16,6 +16,24 @@
       "message": "the question now is: does this break on SJA2 cards, or do we need a card-specific workaround?",
       "revId": "8de4d2b85afadd7d6baa45c6669b264adbb0a2fe",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc9934cf_00ba407e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-05-06T08:40:04Z",
+      "side": 1,
+      "message": "I tested it on one of them, they accept the full command. (I did not test what they do if there is a conflict between the file size and the number of records, but AIU pysim won\u0027t produce such ambiguous requests anyway).",
+      "parentUuid": "8a285916_67f6f930",
+      "revId": "8de4d2b85afadd7d6baa45c6669b264adbb0a2fe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
