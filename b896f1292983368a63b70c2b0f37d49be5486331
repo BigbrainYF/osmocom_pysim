@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4f6444e7_c5dc7b71",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-05-19T19:54:05Z",
+      "side": 1,
+      "message": "I think in python you don\u0027t usually put parenthesis around a single condition in an if statement, see \"if new \u003d\u003d True:\" above.",
+      "revId": "b896f1292983368a63b70c2b0f37d49be5486331",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "684a6018_275b38cd",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-05-19T19:54:05Z",
+      "side": 1,
+      "message": "same here. \"if data:\" should do the trick.",
+      "revId": "b896f1292983368a63b70c2b0f37d49be5486331",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
