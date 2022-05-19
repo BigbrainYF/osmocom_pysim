@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc60b04a_1f786cdb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-05-19T19:50:23Z",
+      "side": 1,
+      "message": "I think the more pythonic way would be **kwargs instead of passing a custom dict? But then, I\u0027m not a native Python speaker.",
+      "revId": "55205e2e6a332bdbc1aae4b8b50420d871b34140",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
