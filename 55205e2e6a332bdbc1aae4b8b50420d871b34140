@@ -16,6 +16,29 @@
       "message": "I think the more pythonic way would be **kwargs instead of passing a custom dict? But then, I\u0027m not a native Python speaker.",
       "revId": "55205e2e6a332bdbc1aae4b8b50420d871b34140",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "01699522_357c4ed3",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 464,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-05-20T08:51:06Z",
+      "side": 1,
+      "message": "Agreeing with Harald, \u0027**kwargs\u0027 would be a more Pytonic way. See:\nhttps://book.pythontips.com/en/latest/args_and_kwargs.html#usage-of-kwargs",
+      "range": {
+        "startLine": 464,
+        "startChar": 56,
+        "endLine": 464,
+        "endChar": 63
+      },
+      "revId": "55205e2e6a332bdbc1aae4b8b50420d871b34140",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
