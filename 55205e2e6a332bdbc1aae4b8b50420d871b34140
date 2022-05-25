@@ -18,6 +18,23 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2c3cdc4_cb42f2bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-05-25T13:22:53Z",
+      "side": 1,
+      "message": "ok, please rework with **kwargs, marking as -1 until then.",
+      "revId": "55205e2e6a332bdbc1aae4b8b50420d871b34140",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "01699522_357c4ed3",
