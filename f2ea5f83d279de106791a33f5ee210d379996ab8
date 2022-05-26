@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "750ca161_b9e8a458",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 679,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-05-26T20:18:09Z",
+      "side": 1,
+      "message": "Does pySim-shell support multi-line comments in a script file? If so, I would do:\n\n  try:\n    ...\n  except e:\n    ...\n    import traceback\n    print(\"\u0027\u0027\u0027\")\n    print(traceback.format_exc())\n    print(\"\u0027\u0027\u0027\")",
+      "revId": "f2ea5f83d279de106791a33f5ee210d379996ab8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
