@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9bf39c23_9cd317b8",
+        "filename": "pySim/construct.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-05-26T19:39:11Z",
+      "side": 1,
+      "message": "This looks weird to me, because \u0027length\u0027 would always be equal to \u0027self.minlen\u0027:\n\n  test(len\u003d0, min\u003d10) \u003d\u003d 0 + (10 - 0) \u003d\u003d 10\n  test(len\u003d1, min\u003d10) \u003d\u003d 1 + (10 - 1) \u003d\u003d 10\n  test(len\u003d5, min\u003d10) \u003d\u003d 5 + (10 - 5) \u003d\u003d 10\n  test(len\u003d7, min\u003d10) \u003d\u003d 7 + (10 - 7) \u003d\u003d 10\n  test(len\u003d9, min\u003d10) \u003d\u003d 9 + (10 - 9) \u003d\u003d 10\n\nIf you want to ensure a minimum value, just do:\n\n  length \u003d min(self.__bytes_required(obj), self.minlen)",
+      "range": {
+        "startLine": 244,
+        "startChar": 12,
+        "endLine": 244,
+        "endChar": 52
+      },
+      "revId": "cf079e76650e65d5fce062a4088770298aae506d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
