@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6e3f8559_23824a41",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-05-26T20:06:56Z",
+      "side": 1,
+      "message": "I would avoid mixing \u0027-\u0027 and \u0027_\u0027 in command options, \u0027--expect-sw\u0027 looks more natural to me.",
+      "range": {
+        "startLine": 249,
+        "startChar": 36,
+        "endLine": 249,
+        "endChar": 45
+      },
+      "revId": "0077008963c5d76d0cfed23cfba4d4a5c589b35f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
