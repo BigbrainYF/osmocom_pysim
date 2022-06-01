@@ -16,6 +16,23 @@
       "message": "comments against v1 not adressed in v2",
       "revId": "ca9dc62e6038af7cd5f238b79d20a4260602a7cb",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cbcc1cc1_3f156692",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-06-01T15:37:44Z",
+      "side": 1,
+      "message": "ping?",
+      "revId": "ca9dc62e6038af7cd5f238b79d20a4260602a7cb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
