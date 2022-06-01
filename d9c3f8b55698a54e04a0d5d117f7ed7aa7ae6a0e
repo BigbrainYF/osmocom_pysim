@@ -16,6 +16,24 @@
       "message": "I would have preferred if we actually generate the \u0027create file\u0027 command here. That would be readable with its arguments.  But I understand that you don\u0027 have the decoded FCP here and a \"raw\" statement is more convenient (and less error-prone)",
       "revId": "d9c3f8b55698a54e04a0d5d117f7ed7aa7ae6a0e",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "25da38a0_57e78b4d",
+        "filename": "pySim-shell.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 556,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2022-06-01T16:24:23Z",
+      "side": 1,
+      "message": "I noticed that it is highly problematic to use the FCP that is coming back from the card to create the files. We should either abandon this or find a way to generate create file commandlines.",
+      "parentUuid": "ff774aab_d60554c4",
+      "revId": "d9c3f8b55698a54e04a0d5d117f7ed7aa7ae6a0e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
