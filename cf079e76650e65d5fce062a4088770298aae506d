@@ -22,6 +22,30 @@
       },
       "revId": "cf079e76650e65d5fce062a4088770298aae506d",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2f6ed2c_40c8ac43",
+        "filename": "pySim/construct.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2022-06-01T16:22:11Z",
+      "side": 1,
+      "message": "I see now where the error is. Thanks.",
+      "parentUuid": "9bf39c23_9cd317b8",
+      "range": {
+        "startLine": 244,
+        "startChar": 12,
+        "endLine": 244,
+        "endChar": 52
+      },
+      "revId": "cf079e76650e65d5fce062a4088770298aae506d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
