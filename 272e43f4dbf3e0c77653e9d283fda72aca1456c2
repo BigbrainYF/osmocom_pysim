@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71c77259_2d7918d1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2022-06-02T18:37:49Z",
+      "side": 1,
+      "message": "i don\u0027t know this code, but the patch looks ok to me",
+      "revId": "272e43f4dbf3e0c77653e9d283fda72aca1456c2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
