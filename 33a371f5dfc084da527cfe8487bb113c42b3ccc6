@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "42e2b6d0_718fc3ca",
+        "filename": "pySim/construct.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-06-02T09:48:38Z",
+      "side": 1,
+      "message": "Python offers the min() function, so this can be done as follows:\n\n  return min(nbytes, minlen)",
+      "revId": "33a371f5dfc084da527cfe8487bb113c42b3ccc6",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
