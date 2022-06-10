@@ -70,6 +70,24 @@
       "parentUuid": "f760f585_dbe75126",
       "revId": "33a371f5dfc084da527cfe8487bb113c42b3ccc6",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cde634f3_72ba9412",
+        "filename": "pySim/construct.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-06-10T17:08:41Z",
+      "side": 1,
+      "message": "I do not insist on using min() here, but could you please explain (or give an example) what\u0027s wrong with using it? What exactly behaves differently? Just curious.",
+      "parentUuid": "54bc2199_5d8eab9e",
+      "revId": "33a371f5dfc084da527cfe8487bb113c42b3ccc6",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
