@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e8c5c127_0761b0b6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-07-17T20:34:50Z",
+      "side": 1,
+      "message": "Not sure if this is a problem when you import specific API from a module, rather than doing \u0027import *\u0027...",
+      "range": {
+        "startLine": 10,
+        "startChar": 16,
+        "endLine": 10,
+        "endChar": 36
+      },
+      "revId": "6f8a870c65603747421b54060f344e59dec44fe6",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
