@@ -16,6 +16,24 @@
       "message": "Something is wrong here, _decode_record_hex() must be a method of class EF_RPLMNAcT I guess, not a scoped function of __init__()? In other words, \u003c\u003c in vim.",
       "revId": "a60718409e9d00f5006ee8b97d990869e11a1f70",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0fea819_21fc76ad",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 751,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-07-18T07:36:44Z",
+      "side": 1,
+      "message": "thanks, nice catch.  In my use case I\u0027m only seeing a SELECT for that file which fails, so I never get to the point of payload decode...",
+      "parentUuid": "ebd2bb51_31ca6ff6",
+      "revId": "a60718409e9d00f5006ee8b97d990869e11a1f70",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
