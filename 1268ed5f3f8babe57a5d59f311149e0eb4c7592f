@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c2b07ec_728f9690",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-07-21T21:33:34Z",
+      "side": 1,
+      "message": "Looks good in general, nice idea!",
+      "revId": "1268ed5f3f8babe57a5d59f311149e0eb4c7592f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4edc8505_5da03304",
+        "filename": "pySim/gsmtap.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-07-21T21:33:34Z",
+      "side": 1,
+      "message": "I would use Const(b\u0027\\x02\u0027) to enforce GSMTAPv2 (GSMTAP_VERSION).",
+      "range": {
+        "startLine": 153,
+        "startChar": 40,
+        "endLine": 153,
+        "endChar": 46
+      },
+      "revId": "1268ed5f3f8babe57a5d59f311149e0eb4c7592f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "14119eb8_c837b440",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-07-21T21:33:34Z",
+      "side": 1,
+      "message": "unrelated?",
+      "revId": "1268ed5f3f8babe57a5d59f311149e0eb4c7592f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
