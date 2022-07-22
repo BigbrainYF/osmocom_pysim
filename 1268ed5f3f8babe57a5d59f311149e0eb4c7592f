@@ -65,6 +65,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8960a263_adf7d995",
+        "filename": "pySim/gsmtap.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-07-22T10:55:28Z",
+      "side": 1,
+      "message": "One advantage of using Const is that the parser will fail early with a clean error message, and not somewhere in the middle with less obvious reason like ShortRead. The version check below is done after parsing, so it only works if the bytestream was parsed without exceptions. I any case, this is not critical, you can keep this unchanged.",
+      "parentUuid": "a23abdea_c457679f",
+      "range": {
+        "startLine": 153,
+        "startChar": 40,
+        "endLine": 153,
+        "endChar": 46
+      },
+      "revId": "1268ed5f3f8babe57a5d59f311149e0eb4c7592f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "14119eb8_c837b440",
@@ -96,6 +120,24 @@
       "side": 1,
       "message": "why is it unrelated?  That DataObject is referenced in the tracer:\n\npySim/apdu/ts_31_102.py:from pySim.ts_31_102 import SUCI_TlvDataObject",
       "parentUuid": "14119eb8_c837b440",
+      "revId": "1268ed5f3f8babe57a5d59f311149e0eb4c7592f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e0495d8_671c6d30",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-07-22T10:55:28Z",
+      "side": 1,
+      "message": "Ah, indeed. Nevermind.",
+      "parentUuid": "747256b9_e697db5a",
       "revId": "1268ed5f3f8babe57a5d59f311149e0eb4c7592f",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
