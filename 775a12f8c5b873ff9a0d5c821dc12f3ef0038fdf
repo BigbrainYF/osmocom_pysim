@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fcd14e9c_562bf0d2",
+        "filename": "pySim/apdu/__init__.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-07-22T15:03:36Z",
+      "side": 1,
+      "message": "rsp?",
+      "range": {
+        "startLine": 70,
+        "startChar": 23,
+        "endLine": 70,
+        "endChar": 26
+      },
+      "revId": "775a12f8c5b873ff9a0d5c821dc12f3ef0038fdf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
