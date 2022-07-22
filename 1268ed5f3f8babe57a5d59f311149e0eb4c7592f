@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a23abdea_c457679f",
+        "filename": "pySim/gsmtap.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-07-22T10:42:19Z",
+      "side": 1,
+      "message": "Well, the check in the code allows us to be more flexible, I think it\u0027s one of those situation where I can\u0027t say one is clearly better than the other.",
+      "parentUuid": "4edc8505_5da03304",
+      "range": {
+        "startLine": 153,
+        "startChar": 40,
+        "endLine": 153,
+        "endChar": 46
+      },
+      "revId": "1268ed5f3f8babe57a5d59f311149e0eb4c7592f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "14119eb8_c837b440",
         "filename": "pySim/ts_31_102.py",
         "patchSetId": 1
@@ -54,6 +78,24 @@
       "writtenOn": "2022-07-21T21:33:34Z",
       "side": 1,
       "message": "unrelated?",
+      "revId": "1268ed5f3f8babe57a5d59f311149e0eb4c7592f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "747256b9_e697db5a",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-07-22T10:42:19Z",
+      "side": 1,
+      "message": "why is it unrelated?  That DataObject is referenced in the tracer:\n\npySim/apdu/ts_31_102.py:from pySim.ts_31_102 import SUCI_TlvDataObject",
+      "parentUuid": "14119eb8_c837b440",
       "revId": "1268ed5f3f8babe57a5d59f311149e0eb4c7592f",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
