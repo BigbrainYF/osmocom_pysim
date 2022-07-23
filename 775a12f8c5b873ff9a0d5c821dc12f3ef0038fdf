@@ -22,6 +22,30 @@
       },
       "revId": "775a12f8c5b873ff9a0d5c821dc12f3ef0038fdf",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3db18ae0_2eabaeb7",
+        "filename": "pySim/apdu/__init__.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-07-23T10:20:00Z",
+      "side": 1,
+      "message": "nice catch. Didn\u0027t show up as you usually have either str for both cmd/rsp or bytes.",
+      "parentUuid": "fcd14e9c_562bf0d2",
+      "range": {
+        "startLine": 70,
+        "startChar": 23,
+        "endLine": 70,
+        "endChar": 26
+      },
+      "revId": "775a12f8c5b873ff9a0d5c821dc12f3ef0038fdf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
