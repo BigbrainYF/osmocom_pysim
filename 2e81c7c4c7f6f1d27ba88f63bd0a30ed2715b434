@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4dfad558_4d89e756",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-07-24T11:42:41Z",
+      "side": 1,
+      "message": "Unused argument. Also, should be Optional[str].",
+      "range": {
+        "startLine": 197,
+        "startChar": 38,
+        "endLine": 197,
+        "endChar": 55
+      },
+      "revId": "2e81c7c4c7f6f1d27ba88f63bd0a30ed2715b434",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
