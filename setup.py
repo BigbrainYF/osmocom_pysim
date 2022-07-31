@@ -18,7 +18,8 @@ setup(
         "bidict",
         "gsm0338",
         "termcolor",
-        "colorlog"
+        "colorlog",
+        "cryptodome"
     ],
     scripts=[
         'pySim-prog.py',
