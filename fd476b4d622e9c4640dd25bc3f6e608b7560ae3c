@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "691fc679_252bd02b",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-08-07T04:51:20Z",
+      "side": 1,
+      "message": "Rather decorate with @abc.abstractmethod, no need to raise NotImplementedError.",
+      "range": {
+        "startLine": 57,
+        "startChar": 8,
+        "endLine": 57,
+        "endChar": 21
+      },
+      "revId": "fd476b4d622e9c4640dd25bc3f6e608b7560ae3c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f468e171_7a8a7dcf",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-08-07T04:51:20Z",
+      "side": 1,
+      "message": "Could you explain why are you changing \u0027if\u0027 to \u0027while\u0027?",
+      "range": {
+        "startLine": 164,
+        "startChar": 8,
+        "endLine": 164,
+        "endChar": 13
+      },
+      "revId": "fd476b4d622e9c4640dd25bc3f6e608b7560ae3c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
