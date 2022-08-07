@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ba5f5046_cbc15b4e",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-08-07T15:04:26Z",
+      "side": 1,
+      "message": "the point here is that you don\u0027t neccessarily need to provide a receive_fetch method in your derived class.  you only need it _if_ you don\u0027t implement the various handle_xxx methods.  That\u0027s why I did it this way.",
+      "parentUuid": "691fc679_252bd02b",
+      "range": {
+        "startLine": 57,
+        "startChar": 8,
+        "endLine": 57,
+        "endChar": 21
+      },
+      "revId": "fd476b4d622e9c4640dd25bc3f6e608b7560ae3c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f468e171_7a8a7dcf",
         "filename": "pySim/transport/__init__.py",
         "patchSetId": 4
@@ -37,6 +61,30 @@
       "writtenOn": "2022-08-07T04:51:20Z",
       "side": 1,
       "message": "Could you explain why are you changing \u0027if\u0027 to \u0027while\u0027?",
+      "range": {
+        "startLine": 164,
+        "startChar": 8,
+        "endLine": 164,
+        "endChar": 13
+      },
+      "revId": "fd476b4d622e9c4640dd25bc3f6e608b7560ae3c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb7c4316_ed7c0f67",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-08-07T15:04:26Z",
+      "side": 1,
+      "message": "the existing code only handled one proactive response, and then interjected the FETCH command.  However, if that FETCH command again reuslts in a 91xx response, it means there\u0027s another proactive command pending, and we need to do another FETCH, and repeat.\n\nThis could/should have been a separate patch, but given that nobody is using the code yet, and the entire proactive support is pretty much WIP, I thought I can avoid creating even more one-line commits.",
+      "parentUuid": "f468e171_7a8a7dcf",
       "range": {
         "startLine": 164,
         "startChar": 8,
