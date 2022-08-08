@@ -410,8 +410,10 @@ class OtaDialectSms(OtaDialect):
             deciph = otak.crypt.decrypt(ciphered_part)
             temp_data = rph_rhl_tar + deciph
             res = self.SmsResponsePacket.parse(temp_data)
-            # remove specified number of padding bytes
-            res['secured_data'] = res['secured_data'][:-res['pcntr']]
+            # remove specified number of padding bytes, if any
+            if res['pcntr'] != 0:
+                # this conditional is needed as python [:-0] renders an empty return!
+                res['secured_data'] = res['secured_data'][:-res['pcntr']]
             remainder = temp_data
 
         # is there a CC/RC present?
