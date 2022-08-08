@@ -13,7 +13,9 @@
 #
 # The path from SIM to external OTA application works the opposite way.
 
+import argparse
 import logging
+import colorlog
 from pprint import pprint as pp
 
 from twisted.protocols import basic
@@ -31,14 +33,14 @@ from smpp.pdu import pdu_types, operations, pdu_encoding
 
 from pySim.sms import SMS_DELIVER, AddressField
 
-from pySim.transport import ProactiveHandler
-from pySim.transport.pcsc import PcscSimLink
+from pySim.transport import LinkBase, ProactiveHandler, argparse_add_reader_args, init_reader
 from pySim.commands import SimCardCommands
 from pySim.cards import UsimCard
 from pySim.exceptions import *
 from pySim.cat import ProactiveCommand, SendShortMessage, SMS_TPDU, DeviceIdentities, SMSPPDownload
 from pySim.utils import b2h, h2b
 
+logger = logging.getLogger(__name__)
 
 class Proact(ProactiveHandler):
     """Call-back which the pySim transport core calls whenever it receives a
@@ -76,26 +78,6 @@ class Proact(ProactiveHandler):
 
 
 
-def connect_to_card(slot_nr:int):
-    tp = PcscSimLink(slot_nr, proactive_handler=Proact())
-    tp.connect()
-
-    scc = SimCardCommands(tp)
-    card = UsimCard(scc)
-
-    # this should be part of UsimCard, but FairewavesSIM breaks with that :/
-    scc.cla_byte = "00"
-    scc.sel_ctrl = "0004"
-
-    card.read_aids()
-    card.select_adf_by_aid(adf='usim')
-
-    # FIXME: create a more realistic profile than ffffff
-    scc.terminal_profile('ffffff')
-
-    return tp, scc, card
-
-
 def dcs_is_8bit(dcs):
     if dcs == pdu_types.DataCoding(pdu_types.DataCodingScheme.DEFAULT,
                                    pdu_types.DataCodingDefault.OCTET_UNSPECIFIED):
@@ -116,7 +98,7 @@ class MyServer:
         def requestAvatar(self, avatarId, mind, *interfaces):
             return ('SMPP', avatarId, lambda: None)
 
-    def __init__(self):
+    def __init__(self, tcp_port:int = 2775, bind_ip = '::'):
         smpp_config = SMPPServerConfig(msgHandler=self._msgHandler,
                                        systems={'test': {'max_bindings': 2}})
         portal = Portal(self.SmppRealm())
@@ -124,9 +106,22 @@ class MyServer:
         credential_checker.addUser('test', 'test')
         portal.registerChecker(credential_checker)
         self.factory = SMPPServerFactory(smpp_config, auth_portal=portal)
-        smppEndpoint = endpoints.serverFromString(reactor, "tcp:2775")
+        logger.info('Binding Virtual SMSC to TCP Port %u at %s' % (tcp_port, bind_ip))
+        smppEndpoint = endpoints.TCP6ServerEndpoint(reactor, tcp_port, interface=bind_ip)
         smppEndpoint.listen(self.factory)
-        self.tp, self.scc, self.card = connect_to_card(2)
+        self.tp = self.scc = self.card = None
+
+    def connect_to_card(self, tp: LinkBase):
+        self.tp = tp
+        self.scc = SimCardCommands(self.tp)
+        self.card = UsimCard(self.scc)
+        # this should be part of UsimCard, but FairewavesSIM breaks with that :/
+        self.scc.cla_byte = "00"
+        self.scc.sel_ctrl = "0004"
+        self.card.read_aids()
+        self.card.select_adf_by_aid(adf='usim')
+        # FIXME: create a more realistic profile than ffffff
+        self.scc.terminal_profile('ffffff')
 
     def _msgHandler(self, system_id, smpp, pdu):
         #pp(pdu)
@@ -183,15 +178,27 @@ class MyServer:
             return pdu_types.CommandStatus.ESME_RSUBMITFAIL
 
 
+option_parser = argparse.ArgumentParser(formatter_class=argparse.ArgumentDefaultsHelpFormatter)
+argparse_add_reader_args(option_parser)
+smpp_group = option_parser.add_argument_group('SMPP Options')
+smpp_group.add_argument('--smpp-bind-port', type=int, default=2775,
+                        help='TCP Port to bind the SMPP socket to')
+smpp_group.add_argument('--smpp-bind-ip', default='::',
+                        help='IPv4/IPv6 address to bind the SMPP socket to')
 
 if __name__ == '__main__':
-    import logging
-    logger = logging.getLogger(__name__)
-    import colorlog
     log_format='%(log_color)s%(levelname)-8s%(reset)s %(name)s: %(message)s'
     colorlog.basicConfig(level=logging.INFO, format = log_format)
     logger = colorlog.getLogger()
 
-    ms = MyServer()
+    opts = option_parser.parse_args()
+
+    tp = init_reader(opts, proactive_handler = Proact())
+    if tp is None:
+        exit(1)
+    tp.connect()
+
+    ms = MyServer(opts.smpp_bind_port, opts.smpp_bind_ip)
+    ms.connect_to_card(tp)
     reactor.run()
 
