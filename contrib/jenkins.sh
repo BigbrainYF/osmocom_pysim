@@ -22,6 +22,7 @@ case "$JOB_TYPE" in
 	. venv/bin/activate
 
 	pip install -r requirements.txt
+	pip install git+https://github.com/hologram-io/smpp.pdu
 
 	# Execute automatically discovered unit tests first
 	python -m unittest discover -v -s tests/
