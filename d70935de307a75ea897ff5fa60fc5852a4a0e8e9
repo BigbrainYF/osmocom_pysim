@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05f47361_98719027",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-08-12T13:54:36Z",
+      "side": 1,
+      "message": "I don\u0027t have the permissions for an own branch (\"remote: You need \u0027Create\u0027 rights to create new references.\" / \"remote: User: chrysn\"), so here are two things I\u0027d suggest for the parts of laforge/ota that are not yet submitted for/master.",
+      "revId": "d70935de307a75ea897ff5fa60fc5852a4a0e8e9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
