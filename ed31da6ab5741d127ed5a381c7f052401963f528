@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9a68a66_61ec19e8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-08-12T15:02:00Z",
+      "side": 1,
+      "message": "I think this should apply to master?  I don\u0027t think it uses anything from laforge/ota?",
+      "revId": "ed31da6ab5741d127ed5a381c7f052401963f528",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
