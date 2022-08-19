@@ -20,6 +20,57 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6ebf4152_00f338c4",
+        "filename": "pySim/ota.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-08-19T19:09:24Z",
+      "side": 1,
+      "message": "This should also set pad_cnt. Setting PCNT\u003d0 often works in practice because the last intentional command produces output so the padding zeros aren\u0027t even read, but still that\u0027s probably not intended.\n\nI\u0027m not sure what the right behavior is with Gerrit here -- I\u0027ve prepared a fix in the branch chrysn/for-29033 (but didn\u0027t push it to refs/change/29033 as that might create a new patchset rather than a proposed patch set if that\u0027s even a thing here).",
+      "revId": "63054b0d3681c4218e8305fc8c0f01efebe8e018",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b3a60db4_7c7cfb9c",
+        "filename": "pySim/ota.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-08-19T19:09:24Z",
+      "side": 1,
+      "message": "Do we trust this parsing step enought, to\n* not raise anything even when run on the encrypted data in the por_shall_be_cipherd case? (If not, it could go into an `else` branch of the next line.)\n* to be run before the CC is evaluated? (It\u0027s not like we\u0027re doing *much* processing yet, but I have a weak personal preference to look at as little data from networks as possible before I\u0027ve verified it\u0027s from a known somewhat-trusted peer.)\n\n(If both are \"yes\", please just mark as resolved).",
+      "revId": "63054b0d3681c4218e8305fc8c0f01efebe8e018",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46ee5d21_fe577b61",
+        "filename": "pySim/ota.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 443,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-08-19T19:09:24Z",
+      "side": 1,
+      "message": "Needless assign; check_sig is merely called for the exception it\u0027d raise.",
+      "revId": "63054b0d3681c4218e8305fc8c0f01efebe8e018",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c397e2d1_9844a98e",
         "filename": "pySim/sms.py",
         "patchSetId": 5
