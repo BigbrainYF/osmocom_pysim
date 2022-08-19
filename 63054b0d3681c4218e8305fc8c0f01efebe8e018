@@ -18,6 +18,23 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "db484ba4_c40bffd6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-08-19T20:50:50Z",
+      "side": 1,
+      "message": "I\u0027ve verified this module\u0027s encryption and decryption against what SJA2 and one other SIM implementation.\n\nMost comments are on an \"it\u0027s not broken\" level and could just as well be addressed later, but the PCNT should not get overlooked, so I\u0027m leaving this at +1 until that is fixed to avoid accidental merging (if a +2 from me even carried the weight to make things mergable).",
+      "revId": "63054b0d3681c4218e8305fc8c0f01efebe8e018",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6ebf4152_00f338c4",
@@ -31,6 +48,23 @@
       "writtenOn": "2022-08-19T19:09:24Z",
       "side": 1,
       "message": "This should also set pad_cnt. Setting PCNT\u003d0 often works in practice because the last intentional command produces output so the padding zeros aren\u0027t even read, but still that\u0027s probably not intended.\n\nI\u0027m not sure what the right behavior is with Gerrit here -- I\u0027ve prepared a fix in the branch chrysn/for-29033 (but didn\u0027t push it to refs/change/29033 as that might create a new patchset rather than a proposed patch set if that\u0027s even a thing here).",
+      "revId": "63054b0d3681c4218e8305fc8c0f01efebe8e018",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2a3b12c8_25dcdd2e",
+        "filename": "pySim/ota.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-08-19T20:50:50Z",
+      "side": 1,
+      "message": "`-\u003e bytes` is currently inaccurate, should be `CompactRemoteResp` (but see below)",
       "revId": "63054b0d3681c4218e8305fc8c0f01efebe8e018",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
@@ -65,6 +99,23 @@
       "writtenOn": "2022-08-19T19:09:24Z",
       "side": 1,
       "message": "Needless assign; check_sig is merely called for the exception it\u0027d raise.",
+      "revId": "63054b0d3681c4218e8305fc8c0f01efebe8e018",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce9cbba8_295545de",
+        "filename": "pySim/ota.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-08-19T20:50:50Z",
+      "side": 1,
+      "message": "There will need to be an API change later here, as in cases of `res.response_status \u003d\u003d \u0027actual_response_sms_submit\u0027`, we\u0027ll rather need the res (and the CompactRemoteResp parsing fails in these cases, currently) rather than the dec.\n\nA concrete suggestion for a change is in I1c488a19ad75114255c8ff1c59d903388451b37a in the chrysn/for-29033 branch.",
       "revId": "63054b0d3681c4218e8305fc8c0f01efebe8e018",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
