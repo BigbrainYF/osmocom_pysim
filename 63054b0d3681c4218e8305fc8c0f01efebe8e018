@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c03338a5_19b0993a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-08-19T15:41:19Z",
+      "side": 1,
+      "message": "Looks good to me, with some comments.\n\nI have yet to run the encryption and integrity protection against my current reference implementation; once that passes, I\u0027ll update to +2.",
+      "revId": "63054b0d3681c4218e8305fc8c0f01efebe8e018",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c397e2d1_9844a98e",
+        "filename": "pySim/sms.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-08-19T15:41:19Z",
+      "side": 1,
+      "message": "There is an updated version of this in your patch series, which is easier to understand and removes the FIXME.",
+      "revId": "63054b0d3681c4218e8305fc8c0f01efebe8e018",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b33ba117_4cde9e79",
+        "filename": "pySim/sms.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-08-19T15:41:19Z",
+      "side": 1,
+      "message": "I think this would be more useful as `__repr__`, especially as it does produce an expression that\u0027d recreate the object (ref: \u003chttps://docs.python.org/3/reference/datamodel.html#object.__repr__\u003e). The %s could become %r but likely makes no difference for the typical list of ies.",
+      "revId": "63054b0d3681c4218e8305fc8c0f01efebe8e018",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}

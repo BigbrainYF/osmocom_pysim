@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ddba9d13_d60daa0d",
+        "filename": "pySim/ota.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-08-19T15:41:19Z",
+      "side": 1,
+      "message": "This bidict is redundant with ResponseStatus, and not used anywhere. Maybe left over from earlier revisions?",
+      "range": {
+        "startLine": 44,
+        "startChar": 3,
+        "endLine": 59,
+        "endChar": 2
+      },
+      "revId": "902147bfb04323c6d26f8536bc140f8ce5e33cfe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "00b05de6_921f8369",
+        "filename": "pySim/ota.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-08-19T15:41:19Z",
+      "side": 1,
+      "message": "I\u0027m very suspicious of the counter having zero as a default; the symmetric algorithm is already initialized with a zero IV, the CNTR and some of the other early bytes kind of take its place after the first round of encryption. I\u0027m not an expert there, but unless someone who knows all the involved algorithms well tells me that this kind of nonce reuse is OK, I\u0027d prefer APIs that guide users towards explicit monotonous CNTR values.",
+      "revId": "902147bfb04323c6d26f8536bc140f8ce5e33cfe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
