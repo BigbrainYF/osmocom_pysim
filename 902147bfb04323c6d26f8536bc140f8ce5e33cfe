@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "57493321_f2f0ac00",
+        "filename": "pySim/ota.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-08-21T11:34:38Z",
+      "side": 1,
+      "message": "yes, that can be removed. It goes back to some very old first attempts of implementing this months if not years ago.",
+      "parentUuid": "ddba9d13_d60daa0d",
+      "range": {
+        "startLine": 44,
+        "startChar": 3,
+        "endLine": 59,
+        "endChar": 2
+      },
+      "revId": "902147bfb04323c6d26f8536bc140f8ce5e33cfe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "00b05de6_921f8369",
         "filename": "pySim/ota.py",
         "patchSetId": 4
@@ -37,6 +61,24 @@
       "writtenOn": "2022-08-19T15:41:19Z",
       "side": 1,
       "message": "I\u0027m very suspicious of the counter having zero as a default; the symmetric algorithm is already initialized with a zero IV, the CNTR and some of the other early bytes kind of take its place after the first round of encryption. I\u0027m not an expert there, but unless someone who knows all the involved algorithms well tells me that this kind of nonce reuse is OK, I\u0027d prefer APIs that guide users towards explicit monotonous CNTR values.",
+      "revId": "902147bfb04323c6d26f8536bc140f8ce5e33cfe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dcfd2648_d6a0b5e4",
+        "filename": "pySim/ota.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-08-21T11:34:38Z",
+      "side": 1,
+      "message": "I understand the point. the rationale here was that in 99% of all current use cases we won\u0027t be using the counter, as we don\u0027t have any central database/backend where we would store the current per-card OTA counter.  Also, 99% of the sysmoISIM-SJA2 users (which are probably \u003e95% of our overall user base for this feature) have cards with a MSL not requiring counters, as they are used in a research/development setting and if you have multiple different programs talking OTA over time without any centralized counter storage...",
+      "parentUuid": "00b05de6_921f8369",
       "revId": "902147bfb04323c6d26f8536bc140f8ce5e33cfe",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
