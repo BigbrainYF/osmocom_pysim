@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6570d34e_d35f69d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-08-21T11:53:22Z",
+      "side": 1,
+      "message": "so somewhere in the changes from 5 -\u003e 7 we have a regression in the command encoding.  I yet have to figure out where this is coming from. I don\u0027t see any changes other than the PCNT?\n\n\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\nFAIL: test_cmd_3des_ciphered (test_ota.Test_SMS_3DES)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/space/home/laforge/projects/git/pysim/tests/test_ota.py\", line 71, in test_cmd_3des_ciphered\n    self.assertEqual(b2h(r), \u002700180d04193535b000000c8478b552a4ffc5a8f099b83cad7123\u0027)\nAssertionError: \u002700180d04193535b00000e3ec80a849b554421276af3883927c20\u0027 !\u003d \u002700180d04193535b000000c8478b552a4ffc5a8f099b83cad7123\u0027\n- 00180d04193535b00000e3ec80a849b554421276af3883927c20\n+ 00180d04193535b000000c8478b552a4ffc5a8f099b83cad7123\n",
+      "revId": "a0e3ceb8a12a7898a84b75bf8e6e1d658cb85a98",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
