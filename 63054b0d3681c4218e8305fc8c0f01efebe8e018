@@ -142,6 +142,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "66ee6149_01287e6b",
+        "filename": "pySim/ota.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-08-24T11:53:27Z",
+      "side": 1,
+      "message": "The bad part about an exception is that aborting would be unwarranted. If `spi[\u0027por_shall_be_ciphered\u0027]`, then decoding the remainder would yield garbage (only what\u0027s in the if-clause below, decoding the deciphered remainder yields good data).\n\nDecoding is currently obviously rather lax, in that it even accepts the \"garbage\" data it currently decodes, but if that decode step got stricter, it\u0027d be a toss-up whether the ciphertext happens to be a valid SmsResponsePacket (in which case the function can continue, and the garbage in `res` is never accessed) or it happens to be invalid (which would be no surprise), and an exception is raised about data that is neither expected to be usable nor actually used (as `res` would be overwritten with the correct result in the if-clause, if only execution got there).",
+      "parentUuid": "934b91bf_385bd7e8",
+      "revId": "63054b0d3681c4218e8305fc8c0f01efebe8e018",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "46ee5d21_fe577b61",
         "filename": "pySim/ota.py",
         "patchSetId": 5
@@ -241,6 +259,24 @@
       "side": 1,
       "message": "updated version pushed.",
       "parentUuid": "c397e2d1_9844a98e",
+      "revId": "63054b0d3681c4218e8305fc8c0f01efebe8e018",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "627e5a1d_91beacc0",
+        "filename": "pySim/sms.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-08-24T11:53:27Z",
+      "side": 1,
+      "message": "I don\u0027t see that in change set 7 yet -- I was referring to the changes in I0d95e62c1e7183a7851d1fe38df0f5133830cb1f which look like:\n\n```\n class UserDataHeader:\n     # a single IE in the user data header\n-    ie_c \u003d Struct(\u0027offset\u0027/Tell, \u0027iei\u0027/Int8ub, \u0027length\u0027/Int8ub, \u0027data\u0027/Bytes(this.length))\n+    ie_c \u003d Struct(\u0027iei\u0027/Int8ub, \u0027length\u0027/Int8ub, \u0027value\u0027/Bytes(this.length))\n     # parser for the full UDH: Length octet followed by sequence of IEs\n-    _construct \u003d Struct(\u0027udhl\u0027/Int8ub,\n-                        # FIXME: somehow the below lambda is not working, we always only get the first IE?\n-                        \u0027ies\u0027/RepeatUntil(lambda obj,lst,ctx: ctx._io.tell() \u003e 1+this.udhl, ie_c))\n+    _construct \u003d Struct(\u0027ies\u0027/Prefixed(Int8ub, GreedyRange(ie_c)),\n+                        \u0027data\u0027/GreedyBytes)\n```",
+      "parentUuid": "a109665c_65c7f816",
       "revId": "63054b0d3681c4218e8305fc8c0f01efebe8e018",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },

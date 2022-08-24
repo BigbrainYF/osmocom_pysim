@@ -48,6 +48,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6c2c89c_c57bb312",
+        "filename": "pySim/ota.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-08-24T11:53:27Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "57493321_f2f0ac00",
+      "range": {
+        "startLine": 44,
+        "startChar": 3,
+        "endLine": 59,
+        "endChar": 2
+      },
+      "revId": "902147bfb04323c6d26f8536bc140f8ce5e33cfe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "00b05de6_921f8369",
@@ -79,6 +103,24 @@
       "side": 1,
       "message": "I understand the point. the rationale here was that in 99% of all current use cases we won\u0027t be using the counter, as we don\u0027t have any central database/backend where we would store the current per-card OTA counter.  Also, 99% of the sysmoISIM-SJA2 users (which are probably \u003e95% of our overall user base for this feature) have cards with a MSL not requiring counters, as they are used in a research/development setting and if you have multiple different programs talking OTA over time without any centralized counter storage...",
       "parentUuid": "00b05de6_921f8369",
+      "revId": "902147bfb04323c6d26f8536bc140f8ce5e33cfe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "397c5293_41284fbb",
+        "filename": "pySim/ota.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-08-24T11:53:27Z",
+      "side": 1,
+      "message": "I still think we\u0027d have a more secure-in-use API if we removed the default cntr and added a note in the docstring along the lines of:\n\n\u003e Setting the cntr to a constant value (e.g. cntr\u003d0) is only recommended in experimentation, testing (especially to obtain reproducible ciphertexts) and research. Whenever commands need to be secured against adversaries that could intercept the messages, the caller needs to ensure that the same counter value is not used twice for any key.\n\nThus, users in testing / research actively have to acknowledge that they do something that\u0027d be dangerous in production, and users who ship this have an easier time finding the right place to adjust the demo code they find.",
+      "parentUuid": "dcfd2648_d6a0b5e4",
       "revId": "902147bfb04323c6d26f8536bc140f8ce5e33cfe",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
