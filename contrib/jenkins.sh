@@ -33,7 +33,7 @@ python -m pylint --errors-only \
 	--disable E1102 \
 	--disable E0401 \
 	--enable W0301 \
-	pySim *.py
+	$(find . -name "*.py")
 
 # attempt to build documentation
 pip install sphinx
