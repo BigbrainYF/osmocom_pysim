@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "536b3f2f_ebc2c6cf",
+        "filename": "contrib/jenkins.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2022-09-05T07:33:25Z",
+      "side": 1,
+      "message": "is now redundant, can be removed",
+      "revId": "43a7e854dc41a39aca6f344361145f882782ef97",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
