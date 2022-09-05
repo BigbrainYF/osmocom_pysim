@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7421d3f7_707cd9b6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2022-09-05T07:36:14Z",
+      "side": 1,
+      "message": "Maybe refer to requirements.txt instead, so the information doesn\u0027t need to be duplicated?",
+      "revId": "4b204313527f011f8bd57bb8a8497c9c09d4d7c7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
