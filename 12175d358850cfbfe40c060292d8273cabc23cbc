@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "03bc4f4d_9cd7da89",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2022-09-05T07:31:43Z",
+      "side": 1,
+      "message": "nice, it was just fixed upstream. so once they make a new release we should be able to revert this",
+      "revId": "12175d358850cfbfe40c060292d8273cabc23cbc",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
