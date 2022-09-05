@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "98b59dd9_32dd0aff",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2022-09-05T07:38:46Z",
+      "side": 1,
+      "message": "add line break here as well?",
+      "range": {
+        "startLine": 52,
+        "startChar": 6,
+        "endLine": 52,
+        "endChar": 7
+      },
+      "revId": "18acdc8afd0184db9d6af1dad308a8b256470bac",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
