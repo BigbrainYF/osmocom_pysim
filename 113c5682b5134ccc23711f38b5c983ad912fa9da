@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae0c6449_40e6b447",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000074
+      },
+      "writtenOn": "2022-09-21T17:37:06Z",
+      "side": 1,
+      "message": "Please, provide a meaningful header line explaining what this patch does.\nYou can add the following at the end of the commit description too: \"Related: OS#5589\" Because that\u0027s an osmocom.org redmine ticket I understand?\n",
+      "revId": "113c5682b5134ccc23711f38b5c983ad912fa9da",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
