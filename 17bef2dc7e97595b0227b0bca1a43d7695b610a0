@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4a1be3b9_7a5885d8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000227
+      },
+      "writtenOn": "2022-09-21T17:45:38Z",
+      "side": 1,
+      "message": "That is correct. I am new to Gerrit and Redmine and apologize for the inconvenience.\n\nI added a full description and the line suggested.",
+      "revId": "17bef2dc7e97595b0227b0bca1a43d7695b610a0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
