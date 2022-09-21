@@ -70,6 +70,24 @@
       "parentUuid": "4b11d693_859c068a",
       "revId": "17bef2dc7e97595b0227b0bca1a43d7695b610a0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a7590ca2_04a33dea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2022-09-21T18:30:36Z",
+      "side": 1,
+      "message": "You need to modify contrib/jenkins.sh. Currently it installs cmd2\u003d\u003d1.5.\n\nBTW, there is also: https://cgit.osmocom.org/pysim/log/?h\u003dfixeria/cmd2 which works for me.",
+      "parentUuid": "258a7ade_4e0687b9",
+      "revId": "17bef2dc7e97595b0227b0bca1a43d7695b610a0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
