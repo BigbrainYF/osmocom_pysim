@@ -34,6 +34,24 @@
       "parentUuid": "4a1be3b9_7a5885d8",
       "revId": "17bef2dc7e97595b0227b0bca1a43d7695b610a0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b11d693_859c068a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000227
+      },
+      "writtenOn": "2022-09-21T18:14:05Z",
+      "side": 1,
+      "message": "\u003e No problem. I specifically meant you to update the first line, which is the one showing up in git log 😊\n\u003e \n\u003e Something like \"shell: Fix missing asterisk on kwargs\"\n\u003e \n\u003e Thanks!\n\nUnderstood; I just added the appropriate change.\nI am sincerely grateful for your patience.",
+      "parentUuid": "5aac0e55_d4533ed8",
+      "revId": "17bef2dc7e97595b0227b0bca1a43d7695b610a0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
