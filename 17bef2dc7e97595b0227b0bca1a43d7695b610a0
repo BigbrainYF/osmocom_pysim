@@ -88,6 +88,24 @@
       "parentUuid": "258a7ade_4e0687b9",
       "revId": "17bef2dc7e97595b0227b0bca1a43d7695b610a0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b34490c9_95050d18",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000227
+      },
+      "writtenOn": "2022-09-21T18:32:55Z",
+      "side": 1,
+      "message": "\u003e Seems like unit tests are boken with this patch. Feel free to have a look:\n\u003e https://jenkins.osmocom.org/jenkins/job/gerrit-pysim/2001/a1\u003ddefault,a2\u003ddefault,a3\u003ddefault,a4\u003ddefault,label\u003dsimtester/console\n\u003e \n\u003e letting someone else which is more involved with this project to see what\u0027s going on.\n\nI just added laforge to the assignee list since the issue was personally discussed with them elsewhere.",
+      "parentUuid": "258a7ade_4e0687b9",
+      "revId": "17bef2dc7e97595b0227b0bca1a43d7695b610a0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
