@@ -16,6 +16,24 @@
       "message": "That is correct. I am new to Gerrit and Redmine and apologize for the inconvenience.\n\nI added a full description and the line suggested.",
       "revId": "17bef2dc7e97595b0227b0bca1a43d7695b610a0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5aac0e55_d4533ed8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000074
+      },
+      "writtenOn": "2022-09-21T18:05:26Z",
+      "side": 1,
+      "message": "No problem. I specifically meant you to update the first line, which is the one showing up in git log 😊\n\nSomething like \"shell: Fix missing asterisk on kwargs\"\n\nThanks!",
+      "parentUuid": "4a1be3b9_7a5885d8",
+      "revId": "17bef2dc7e97595b0227b0bca1a43d7695b610a0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
