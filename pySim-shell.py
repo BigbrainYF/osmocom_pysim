@@ -153,7 +153,7 @@ class PysimApp(cmd2.Cmd):
         else:
             kwargs = {'include_ipy': True}
         super().__init__(persistent_history_file='~/.pysim_shell_history', allow_cli_args=False,
-                         auto_load_commands=False, startup_script=script, *kwargs)
+                         auto_load_commands=False, startup_script=script, **kwargs)
         self.intro = style('Welcome to pySim-shell!', fg=RED)
         self.default_category = 'pySim-shell built-in commands'
         self.card = None
