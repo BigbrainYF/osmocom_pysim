@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ebb56ae_80976a8c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2022-11-14T14:49:22Z",
+      "side": 1,
+      "message": "(CI failure is unrelated, needs rebase on https://gerrit.osmocom.org/c/pysim/+/30004 to work)",
+      "revId": "4835a62cd88f0d69db76fb3bfd2df02176a91a6d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
