@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b780342_9841aac0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000222
+      },
+      "writtenOn": "2022-11-25T03:10:12Z",
+      "side": 1,
+      "message": "Without this change, the underlying cryptography library complains when attempting to use AES keys:\n```\n  File \"/home/chrysn/data/business/sysmocom/onomondo-softsim-test-suite/venv/lib/python3.10/site-packages/Crypto/Cipher/__init__.py\", line 79, in _create_cipher\n    return modes[mode](factory, **kwargs)\n  File \"/home/chrysn/data/business/sysmocom/onomondo-softsim-test-suite/venv/lib/python3.10/site-packages/Crypto/Cipher/_mode_cbc.py\", line 287, in _create_cbc_cipher\n    raise ValueError(\"Incorrect IV length (it must be %d bytes long)\" %\nValueError: Incorrect IV length (it must be 16 bytes long)\n```",
+      "revId": "5d26311efc7db495bcf030bb8a3cce4c5a75a7fd",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
