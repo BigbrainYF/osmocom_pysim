@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d20a91f_15fa1bf6",
+        "filename": "pySim-prog.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-12-16T16:50:32Z",
+      "side": 1,
+      "message": "this doesn\u0027t look like the error message the commitlog states.  So\n\n1) the commitlog doesn\u0027t seem to describe what the comment does, and\n2) separately, I\u0027m not sure we really want to print all the data in non-error cases",
+      "range": {
+        "startLine": 567,
+        "startChar": 0,
+        "endLine": 567,
+        "endChar": 3
+      },
+      "revId": "488356e9ff17873548eea7f3b7909a0e3be4f2d8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
