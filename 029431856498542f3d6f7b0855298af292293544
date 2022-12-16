@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b02aab14_d50e680e",
+        "filename": "pySim-prog.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 604,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2022-12-16T16:51:38Z",
+      "side": 1,
+      "message": "this hunk probably belongs to the previous patch?",
+      "range": {
+        "startLine": 604,
+        "startChar": 0,
+        "endLine": 604,
+        "endChar": 1
+      },
+      "revId": "029431856498542f3d6f7b0855298af292293544",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
