@@ -205,10 +205,11 @@ class SimCard:
 
         # perform updates
         if mnc and abstract_data['extensions']:
+            # Note: Since we derive the length of the MNC by the string length
+            # of the mnc parameter, the caller must ensure that mnc has the
+            # correct length and is padded with zeros (if necessary).
             mnclen = len(str(mnc))
-            if mnclen == 1:
-                mnclen = 2
-            if mnclen > 3:
+            if mnclen > 3 or mnclen < 2:
                 raise RuntimeError('invalid length of mnc "{}"'.format(mnc))
             abstract_data['extensions']['mnc_len'] = mnclen
         if opmode:
