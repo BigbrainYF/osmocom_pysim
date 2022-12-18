@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "74684054_53c85273",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2022-12-18T13:54:16Z",
+      "side": 0,
+      "message": "That\u0027s unnecessary complex and hard to read. It\u0027s better to simply bump the requirements for cmd2 to v2.3.0+",
+      "revId": "bda52830c9f7a1cc5f8d9b02ff0908aa3175333a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
