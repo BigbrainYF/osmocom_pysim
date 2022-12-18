@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34546a71_77b5c851",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2022-12-18T14:05:24Z",
+      "side": 1,
+      "message": "It would be handy to also print what exactly we consider valid length in here.",
+      "revId": "ec21203d421ddfe24a07b9017dd0b97852c4a780",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
