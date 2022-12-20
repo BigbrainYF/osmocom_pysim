@@ -16,6 +16,24 @@
       "message": "It would be handy to also print what exactly we consider valid length in here.",
       "revId": "ec21203d421ddfe24a07b9017dd0b97852c4a780",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "88d269a8_c451a1e8",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2022-12-20T10:35:51Z",
+      "side": 1,
+      "message": "I have updated that. In any case we shouldn\u0027t be able to reach this code path anyway since the code calling this should already made sure that the MNC is either 2 or 3 digits long.",
+      "parentUuid": "34546a71_77b5c851",
+      "revId": "ec21203d421ddfe24a07b9017dd0b97852c4a780",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
