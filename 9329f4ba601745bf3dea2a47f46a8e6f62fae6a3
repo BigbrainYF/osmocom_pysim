@@ -39,6 +39,30 @@
       },
       "revId": "9329f4ba601745bf3dea2a47f46a8e6f62fae6a3",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8994a15c_cd3fe0b4",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1587,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-01-19T09:34:14Z",
+      "side": 1,
+      "message": "Python really is a pain in that regard, do you use a formatter or can you recommend one?",
+      "parentUuid": "366ffadb_a733def8",
+      "range": {
+        "startLine": 1587,
+        "startChar": 0,
+        "endLine": 1587,
+        "endChar": 1
+      },
+      "revId": "9329f4ba601745bf3dea2a47f46a8e6f62fae6a3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
