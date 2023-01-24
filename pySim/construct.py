@@ -64,6 +64,14 @@ class InvertAdapter(Adapter):
     def _encode(self, obj, context, path):
         return self._invert_bool_in_obj(obj)
 
+class ReverseOrderAdapter(Adapter):
+
+    def _decode(self, obj, context, path):
+            return reversed(obj)
+
+    def _encode(self, obj, context, path):
+            return reversed(obj)
+
 class Rpad(Adapter):
     """
     Encoder appends padding bytes (b'\\xff') up to target size.
