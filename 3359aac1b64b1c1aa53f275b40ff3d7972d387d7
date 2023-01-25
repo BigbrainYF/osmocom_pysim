@@ -33,6 +33,24 @@
       "message": "Just to be sure: Shouldn\u0027t this be:\nExtendedBcdAdapter(Rpad(Bytes(10)))",
       "revId": "3359aac1b64b1c1aa53f275b40ff3d7972d387d7",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b85f994c_6beede23",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-01-25T19:07:18Z",
+      "side": 1,
+      "message": "yes, the ExtendedBcdAdapter is written in a way that it just translates the */# characters, and in order to get from bytes to re-ordered bcd nibbles you still need the BcdAdapter inside.",
+      "parentUuid": "5750772b_0aebd402",
+      "revId": "3359aac1b64b1c1aa53f275b40ff3d7972d387d7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
