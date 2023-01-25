@@ -16,6 +16,24 @@
       "message": "I guess someone already thought about this, but I\u0027d find intersting to have some sort of unit tests here, at least encoding/decoding some buffers or filesystems under test/",
       "revId": "68cfe7b27f10e66b8952354b84f9ce5264e8225c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "41f71c2f_4423a3bb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-01-25T19:10:36Z",
+      "side": 1,
+      "message": "yes, I was presenting that idea a long time ago and think pmaier worked on that some time ago, but I don\u0027t think it ever got finished and merged. https://gerrit.osmocom.org/c/pysim/+/24012",
+      "parentUuid": "8bc33c19_4d3e3e5a",
+      "revId": "68cfe7b27f10e66b8952354b84f9ce5264e8225c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
