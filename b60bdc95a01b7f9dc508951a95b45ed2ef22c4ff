@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cb605dbb_1c7d5ed6",
+        "filename": "pySim/gsm_r.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-01-26T14:55:24Z",
+      "side": 1,
+      "message": "self",
+      "range": {
+        "startLine": 252,
+        "startChar": 35,
+        "endLine": 252,
+        "endChar": 48
+      },
+      "revId": "b60bdc95a01b7f9dc508951a95b45ed2ef22c4ff",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e388e3ba_367cee2c",
+        "filename": "pySim/gsm_r.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-01-26T14:55:24Z",
+      "side": 1,
+      "message": "self",
+      "range": {
+        "startLine": 254,
+        "startChar": 35,
+        "endLine": 254,
+        "endChar": 48
+      },
+      "revId": "b60bdc95a01b7f9dc508951a95b45ed2ef22c4ff",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1404d823_06fcb869",
+        "filename": "pySim/gsm_r.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-01-26T14:55:24Z",
+      "side": 1,
+      "message": "this line can be safely removed",
+      "range": {
+        "startLine": 257,
+        "startChar": 8,
+        "endLine": 257,
+        "endChar": 16
+      },
+      "revId": "b60bdc95a01b7f9dc508951a95b45ed2ef22c4ff",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "412ad605_4decbc94",
+        "filename": "pySim/gsm_r.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 259,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-01-26T14:55:24Z",
+      "side": 1,
+      "message": "self",
+      "range": {
+        "startLine": 259,
+        "startChar": 16,
+        "endLine": 259,
+        "endChar": 29
+      },
+      "revId": "b60bdc95a01b7f9dc508951a95b45ed2ef22c4ff",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "429c68e4_2da49f0b",
+        "filename": "pySim/gsm_r.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-01-26T14:55:24Z",
+      "side": 1,
+      "message": "self",
+      "range": {
+        "startLine": 261,
+        "startChar": 16,
+        "endLine": 261,
+        "endChar": 29
+      },
+      "revId": "b60bdc95a01b7f9dc508951a95b45ed2ef22c4ff",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
