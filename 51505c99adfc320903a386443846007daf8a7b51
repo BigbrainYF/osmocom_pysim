@@ -56,6 +56,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8a29cea3_a61e64ea",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-01-27T14:39:42Z",
+      "side": 1,
+      "message": "\u003e I agree that this line is not easy to read but you can copy+paste it into pySim-shell and it will work\n\nHow often does an average user need to copy-paste *test vectors* into pySim-shell?\n\nMaybe Python\u0027s multi-line strings can make this more readable?\n\n  _encode_decode_testvector \u003d [\u0027\u0027\u0027\n    {\n      \"prot_scheme_id_list\" : ...\n    }\n  \u0027\u0027\u0027]",
+      "parentUuid": "11683986_e7c4852e",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "138a9b09_b58b4feb",
         "filename": "pySim/ts_31_103.py",
         "patchSetId": 4
