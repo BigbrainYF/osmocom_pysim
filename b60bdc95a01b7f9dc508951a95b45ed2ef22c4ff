@@ -119,6 +119,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f718b69d_a519bd4f",
+        "filename": "pySim/gsm_r.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-01-27T22:19:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e388e3ba_367cee2c",
+      "range": {
+        "startLine": 254,
+        "startChar": 35,
+        "endLine": 254,
+        "endChar": 48
+      },
+      "revId": "b60bdc95a01b7f9dc508951a95b45ed2ef22c4ff",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1404d823_06fcb869",
@@ -216,6 +240,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f4d0066e_5170ac03",
+        "filename": "pySim/gsm_r.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-01-27T22:19:14Z",
+      "side": 1,
+      "message": "\u003e In Python (unlike C/C++), if/for/with statements do not have their own scope.\n\n... so that there is no need to declare r outside of the if.",
+      "parentUuid": "bfbe924b_b47dc53b",
+      "range": {
+        "startLine": 257,
+        "startChar": 8,
+        "endLine": 257,
+        "endChar": 16
+      },
+      "revId": "b60bdc95a01b7f9dc508951a95b45ed2ef22c4ff",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "412ad605_4decbc94",
         "filename": "pySim/gsm_r.py",
         "patchSetId": 2
@@ -227,6 +275,30 @@
       "writtenOn": "2023-01-26T14:55:24Z",
       "side": 1,
       "message": "self",
+      "range": {
+        "startLine": 259,
+        "startChar": 16,
+        "endLine": 259,
+        "endChar": 29
+      },
+      "revId": "b60bdc95a01b7f9dc508951a95b45ed2ef22c4ff",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b48f75f_131cfca4",
+        "filename": "pySim/gsm_r.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 259,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-01-27T22:19:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "412ad605_4decbc94",
       "range": {
         "startLine": 259,
         "startChar": 16,
