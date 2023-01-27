@@ -69,6 +69,24 @@
       "parentUuid": "b85f994c_6beede23",
       "revId": "3359aac1b64b1c1aa53f275b40ff3d7972d387d7",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd3adffb_b258fb4c",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-01-27T13:42:14Z",
+      "side": 1,
+      "message": "I thought about the naming when writing the code, and the problem is that it *is* and adapter in the construct world.  It also *does* convert BCD.  Just not from bytes to BCD but it translates a BCD string to an Extended BCD string.\n\nSo if you really wanted to be clear, you would have to rename the old BcdAdpater to BytesToBcdAdapter, and then the new one to BcdToExtdBcdAdapter or soemthing like that.\n\nIn the end I didn\u0027t come up with a clean solution that doesn\u0027t need to rename everything.\n\nI\u0027m also not convinced why we would always only directly convert between bytes and extended BCD like you presented.  There may be BCD data which is already in form of a string of digits whcih we want to interpret as extended BCD.",
+      "parentUuid": "7c605ca1_69d6a9f0",
+      "revId": "3359aac1b64b1c1aa53f275b40ff3d7972d387d7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
