@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5ededd3a_bd49c57f",
+        "filename": "pySim/gsm_r.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-01-27T19:49:26Z",
+      "side": 1,
+      "message": "I thought that only works for instance variables, but not for class variables? I can test, but I think I\u0027ve run into problems with this at some other time.",
+      "parentUuid": "cb605dbb_1c7d5ed6",
+      "range": {
+        "startLine": 252,
+        "startChar": 35,
+        "endLine": 252,
+        "endChar": 48
+      },
+      "revId": "b60bdc95a01b7f9dc508951a95b45ed2ef22c4ff",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e388e3ba_367cee2c",
         "filename": "pySim/gsm_r.py",
         "patchSetId": 2
@@ -60,6 +84,30 @@
       "writtenOn": "2023-01-26T14:55:24Z",
       "side": 1,
       "message": "this line can be safely removed",
+      "range": {
+        "startLine": 257,
+        "startChar": 8,
+        "endLine": 257,
+        "endChar": 16
+      },
+      "revId": "b60bdc95a01b7f9dc508951a95b45ed2ef22c4ff",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e16b8d6f_32cd1e5e",
+        "filename": "pySim/gsm_r.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-01-27T19:49:26Z",
+      "side": 1,
+      "message": "In that case: What would ensure that the scope of \u0027r\u0027 is not just within the \"if\" statement but in the entire method?",
+      "parentUuid": "1404d823_06fcb869",
       "range": {
         "startLine": 257,
         "startChar": 8,
