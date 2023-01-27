@@ -1,6 +1,7 @@
 {
   "comments": [
     {
+      "unresolved": true,
       "key": {
         "uuid": "ba0189c0_7def7303",
         "filename": "pySim/ts_31_102.py",
@@ -14,10 +15,10 @@
       "side": 1,
       "message": "This line looks way too long and IMO unreadable. Can we split it somehow? Or maybe even define as Python object and then convert to string somehow? This way you get error checking at load time.",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "a9bb2707_04f79472",
         "filename": "pySim/ts_31_102.py",
@@ -32,10 +33,10 @@
       "message": "one could use a dict and then json-serialize that.  however, that\u0027s not actually covering the full end-to-end-test.  I think it makes sense to have actual JSON string documents as the tests, as that is the exact user-visible format we carea about.",
       "parentUuid": "ba0189c0_7def7303",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "11683986_e7c4852e",
         "filename": "pySim/ts_31_102.py",
@@ -50,10 +51,10 @@
       "message": "The json line is what would also work in the shell. I think it is important to use the same format that would also work in the shell. (I was starting with dict format as test vector but quickly noticed that the dict not always matched the json I had in mind)\n\nI agree that this line is not easy to read but you can copy+paste it into pySim-shell and it will work. I don\u0027t think there is much won when I now start to split up the strings to match any coding style cosmetics",
       "parentUuid": "a9bb2707_04f79472",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "138a9b09_b58b4feb",
         "filename": "pySim/ts_31_103.py",
@@ -67,10 +68,10 @@
       "side": 1,
       "message": "mixing tabs and spaces, let\u0027s avoid this",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "14acb922_17b87ef7",
         "filename": "pySim/ts_51_011.py",
@@ -84,10 +85,10 @@
       "side": 1,
       "message": "mixing tabs and spaces, let\u0027s avoid this",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "dffb0c51_9889c0fa",
         "filename": "pySim/ts_51_011.py",
@@ -101,10 +102,10 @@
       "side": 1,
       "message": "same here and below",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "43d8ab60_9269cf38",
         "filename": "pySim/ts_51_011.py",
@@ -118,10 +119,10 @@
       "side": 1,
       "message": "Here we have an example for a file that contains reserved-for-future-use (RFU) fields. A test that encodes and decodes a dict may not discover false handling of RFU fields or correct padding. In the opposite direction we have at least the chance to construct a test with RFU bits set to a specific pattern that should be maintained if decoded and encoded again.",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "a3a3b42d_a24edc67",
         "filename": "pySim/ts_51_011.py",
@@ -136,10 +137,10 @@
       "message": "Here I have a definition of EF_SPN using construct (with RFU bits):\n\nChange: Ia1d3a3835933bac0002b7c52511481dd8094b994",
       "parentUuid": "43d8ab60_9269cf38",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "c6605d31_64d6022e",
         "filename": "tests/test_files.py",
@@ -153,10 +154,10 @@
       "side": 1,
       "message": "As I pointed out below, this function should become a method of DecTestCase.",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "59d5430c_fcf0cec4",
         "filename": "tests/test_files.py",
@@ -171,10 +172,10 @@
       "message": "Done",
       "parentUuid": "c6605d31_64d6022e",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": false
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "e37d3302_dc22f8c9",
         "filename": "tests/test_files.py",
@@ -194,10 +195,10 @@
         "endChar": 7
       },
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "b1d7271a_5211a375",
         "filename": "tests/test_files.py",
@@ -218,10 +219,10 @@
         "endChar": 7
       },
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": false
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "354b05b9_14373830",
         "filename": "tests/test_files.py",
@@ -235,10 +236,10 @@
       "side": 1,
       "message": "This condition looks common for both branches, I would move it below.",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "b7634779_edaf3dd4",
         "filename": "tests/test_files.py",
@@ -253,10 +254,10 @@
       "message": "Done",
       "parentUuid": "354b05b9_14373830",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": false
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "19421af8_17b651df",
         "filename": "tests/test_files.py",
@@ -270,10 +271,10 @@
       "side": 1,
       "message": "Probably makes sense to wrap each vector into self.subTest too.",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "ad03354a_d0083a75",
         "filename": "tests/test_files.py",
@@ -288,10 +289,28 @@
       "message": "I do not understand what you mean. Do you mean to define a testvector class which then contains the encode_decode_testvector[] list?",
       "parentUuid": "19421af8_17b651df",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "041b7790_4c538a5f",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-01-27T13:52:46Z",
+      "side": 1,
+      "message": "The problem without subTest is that it simply stops a the first assert and doesn\u0027t continue to check any of the other tests.",
+      "parentUuid": "ad03354a_d0083a75",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
       "key": {
         "uuid": "26ec5457_f35ee758",
         "filename": "tests/test_files.py",
@@ -311,10 +330,10 @@
         "endChar": 13
       },
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "9d29c8b5_23ed5ea6",
         "filename": "tests/test_files.py",
@@ -335,10 +354,10 @@
         "endChar": 13
       },
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": false
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "b8eb20ba_e146ed54",
         "filename": "tests/test_files.py",
@@ -352,10 +371,10 @@
       "side": 1,
       "message": "Not sure if it\u0027s a good idea to have the test vectors in JSON and match strings. You can execute self.assertEqual on Python objects, and if something does not match, it would give you a very precise diff on fields that differ. After all, imagine JSON library slightly changes the ordering some day...",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "fa4a02f2_1958a335",
         "filename": "tests/test_files.py",
@@ -370,10 +389,10 @@
       "message": "there\u0027s pros and cons.  As stated in the other comment, I somehow think testing the JSON document is the right thing to do here, not comparing python dicts.  But I don\u0027t have a very strong opinion about it.",
       "parentUuid": "b8eb20ba_e146ed54",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "7eeb30c4_be1b0d3f",
         "filename": "tests/test_files.py",
@@ -388,10 +407,10 @@
       "message": "In my opinion matching the strings is the best way possible. There should not be any difference between the original input and the output.",
       "parentUuid": "fa4a02f2_1958a335",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "0b7ef9b9_45708c76",
         "filename": "tests/test_files.py",
@@ -411,10 +430,10 @@
         "endChar": 17
       },
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "8ca26b64_daaca94f",
         "filename": "tests/test_files.py",
@@ -435,10 +454,10 @@
         "endChar": 17
       },
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": false
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "7143d015_71aeba44",
         "filename": "tests/test_files.py",
@@ -452,10 +471,28 @@
       "side": 1,
       "message": "Using garbage collector for finding all instances of CardEF is an option, but how can you be sure that you cover _all_ classes? There should be a more elegant solution, like using a meta-class, similar to what unittest framework does: you inherit your test-case class from \u0027unittest.TestCase\u0027 and unittest knows about existence of your inherited class.\n\nThere is also built-in property \u0027__subclasses__()\u0027, but you would need to expand the returned value recursively.",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "e9365221_b53a4b45",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-01-27T13:52:46Z",
+      "side": 1,
+      "message": "we already have utils.py:all_subclasses() for getting that recursive list.",
+      "parentUuid": "7143d015_71aeba44",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
       "key": {
         "uuid": "788597b6_231a380e",
         "filename": "tests/test_files.py",
@@ -469,10 +506,28 @@
       "side": 1,
       "message": "Would be nice to implement the concept of sub-tests here for each file:\n\n  for obj in gc.get_objects():\n    if not isinstance(obj, CardEF):\n      continue\n    with self.subTest(obj.__class__.__name__):\n      test_encode_decode(self, obj)\n\nThis would improve the test execution output.",
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c85d811_e83fd3d0",
+        "filename": "tests/test_files.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-01-27T13:52:46Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "788597b6_231a380e",
+      "revId": "51505c99adfc320903a386443846007daf8a7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
       "key": {
         "uuid": "6ce86206_2e99fa4d",
         "filename": "tests/test_files.py",
@@ -492,10 +547,10 @@
         "endChar": 21
       },
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "b6f8e2df_6accf270",
         "filename": "tests/test_files.py",
@@ -516,8 +571,7 @@
         "endChar": 21
       },
       "revId": "51505c99adfc320903a386443846007daf8a7b51",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": false
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
