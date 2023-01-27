@@ -72,6 +72,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f24ca68b_32990a70",
+        "filename": "pySim/gsm_r.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-01-27T22:16:16Z",
+      "side": 1,
+      "message": "All class variables are accessible by class objects via self, as if they were set from __init__() or any other method. Accessing them via class name is possible, but might lead to errors e.g. in inherited classes redefining those class variables.",
+      "parentUuid": "52668ac2_0c00d1a9",
+      "range": {
+        "startLine": 252,
+        "startChar": 35,
+        "endLine": 252,
+        "endChar": 48
+      },
+      "revId": "b60bdc95a01b7f9dc508951a95b45ed2ef22c4ff",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e388e3ba_367cee2c",
@@ -156,6 +180,30 @@
       "side": 1,
       "message": "Done",
       "parentUuid": "e16b8d6f_32cd1e5e",
+      "range": {
+        "startLine": 257,
+        "startChar": 8,
+        "endLine": 257,
+        "endChar": 16
+      },
+      "revId": "b60bdc95a01b7f9dc508951a95b45ed2ef22c4ff",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bfbe924b_b47dc53b",
+        "filename": "pySim/gsm_r.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-01-27T22:16:16Z",
+      "side": 1,
+      "message": "In Python (unlike C/C++), if/for/with statements do not have their own scope.",
+      "parentUuid": "383e7597_f714042f",
       "range": {
         "startLine": 257,
         "startChar": 8,
