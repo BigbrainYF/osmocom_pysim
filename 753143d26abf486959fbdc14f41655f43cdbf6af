@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e22333c5_e79afc9e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-01-31T20:44:15Z",
+      "side": 1,
+      "message": "Looks good now!",
+      "revId": "753143d26abf486959fbdc14f41655f43cdbf6af",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0038742d_bb179b05",
+        "filename": "tests/test_files.py",
+        "patchSetId": 12
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-01-31T20:44:15Z",
+      "side": 1,
+      "message": "Not really critical (for tests), just a tip: documentation of the Python\u0027s logging framework recommends using lazy format-string composition instead of manual composition in-place. This can be achieved by passing format string arguments as arguments of the logging functions:\n\n  logging.debug(\"Testing decode of %s\", name)\n\nThe idea is that the format string is evaluated only if it\u0027s actually going to be printed.",
+      "range": {
+        "startLine": 56,
+        "startChar": 32,
+        "endLine": 56,
+        "endChar": 68
+      },
+      "revId": "753143d26abf486959fbdc14f41655f43cdbf6af",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e42616b2_906e0d07",
+        "filename": "tests/test_files.py",
+        "patchSetId": 12
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-01-31T20:44:15Z",
+      "side": 1,
+      "message": "Can be done a bit simpler:\n\n  return filter(lambda c: c not in trans_rec_classes, classes)\n\nAlso, you can make it a class variable, so there would be no need to call get_classes() every time.",
+      "revId": "753143d26abf486959fbdc14f41655f43cdbf6af",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
