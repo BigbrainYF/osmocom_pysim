@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ab56266_0b6fac95",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-02-11T09:14:14Z",
+      "side": 1,
+      "message": "I\u0027d appreciate if you wouldn\u0027t use the topic \"fix\". It leads to the confusing 33 patches \"same topic\", which means I\u0027m trying to find related patches there, but those are completely unrelated patches of other projects.",
+      "revId": "8490240ce654ac0d61073e275318eba787ccc51f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
