@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cc03caa6_1d1314fd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-03-07T13:43:14Z",
+      "side": 1,
+      "message": "setting V+1 as it worked both for me and a sysmocom customer has confirmed it was wokring for them, too.",
+      "revId": "3fb65503fb5d93ba054f9812f2c3e9d781eb2ea9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
