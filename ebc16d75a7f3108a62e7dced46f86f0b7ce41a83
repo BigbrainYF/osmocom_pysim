@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ea12f2c_7725c6a4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-03-09T18:52:05Z",
+      "side": 1,
+      "message": "this is a different implementation from vadim\u0027s patch.  The latter added it to ISO7816Commands, which is wrong.  The command is specific to the SIM application.",
+      "revId": "ebc16d75a7f3108a62e7dced46f86f0b7ce41a83",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
