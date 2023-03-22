@@ -1,6 +1,7 @@
 {
   "comments": [
     {
+      "unresolved": true,
       "key": {
         "uuid": "d5f5b8e6_dc648f57",
         "filename": "pySim-shell.py",
@@ -20,10 +21,10 @@
         "endChar": 17
       },
       "revId": "913d54c9b5b53191932050c757a034d68c735897",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "1ab7fc62_f45886a9",
         "filename": "pySim-shell.py",
@@ -44,8 +45,31 @@
         "endChar": 17
       },
       "revId": "913d54c9b5b53191932050c757a034d68c735897",
-      "serverId": "035e6965-6537-41bd-912c-053f3cf69326",
-      "unresolved": true
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e353f95_935542c7",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 611,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-03-22T14:40:01Z",
+      "side": 1,
+      "message": "Reading the ATR would require a card reset. This is probably something that should be avoided since we would then reset the entire card state.",
+      "parentUuid": "1ab7fc62_f45886a9",
+      "range": {
+        "startLine": 611,
+        "startChar": 16,
+        "endLine": 611,
+        "endChar": 17
+      },
+      "revId": "913d54c9b5b53191932050c757a034d68c735897",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
