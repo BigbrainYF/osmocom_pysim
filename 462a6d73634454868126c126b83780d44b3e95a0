@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "86b6ffa8_a21386de",
+        "filename": "pySim-shell.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 743,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-03-22T20:19:21Z",
+      "side": 1,
+      "message": "Why not using `poutput()` here?",
+      "range": {
+        "startLine": 743,
+        "startChar": 12,
+        "endLine": 743,
+        "endChar": 17
+      },
+      "revId": "462a6d73634454868126c126b83780d44b3e95a0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
