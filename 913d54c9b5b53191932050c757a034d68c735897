@@ -94,6 +94,30 @@
       },
       "revId": "913d54c9b5b53191932050c757a034d68c735897",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "148f8c8d_73dad69b",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 611,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-03-23T08:32:16Z",
+      "side": 1,
+      "message": "the transport code already works this way: the get_atr() method retrieves acached version of the atr, even for serial or other readers.",
+      "parentUuid": "9c3e7511_f4c05f0a",
+      "range": {
+        "startLine": 611,
+        "startChar": 16,
+        "endLine": 611,
+        "endChar": 17
+      },
+      "revId": "913d54c9b5b53191932050c757a034d68c735897",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
