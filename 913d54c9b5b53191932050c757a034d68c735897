@@ -70,6 +70,30 @@
       },
       "revId": "913d54c9b5b53191932050c757a034d68c735897",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c3e7511_f4c05f0a",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 611,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-03-23T08:31:08Z",
+      "side": 1,
+      "message": "pyscard.connection.getATR() should just retrieve the cached ATR from the last time the card was reset.  I doubt it would issue a new reset? at lesat that\u0027s how I remember it.\n\nFor other card readers, our \"driver\" classes should implement the same, if they don\u0027t do that already: Always keep the most recent ATR in cache so that the user of the \"driver\" api can retrieve it later.",
+      "parentUuid": "5e353f95_935542c7",
+      "range": {
+        "startLine": 611,
+        "startChar": 16,
+        "endLine": 611,
+        "endChar": 17
+      },
+      "revId": "913d54c9b5b53191932050c757a034d68c735897",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
