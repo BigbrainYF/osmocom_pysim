@@ -118,6 +118,30 @@
       },
       "revId": "913d54c9b5b53191932050c757a034d68c735897",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7fd4b474_d04f8506",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 611,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-03-27T08:39:30Z",
+      "side": 1,
+      "message": "Thanks. I wasn\u0027t aware of this.",
+      "parentUuid": "148f8c8d_73dad69b",
+      "range": {
+        "startLine": 611,
+        "startChar": 16,
+        "endLine": 611,
+        "endChar": 17
+      },
+      "revId": "913d54c9b5b53191932050c757a034d68c735897",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
