@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cc8665c8_f7c0619e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-04-06T09:42:39Z",
+      "side": 1,
+      "message": "This is sitting for a while now. From my point of view it would be ready for merging.",
+      "revId": "7b9e24482d5615b0ae87c77fd90989314f4acbe7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
