@@ -34,6 +34,24 @@
       "parentUuid": "6187d574_aebaefd4",
       "revId": "94a4c41524e050e35c4f7fa2627367d0d483e039",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d036b724_7aaf5529",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000074
+      },
+      "writtenOn": "2023-04-24T09:05:55Z",
+      "side": 1,
+      "message": "inheritance in a static method? I\u0027m not an OOP expert but that doesn\u0027t make much sense imho, since the inheritance is applied on the object instance, which doesn\u0027t really exist in an static method....\n\nI\u0027m not hard blocking this change but I have the feeling it goes into the wrong direction. Opinions from others are welcome.",
+      "parentUuid": "8be3be53_088fb79c",
+      "revId": "94a4c41524e050e35c4f7fa2627367d0d483e039",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
