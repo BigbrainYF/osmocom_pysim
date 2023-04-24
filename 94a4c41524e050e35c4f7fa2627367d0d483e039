@@ -16,6 +16,24 @@
       "message": "I see no point in passing self if it\u0027s static.",
       "revId": "94a4c41524e050e35c4f7fa2627367d0d483e039",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8be3be53_088fb79c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-04-24T07:19:43Z",
+      "side": 1,
+      "message": "Using class name to access own methods breaks inheritance: if you define a child class and redefine the `_bit_byte_offset_for_service()` in it, the `_encode_bin()` would still be using parent\u0027s version. It was my initial plan to add a child class for `EF_CST` and I faced this problem, but then I figured out that it uses the same encoding as `EF_SST`.",
+      "parentUuid": "6187d574_aebaefd4",
+      "revId": "94a4c41524e050e35c4f7fa2627367d0d483e039",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
