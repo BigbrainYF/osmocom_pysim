@@ -34,6 +34,24 @@
       "parentUuid": "b3697fcf_4dae4085",
       "revId": "100c461419360f0b031cdc69fd522cc035188e87",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "209b4219_e1a14603",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1203,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-04-25T13:42:47Z",
+      "side": 1,
+      "message": "When the profile is detected automatically, then the card profiles must be tried in a specific order, otherwise there is a risk of false positives. That is why we have given every profile an order order number so that pySim knows in which order to try try the profiles. See also: pySim/profile.py",
+      "parentUuid": "2eb3242d_d2fa2265",
+      "revId": "100c461419360f0b031cdc69fd522cc035188e87",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
