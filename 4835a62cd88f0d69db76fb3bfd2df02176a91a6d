@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "34f6fd19_3ce45841",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-04-25T13:28:26Z",
+      "side": 1,
+      "message": "I wonder if this patch is still needed/up-to-date. At least in current master there is no kwargs parameter at all: https://gitea.osmocom.org/sim-card/pysim/src/branch/master/pySim-shell.py#L136",
+      "revId": "4835a62cd88f0d69db76fb3bfd2df02176a91a6d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
