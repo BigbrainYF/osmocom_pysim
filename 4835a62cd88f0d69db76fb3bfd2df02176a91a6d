@@ -16,6 +16,23 @@
       "message": "(CI failure is unrelated, needs rebase on https://gerrit.osmocom.org/c/pysim/+/30004 to work)",
       "revId": "4835a62cd88f0d69db76fb3bfd2df02176a91a6d",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e557e38_dc52a795",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-04-25T13:57:50Z",
+      "side": 1,
+      "message": "This seems to be a duplicate of: https://gerrit.osmocom.org/c/pysim/+/29439",
+      "revId": "4835a62cd88f0d69db76fb3bfd2df02176a91a6d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
