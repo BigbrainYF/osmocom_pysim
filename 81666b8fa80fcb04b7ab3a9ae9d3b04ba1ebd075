@@ -22,6 +22,30 @@
       },
       "revId": "81666b8fa80fcb04b7ab3a9ae9d3b04ba1ebd075",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d16e3f4_8bde24e0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 8
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-04-27T16:49:37Z",
+      "side": 1,
+      "message": "The minimum cmd2 version that works with this patchset applied is 2.0.0 :/\n\n\u003e or we finally bump the version (at least to 0.8.5, which is provided by debian:bullseye).\n\nDamn, I am surprised bullseye ships such an ancient version (April 15, 2018). Nevermind, we of course cannot bump from currently required 1.5 to 0.8.5.",
+      "parentUuid": "0a24453e_6a305891",
+      "range": {
+        "startLine": 11,
+        "startChar": 11,
+        "endLine": 11,
+        "endChar": 67
+      },
+      "revId": "81666b8fa80fcb04b7ab3a9ae9d3b04ba1ebd075",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
