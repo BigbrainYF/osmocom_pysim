@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "835554fd_798c2c77",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-04-27T16:33:08Z",
+      "side": 1,
+      "message": "debugging leftovers?",
+      "range": {
+        "startLine": 138,
+        "startChar": 19,
+        "endLine": 138,
+        "endChar": 30
+      },
+      "revId": "4ec40ef8131b60db62c3abfdd91d935ac85dcf29",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
