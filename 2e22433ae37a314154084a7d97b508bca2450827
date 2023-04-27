@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "96d935a2_7242afc0",
+        "filename": "contrib/jenkins.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-04-27T16:36:14Z",
+      "side": 1,
+      "message": "better use inline `pylint: ...` comments, we don\u0027t want to ignore import errors globally, right?",
+      "range": {
+        "startLine": 41,
+        "startChar": 26,
+        "endLine": 41,
+        "endChar": 82
+      },
+      "revId": "2e22433ae37a314154084a7d97b508bca2450827",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
