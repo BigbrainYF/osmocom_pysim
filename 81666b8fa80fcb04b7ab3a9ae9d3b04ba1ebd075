@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a24453e_6a305891",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 8
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-04-27T16:30:51Z",
+      "side": 1,
+      "message": "Are you sure? Have you tested this at all? In `requirements.txt` we require `cmd2\u003d\u003d1.5`, which does not like this argument. I quickly tested this patch in docker:\n\n```\nCard initialization failed with an exception:\n---------------------8\u003c---------------------\nTraceback (most recent call last):\n  File \"/data/./pySim-shell.py\", line 983, in \u003cmodule\u003e\n    app \u003d PysimApp(card, rs, sl, ch, opts.script)\n  File \"/data/./pySim-shell.py\", line 148, in __init__\n    self.add_settable(cmd2.Settable(\u0027numeric_path\u0027, bool, \u0027Print File IDs instead of names\u0027, self,\nTypeError: __init__() takes 4 positional arguments but 5 positional arguments (and 1 keyword-only argument) were given\n---------------------8\u003c---------------------\n```\n\nEither we maintain backwards compatibility with 1.5 and don\u0027t break it, or we finally bump the version (at least to 0.8.5, which is provided by debian:bullseye).",
+      "range": {
+        "startLine": 11,
+        "startChar": 11,
+        "endLine": 11,
+        "endChar": 67
+      },
+      "revId": "81666b8fa80fcb04b7ab3a9ae9d3b04ba1ebd075",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
