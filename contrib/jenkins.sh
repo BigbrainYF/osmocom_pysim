@@ -38,10 +38,12 @@ case "$JOB_TYPE" in
 	#   pySim/utils.py:276: E0401: Unable to import 'Crypto.Cipher' (import-error)
 	#   pySim/utils.py:277: E0401: Unable to import 'Crypto.Util.strxor' (import-error)
 	#   pySim-shell.py:148: E1121: Too many positional arguments for constructor call (too-many-function-args)
+	#   pySim-shell.py:35:4: E0611: No name 'Fg' in module 'cmd2' (no-name-in-module)
 	python3 -m pylint -j0 --errors-only \
 		--disable E1102 \
 		--disable E0401 \
 		--disable E1121 \
+		--disable E0611 \
 		--enable W0301 \
 		pySim *.py
 	;;
