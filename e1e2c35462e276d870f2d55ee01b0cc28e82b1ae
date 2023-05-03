@@ -33,6 +33,24 @@
       "message": "I have tested this also with too-many-function-args but it seems not to be recognized by pylint. As far as I understand the documentation this pylint pragma woul dbe valid for the entire block. I am running out of ideas here, maybe we should not indent using spaces?",
       "revId": "e1e2c35462e276d870f2d55ee01b0cc28e82b1ae",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2ba819e5_7f79db6b",
+        "filename": "pySim-shell.py",
+        "patchSetId": 12
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2023-05-03T11:48:31Z",
+      "side": 1,
+      "message": "We currently use a rather old pylint version (the one in debian buster), so apparently it doesn\u0027t disable the check for the whole block as it says in the documentation.\n\nAdding it at the end of each line, and adding a \\ for multiline statements makes it work with the current version in the meantime.\n\n```\n            self.add_settable(cmd2.Settable(\u0027numeric_path\u0027, bool, \u0027Print File IDs instead of names\u0027, self, \\\n                                            onchange_cb\u003dself._onchange_numeric_path))  # pylint: disable\u003dtoo-many-function-args\n            self.add_settable(cmd2.Settable(\u0027conserve_write\u0027, bool, \u0027Read and compare before write\u0027, self, \\\n                                            onchange_cb\u003dself._onchange_conserve_write))  # pylint: disable\u003dtoo-many-function-args\n            self.add_settable(cmd2.Settable(\u0027json_pretty_print\u0027, bool, \u0027Pretty-Print JSON output\u0027, self))  # pylint: disable\u003dtoo-many-function-args\n            self.add_settable(cmd2.Settable(\u0027apdu_trace\u0027, bool, \u0027Trace and display APDUs exchanged with card\u0027, self, \\\n                                            onchange_cb\u003dself._onchange_apdu_trace))  # pylint: disable\u003dtoo-many-function-args\n```\n\nas diff:\n\n```\ndiff --git a/pySim-shell.py b/pySim-shell.py\nindex 1e390d2..f265f5d 100755\n--- a/pySim-shell.py\n+++ b/pySim-shell.py\n@@ -159,14 +159,13 @@ class PysimApp(cmd2.Cmd):\n             self.add_settable(cmd2.Settable(\u0027apdu_trace\u0027, bool, \u0027Trace and display APDUs exchanged with card\u0027,\n                                             onchange_cb\u003dself._onchange_apdu_trace))\n         else:\n-            # pylint: disable\u003dE1121\n-            self.add_settable(cmd2.Settable(\u0027numeric_path\u0027, bool, \u0027Print File IDs instead of names\u0027, self,\n-                                            onchange_cb\u003dself._onchange_numeric_path))\n-            self.add_settable(cmd2.Settable(\u0027conserve_write\u0027, bool, \u0027Read and compare before write\u0027, self,\n-                                            onchange_cb\u003dself._onchange_conserve_write))\n-            self.add_settable(cmd2.Settable(\u0027json_pretty_print\u0027, bool, \u0027Pretty-Print JSON output\u0027, self))\n-            self.add_settable(cmd2.Settable(\u0027apdu_trace\u0027, bool, \u0027Trace and display APDUs exchanged with card\u0027, self,\n-                                            onchange_cb\u003dself._onchange_apdu_trace))\n+            self.add_settable(cmd2.Settable(\u0027numeric_path\u0027, bool, \u0027Print File IDs instead of names\u0027, self, \\\n+                                            onchange_cb\u003dself._onchange_numeric_path))  # pylint: disable\u003dtoo-many-function-args\n+            self.add_settable(cmd2.Settable(\u0027conserve_write\u0027, bool, \u0027Read and compare before write\u0027, self, \\\n+                                            onchange_cb\u003dself._onchange_conserve_write))  # pylint: disable\u003dtoo-many-function-args\n+            self.add_settable(cmd2.Settable(\u0027json_pretty_print\u0027, bool, \u0027Pretty-Print JSON output\u0027, self))  # pylint: disable\u003dtoo-many-function-args\n+            self.add_settable(cmd2.Settable(\u0027apdu_trace\u0027, bool, \u0027Trace and display APDUs exchanged with card\u0027, self, \\\n+                                            onchange_cb\u003dself._onchange_apdu_trace))  # pylint: disable\u003dtoo-many-function-args\n         self.equip(card, rs)\n \n     def equip(self, card, rs):\n```",
+      "parentUuid": "11a5db4c_23e9ac80",
+      "revId": "e1e2c35462e276d870f2d55ee01b0cc28e82b1ae",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
