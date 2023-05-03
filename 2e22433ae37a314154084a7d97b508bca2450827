@@ -22,6 +22,30 @@
       },
       "revId": "2e22433ae37a314154084a7d97b508bca2450827",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "57a377cd_76fe2ce8",
+        "filename": "contrib/jenkins.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-05-03T09:53:43Z",
+      "side": 1,
+      "message": "I have now removed the pylint statements again. Unfortunately I have trouble getting the inline pylint pragmas working. I have left a comment in my first patch: I38efe4702277ee092a5542d7d659df08cb0adeff - when I found the error there I will add pylint pragmas for the other patches.",
+      "parentUuid": "96d935a2_7242afc0",
+      "range": {
+        "startLine": 41,
+        "startChar": 26,
+        "endLine": 41,
+        "endChar": 82
+      },
+      "revId": "2e22433ae37a314154084a7d97b508bca2450827",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
