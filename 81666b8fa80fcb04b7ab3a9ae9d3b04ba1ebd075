@@ -46,6 +46,30 @@
       },
       "revId": "81666b8fa80fcb04b7ab3a9ae9d3b04ba1ebd075",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "54f40471_822d55fd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 8
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-05-03T08:10:02Z",
+      "side": 1,
+      "message": "This patch should of course not break support for cmd2 1.5 I was hoping that the jenkins build job would cover this but it looks like I have to test this manually now ;-(",
+      "parentUuid": "2d16e3f4_8bde24e0",
+      "range": {
+        "startLine": 11,
+        "startChar": 11,
+        "endLine": 11,
+        "endChar": 67
+      },
+      "revId": "81666b8fa80fcb04b7ab3a9ae9d3b04ba1ebd075",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
