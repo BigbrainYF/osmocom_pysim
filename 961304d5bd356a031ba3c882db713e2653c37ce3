@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e41dd70d_cc9b3126",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 14
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-05-05T12:14:22Z",
+      "side": 1,
+      "message": "Now all problems are fixed. I have tested with 1.5 and the more recent 2.4.3 version (works only with the full patchset of course).",
+      "revId": "961304d5bd356a031ba3c882db713e2653c37ce3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
