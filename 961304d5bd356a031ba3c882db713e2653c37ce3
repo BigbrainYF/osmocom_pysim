@@ -16,6 +16,29 @@
       "message": "Now all problems are fixed. I have tested with 1.5 and the more recent 2.4.3 version (works only with the full patchset of course).",
       "revId": "961304d5bd356a031ba3c882db713e2653c37ce3",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5553b011_2c4540e7",
+        "filename": "pySim-shell.py",
+        "patchSetId": 14
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-05-06T00:29:38Z",
+      "side": 1,
+      "message": "You don\u0027t really need to put these `\\`, but not critical.",
+      "range": {
+        "startLine": 154,
+        "startChar": 101,
+        "endLine": 154,
+        "endChar": 102
+      },
+      "revId": "961304d5bd356a031ba3c882db713e2653c37ce3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
