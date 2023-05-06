@@ -22,6 +22,30 @@
       },
       "revId": "826965d80fc930267a17cc92f948ffbbf5920e28",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "481781e4_a5ce1ac8",
+        "filename": "requirements.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-05-06T00:34:29Z",
+      "side": 1,
+      "message": "And AFAICS, you are using this module in previous patch, but adding the dependency here. You should add it in the first patch actually using it, or in a separate patch.",
+      "parentUuid": "c1df731e_72583ec7",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 9
+      },
+      "revId": "826965d80fc930267a17cc92f948ffbbf5920e28",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
