@@ -20,6 +20,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2446cc77_027550ac",
+        "filename": "pySim-shell.py",
+        "patchSetId": 14
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-05-06T00:35:41Z",
+      "side": 1,
+      "message": "You\u0027re using this package, but not adding it as a dependency to `requirements.txt` and `setup.py`. Please update these files, as well as `README.md`.",
+      "range": {
+        "startLine": 26,
+        "startChar": 5,
+        "endLine": 26,
+        "endChar": 14
+      },
+      "revId": "961304d5bd356a031ba3c882db713e2653c37ce3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5553b011_2c4540e7",
         "filename": "pySim-shell.py",
         "patchSetId": 14
