@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "328a7833_23be1b4c",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1668,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-05-11T10:17:12Z",
+      "side": 1,
+      "message": "isn\u0027t it possible to auto-detect the cards based on ATR or some other criteria?",
+      "revId": "335a9a736473f001e9a82fa5cbd4f4e9132b6732",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "74774617_d27882db",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1700,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-05-11T10:17:12Z",
+      "side": 1,
+      "message": "are you sure there aren\u0027t various other files you\u0027d need to program?  Like EF.AD for 2/3-digit MNC, etc.\n\nAlso, the product homepage states the product is a USIM, but you\u0027r eonly adding GSM Ki here, no K/OPC. Is that intended?",
+      "revId": "335a9a736473f001e9a82fa5cbd4f4e9132b6732",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
