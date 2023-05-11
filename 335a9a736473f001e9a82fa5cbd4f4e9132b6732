@@ -18,6 +18,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3ed96c3e_3e111ccf",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1668,
+      "author": {
+        "id": 1000236
+      },
+      "writtenOn": "2023-05-11T12:32:50Z",
+      "side": 1,
+      "message": "Unfortunately I don\u0027t have other sims to check for false positives (and I couldn\u0027t find any documentation about it)",
+      "parentUuid": "328a7833_23be1b4c",
+      "revId": "335a9a736473f001e9a82fa5cbd4f4e9132b6732",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "74774617_d27882db",
@@ -31,6 +49,24 @@
       "writtenOn": "2023-05-11T10:17:12Z",
       "side": 1,
       "message": "are you sure there aren\u0027t various other files you\u0027d need to program?  Like EF.AD for 2/3-digit MNC, etc.\n\nAlso, the product homepage states the product is a USIM, but you\u0027r eonly adding GSM Ki here, no K/OPC. Is that intended?",
+      "revId": "335a9a736473f001e9a82fa5cbd4f4e9132b6732",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6d7de4fa_785edf55",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1700,
+      "author": {
+        "id": 1000236
+      },
+      "writtenOn": "2023-05-11T12:32:50Z",
+      "side": 1,
+      "message": "From what I understand (captured https://smacarte.com/wp/grsimwrite_download/ usb traffic) the K and the Ki are same in this sim. I will add the OPC (no OP option) and the AD soon",
+      "parentUuid": "74774617_d27882db",
       "revId": "335a9a736473f001e9a82fa5cbd4f4e9132b6732",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
