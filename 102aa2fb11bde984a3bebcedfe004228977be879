@@ -1,0 +1,224 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-6943",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/6943/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "a8b9a9cf_4475c2a2",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-05-11T11:07:22Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-6943",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/6943/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "c41ab59b_15a003b9",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-05-11T11:07:22Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-6943",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/6943/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "614eb908_a4895651",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-05-11T11:07:22Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-6943",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/6943/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "405d0d04_42d4fd35",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-05-11T11:07:22Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-6943",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/6943/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "a015d12a_7cd042e3",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-05-11T11:07:22Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-6943",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/6943/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "b3d612cf_658a27fd",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-05-11T11:07:22Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-6943",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/6943/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "6dae7c7c_9632f172",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-05-11T11:07:22Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-6943",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/6943/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "8a65e22a_03d6b9d8",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-05-11T11:07:22Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-6943",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/6943/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "30f0b619_d04e3d05",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-05-11T11:07:22Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-6943",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/6943/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5877be31_7124d73c",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-05-11T11:07:22Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-6943",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/6943/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "0b49e326_b5cbd162",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-05-11T11:07:22Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
