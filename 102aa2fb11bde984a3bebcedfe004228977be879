@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d1e05ed8_0e9ae1eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000202
+      },
+      "writtenOn": "2023-05-11T11:20:01Z",
+      "side": 1,
+      "message": "Harald suggested including the \"SUCI tutorial\"[1] into the official documentation, so I thought a pull request is a good place to discuss.\n\nI currently have no working setup to check the examples, but last time, it did still work. At least from my side, feel free to do direct edits on this PR to fix typos.\n\n[1] https://gist.github.com/mrlnc/01d6300f1904f154d969ff205136b753",
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
