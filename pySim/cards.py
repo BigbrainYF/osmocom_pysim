@@ -1657,10 +1657,53 @@ class SysmoISIMSJA2(UsimCard, IsimCard):
         return
 
 
+class GialerSim(SimCard):
+    """
+    Gialer sim cards (www.gialer.com).
+    """
+
+    name = 'gialersim'
+
+    @classmethod
+    def autodetect(kls, scc):
+        return None
+
+    def program(self, p):
+        # Authenticate
+        self._scc.verify_chv(0xc, h2b('3834373936313533'))
+
+        # EF.ICCID
+        self._scc.select_path(['3f00', '2fe2'])
+        self._scc.update_binary('2fe2', enc_iccid(p['iccid']))
+
+        # EF.IMSI
+        self._scc.select_path(['3f00', '7f20', '6f07'])
+        self._scc.update_binary('6f07', enc_imsi(p['imsi']))
+
+        # EF.ACC
+        if p.get('acc') is not None:
+            self._scc.update_binary('6f78', lpad(p['acc'], 4))
+
+        # EF.SMSP
+        if p.get('smsp'):
+            self._scc.select_path(['3f00', '7f10', '6f42'])
+            self._scc.update_record('6f42', 1, lpad(p['smsp'], 80))
+
+        self._scc.select_path(['3f00', '0001'])
+        self._scc.update_binary('0001', p['ki'])
+
+        # EF.HPLMN
+        r = self._scc.select_path(['3f00', '7f20', '6f30'])
+        size = int(r[-1][4:8], 16)
+        hplmn = enc_plmn(p['mcc'], p['mnc'])
+        self._scc.update_binary('6f30', hplmn + 'ff' * (size - 3))
+
+
 # In order for autodetection ...
 _cards_classes = [FakeMagicSim, SuperSim, MagicSim, GrcardSim,
                   SysmoSIMgr1, SysmoSIMgr2, SysmoUSIMgr1, SysmoUSIMSJS1,
-                  FairwavesSIM, OpenCellsSim, WavemobileSim, SysmoISIMSJA2]
+                  FairwavesSIM, OpenCellsSim, WavemobileSim, SysmoISIMSJA2,
+                  GialerSim]
 
 
 def card_detect(ctype, scc):
