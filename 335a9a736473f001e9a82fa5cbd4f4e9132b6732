@@ -36,6 +36,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e230f31_80afd147",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1668,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-05-12T14:42:30Z",
+      "side": 1,
+      "message": "maybe add the ATR as comment, or simply assume they all have the same ATR?",
+      "parentUuid": "3ed96c3e_3e111ccf",
+      "revId": "335a9a736473f001e9a82fa5cbd4f4e9132b6732",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "74774617_d27882db",
