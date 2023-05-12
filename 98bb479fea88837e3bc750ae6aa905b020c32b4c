@@ -22,6 +22,30 @@
       },
       "revId": "98bb479fea88837e3bc750ae6aa905b020c32b4c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d798324a_3ff4236f",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1713,
+      "author": {
+        "id": 1000236
+      },
+      "writtenOn": "2023-05-12T15:06:06Z",
+      "side": 1,
+      "message": "From their programming software, programming OP calculate and burns OPc. I will check the algorithm idea, thanks!",
+      "parentUuid": "b6894548_00d3c0a7",
+      "range": {
+        "startLine": 1713,
+        "startChar": 18,
+        "endLine": 1713,
+        "endChar": 42
+      },
+      "revId": "98bb479fea88837e3bc750ae6aa905b020c32b4c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }

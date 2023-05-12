@@ -54,6 +54,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ab910fa8_c7a48886",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1668,
+      "author": {
+        "id": 1000236
+      },
+      "writtenOn": "2023-05-12T15:06:06Z",
+      "side": 1,
+      "message": "Seems like it has a unique https://pcsc-tools.apdu.fr/smartcard_list.txt - I will check it and update, thanks a lot!",
+      "parentUuid": "3e230f31_80afd147",
+      "revId": "335a9a736473f001e9a82fa5cbd4f4e9132b6732",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "74774617_d27882db",
