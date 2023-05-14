@@ -46,6 +46,30 @@
       },
       "revId": "98bb479fea88837e3bc750ae6aa905b020c32b4c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "036ff5b8_8a235300",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1713,
+      "author": {
+        "id": 1000236
+      },
+      "writtenOn": "2023-05-14T08:23:51Z",
+      "side": 1,
+      "message": "Unfortunately, I couldn\u0027t make the official programming software send anything different",
+      "parentUuid": "d798324a_3ff4236f",
+      "range": {
+        "startLine": 1713,
+        "startChar": 18,
+        "endLine": 1713,
+        "endChar": 42
+      },
+      "revId": "98bb479fea88837e3bc750ae6aa905b020c32b4c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
