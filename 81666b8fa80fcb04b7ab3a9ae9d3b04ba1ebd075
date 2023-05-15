@@ -118,6 +118,30 @@
       },
       "revId": "81666b8fa80fcb04b7ab3a9ae9d3b04ba1ebd075",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a37783d5_3021c526",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 8
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-05-15T14:05:13Z",
+      "side": 1,
+      "message": "I don\u0027t see how extending the jenkins job would help here. In `contrib/jenkins.sh` we\u0027re executing the unit tests and `pySim-{prog,read}.py`. AFAICS, `pySim-shell.py` is not being executed, so this will unlikely help with catching compatibility issues. Someone will need to extend the testing coverage first, for instance by running `pySim-shell.py` scripts against real SIM cards (like we already do).",
+      "parentUuid": "b27d524d_598eb94a",
+      "range": {
+        "startLine": 11,
+        "startChar": 11,
+        "endLine": 11,
+        "endChar": 67
+      },
+      "revId": "81666b8fa80fcb04b7ab3a9ae9d3b04ba1ebd075",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
