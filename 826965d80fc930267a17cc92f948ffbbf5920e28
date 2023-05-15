@@ -46,6 +46,30 @@
       },
       "revId": "826965d80fc930267a17cc92f948ffbbf5920e28",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "117ccc05_43f51d8e",
+        "filename": "requirements.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-05-15T13:54:49Z",
+      "side": 1,
+      "message": "Oh 3 places to add dependencies... I can see there are also other packages that were forgotten. (i have fixed this in a follow up patch)",
+      "parentUuid": "481781e4_a5ce1ac8",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 9
+      },
+      "revId": "826965d80fc930267a17cc92f948ffbbf5920e28",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
