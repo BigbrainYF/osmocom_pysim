@@ -70,6 +70,30 @@
       },
       "revId": "826965d80fc930267a17cc92f948ffbbf5920e28",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6ca08401_ee17fbbd",
+        "filename": "requirements.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-05-15T14:14:22Z",
+      "side": 1,
+      "message": "Nope, you\u0027re still making use of this package in preceding patch (https://gerrit.osmocom.org/c/pysim/+/32532), but adding it as a dependency here. As I said, you should add it in or before the first patch actually using this package.",
+      "parentUuid": "117ccc05_43f51d8e",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 9
+      },
+      "revId": "826965d80fc930267a17cc92f948ffbbf5920e28",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
