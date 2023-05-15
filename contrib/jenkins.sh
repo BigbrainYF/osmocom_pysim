@@ -31,12 +31,28 @@ case "$JOB_TYPE" in
 	../tests/pysim-test.sh
 	;;
 "pylint")
+	virtualenv -p python3 venv --system-site-packages
+	. venv/bin/activate
+
+	pip install -r requirements.txt
+	# Be sure to run pylint with cmd2 version 1.5 so that we can be sure older cmd2 versions
+	# are still supported
+	pip uninstall -y cmd2
+	pip install cmd2==1.5
 	# Run pylint to find potential errors
 	# Ignore E1102: not-callable
 	#   pySim/filesystem.py: E1102: method is not callable (not-callable)
 	# Ignore E0401: import-error
 	#   pySim/utils.py:276: E0401: Unable to import 'Crypto.Cipher' (import-error)
 	#   pySim/utils.py:277: E0401: Unable to import 'Crypto.Util.strxor' (import-error)
+	python3 -m pylint -j0 --errors-only \
+		--disable E1102 \
+		--disable E0401 \
+		--enable W0301 \
+		pySim *.py
+	# Upgrade cmd2 and run pylint again against a recent version of cmd2, the parameters
+	# are the same as above
+	pip install --upgrade cmd2
 	python3 -m pylint -j0 --errors-only \
 		--disable E1102 \
 		--disable E0401 \
