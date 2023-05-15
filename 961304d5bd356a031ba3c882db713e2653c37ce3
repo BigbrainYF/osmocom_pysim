@@ -110,6 +110,30 @@
       },
       "revId": "961304d5bd356a031ba3c882db713e2653c37ce3",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "65fa6bd6_a2a56773",
+        "filename": "pySim-shell.py",
+        "patchSetId": 14
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-05-15T14:39:10Z",
+      "side": 1,
+      "message": "I remember reading somewhere that pylint attributes apply to the scope of current block, so you can work this around by doing:\n\n```\nelse: # pylint: disable\u003dtoo-many-function-args\n```",
+      "parentUuid": "a119a6fa_cb74861e",
+      "range": {
+        "startLine": 154,
+        "startChar": 101,
+        "endLine": 154,
+        "endChar": 102
+      },
+      "revId": "961304d5bd356a031ba3c882db713e2653c37ce3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
