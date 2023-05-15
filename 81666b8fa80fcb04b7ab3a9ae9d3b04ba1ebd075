@@ -94,6 +94,30 @@
       },
       "revId": "81666b8fa80fcb04b7ab3a9ae9d3b04ba1ebd075",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b27d524d_598eb94a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 8
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-05-15T13:54:49Z",
+      "side": 1,
+      "message": "I think I will try this out. We can even do it in the same env just uninstalling+reinstalling the newer cmd2 version.",
+      "parentUuid": "0b6ba63d_6bbc1b7b",
+      "range": {
+        "startLine": 11,
+        "startChar": 11,
+        "endLine": 11,
+        "endChar": 67
+      },
+      "revId": "81666b8fa80fcb04b7ab3a9ae9d3b04ba1ebd075",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
