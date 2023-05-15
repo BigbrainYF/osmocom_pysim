@@ -142,6 +142,30 @@
       },
       "revId": "81666b8fa80fcb04b7ab3a9ae9d3b04ba1ebd075",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "150020b7_b853a55c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 8
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-05-15T14:07:52Z",
+      "side": 1,
+      "message": "I think This is about pylint. I am not sure if it makes that much sense either but lets continue the discussion in: I129b8c90ac80d75e125c81f5d5028fae3e295e6d",
+      "parentUuid": "a37783d5_3021c526",
+      "range": {
+        "startLine": 11,
+        "startChar": 11,
+        "endLine": 11,
+        "endChar": 67
+      },
+      "revId": "81666b8fa80fcb04b7ab3a9ae9d3b04ba1ebd075",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
