@@ -16,6 +16,24 @@
       "message": "Please also update `setup.py` and `README.md`. Thanks!",
       "revId": "167eb15e4bf573b8276122d7cd1d9ff1889751b5",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2aca10cf_93035faf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-05-15T13:54:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dc83793d_740a9867",
+      "revId": "167eb15e4bf573b8276122d7cd1d9ff1889751b5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
