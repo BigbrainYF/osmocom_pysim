@@ -94,6 +94,30 @@
       },
       "revId": "826965d80fc930267a17cc92f948ffbbf5920e28",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f4f056c_dc08641d",
+        "filename": "requirements.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-05-15T14:30:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6ca08401_ee17fbbd",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 9
+      },
+      "revId": "826965d80fc930267a17cc92f948ffbbf5920e28",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
