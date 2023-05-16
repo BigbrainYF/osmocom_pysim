@@ -182,6 +182,30 @@
       },
       "revId": "961304d5bd356a031ba3c882db713e2653c37ce3",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d68f1f8e_50b98025",
+        "filename": "pySim-shell.py",
+        "patchSetId": 14
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2023-05-16T08:53:36Z",
+      "side": 1,
+      "message": "yes. but I\u0027d not block the patch on this. https://osmocom.org/issues/6034",
+      "parentUuid": "2ce3d420_9ba3ce02",
+      "range": {
+        "startLine": 154,
+        "startChar": 101,
+        "endLine": 154,
+        "endChar": 102
+      },
+      "revId": "961304d5bd356a031ba3c882db713e2653c37ce3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
