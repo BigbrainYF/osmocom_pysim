@@ -158,6 +158,30 @@
       },
       "revId": "961304d5bd356a031ba3c882db713e2653c37ce3",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2ce3d420_9ba3ce02",
+        "filename": "pySim-shell.py",
+        "patchSetId": 14
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-05-16T08:32:33Z",
+      "side": 1,
+      "message": "Oh, this is sad. Can we migrate to a more recent pylint somehow?",
+      "parentUuid": "966e850e_0443c4e0",
+      "range": {
+        "startLine": 154,
+        "startChar": 101,
+        "endLine": 154,
+        "endChar": 102
+      },
+      "revId": "961304d5bd356a031ba3c882db713e2653c37ce3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
