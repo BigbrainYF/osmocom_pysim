@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "231bd22e_69016cdb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-05-17T11:23:02Z",
+      "side": 1,
+      "message": "thanks, you can see I still have limited experiences with python packaging.",
+      "revId": "4b1a0340389bddf1ac75a78e271aef1ee5b79211",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
