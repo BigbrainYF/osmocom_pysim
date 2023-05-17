@@ -206,6 +206,30 @@
       },
       "revId": "961304d5bd356a031ba3c882db713e2653c37ce3",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc985d37_f9254538",
+        "filename": "pySim-shell.py",
+        "patchSetId": 14
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-05-17T15:37:47Z",
+      "side": 1,
+      "message": "Ok, that is sad. The current pylint is clearly not happy when the \\ are missing.",
+      "parentUuid": "d68f1f8e_50b98025",
+      "range": {
+        "startLine": 154,
+        "startChar": 101,
+        "endLine": 154,
+        "endChar": 102
+      },
+      "revId": "961304d5bd356a031ba3c882db713e2653c37ce3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
