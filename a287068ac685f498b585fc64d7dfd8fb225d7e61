@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f53f2358_65eff088",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-05-24T08:41:12Z",
+      "side": 1,
+      "message": "My approach seems to be problematic. Not sure if it makes sense to take the effort to debug this.",
+      "revId": "a287068ac685f498b585fc64d7dfd8fb225d7e61",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dcff107e_728daba0",
+        "filename": "contrib/jenkins.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-05-24T08:41:12Z",
+      "side": 1,
+      "message": "I am getting error messages around the pip install/uninstall commandlines. In particular:\n\n+ [ ! -d ./pysim-testdata/ ]\n+ pip uninstall -y cmd2\nSkipping cmd2 as it is not installed.\n\nThis does not make sense. Pylint should need a cmd2 version to be installed in order to do the linting. How can it even complain about things like constructor arguments when cmd2 is not installed?",
+      "revId": "a287068ac685f498b585fc64d7dfd8fb225d7e61",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
