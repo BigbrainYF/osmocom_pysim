@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "211e6edf_1a4aaf91",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 3
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-05-25T14:56:13Z",
+      "side": 1,
+      "message": "any specific reason you chose the compressed form, rather than the uncompressed form?  According to RFC5480 Section 2.2:\n\n\u003e Implementations of Elliptic Curve Cryptography according to this\n\u003e document MUST support the uncompressed form and MAY support the\n\u003e compressed form of the ECC public key.\n\nSo I would have assumed using the uncompressed form maximizes compatibility/interoperability?",
+      "range": {
+        "startLine": 100,
+        "startChar": 28,
+        "endLine": 100,
+        "endChar": 94
+      },
+      "revId": "ffc13d80741543b18779b6c1797f655cdb987868",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
