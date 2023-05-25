@@ -36,6 +36,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "106e80d1_483032ee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-05-25T08:08:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6148c7a1_24dd187e",
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "53adbb55_ce145e10",
@@ -49,6 +67,30 @@
       "writtenOn": "2023-05-12T15:10:34Z",
       "side": 1,
       "message": "probably makes sense to mention the two different fundamental ways of SUCI calculation (on card / on UE) and mention that this is only about the \"on UE\" variant?",
+      "range": {
+        "startLine": 6,
+        "startChar": 44,
+        "endLine": 6,
+        "endChar": 51
+      },
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "396b6a96_48cf5968",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-05-25T08:08:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "53adbb55_ce145e10",
       "range": {
         "startLine": 6,
         "startChar": 44,
@@ -82,6 +124,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2555e4e5_b0a5edfe",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-05-25T08:08:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5901d94a_7b4b6403",
+      "range": {
+        "startLine": 33,
+        "startChar": 56,
+        "endLine": 34,
+        "endChar": 30
+      },
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "003cba4f_46f45733",
@@ -95,6 +161,30 @@
       "writtenOn": "2023-05-12T15:10:34Z",
       "side": 1,
       "message": "does the file contain invalid data, or do you mean it is invalidated (other term for deactivated)?",
+      "range": {
+        "startLine": 103,
+        "startChar": 4,
+        "endLine": 103,
+        "endChar": 24
+      },
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cd05fbb9_49cb477f",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-05-25T08:08:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "003cba4f_46f45733",
       "range": {
         "startLine": 103,
         "startChar": 4,
@@ -141,6 +231,30 @@
       "writtenOn": "2023-05-12T15:10:34Z",
       "side": 1,
       "message": "best to always say \"sysmoISIM-SJA2\" as other products in the future may also be a \"sysmocom ISIM\" but have different feature sets. Same applies below in the next few lines until EOF.",
+      "range": {
+        "startLine": 168,
+        "startChar": 0,
+        "endLine": 168,
+        "endChar": 18
+      },
+      "revId": "102aa2fb11bde984a3bebcedfe004228977be879",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f75efe47_7c6e78be",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-05-25T08:08:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4c4dad8e_cb38832d",
       "range": {
         "startLine": 168,
         "startChar": 0,
