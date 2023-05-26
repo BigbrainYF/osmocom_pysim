@@ -16,6 +16,24 @@
       "message": "I wonder how the 2 digit and 3 digit mnc is differentiated.\nIn this example those are 2 digit mncs.",
       "revId": "6047eecd5bde8c5f133ea10d2086fb828d074128",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62e15cd9_e67814fc",
+        "filename": "pysim-testdata/sysmoUSIM-SJS1.ok",
+        "patchSetId": 5
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1000074
+      },
+      "writtenOn": "2023-05-26T11:07:35Z",
+      "side": 1,
+      "message": "Related: see osmo_mnc_name_buf()\n\nnumbers \u003e 99 are always 3 digits.\n- 2 digit \u003c 99: repsentation 01..99\n- 3 digit \u003c 99: representation 001..099.\n\nSo this MNCs shown here should be 3 digit according to what I mention.",
+      "parentUuid": "2e2cbfe8_c5cc2083",
+      "revId": "6047eecd5bde8c5f133ea10d2086fb828d074128",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
