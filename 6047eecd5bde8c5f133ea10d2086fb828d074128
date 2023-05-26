@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e2cbfe8_c5cc2083",
+        "filename": "pysim-testdata/sysmoUSIM-SJS1.ok",
+        "patchSetId": 5
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1000015
+      },
+      "writtenOn": "2023-05-26T08:30:55Z",
+      "side": 1,
+      "message": "I wonder how the 2 digit and 3 digit mnc is differentiated.\nIn this example those are 2 digit mncs.",
+      "revId": "6047eecd5bde8c5f133ea10d2086fb828d074128",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
