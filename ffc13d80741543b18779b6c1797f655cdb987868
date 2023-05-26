@@ -22,6 +22,30 @@
       },
       "revId": "ffc13d80741543b18779b6c1797f655cdb987868",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "88b19afe_705e8b9f",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 3
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1000202
+      },
+      "writtenOn": "2023-05-26T11:43:18Z",
+      "side": 1,
+      "message": "No specific reason - just the first test vector I saw in 33.501.\n\nLooking at the section now, perhaps we could clarify that operators actually need to generate their own keypairs. Something along the lines of:\n\n\u003e NOTE: these are TEST KEYS and unsafe for live deployments. For use in production networks, you need to generate your own set of keys.",
+      "parentUuid": "211e6edf_1a4aaf91",
+      "range": {
+        "startLine": 100,
+        "startChar": 28,
+        "endLine": 100,
+        "endChar": 94
+      },
+      "revId": "ffc13d80741543b18779b6c1797f655cdb987868",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
