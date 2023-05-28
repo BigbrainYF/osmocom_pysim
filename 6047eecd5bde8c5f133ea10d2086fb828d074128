@@ -34,6 +34,24 @@
       "parentUuid": "2e2cbfe8_c5cc2083",
       "revId": "6047eecd5bde8c5f133ea10d2086fb828d074128",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "515cb494_40740337",
+        "filename": "pysim-testdata/sysmoUSIM-SJS1.ok",
+        "patchSetId": 5
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1000236
+      },
+      "writtenOn": "2023-05-28T04:43:07Z",
+      "side": 1,
+      "message": "Seems like a bug in `format_xplmn` (from utils), should I add a commit that fixes it before this commit?",
+      "parentUuid": "62e15cd9_e67814fc",
+      "revId": "6047eecd5bde8c5f133ea10d2086fb828d074128",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
