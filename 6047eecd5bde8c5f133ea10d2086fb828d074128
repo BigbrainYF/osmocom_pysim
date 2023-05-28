@@ -70,6 +70,24 @@
       "parentUuid": "515cb494_40740337",
       "revId": "6047eecd5bde8c5f133ea10d2086fb828d074128",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fbd00340_45447728",
+        "filename": "pysim-testdata/sysmoUSIM-SJS1.ok",
+        "patchSetId": 5
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1000236
+      },
+      "writtenOn": "2023-05-28T04:59:42Z",
+      "side": 1,
+      "message": "The only solution I can see is changing `derive_mcc` and `derive_mnc` to return a \u0027str\u0027 instead of \u0027int\u0027 (thus preserving leading 0) - is it an acceptable solution?",
+      "parentUuid": "d59fa256_bc5d50fb",
+      "revId": "6047eecd5bde8c5f133ea10d2086fb828d074128",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
