@@ -36,7 +36,7 @@ class ModemATCommandLink(LinkBase):
         self._sl = serial.Serial(device, baudrate, timeout=5)
         self._echo = False		# this will be auto-detected by _check_echo()
         self._device = device
-        self._atr = None
+        self._atr = []
 
         # Check the AT interface
         self._check_echo()
@@ -47,6 +47,9 @@ class ModemATCommandLink(LinkBase):
     def __del__(self):
         if hasattr(self, '_sl'):
             self._sl.close()
+
+    def get_atr(self):
+        return self._atr
 
     def send_at_cmd(self, cmd, timeout=0.2, patience=0.002):
         # Convert from string to bytes, if needed
@@ -129,6 +132,7 @@ class ModemATCommandLink(LinkBase):
             raise ReaderError('The modem does not seem to support SIM access')
 
         log.info('Modem at \'%s\' is ready!' % self._device)
+        return 1
 
     def connect(self):
         pass  # Nothing to do really ...
