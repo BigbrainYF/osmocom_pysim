@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "170b8f52_bb5aa2ff",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-06-01T16:08:19Z",
+      "side": 1,
+      "message": "serial.py initializes this with None. Is there a specific reason to change this?",
+      "revId": "c9f44adbcaa58a4d72a018d37d75a575b6026e02",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
