@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f437600_97fc741a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-06-01T08:48:01Z",
+      "side": 1,
+      "message": "This looks good to me but there is one thing I don\u0027t understand (see comment)",
+      "revId": "7a180fda0b965539edb4d4b8d625afcbf7bd6e93",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a1421881_41b2e8fb",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-06-01T08:48:01Z",
+      "side": 1,
+      "message": "I don\u0027t understand this, isn\u0027t the pycryptodome dependency already satisfied when pycryptodomex is installed via pip? Why do we need to install it via a debian package and pip?\n\n(You also mention in the commit message that you want to switch to pycryptodomex on all platforms)",
+      "revId": "7a180fda0b965539edb4d4b8d625afcbf7bd6e93",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
