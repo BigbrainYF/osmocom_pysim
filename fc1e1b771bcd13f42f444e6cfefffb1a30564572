@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4d2f30ed_cd011a04",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-06-01T16:05:10Z",
+      "side": 1,
+      "message": "I came across this while reviewing I79d0fc87919efae4ee89881b7840c0e809bd7918 - Since it only affects the serial transport code it is probably irrelevant these days. I also didn\u0027t test this.",
+      "revId": "fc1e1b771bcd13f42f444e6cfefffb1a30564572",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
