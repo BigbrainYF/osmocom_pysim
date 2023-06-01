@@ -124,6 +124,24 @@
       "parentUuid": "48fb5fb9_7ad8370a",
       "revId": "6047eecd5bde8c5f133ea10d2086fb828d074128",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30503d4a_88990d23",
+        "filename": "pysim-testdata/sysmoUSIM-SJS1.ok",
+        "patchSetId": 5
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1000236
+      },
+      "writtenOn": "2023-06-01T14:46:54Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "00c594c6_a6012fe0",
+      "revId": "6047eecd5bde8c5f133ea10d2086fb828d074128",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
