@@ -106,6 +106,24 @@
       "parentUuid": "fbd00340_45447728",
       "revId": "6047eecd5bde8c5f133ea10d2086fb828d074128",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "00c594c6_a6012fe0",
+        "filename": "pysim-testdata/sysmoUSIM-SJS1.ok",
+        "patchSetId": 5
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-06-01T08:39:30Z",
+      "side": 1,
+      "message": "I also think that changing the type of derive_mcc and derive_mnc to str is the best solution. I only hope that the follow up changes would not grow too complex. In case you run into problems here you also can add ad _str variant of derive_mxc. We already have this with dec_mcc_from_plmn and dec_mcc_from_plmn_str for example.",
+      "parentUuid": "48fb5fb9_7ad8370a",
+      "revId": "6047eecd5bde8c5f133ea10d2086fb828d074128",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
