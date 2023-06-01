@@ -88,6 +88,24 @@
       "parentUuid": "d59fa256_bc5d50fb",
       "revId": "6047eecd5bde8c5f133ea10d2086fb828d074128",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "48fb5fb9_7ad8370a",
+        "filename": "pysim-testdata/sysmoUSIM-SJS1.ok",
+        "patchSetId": 5
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-06-01T08:11:29Z",
+      "side": 1,
+      "message": "I would think so.  In general, it\u0027s bad practice to use integer for mcc/mnc values exactly for that reason.",
+      "parentUuid": "fbd00340_45447728",
+      "revId": "6047eecd5bde8c5f133ea10d2086fb828d074128",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
