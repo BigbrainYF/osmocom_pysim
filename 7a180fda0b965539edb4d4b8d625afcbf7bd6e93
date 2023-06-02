@@ -33,6 +33,24 @@
       "message": "I don\u0027t understand this, isn\u0027t the pycryptodome dependency already satisfied when pycryptodomex is installed via pip? Why do we need to install it via a debian package and pip?\n\n(You also mention in the commit message that you want to switch to pycryptodomex on all platforms)",
       "revId": "7a180fda0b965539edb4d4b8d625afcbf7bd6e93",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0da3c4f9_0fa8be0d",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-06-02T08:23:59Z",
+      "side": 1,
+      "message": "* I typically prefer install distribution packages rater than pip packages, and as pycryptodome is packaged in Debian for many years, I added it there\n\n* as I wrote in the commit log, the debian package python3-pycryptodome actually contains pycryptodomex, not pycryptodome.",
+      "parentUuid": "a1421881_41b2e8fb",
+      "revId": "7a180fda0b965539edb4d4b8d625afcbf7bd6e93",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
