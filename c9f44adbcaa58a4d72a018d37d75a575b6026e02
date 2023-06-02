@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0e8e0012_8f9111ac",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-06-02T10:29:41Z",
+      "side": 1,
+      "message": "Thanks for your contribution. Reading the patch, I am trying to understand if we really need this. Most of the implementations raise an exception if resetting the card fails, and `cards.py` does not seem to expect/catch them. Only `pscs.py` returns an integer, both `serial.py` and `calypso.py` return `None`.\n\nI suggest the following:\n\n* modify `pcsc.py`, so that it does not `return 1`;\n* add a `try-except` block to `cards.py`.",
+      "range": {
+        "startLine": 7,
+        "startChar": 13,
+        "endLine": 7,
+        "endChar": 48
+      },
+      "revId": "c9f44adbcaa58a4d72a018d37d75a575b6026e02",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "170b8f52_bb5aa2ff",
         "filename": "pySim/transport/modem_atcmd.py",
         "patchSetId": 1
