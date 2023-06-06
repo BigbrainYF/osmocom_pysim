@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b2ebe222_2408d199",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-06-06T15:49:35Z",
+      "side": 1,
+      "message": "`self.poutput()`?",
+      "range": {
+        "startLine": 291,
+        "startChar": 16,
+        "endLine": 291,
+        "endChar": 21
+      },
+      "revId": "60c35aa26da6a06290cf507812229f89cb387c00",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
