@@ -870,6 +870,14 @@ class CardProfileUICC(CardProfile):
             self._cmd.poutput(
                 'Negotiated Duration: %u secs, Token: %s, SW: %s' % (duration, token, sw))
 
+        resume_uicc_parser = argparse.ArgumentParser()
+        resume_uicc_parser.add_argument('token', type=str, help='Token provided during SUSPEND')
+
+        @cmd2.with_argparser(resume_uicc_parser)
+        def do_resume_uicc(self, opts):
+            """Perform the REUSME UICC operation. Only supported on some UICC."""
+            self._cmd.card._scc.resume_uicc(opts.token)
+
 
 class CardProfileUICCSIM(CardProfileUICC):
     """Same as above, but including 2G SIM support"""
