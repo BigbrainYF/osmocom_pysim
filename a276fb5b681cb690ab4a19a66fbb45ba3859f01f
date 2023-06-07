@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "111fbefe_406dec7a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-06-07T08:37:50Z",
+      "side": 1,
+      "message": "Maybe adding this note to the command output makes sense since users might expect this to work.",
+      "revId": "a276fb5b681cb690ab4a19a66fbb45ba3859f01f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc88c7b7_f07cbace",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-06-07T08:37:50Z",
+      "side": 1,
+      "message": "I have tried this out and it does not work (as the commit message mentioned) but the I cannot see any non permitted commands between suspend and resume (I guess the RETRIEVE DATA after suspend is permitted since it is used to get the token.)\n\npySIM-shell (MF)\u003e suspend_uicc \nNegotiated Duration: 86400 secs, Token: 18902089c6e3026e, SW: 9000\n\nI get the following on pcscd:\n04127018 [139824061212416] APDU: 80 76 00 00 04 01 01 03 01 \n00007676 [139824061212416] SW: 61 0A \n00000310 [139824061212416] APDU: 80 C0 00 00 0A \n00002647 [139824061212416] SW: 02 18 18 90 20 89 C6 E3 02 6E 90 00 \n\nThen when I try to resume:\npySIM-shell (MF)\u003e resume_uicc 18902089c6e3026e\nEXCEPTION of type \u0027SwMatchError\u0027 occurred with message: \u0027SW match failed! Expected 9000 and got 6fff: Checking errors - The interpretation of this status word is command dependent\u0027\nTo enable full traceback, run the following command: \u0027set debug true\u0027\n\nI get the following on pcsdc:\n13094679 [139824061212416] APDU: 80 76 01 00 08 18 90 20 89 C6 E3 02 6E \n00003212 [139824061212416] SW: 6F FF\n\nOr is resume only possible when power was shut down after suspend?\n\n(I have tested with sysmo-usim-sja5)",
+      "revId": "a276fb5b681cb690ab4a19a66fbb45ba3859f01f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
