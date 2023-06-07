@@ -38,6 +38,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "ca0ed9c5_9837698d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-06-07T09:15:50Z",
+      "side": 1,
+      "message": "the \"help resume_uicc\" command shows the docstr of the method.",
+      "parentUuid": "a21529c1_706fc990",
+      "revId": "a276fb5b681cb690ab4a19a66fbb45ba3859f01f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "fc88c7b7_f07cbace",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 2
