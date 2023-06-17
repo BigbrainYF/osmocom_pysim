@@ -1,0 +1,24 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-8395",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/8395/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "da54181a_4572c9b9",
+        "filename": "tests/test_ota.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-06-17T11:11:50Z",
+      "side": 1,
+      "message": "\u0027entires\u0027 may be misspelled - perhaps \u0027entries\u0027?",
+      "revId": "547acc3d1abdca90a17a1093afa642f0325324a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
