@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d4b969b_312879de",
+        "filename": "contrib/jenkins.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-06-17T11:25:05Z",
+      "side": 1,
+      "message": "Is this really needed given that you adding this dep to `requirements.txt`?",
+      "range": {
+        "startLine": 25,
+        "startChar": 1,
+        "endLine": 25,
+        "endChar": 56
+      },
+      "revId": "9407bd692d5abdb2ca0a2bf079d2765ac29b08a9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ab8e82e_5143a312",
+        "filename": "ota_test.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-06-17T11:25:05Z",
+      "side": 1,
+      "message": "`/usr/bin/env python3` please",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 6
+      },
+      "revId": "9407bd692d5abdb2ca0a2bf079d2765ac29b08a9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
