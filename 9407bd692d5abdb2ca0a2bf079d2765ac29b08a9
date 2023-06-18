@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "834ea57f_4a020166",
+        "filename": "contrib/jenkins.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-06-18T08:51:15Z",
+      "side": 1,
+      "message": "thanks, it is indeedredundant.",
+      "parentUuid": "5d4b969b_312879de",
+      "range": {
+        "startLine": 25,
+        "startChar": 1,
+        "endLine": 25,
+        "endChar": 56
+      },
+      "revId": "9407bd692d5abdb2ca0a2bf079d2765ac29b08a9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8ab8e82e_5143a312",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-06-17T11:25:05Z",
       "side": 1,
       "message": "`/usr/bin/env python3` please",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 6
+      },
+      "revId": "9407bd692d5abdb2ca0a2bf079d2765ac29b08a9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "061cdf96_fd492d08",
+        "filename": "ota_test.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-06-18T08:51:15Z",
+      "side": 1,
+      "message": "that entire script should go, it\u0027s not for this commit, and has meanwhile been converted to proper python unittest.  sorry.",
+      "parentUuid": "8ab8e82e_5143a312",
       "range": {
         "startLine": 1,
         "startChar": 0,
