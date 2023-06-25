@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ee2debdf_e4bc4fe2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-06-25T18:41:47Z",
+      "side": 1,
+      "message": "Nice idea!",
+      "revId": "023368ca52915801931dac0f20162832d2ae313d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "19ec3472_31494643",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-06-25T18:41:47Z",
+      "side": 1,
+      "message": "I guess all these attributes and `\\` symbols are no more needed?",
+      "range": {
+        "startLine": 196,
+        "startChar": 86,
+        "endLine": 196,
+        "endChar": 124
+      },
+      "revId": "023368ca52915801931dac0f20162832d2ae313d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
