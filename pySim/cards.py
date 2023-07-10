@@ -76,6 +76,10 @@ class SimCardBase(CardBase):
     """Here we only add methods for commands specified in TS 51.011, without
     any higher-layer processing."""
 
+    def __init__(self, scc: LinkBase):
+        super(SimCardBase, self).__init__(scc)
+        self._scc.cla_byte = "A0"
+
     name = 'SIM'
 
 
@@ -84,6 +88,7 @@ class UiccCardBase(SimCardBase):
 
     def __init__(self, ssc: LinkBase):
         super(UiccCardBase, self).__init__(ssc)
+        self._scc.cla_byte = "00"
 	    # See also: ETSI TS 102 221, Table 9.3
         self._adm_chv_num = 0xA0
 
