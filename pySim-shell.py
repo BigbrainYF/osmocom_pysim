@@ -95,7 +95,7 @@ def init_card(sl):
         return None, None
 
     generic_card = False
-    card = card_detect("auto", scc)
+    card = card_detect(scc)
     if card is None:
         print("Warning: Could not detect card type - assuming a generic card type...")
         card = SimCardBase(scc)

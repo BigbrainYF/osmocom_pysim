@@ -24,6 +24,7 @@
 
 from typing import Optional, Dict, Tuple
 from pySim.ts_102_221 import EF_DIR, EF_ICCID
+from pySim.ts_51_011 import DF_GSM
 from pySim.transport import LinkBase
 import abc
 
@@ -80,13 +81,17 @@ class CardBase:
 class SimCardBase(CardBase):
     """Here we only add methods for commands specified in TS 51.011, without
     any higher-layer processing."""
+    name = 'SIM'
 
     def __init__(self, scc: LinkBase):
         super(SimCardBase, self).__init__(scc)
         self._scc.cla_byte = "A0"
         self._scc.sel_ctrl = "0000"
 
-    name = 'SIM'
+    def probe(self):
+        # EF.DIR is a mandatory EF on all ICCIDs; however it *may* also exist on a TS 51.011 SIM
+        df_gsm = DF_GSM()
+        return self.file_exists(df_gsm.fid)
 
 
 class UiccCardBase(SimCardBase):
@@ -98,6 +103,11 @@ class UiccCardBase(SimCardBase):
         self._scc.sel_ctrl = "0004"  # request an FCP
 	    # See also: ETSI TS 102 221, Table 9.3
         self._adm_chv_num = 0xA0
+
+    def probe(self):
+        # EF.DIR is a mandatory EF on all ICCIDs; however it *may* also exist on a TS 51.011 SIM
+        ef_dir = EF_DIR()
+        return self.file_exists(ef_dir.fid)
 
     def read_aids(self) -> List[Hexstr]:
         """Fetch all the AIDs present on UICC"""
@@ -160,3 +170,16 @@ class UiccCardBase(SimCardBase):
                 # If we cannot get the full AID, try with short AID
                 return self._scc.select_adf(aid)
         return (None, None)
+
+def card_detect(scc: LinkBase) -> Optional[CardBase]:
+    # UICC always has higher preference, as a UICC might also contain a SIM application
+    uicc = UiccCardBase(scc)
+    if uicc.probe():
+        return uicc
+
+    # this is for detecting a real, classic TS 11.11 SIM card without any UICC support
+    sim = SimCardBase(scc)
+    if sim.probe():
+        return sim
+
+    return None
