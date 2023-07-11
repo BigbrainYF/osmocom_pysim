@@ -63,6 +63,30 @@
       },
       "revId": "dea0efcc0b82a99baabac90c8e1dd935ae332db2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2e191d4_cb34b075",
+        "filename": "pySim/cdma_ruim.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-07-11T19:41:46Z",
+      "side": 1,
+      "message": "Then we should be using `HexAdapter` for the `rfu` field too, because it\u0027s also `bytes`?",
+      "parentUuid": "0c8614a1_789f93f3",
+      "range": {
+        "startLine": 136,
+        "startChar": 30,
+        "endLine": 136,
+        "endChar": 40
+      },
+      "revId": "dea0efcc0b82a99baabac90c8e1dd935ae332db2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
