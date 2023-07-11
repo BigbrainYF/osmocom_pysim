@@ -39,6 +39,30 @@
       },
       "revId": "dea0efcc0b82a99baabac90c8e1dd935ae332db2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c8614a1_789f93f3",
+        "filename": "pySim/cdma_ruim.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-11T19:34:29Z",
+      "side": 1,
+      "message": "we *always* want Hex, as bytes cannot be serialized to JSON. It\u0027s always wrapped in HexAdapter or BytesAdapter.  See all the other existing code.",
+      "parentUuid": "5ebeaa00_2e14f3fc",
+      "range": {
+        "startLine": 136,
+        "startChar": 30,
+        "endLine": 136,
+        "endChar": 40
+      },
+      "revId": "dea0efcc0b82a99baabac90c8e1dd935ae332db2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
