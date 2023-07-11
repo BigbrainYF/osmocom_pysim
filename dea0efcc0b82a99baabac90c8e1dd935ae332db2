@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22794593_7ce41b50",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-07-11T19:11:24Z",
+      "side": 1,
+      "message": "Thanks. I didn\u0027t pay enough attention to unit tests and fscked up :(",
+      "revId": "dea0efcc0b82a99baabac90c8e1dd935ae332db2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ebeaa00_2e14f3fc",
+        "filename": "pySim/cdma_ruim.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-07-11T19:11:24Z",
+      "side": 1,
+      "message": "Not sure if we want hex here, I would just change `\u00270000\u0027` to `b\u00270000\u0027` above.",
+      "range": {
+        "startLine": 136,
+        "startChar": 30,
+        "endLine": 136,
+        "endChar": 40
+      },
+      "revId": "dea0efcc0b82a99baabac90c8e1dd935ae332db2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
