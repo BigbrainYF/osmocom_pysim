@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f6ccdb67_83ccdcb8",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1310,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-11T17:34:11Z",
+      "side": 1,
+      "message": "this must not happen in the constructor, as pySim-trace also uses RuntimeState.  So nothing here may need to talk to the card...",
+      "revId": "4cd88638048b61ca54c4ef803cc9a8a49d05f9ab",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
