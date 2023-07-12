@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "80e2a8d3_a48aa915",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T19:41:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e47574b2_734ddd41",
+      "range": {
+        "startLine": 39,
+        "startChar": 8,
+        "endLine": 39,
+        "endChar": 13
+      },
+      "revId": "e92cf6cdecce291d1a69984dcfa8276bb675d34d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "17002143_08d37582",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-07-12T17:01:24Z",
       "side": 1,
       "message": "Functions returning nothing should be annotated as such using `-\u003e None`.",
+      "range": {
+        "startLine": 47,
+        "startChar": 8,
+        "endLine": 47,
+        "endChar": 26
+      },
+      "revId": "e92cf6cdecce291d1a69984dcfa8276bb675d34d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33ef514c_ab1c41cd",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T19:41:31Z",
+      "side": 1,
+      "message": "thanks, didn\u0027t know that and I think never did that anywhere so far.",
+      "parentUuid": "17002143_08d37582",
       "range": {
         "startLine": 47,
         "startChar": 8,
@@ -70,6 +118,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3af71635_868c1cde",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T19:41:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "73d3902d_9be8ec80",
+      "range": {
+        "startLine": 124,
+        "startChar": 32,
+        "endLine": 124,
+        "endChar": 38
+      },
+      "revId": "e92cf6cdecce291d1a69984dcfa8276bb675d34d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8dafc4b4_68299393",
@@ -83,6 +155,30 @@
       "writtenOn": "2023-07-12T17:01:24Z",
       "side": 1,
       "message": "`-\u003e Optional[Hexstr]`",
+      "range": {
+        "startLine": 134,
+        "startChar": 36,
+        "endLine": 134,
+        "endChar": 42
+      },
+      "revId": "e92cf6cdecce291d1a69984dcfa8276bb675d34d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c539bb2_7e9e9481",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T19:41:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8dafc4b4_68299393",
       "range": {
         "startLine": 134,
         "startChar": 36,
