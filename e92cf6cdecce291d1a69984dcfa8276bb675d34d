@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e47574b2_734ddd41",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-07-12T17:01:24Z",
+      "side": 1,
+      "message": "Missing return type annotation. Something like `-\u003e Optional[...]` I guess?",
+      "range": {
+        "startLine": 39,
+        "startChar": 8,
+        "endLine": 39,
+        "endChar": 13
+      },
+      "revId": "e92cf6cdecce291d1a69984dcfa8276bb675d34d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "17002143_08d37582",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-07-12T17:01:24Z",
+      "side": 1,
+      "message": "Functions returning nothing should be annotated as such using `-\u003e None`.",
+      "range": {
+        "startLine": 47,
+        "startChar": 8,
+        "endLine": 47,
+        "endChar": 26
+      },
+      "revId": "e92cf6cdecce291d1a69984dcfa8276bb675d34d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "73d3902d_9be8ec80",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-07-12T17:01:24Z",
+      "side": 1,
+      "message": "`-\u003e Optional[Hexstr]`",
+      "range": {
+        "startLine": 124,
+        "startChar": 32,
+        "endLine": 124,
+        "endChar": 38
+      },
+      "revId": "e92cf6cdecce291d1a69984dcfa8276bb675d34d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8dafc4b4_68299393",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-07-12T17:01:24Z",
+      "side": 1,
+      "message": "`-\u003e Optional[Hexstr]`",
+      "range": {
+        "startLine": 134,
+        "startChar": 36,
+        "endLine": 134,
+        "endChar": 42
+      },
+      "revId": "e92cf6cdecce291d1a69984dcfa8276bb675d34d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
