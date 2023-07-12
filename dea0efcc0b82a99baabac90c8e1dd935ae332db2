@@ -87,6 +87,30 @@
       },
       "revId": "dea0efcc0b82a99baabac90c8e1dd935ae332db2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cd64abae_c14f6d65",
+        "filename": "pySim/cdma_ruim.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T07:36:37Z",
+      "side": 1,
+      "message": "yes, nice catch!",
+      "parentUuid": "d2e191d4_cb34b075",
+      "range": {
+        "startLine": 136,
+        "startChar": 30,
+        "endLine": 136,
+        "endChar": 40
+      },
+      "revId": "dea0efcc0b82a99baabac90c8e1dd935ae332db2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
