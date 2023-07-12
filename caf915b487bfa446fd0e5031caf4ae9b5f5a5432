@@ -39,6 +39,30 @@
       },
       "revId": "caf915b487bfa446fd0e5031caf4ae9b5f5a5432",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62fce405_a54d1b17",
+        "filename": "pySim/cards.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T18:44:31Z",
+      "side": 1,
+      "message": "yes, the comment should be removed. the code is right.",
+      "parentUuid": "a84dfc13_3d3fcb69",
+      "range": {
+        "startLine": 85,
+        "startChar": 10,
+        "endLine": 85,
+        "endChar": 16
+      },
+      "revId": "caf915b487bfa446fd0e5031caf4ae9b5f5a5432",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
