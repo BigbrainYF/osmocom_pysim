@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f8c26fb5_eaab2542",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T18:45:24Z",
+      "side": 1,
+      "message": "I had no idea that __init__.py was mandatory even if it doesn\u0027t actually contain any code.  I have close to zero knowlege about setup.py and/or other python installers.  Thanks.",
+      "parentUuid": "caa1fd1a_5d3b15d4",
+      "revId": "caf915b487bfa446fd0e5031caf4ae9b5f5a5432",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a84dfc13_3d3fcb69",
         "filename": "pySim/cards.py",
         "patchSetId": 5
