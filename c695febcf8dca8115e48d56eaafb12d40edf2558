@@ -95,6 +95,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "67ce13fb_86eba0d8",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T19:36:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9d1f4fc8_c0be856c",
+      "range": {
+        "startLine": 41,
+        "startChar": 8,
+        "endLine": 41,
+        "endChar": 23
+      },
+      "revId": "c695febcf8dca8115e48d56eaafb12d40edf2558",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9b50a616_fc80f1be",
@@ -108,6 +132,30 @@
       "writtenOn": "2023-07-12T16:27:08Z",
       "side": 1,
       "message": "`UiccCardBase` is a [grand]child of `SimCard`, do we really need `SimCard` here?",
+      "range": {
+        "startLine": 319,
+        "startChar": 29,
+        "endLine": 319,
+        "endChar": 36
+      },
+      "revId": "c695febcf8dca8115e48d56eaafb12d40edf2558",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f4d2de6_152df544",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T19:36:12Z",
+      "side": 1,
+      "message": "indeed. In our code model we don\u0027t need SimCard here, but from a ETSI/3GPP point of view a [typical] Usim is UICC + SIM.  The reason we have the \"wrong\" relationship of UiccCardBase inheriting from SimCardBase instead of CardBase is that the read_{binary,record} methods are identical.\n\nMaye I should simply copy+paste those 10 lines of code and maeke UiccCardBase inherit from CardBase rather than SimCard?",
+      "parentUuid": "9b50a616_fc80f1be",
       "range": {
         "startLine": 319,
         "startChar": 29,
