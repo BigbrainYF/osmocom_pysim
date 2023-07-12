@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "72190f20_2f433eab",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T18:47:07Z",
+      "side": 1,
+      "message": "possibly, I\u0027m not entirely sure which way this will develop.  In general, the entire \u0027CardBase + subclasses\u0027 here in the non-legacy module has very little functionality, the real work is in SmartCardCommands (which is also ugly as it mixes commands for SIM + UICC in one class, ...).",
+      "parentUuid": "daa21400_e2006d2a",
+      "range": {
+        "startLine": 31,
+        "startChar": 15,
+        "endLine": 31,
+        "endChar": 25
+      },
+      "revId": "c695febcf8dca8115e48d56eaafb12d40edf2558",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f2757feb_e0555905",
         "filename": "pySim/cards.py",
         "patchSetId": 4
@@ -37,6 +61,30 @@
       "writtenOn": "2023-07-12T16:27:08Z",
       "side": 1,
       "message": "unreachable code",
+      "range": {
+        "startLine": 41,
+        "startChar": 8,
+        "endLine": 41,
+        "endChar": 23
+      },
+      "revId": "c695febcf8dca8115e48d56eaafb12d40edf2558",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d1f4fc8_c0be856c",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T18:47:07Z",
+      "side": 1,
+      "message": "thanks, this should be in the constructor.",
+      "parentUuid": "f2757feb_e0555905",
       "range": {
         "startLine": 41,
         "startChar": 8,
