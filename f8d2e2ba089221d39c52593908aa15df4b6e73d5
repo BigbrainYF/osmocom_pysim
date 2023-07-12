@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd3a6163_e5dcf6cd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T20:05:02Z",
+      "side": 1,
+      "message": "apparently pylint also only works on sub-modules if they have an __init__..py",
+      "revId": "f8d2e2ba089221d39c52593908aa15df4b6e73d5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
