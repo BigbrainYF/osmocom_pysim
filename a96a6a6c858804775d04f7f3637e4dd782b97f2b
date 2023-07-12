@@ -39,6 +39,24 @@
       "message": "I don\u0027t have a strong opinion here, but the fact that these definitions are used by legacy code only does not make them legacy themselves. Not sure if it\u0027s a good idea to move these to `legacy`. Why not keeping them in the original file? IMHO, the project\u0027s structure is getting even more complicated with `pySim.foo` and `pySim.legacy.foo`.",
       "revId": "a96a6a6c858804775d04f7f3637e4dd782b97f2b",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f7b3e9f_ad5794ba",
+        "filename": "pySim/legacy/ts_51_011.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T18:50:58Z",
+      "side": 1,
+      "message": "the point is that nobody should use those incomplete data types here anymore.  They do not reflect the hierarchical nature of the filesystem, but put all kinds of DFs in a flat dict.  Likewise, they are certainly ages behind 3GPP specs.\n\nNew code should make use of the pySim.filesystem class hierarchy to navigate the filesystem, select files, etc.\n\nIt\u0027s never a good idea to have information duplicated in several locations in one code base.\n\nI would actually love to delete all this code, but there are still tons of users of the equally crufty pySim-prog.  Eventually I might spend time re-implementing a saner version of pySim-prog not using any of the definitions here, but time/availability is of course a constraint.",
+      "parentUuid": "9914d887_3ffca067",
+      "revId": "a96a6a6c858804775d04f7f3637e4dd782b97f2b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
