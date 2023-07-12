@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3dfae665_acd3b231",
+        "filename": "pySim/legacy/ts_51_011.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-07-12T17:09:25Z",
+      "side": 1,
+      "message": "This is not needed here anymore.",
+      "range": {
+        "startLine": 3,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 8
+      },
+      "revId": "a96a6a6c858804775d04f7f3637e4dd782b97f2b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9914d887_3ffca067",
+        "filename": "pySim/legacy/ts_51_011.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-07-12T17:09:25Z",
+      "side": 1,
+      "message": "I don\u0027t have a strong opinion here, but the fact that these definitions are used by legacy code only does not make them legacy themselves. Not sure if it\u0027s a good idea to move these to `legacy`. Why not keeping them in the original file? IMHO, the project\u0027s structure is getting even more complicated with `pySim.foo` and `pySim.legacy.foo`.",
+      "revId": "a96a6a6c858804775d04f7f3637e4dd782b97f2b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
