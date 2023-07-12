@@ -69,6 +69,30 @@
       },
       "revId": "ae6f3ff05b4187462098402eedf79a489781698b",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a8efeda_963ba377",
+        "filename": "pySim/profile.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-07-12T19:01:15Z",
+      "side": 1,
+      "message": "Right. But then a `CardProfileAddon` not having probing capability should explicitly define a dummy method returning `False`. I am not saying this is the must-go approach, but Python\u0027s philosophy tells \"explicit is better than implicit\". Yes it\u0027s more code, but we benefit from additional error checking, e.g. we can quickly detect a typo in method\u0027s name or a missing method. Again, I don\u0027t insist on doing that, but maybe at least the class itself should be made abstract via `abc.ABC`, instantiating it makes no sense, right?",
+      "parentUuid": "7df0d628_e7a7463e",
+      "range": {
+        "startLine": 194,
+        "startChar": 8,
+        "endLine": 194,
+        "endChar": 13
+      },
+      "revId": "ae6f3ff05b4187462098402eedf79a489781698b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
