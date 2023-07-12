@@ -45,6 +45,30 @@
       },
       "revId": "ae6f3ff05b4187462098402eedf79a489781698b",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7df0d628_e7a7463e",
+        "filename": "pySim/profile.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T18:52:40Z",
+      "side": 1,
+      "message": "an abstract method would be one that *must* be implemented by a derived class, right?  In this case here, I think imagine to have a CardProfileAddon that doesn\u0027t have probing capability.  As such, the base class will always return False.",
+      "parentUuid": "3dae28b7_cc0b8ed8",
+      "range": {
+        "startLine": 194,
+        "startChar": 8,
+        "endLine": 194,
+        "endChar": 13
+      },
+      "revId": "ae6f3ff05b4187462098402eedf79a489781698b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
