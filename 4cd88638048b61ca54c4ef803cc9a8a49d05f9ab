@@ -16,6 +16,24 @@
       "message": "this must not happen in the constructor, as pySim-trace also uses RuntimeState.  So nothing here may need to talk to the card...",
       "revId": "4cd88638048b61ca54c4ef803cc9a8a49d05f9ab",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "018d1ec9_30787e0f",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1310,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T19:56:52Z",
+      "side": 1,
+      "message": "this actually is not true. the DummySimLink will return SW 9000 to all APDUs and hence all probes will be succesful.  This means the pySim-trace will get all add-ons enabled, which is a good idea since we have no idea what kind of files etc. will appear in the trace.",
+      "parentUuid": "f6ccdb67_83ccdcb8",
+      "revId": "4cd88638048b61ca54c4ef803cc9a8a49d05f9ab",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }

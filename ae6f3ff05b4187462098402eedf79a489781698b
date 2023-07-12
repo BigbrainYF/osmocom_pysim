@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "985fc7d2_129e57cf",
+        "filename": "pySim/cdma_ruim.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T19:56:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8037bcc8_1cb0ba32",
+      "range": {
+        "startLine": 196,
+        "startChar": 21,
+        "endLine": 196,
+        "endChar": 87
+      },
+      "revId": "ae6f3ff05b4187462098402eedf79a489781698b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3dae28b7_cc0b8ed8",
@@ -85,6 +109,30 @@
       "side": 1,
       "message": "Right. But then a `CardProfileAddon` not having probing capability should explicitly define a dummy method returning `False`. I am not saying this is the must-go approach, but Python\u0027s philosophy tells \"explicit is better than implicit\". Yes it\u0027s more code, but we benefit from additional error checking, e.g. we can quickly detect a typo in method\u0027s name or a missing method. Again, I don\u0027t insist on doing that, but maybe at least the class itself should be made abstract via `abc.ABC`, instantiating it makes no sense, right?",
       "parentUuid": "7df0d628_e7a7463e",
+      "range": {
+        "startLine": 194,
+        "startChar": 8,
+        "endLine": 194,
+        "endChar": 13
+      },
+      "revId": "ae6f3ff05b4187462098402eedf79a489781698b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "19cb5071_dccbd696",
+        "filename": "pySim/profile.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-12T19:56:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7a8efeda_963ba377",
       "range": {
         "startLine": 194,
         "startChar": 8,
