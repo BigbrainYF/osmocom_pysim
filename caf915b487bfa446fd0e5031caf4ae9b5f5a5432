@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b59cd7c5_f4eac264",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-07-12T18:52:07Z",
+      "side": 1,
+      "message": "This stuff is important for users installing pySim as a local or system-wide package. It works without these `__init__.py` files if you invoke `pySim-*.py` scripts from their source code directory, but not when it\u0027s installed as a package.",
+      "parentUuid": "f8c26fb5_eaab2542",
+      "revId": "caf915b487bfa446fd0e5031caf4ae9b5f5a5432",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a84dfc13_3d3fcb69",
         "filename": "pySim/cards.py",
         "patchSetId": 5
