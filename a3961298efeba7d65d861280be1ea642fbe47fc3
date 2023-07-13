@@ -16,6 +16,24 @@
       "message": "I wonder if the constructor might also need an annotation for the returned type (-\u003e None)?",
       "revId": "a3961298efeba7d65d861280be1ea642fbe47fc3",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3ac6ede_41ea504d",
+        "filename": "pySim/cards.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-07-13T12:52:29Z",
+      "side": 1,
+      "message": "PEP-0484 says we should (\"ought\"), but it\u0027s not strictly necessary, see: https://stackoverflow.com/a/73334605/10668583. Personally I always omit `-\u003e None` in constructors.",
+      "parentUuid": "2c2b3624_1662c265",
+      "revId": "a3961298efeba7d65d861280be1ea642fbe47fc3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
