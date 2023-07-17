@@ -164,6 +164,30 @@
       },
       "revId": "c695febcf8dca8115e48d56eaafb12d40edf2558",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ae38531_887226bc",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-07-17T15:52:32Z",
+      "side": 1,
+      "message": "I personally would put a comment into UiccCardBase that describes the situation. I would try to avoid the code dup for now since it also looks strange. Should we later add more classic SIM specific code to SimCardBase that technically wouldn\u0027t fit into UiccCardBase, then I would think about changing it. (but I think that is unlikely.)",
+      "parentUuid": "9f4d2de6_152df544",
+      "range": {
+        "startLine": 319,
+        "startChar": 29,
+        "endLine": 319,
+        "endChar": 36
+      },
+      "revId": "c695febcf8dca8115e48d56eaafb12d40edf2558",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
