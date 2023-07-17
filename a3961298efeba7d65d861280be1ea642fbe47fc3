@@ -34,6 +34,24 @@
       "parentUuid": "2c2b3624_1662c265",
       "revId": "a3961298efeba7d65d861280be1ea642fbe47fc3",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "882c35e5_2605ae79",
+        "filename": "pySim/cards.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-07-17T15:53:45Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "a3ac6ede_41ea504d",
+      "revId": "a3961298efeba7d65d861280be1ea642fbe47fc3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
