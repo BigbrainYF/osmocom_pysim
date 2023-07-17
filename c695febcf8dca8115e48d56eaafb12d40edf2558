@@ -188,6 +188,30 @@
       },
       "revId": "c695febcf8dca8115e48d56eaafb12d40edf2558",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "594e5e00_51673824",
+        "filename": "pySim/cards.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-17T17:47:52Z",
+      "side": 1,
+      "message": "I\u0027ll add that comment after the current patch series is merged to avoid too much fall-out.",
+      "parentUuid": "9ae38531_887226bc",
+      "range": {
+        "startLine": 319,
+        "startChar": 29,
+        "endLine": 319,
+        "endChar": 36
+      },
+      "revId": "c695febcf8dca8115e48d56eaafb12d40edf2558",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
