@@ -96,7 +96,8 @@ sudo apt-get install --no-install-recommends \
 	python3-setuptools \
 	python3-pycryptodome \
 	python3-pyscard \
-	python3-pip
+	python3-pip \
+	tshark
 pip3 install --user -r requirements.txt
 ```
 
