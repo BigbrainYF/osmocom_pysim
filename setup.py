@@ -22,6 +22,7 @@ setup(
         "colorlog",
         "pycryptodomex",
         "packaging",
+        "pyshark",
         "smpp.pdu @ git+https://github.com/hologram-io/smpp.pdu",
     ],
     scripts=[
