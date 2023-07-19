@@ -86,6 +86,7 @@ Please install the following dependencies:
  - colorlog
  - packaging
  - pycryptodomex
+ - pyshark
 
 Example for Debian:
 ```sh

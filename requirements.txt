@@ -11,4 +11,5 @@ termcolor
 colorlog
 pycryptodomex
 packaging
+pyshark
 git+https://github.com/hologram-io/smpp.pdu
