@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c4ac93f_f85a6638",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-20T15:43:12Z",
+      "side": 1,
+      "message": "I also saw this when I read the code, but I thought it must be correct if it has been in place for many years like this.  I just moved it from one class to another class, but it always was 0xA0 before.",
+      "revId": "3175d61eb2746cb7c23f08cc3a6b3031bf5d2413",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
