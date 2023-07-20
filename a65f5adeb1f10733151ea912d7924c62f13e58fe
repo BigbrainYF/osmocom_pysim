@@ -16,6 +16,24 @@
       "message": "I am starting to worry about the amount of dependencies we require. `pySim-trace` is a nice tool, but IMO in the most cases a user just needs a tool to program some files on a (U)SIM card, and for that [s]he needs to install a zoo of packages: `termcolor`, `colorlog`, now also `pyshark`, which additionally depends on `tshark`/`wireshark`... Can we somehow make it an optional dependency?",
       "revId": "a65f5adeb1f10733151ea912d7924c62f13e58fe",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "18fbf0ae_cc422271",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-07-20T09:06:33Z",
+      "side": 1,
+      "message": "How would you describe it then? I could remove the dependency from setup.py and requirements.txt and add a note in README.md.",
+      "parentUuid": "243128a2_b8359017",
+      "revId": "a65f5adeb1f10733151ea912d7924c62f13e58fe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
