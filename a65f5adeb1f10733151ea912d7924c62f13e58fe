@@ -52,6 +52,24 @@
       "parentUuid": "18fbf0ae_cc422271",
       "revId": "a65f5adeb1f10733151ea912d7924c62f13e58fe",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d64c074e_e590531a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-07-21T09:22:21Z",
+      "side": 1,
+      "message": "Maybe it would make sense to have separate requirements.txt and setup.py for each of the pySim-xyz.py application? Then the user could chose which ones to install.\n\n(I doubt that anyone uses those setup.py scripts. At least I never do.)",
+      "parentUuid": "6a36a9c8_cc14ca90",
+      "revId": "a65f5adeb1f10733151ea912d7924c62f13e58fe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
