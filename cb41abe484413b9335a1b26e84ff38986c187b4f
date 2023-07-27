@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e3e7950_ba49fbc8",
+        "filename": "pySim-trace.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-07-27T19:52:31Z",
+      "side": 1,
+      "message": "Might be useful to print number of APDUs parsed here.",
+      "range": {
+        "startLine": 108,
+        "startChar": 23,
+        "endLine": 108,
+        "endChar": 51
+      },
+      "revId": "cb41abe484413b9335a1b26e84ff38986c187b4f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
