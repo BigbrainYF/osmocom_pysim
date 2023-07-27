@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68877a9d_1d3e518e",
+        "filename": "pySim-trace.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-27T14:20:28Z",
+      "side": 1,
+      "message": "copy+paste mistake: doesn\u0027t apply here.",
+      "range": {
+        "startLine": 97,
+        "startChar": 0,
+        "endLine": 97,
+        "endChar": 14
+      },
+      "revId": "abccb29845a4c8e83b5f2905f4d27e0d6907acf9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
