@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0f1a4c70_f2321bb3",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 775,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-07-27T19:38:32Z",
+      "side": 1,
+      "message": "Not critical: I would recommend doing `if all([v \u003d\u003d 0xff for v in tlv[2]]):`, as it\u0027s more self-explaining IMO. Related: https://stackoverflow.com/questions/3525953/check-if-all-values-of-iterable-are-zero.",
+      "range": {
+        "startLine": 775,
+        "startChar": 8,
+        "endLine": 775,
+        "endChar": 42
+      },
+      "revId": "f1b63397adf486bb7b9889a98708e9a6f9ee6e8a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
