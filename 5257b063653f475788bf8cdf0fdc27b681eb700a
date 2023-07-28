@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa76cf4c_ea4d0fbe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-28T09:06:19Z",
+      "side": 1,
+      "message": "this is good for a very basic test, but *not raising an exception* is of course a rather vague \"pass criteria\".  I guess we have to think about what can be done in terms of further result verification (in follow-up patches).  A low-hanging fruit would be to match the number of APDUs received.\n\nOne *could* match the console output (similar to our autotest unit-tests in the osmo-{bts,bsc,msc,...} software.  However, as we also know from there, every minor whitespace or cosmetic change will then require updating of the test results.    Given that it should be simple to implement (famous last words), I think it might be worth a shot to have an expected stdout/stderr text file against we compare the pySim-trace output.",
+      "revId": "5257b063653f475788bf8cdf0fdc27b681eb700a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
