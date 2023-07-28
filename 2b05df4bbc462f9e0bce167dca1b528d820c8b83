@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21461229_ab694da2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-28T07:20:12Z",
+      "side": 1,
+      "message": "nice catch. I\u0027m most surprised that our tests don\u0027t cover this, so we should definitely extend those to cover it.\n\nin terms of binascii: we have our own b2h/h2b functions in pySim.utils, and all other code uses that. might be best to align with it?",
+      "revId": "2b05df4bbc462f9e0bce167dca1b528d820c8b83",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
