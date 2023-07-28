@@ -22,6 +22,30 @@
       },
       "revId": "f1b63397adf486bb7b9889a98708e9a6f9ee6e8a",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c6a3fb52_0e55bc8c",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 775,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-07-28T08:37:47Z",
+      "side": 1,
+      "message": "Self explanatory is in the eye of the beholder.",
+      "parentUuid": "0f1a4c70_f2321bb3",
+      "range": {
+        "startLine": 775,
+        "startChar": 8,
+        "endLine": 775,
+        "endChar": 42
+      },
+      "revId": "f1b63397adf486bb7b9889a98708e9a6f9ee6e8a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
