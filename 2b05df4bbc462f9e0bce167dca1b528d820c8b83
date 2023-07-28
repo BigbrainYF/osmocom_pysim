@@ -16,6 +16,29 @@
       "message": "nice catch. I\u0027m most surprised that our tests don\u0027t cover this, so we should definitely extend those to cover it.\n\nin terms of binascii: we have our own b2h/h2b functions in pySim.utils, and all other code uses that. might be best to align with it?",
       "revId": "2b05df4bbc462f9e0bce167dca1b528d820c8b83",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e63cd83b_adf6045a",
+        "filename": "pySim/ts_31_102_telecom.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-28T10:58:10Z",
+      "side": 1,
+      "message": "I guess a library function also shouldn\u0027t print hex-dumps to the command line. This looks more like a left-over debug printf?",
+      "range": {
+        "startLine": 143,
+        "startChar": 0,
+        "endLine": 143,
+        "endChar": 1
+      },
+      "revId": "2b05df4bbc462f9e0bce167dca1b528d820c8b83",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
