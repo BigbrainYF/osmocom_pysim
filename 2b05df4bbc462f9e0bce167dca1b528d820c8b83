@@ -39,6 +39,30 @@
       },
       "revId": "2b05df4bbc462f9e0bce167dca1b528d820c8b83",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "15d67c96_64c88a50",
+        "filename": "pySim/ts_31_102_telecom.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-07-28T15:34:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e63cd83b_adf6045a",
+      "range": {
+        "startLine": 143,
+        "startChar": 0,
+        "endLine": 143,
+        "endChar": 1
+      },
+      "revId": "2b05df4bbc462f9e0bce167dca1b528d820c8b83",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
