@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6e47279_21e638f9",
+        "filename": "contrib/sim-rest-server.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2023-08-17T12:50:05Z",
+      "side": 0,
+      "message": "If the information inside value.error is useful, I\u0027d suggest converting it to a string instead.\n\nLooks like str(failure.value) would fix this. As I understand it, failure.value is of type ApiError when the error mentioned in the commit message appears. And the same line already converts an ApiError to str() the same way.\n\nAnother (IMHO more elegant) way to write this would be with f-string, which implictly converts failure.value to string:\n\n```\nreturn str(ApiError(f\"Card Communication Error: {failure.value}\"), sw)\n```",
+      "range": {
+        "startLine": 104,
+        "startChar": 64,
+        "endLine": 104,
+        "endChar": 77
+      },
+      "revId": "9cce363bb0329cfd1cb9585dd76ae833f86df7b4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
