@@ -22,6 +22,30 @@
       },
       "revId": "9cce363bb0329cfd1cb9585dd76ae833f86df7b4",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "498a8dbd_1e22f395",
+        "filename": "contrib/sim-rest-server.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-08-17T13:54:23Z",
+      "side": 0,
+      "message": "Unfortunately str(failure.value) didn\u0027t fix the problem. That was one of the things I tried before. This still makes me wonder, shouldn\u0027t str() work on any object?",
+      "parentUuid": "c6e47279_21e638f9",
+      "range": {
+        "startLine": 104,
+        "startChar": 64,
+        "endLine": 104,
+        "endChar": 77
+      },
+      "revId": "9cce363bb0329cfd1cb9585dd76ae833f86df7b4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
