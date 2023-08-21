@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "87e3dee6_b9f0f1a2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-08-21T13:27:15Z",
+      "side": 1,
+      "message": "I\u0027m not entirely sure this is an improvement.  The real \"port to the present\" would be to use the general pySim filesystem classes for reading/decoding files (like pySim-shell), not doing a low-level (scc) read and then manually calling a decoder function directly.",
+      "revId": "9cce363bb0329cfd1cb9585dd76ae833f86df7b4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
