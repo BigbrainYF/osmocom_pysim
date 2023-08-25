@@ -16,6 +16,24 @@
       "message": "I\u0027m not entirely sure this is an improvement.  The real \"port to the present\" would be to use the general pySim filesystem classes for reading/decoding files (like pySim-shell), not doing a low-level (scc) read and then manually calling a decoder function directly.",
       "revId": "9cce363bb0329cfd1cb9585dd76ae833f86df7b4",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "545f5a71_2de17ba7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-08-25T08:08:58Z",
+      "side": 1,
+      "message": "I agree with that, but I am not sure how much effort this would be.\n\nQuickly looking at pySim-shellp.py I would say we need a runtime state (rs) object and a profile (see init_card()) Then we could use the select method in lchan[0].",
+      "parentUuid": "87e3dee6_b9f0f1a2",
+      "revId": "9cce363bb0329cfd1cb9585dd76ae833f86df7b4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
