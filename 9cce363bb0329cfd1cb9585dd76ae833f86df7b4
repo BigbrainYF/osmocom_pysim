@@ -46,6 +46,30 @@
       },
       "revId": "9cce363bb0329cfd1cb9585dd76ae833f86df7b4",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44f3b06a_26887035",
+        "filename": "contrib/sim-rest-server.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-08-25T09:23:17Z",
+      "side": 0,
+      "message": "I think you need a __str__ method on the object in order for str() to work.  What is the object/type of failure.value when it fails?",
+      "parentUuid": "498a8dbd_1e22f395",
+      "range": {
+        "startLine": 104,
+        "startChar": 64,
+        "endLine": 104,
+        "endChar": 77
+      },
+      "revId": "9cce363bb0329cfd1cb9585dd76ae833f86df7b4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
