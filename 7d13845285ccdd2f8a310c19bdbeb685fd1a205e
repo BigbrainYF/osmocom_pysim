@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bcf52a25_e516301b",
+        "filename": "contrib/sim-rest-server.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-08-30T23:39:41Z",
+      "side": 0,
+      "message": "We actually have a syntax issue here:\n\n```\nreturn str(ApiError(\"Card Communication Error %s\" % failure.value), sw)\n```\n\nnote that `sw` is actually passed as an argument to `str()`, while it should be passed to the constructor of the `ApiError`! The `str()` function does not concatenate its arguments unlike `print()`, the second argument is actually the `encoding`. With this additional argument `str()` tries to *decode* its first argument instead if calling the `__str__`.\n\n@dexter: can you try applying this patch? I believe it should fix the problem:\n\n```\nreturn str(ApiError(\"Card Communication Error %s\" % failure.value), sw)\nreturn str(ApiError(\"Card Communication Error %s\" % failure.value, sw))\n```\n\nYou\u0027re actually fixing this in the patch, but I suggest to keep the `failure.value`.\n\nI can even reproduce the error mentioned above (similar to yours):\n\n```\n\u003e\u003e\u003e e \u003d SwMatchError(\u0027feed\u0027, \u00279000\u0027)\n\u003e\u003e\u003e \"Card Communication Error %s\" % e\n\u0027Card Communication Error SW match failed! Expected 9000 and got feed.\u0027\n\u003e\u003e\u003e str(e)\n\u0027SW match failed! Expected 9000 and got feed.\u0027\n\u003e\u003e\u003e str(e, \u0027feed\u0027)\nTraceback (most recent call last):\n  File \"\u003cstdin\u003e\", line 1, in \u003cmodule\u003e\nTypeError: decoding to str: need a bytes-like object, SwMatchError found\n```",
+      "range": {
+        "startLine": 104,
+        "startChar": 77,
+        "endLine": 104,
+        "endChar": 83
+      },
+      "revId": "7d13845285ccdd2f8a310c19bdbeb685fd1a205e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
