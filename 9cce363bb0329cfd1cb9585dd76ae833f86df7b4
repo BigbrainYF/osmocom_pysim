@@ -70,6 +70,30 @@
       },
       "revId": "9cce363bb0329cfd1cb9585dd76ae833f86df7b4",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e568e7f_80c4daf4",
+        "filename": "contrib/sim-rest-server.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-08-30T15:09:20Z",
+      "side": 0,
+      "message": "I think there is presumably a problem in the stuff that gets called by the __str__ method in the ApiError object.\n\nThe failure happens when there is a status word returned that is not 9862 or 6982. In practice this rarely happens. I have to cement out the if,elif,else branches before \"return str(ApiError(\"Card Communication Error %s\" % failure.value), sw)\" in order to be able to trigger the problem.\n\nThe backtrace looks like this:\n\tTraceback (most recent call last):\n\t  File \"/usr/local/lib/python3.9/dist-packages/klein/_resource.py\", line 291, in processing_failed\n\t    return processing_failed(failure, error_handlers[1:])\n\t  File \"/usr/local/lib/python3.9/dist-packages/klein/_resource.py\", line 291, in processing_failed\n\t    return processing_failed(failure, error_handlers[1:])\n\t  File \"/usr/local/lib/python3.9/dist-packages/klein/_resource.py\", line 291, in processing_failed\n\t    return processing_failed(failure, error_handlers[1:])\n\t  File \"/usr/local/lib/python3.9/dist-packages/klein/_resource.py\", line 280, in processing_failed\n\t    d \u003d maybeDeferred(\n\t--- \u003cexception caught here\u003e ---\n\t  File \"/usr/local/lib/python3.9/dist-packages/twisted/internet/defer.py\", line 206, in maybeDeferred\n\t    result \u003d f(*args, **kwargs)\n\t  File \"/usr/local/lib/python3.9/dist-packages/klein/_app.py\", line 241, in execute_error_handler\n\t    return handler(self._instance, request, failure)\n\t  File \"/usr/local/lib/python3.9/dist-packages/klein/_app.py\", line 512, in _f\n\t    return _call(instance, f, request, failure)\n\t  File \"/usr/local/lib/python3.9/dist-packages/klein/_app.py\", line 124, in _call\n\t    result \u003d __klein_f__(*args, **kwargs)\n\t  File \"/home/owner/git_master/pysim/./sim-rest-server.py\", line 104, in sw_match_error\n\t    return str(ApiError(\"Card Communication Error %s\" % failure.value), sw)\n\tbuiltins.TypeError: decoding to str: need a bytes-like object, ApiError found",
+      "parentUuid": "44f3b06a_26887035",
+      "range": {
+        "startLine": 104,
+        "startChar": 64,
+        "endLine": 104,
+        "endChar": 77
+      },
+      "revId": "9cce363bb0329cfd1cb9585dd76ae833f86df7b4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
