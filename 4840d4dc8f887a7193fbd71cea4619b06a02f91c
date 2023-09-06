@@ -16,6 +16,24 @@
       "message": "(FYI: We had a similar problem before, see also: Ic87e1bff221b10d33d36da32b589e2737f6ca9cd)",
       "revId": "4840d4dc8f887a7193fbd71cea4619b06a02f91c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7fe91e19_7d47f116",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-09-06T13:43:37Z",
+      "side": 1,
+      "message": "well, all this tells me is that there is a lack of test coverage.  We should add something to our test scripts to make sure we test that command line option during the pysim tester execution.",
+      "parentUuid": "e5b7738f_77a2e6ec",
+      "revId": "4840d4dc8f887a7193fbd71cea4619b06a02f91c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
