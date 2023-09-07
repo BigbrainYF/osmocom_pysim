@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7e0bf70b_ea137705",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-09-07T18:44:53Z",
+      "side": 1,
+      "message": "I am wondering if we really need padding here. If I read TS 51.011 correctly, the Alpha Identifier should be filling up the room before the MSISDN. Why do we need padding then?",
+      "range": {
+        "startLine": 184,
+        "startChar": 81,
+        "endLine": 184,
+        "endChar": 88
+      },
+      "revId": "37e57e0c45320fe3b855e3ec57ab52145c8b2987",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
