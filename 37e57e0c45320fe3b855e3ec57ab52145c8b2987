@@ -22,6 +22,47 @@
       },
       "revId": "37e57e0c45320fe3b855e3ec57ab52145c8b2987",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e1a6e485_963bfede",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1000230
+      },
+      "writtenOn": "2023-09-07T19:58:24Z",
+      "side": 1,
+      "message": "@fixeria asked me to review this change - but I don\u0027t feel qualified because (1) I don\u0027t speak Python and (2) I am not familiar at all with the architecture of current pysim. I can, however, comment on the GSM/3GPP spec aspect of things. Vadim is correct in that the variable-length space in the EF.MSISDN record that precedes the 14-byte fixed part is not just padding, but an alpha tag or alpha identifier. Most SIM card issuers, or end users programming this file for themselves (it is user-writable per the specs), leave the alpha tag empty, filling that space with 0xFF bytes - hence that space often looks like padding. However, some people do put non-empty alpha tag strings in there: for example, EF.MSISDN alpha tag on Mexican SIMs reads as \"Mi numero\", meaning \"My number\" in Spanish.\n\nLooking at another annotated change line below, it appears to me (once again without actually knowing much of anything about current pysim) that you do NOT currently support setting the alpha tag to anything other than FF-fill, which a spec-compliant reader will see as an empty string. Whether or not pysim should support setting non-empty alpha tags on EF.MSISDN, it is not my place to say - but my competing/alternative tool fc-simtool does support setting alpha tags on all SIM records where the specs provide for such.",
+      "parentUuid": "7e0bf70b_ea137705",
+      "range": {
+        "startLine": 184,
+        "startChar": 81,
+        "endLine": 184,
+        "endChar": 88
+      },
+      "revId": "37e57e0c45320fe3b855e3ec57ab52145c8b2987",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0e749f0c_f0e0aecd",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1000230
+      },
+      "writtenOn": "2023-09-07T19:58:24Z",
+      "side": 1,
+      "message": "This line leads me to assume that current pysim does not support entering non-empty alpha tags for this record.",
+      "revId": "37e57e0c45320fe3b855e3ec57ab52145c8b2987",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
