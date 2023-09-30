@@ -91,7 +91,7 @@ Please install the following dependencies:
 Example for Debian:
 ```sh
 sudo apt-get install --no-install-recommends \
-	pcscd libpcsclite-dev \
+	swig pcscd libpcsclite-dev \
 	python3 \
 	python3-setuptools \
 	python3-pycryptodome \
