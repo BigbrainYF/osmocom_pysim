@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "04febba5_b35c1eaf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-09-30T16:36:15Z",
+      "side": 1,
+      "message": "pySim is not using `swig` directly, so I don\u0027t see why would we want to have this dependency, sorry. It\u0027s a dependency of `pyscard`, so your package manager should pull `swig` when installing it automatically? I cannot reproduce this in a virtual env with python 3.11.5 and pip 23.2, `pyscard 2.0.7` installs without `swig` just fine.",
+      "revId": "0b9c53890b2b389ee3045ed1ad6114c5b8d3b9b3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
