@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eaa3d152_598e3872",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-09-30T16:27:47Z",
+      "side": 1,
+      "message": "Hello and thanks for your contribution!\n\nUnfortunately, we cannot merge this patch. There has already been a discussion on this and we decided to not require `pyshark` dependency. Please see:\n\nhttps://gerrit.osmocom.org/c/pysim/+/33831\nhttps://gerrit.osmocom.org/c/pysim/+/33834",
+      "revId": "252c4822a2a241a3eaac7a8f44efc182085f562f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
