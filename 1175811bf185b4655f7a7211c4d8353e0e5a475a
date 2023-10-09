@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7e4fa4fc_00c32ceb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-10-09T11:49:13Z",
+      "side": 1,
+      "message": "It is probably not the best idea to print the device name all the time. At least the tests",
+      "revId": "1175811bf185b4655f7a7211c4d8353e0e5a475a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
