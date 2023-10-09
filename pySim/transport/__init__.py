@@ -69,6 +69,10 @@ class LinkBase(abc.ABC):
         self.proactive_handler = proactive_handler
 
     @abc.abstractmethod
+    def __str__(self):
+        """Implementation specific method for printing an information to identify the device."""
+
+    @abc.abstractmethod
     def _send_apdu_raw(self, pdu: Hexstr) -> ResTuple:
         """Implementation specific method for sending the PDU."""
 
@@ -300,6 +304,7 @@ def init_reader(opts, **kwargs) -> Optional[LinkBase]:
             print("Using PC/SC reader interface")
             from pySim.transport.pcsc import PcscSimLink
             sl = PcscSimLink(opts.pcsc_dev, **kwargs)
+            print(sl)
         elif opts.osmocon_sock is not None:
             print("Using Calypso-based (OsmocomBB) reader interface")
             from pySim.transport.calypso import CalypsoSimLink
