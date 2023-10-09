@@ -88,6 +88,9 @@ def init_card(sl):
     state object (rs) is required for all pySim-shell commands.
     """
 
+    # Create command layer
+    scc = SimCardCommands(transport=sl)
+
     # Wait up to three seconds for a card in reader and try to detect
     # the card type.
     print("Waiting for card...")
@@ -1014,9 +1017,6 @@ if __name__ == '__main__':
     sl = init_reader(opts, proactive_handler = Proact())
     if sl is None:
         exit(1)
-
-    # Create command layer
-    scc = SimCardCommands(transport=sl)
 
     # Create a card handler (for bulk provisioning)
     if opts.card_handler_config:
