@@ -5,6 +5,7 @@
 
 import abc
 import argparse
+import traceback
 from typing import Optional, Tuple
 from construct import Construct
 
@@ -293,6 +294,7 @@ def init_reader(opts, **kwargs) -> Optional[LinkBase]:
     Init card reader driver
     """
     sl = None  # type : :Optional[LinkBase]
+
     try:
         if opts.pcsc_dev is not None:
             print("Using PC/SC reader interface")
@@ -314,9 +316,8 @@ def init_reader(opts, **kwargs) -> Optional[LinkBase]:
                                baudrate=opts.baudrate, **kwargs)
         return sl
     except Exception as e:
-        if str(e):
-            print("Card reader initialization failed with exception:\n" + str(e))
-        else:
-            print(
-                "Card reader initialization failed with an exception of type:\n" + str(type(e)))
+        print("Card reader initialization failed with an exception:")
+        print("---------------------8<---------------------")
+        traceback.print_exc()
+        print("---------------------8<---------------------")
         return None
