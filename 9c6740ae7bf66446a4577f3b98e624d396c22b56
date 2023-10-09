@@ -16,6 +16,24 @@
       "message": "Can we just include this info in the `print()s` above?\nThis way you always get this info, not only on exception...",
       "revId": "9c6740ae7bf66446a4577f3b98e624d396c22b56",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b8c6c936_1674ba60",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-10-09T15:37:35Z",
+      "side": 1,
+      "message": "There is a patch that does this, see I5c08995fcd55bd9bb173adc2acd9722e438a164b, but I am not sure if it is the best solution.",
+      "parentUuid": "53e7d902_666a5672",
+      "revId": "9c6740ae7bf66446a4577f3b98e624d396c22b56",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
