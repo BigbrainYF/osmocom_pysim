@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "53e7d902_666a5672",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-10-09T14:58:10Z",
+      "side": 1,
+      "message": "Can we just include this info in the `print()s` above?\nThis way you always get this info, not only on exception...",
+      "revId": "9c6740ae7bf66446a4577f3b98e624d396c22b56",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
