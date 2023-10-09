@@ -320,7 +320,18 @@ def init_reader(opts, **kwargs) -> Optional[LinkBase]:
                                baudrate=opts.baudrate, **kwargs)
         return sl
     except Exception as e:
-        print("Card reader initialization failed with an exception:")
+        if opts.pcsc_dev is not None:
+            devinfo = "PCSC:%u" % opts.pcsc_dev
+        elif opts.osmocon_sock is not None:
+            devinfo = "osmocon:%s" % opts.osmocon_sock
+        elif opts.modem_dev is not None:
+            devinfo = "modem:%s" % opts.modem_dev
+        elif opts.device is not None:
+            devinfo = "serial:%s" % opts.device
+        else:
+            devinfo = "none"
+
+        print("Card reader initialization (%s) failed with an exception:" % devinfo)
         print("---------------------8<---------------------")
         traceback.print_exc()
         print("---------------------8<---------------------")
