@@ -34,6 +34,23 @@
       "parentUuid": "53e7d902_666a5672",
       "revId": "9c6740ae7bf66446a4577f3b98e624d396c22b56",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4f3a89e3_897e8530",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-10-09T20:16:21Z",
+      "side": 1,
+      "message": "I don\u0027t think that common code should contain clauses for each specific backend. that\u0027s a layering violation and sounds like we actually want this to be dispatched to methods of the specific transport?",
+      "revId": "9c6740ae7bf66446a4577f3b98e624d396c22b56",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
