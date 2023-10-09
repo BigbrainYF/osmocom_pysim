@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a31b0213_8d583030",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-10-09T13:08:10Z",
+      "side": 1,
+      "message": "I am not sure if this a good solution. Maybe we should print the device info only in case an error occurs?\n\nSee also the patch before this one: I3f5387508ccc2aa349adc7aec3d04d8fc977690b",
+      "revId": "14041c50c51c73a4c6b655d47e14035a7add3d43",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
