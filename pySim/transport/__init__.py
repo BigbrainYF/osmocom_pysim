@@ -297,20 +297,20 @@ def init_reader(opts, **kwargs) -> Optional[LinkBase]:
 
     try:
         if opts.pcsc_dev is not None:
-            print("Using PC/SC reader interface")
+            print("Using PC/SC reader number %u" % opts.pcsc_dev)
             from pySim.transport.pcsc import PcscSimLink
             sl = PcscSimLink(opts.pcsc_dev, **kwargs)
         elif opts.osmocon_sock is not None:
-            print("Using Calypso-based (OsmocomBB) reader interface")
+            print("Using Calypso-based (OsmocomBB) reader at socket %s" % opts.osmocon_sock)
             from pySim.transport.calypso import CalypsoSimLink
             sl = CalypsoSimLink(sock_path=opts.osmocon_sock, **kwargs)
         elif opts.modem_dev is not None:
-            print("Using modem for Generic SIM Access (3GPP TS 27.007)")
+            print("Using modem for Generic SIM Access (3GPP TS 27.007) at port %s" % opts.modem_dev)
             from pySim.transport.modem_atcmd import ModemATCommandLink
             sl = ModemATCommandLink(
                 device=opts.modem_dev, baudrate=opts.modem_baud, **kwargs)
         else:  # Serial reader is default
-            print("Using serial reader interface")
+            print("Using serial reader interface at port %s" % opts.device)
             from pySim.transport.serial import SerialSimLink
             sl = SerialSimLink(device=opts.device,
                                baudrate=opts.baudrate, **kwargs)
