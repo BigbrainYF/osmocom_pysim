@@ -16,6 +16,24 @@
       "message": "It is probably not the best idea to print the device name all the time. At least the tests",
       "revId": "1175811bf185b4655f7a7211c4d8353e0e5a475a",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d8fac067_802f1e25",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-10-09T15:00:08Z",
+      "side": 1,
+      "message": "A potential solution is to use proper Python\u0027s logging rather than `print()s`. This way you can control the logging level/verbosity and even turn on/off logging for specific *.py modules.",
+      "parentUuid": "7e4fa4fc_00c32ceb",
+      "revId": "1175811bf185b4655f7a7211c4d8353e0e5a475a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
