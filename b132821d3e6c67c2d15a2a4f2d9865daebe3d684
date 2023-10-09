@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c3d2ae30_e112e52f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-10-09T15:04:10Z",
+      "side": 1,
+      "message": "Funny enough, it was you who removed this additional info from `print()s` and now you\u0027re adding it back :P\n\nhttps://gerrit.osmocom.org/q/I243cc332f075d007b1c111292effcc610e874eb3",
+      "revId": "b132821d3e6c67c2d15a2a4f2d9865daebe3d684",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
