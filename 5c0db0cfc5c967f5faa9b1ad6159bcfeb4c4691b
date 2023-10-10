@@ -16,6 +16,69 @@
       "message": "This patch now removes the exception handling. When this patch is merged we can take on the layer violation problem that @laforge@gnumonks.org mentioned.",
       "revId": "5c0db0cfc5c967f5faa9b1ad6159bcfeb4c4691b",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c1a9f4a_449e0bff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-10-10T11:02:57Z",
+      "side": 1,
+      "message": "You also need to revisit all the callers of this function and remove checking the returned value against `None`.",
+      "revId": "5c0db0cfc5c967f5faa9b1ad6159bcfeb4c4691b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "820824d2_7fd9f482",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-10-10T11:02:57Z",
+      "side": 1,
+      "message": "no more `Optional`",
+      "range": {
+        "startLine": 295,
+        "startChar": 35,
+        "endLine": 295,
+        "endChar": 43
+      },
+      "revId": "5c0db0cfc5c967f5faa9b1ad6159bcfeb4c4691b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "37749619_b883fcb3",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-10-10T11:02:57Z",
+      "side": 1,
+      "message": "not needed anymore",
+      "range": {
+        "startLine": 299,
+        "startChar": 4,
+        "endLine": 299,
+        "endChar": 43
+      },
+      "revId": "5c0db0cfc5c967f5faa9b1ad6159bcfeb4c4691b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
