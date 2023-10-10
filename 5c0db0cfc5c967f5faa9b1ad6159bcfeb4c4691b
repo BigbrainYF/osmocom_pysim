@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc5ccb32_b2fdc05b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-10-10T10:40:06Z",
+      "side": 1,
+      "message": "This patch now removes the exception handling. When this patch is merged we can take on the layer violation problem that @laforge@gnumonks.org mentioned.",
+      "revId": "5c0db0cfc5c967f5faa9b1ad6159bcfeb4c4691b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
