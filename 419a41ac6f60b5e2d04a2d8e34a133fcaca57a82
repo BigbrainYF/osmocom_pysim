@@ -69,6 +69,30 @@
       },
       "revId": "419a41ac6f60b5e2d04a2d8e34a133fcaca57a82",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fea4e2d2_348abe47",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 318,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-10-10T10:38:43Z",
+      "side": 1,
+      "message": "I also think that not catching the exception at all would be the better solution. The caller still has the option to handle the exception and print it nicely if he wants to.\n\nI submitted the new approach here: I4c4807576fe63cf71a7d33b243a3f8fea0b7ff23",
+      "parentUuid": "44ffb089_e7bb2c3a",
+      "range": {
+        "startLine": 318,
+        "startChar": 4,
+        "endLine": 318,
+        "endChar": 25
+      },
+      "revId": "419a41ac6f60b5e2d04a2d8e34a133fcaca57a82",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
