@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "db5cdecb_c105cb6e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-10-18T15:09:09Z",
+      "side": 1,
+      "message": "the problem here is that this makes sense for the normal user, but doens\u0027t make sense in our test setup.  Please find a solution for that (like having some command line argument or environment variable that is set in the tests which suppresses  certain non-deterministic details in the output).",
+      "revId": "9151a3ab57647d12ff0af29edfbb07f0c22aaff8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
