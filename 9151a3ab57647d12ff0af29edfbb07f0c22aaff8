@@ -34,6 +34,24 @@
       "parentUuid": "db5cdecb_c105cb6e",
       "revId": "9151a3ab57647d12ff0af29edfbb07f0c22aaff8",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "87ffbe40_b144feb3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-10-23T11:43:38Z",
+      "side": 1,
+      "message": "I don\u0027t like the --verbose idea - at leat not for this particular topic.  The information like which card reader is used, the ATR of the card, ... should be printed by default to the user.  We just want a way to disable non-deterministic bits during tests.",
+      "parentUuid": "0be13574_000c8c67",
+      "revId": "9151a3ab57647d12ff0af29edfbb07f0c22aaff8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
