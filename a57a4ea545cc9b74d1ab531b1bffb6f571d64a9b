@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bdd219c9_533d75ab",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-10-23T06:57:06Z",
+      "side": 1,
+      "message": "`Optional[SimCardCommands]` as it can be `None`",
+      "range": {
+        "startLine": 149,
+        "startChar": 56,
+        "endLine": 149,
+        "endChar": 71
+      },
+      "revId": "a57a4ea545cc9b74d1ab531b1bffb6f571d64a9b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
