@@ -18,6 +18,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ee66be8f_3a9b5721",
+        "filename": "pySim/commands.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-10-24T13:10:22Z",
+      "side": 1,
+      "message": "\u003e I find this a bit difficult to read. Maybe cla \u0026 0xF0 in [0x00, 0x0A, 0x80] is better\n\nthis is the same syntax as used in pySim.runtime.lchan_nr_from_cla for exactly the same operation.  I think it\u0027s better to stay consistent.\n\n\u003e  but 0xA0 and 0x80 are proprietary classes that are not encoded as per ISO/IEC 7816? Maybe a spec reference would help?\n\nThe usual spec to look at in terms of UICCs should always be ETSI TS 102 221.  Only if that spec refers to its \"parent class\" ISO7816, we should look a the latter.\n\nAlso, the spec reference is given 3 lines above: \"TS 102 221 10.1.1 Coding of Class Byte\"",
+      "parentUuid": "6e5fcbd2_098448ac",
+      "revId": "c3b06036e5d27adfdd722b8c8476cad7179f23ea",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0701763c_40903ebc",
@@ -35,6 +53,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ce549bcb_525c8de2",
+        "filename": "pySim/commands.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-10-24T13:10:22Z",
+      "side": 1,
+      "message": "as you know, not all commands (command bytes) use the same CLA value.  See for example TS 102 222 section 6.1 which means CLA\u003d00 for most commands, but CLA\u003d80 for RESIZE FILE.  So even if SimCardCommands._cla_byte is e.g. 0x00, there are some specific commands that deviate from that standard.  So far, the respective code had hard-coded CLA values.  We now need to patch-in the lchan number into those.\n\nThe cla4lchan function now by default uses the SimCardCommands._cla_byte and adds the lchan number to it.  However, the caller can pass in an override CLA byte, which will then also be patched. I\u0027ll add a larger docstring about this behavirur.",
+      "parentUuid": "0701763c_40903ebc",
+      "revId": "c3b06036e5d27adfdd722b8c8476cad7179f23ea",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c4f8e6be_6324b2ab",
@@ -48,6 +84,24 @@
       "writtenOn": "2023-10-24T10:29:15Z",
       "side": 1,
       "message": "Does this work? The class is E0 but E0 \u003e\u003e 4 is not in [0x0, 0xA, 0x8] (line 42)",
+      "revId": "c3b06036e5d27adfdd722b8c8476cad7179f23ea",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e8e2d1ee_770cf5e1",
+        "filename": "pySim/commands.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 526,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-10-24T13:10:22Z",
+      "side": 1,
+      "message": "this is complete bogus and a sign of lack of sleep at my end. E0 is INS, it should not be patched at all. Thanks!",
+      "parentUuid": "c4f8e6be_6324b2ab",
       "revId": "c3b06036e5d27adfdd722b8c8476cad7179f23ea",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
