@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a1060a7d_4c81a84e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-10-24T09:18:56Z",
+      "side": 1,
+      "message": "I have verified this with a sysmo-isim-sja2 and it works fine.",
+      "revId": "47a7b6692552c755fc47eeddbd20bae4566d8300",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
