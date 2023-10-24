@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6e5fcbd2_098448ac",
+        "filename": "pySim/commands.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-10-24T10:29:15Z",
+      "side": 1,
+      "message": "I find this a bit difficult to read. Maybe cla \u0026 0xF0 in [0x00, 0x0A, 0x80] is better. Also I am a bit lost here. The positions of the logical channel match ISO/IEC 7816, section 5.1.1 but 0xA0 and 0x80 are proprietary classes that are not encoded as per ISO/IEC 7816? Maybe a spec reference would help?",
+      "revId": "c3b06036e5d27adfdd722b8c8476cad7179f23ea",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0701763c_40903ebc",
+        "filename": "pySim/commands.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-10-24T10:29:15Z",
+      "side": 1,
+      "message": "the caller must decide when to access the cache and when not?",
+      "revId": "c3b06036e5d27adfdd722b8c8476cad7179f23ea",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4f8e6be_6324b2ab",
+        "filename": "pySim/commands.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 526,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-10-24T10:29:15Z",
+      "side": 1,
+      "message": "Does this work? The class is E0 but E0 \u003e\u003e 4 is not in [0x0, 0xA, 0x8] (line 42)",
+      "revId": "c3b06036e5d27adfdd722b8c8476cad7179f23ea",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
