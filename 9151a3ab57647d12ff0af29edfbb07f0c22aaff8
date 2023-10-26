@@ -52,6 +52,24 @@
       "parentUuid": "0be13574_000c8c67",
       "revId": "9151a3ab57647d12ff0af29edfbb07f0c22aaff8",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "610c4096_c91039bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-10-26T09:51:54Z",
+      "side": 1,
+      "message": "I see, it wouldn\u0027t work that well anyway since we would need add the --verbose option in all pySim-xyz applications, which is not practical. An environment variable makes more sense here.",
+      "parentUuid": "87ffbe40_b144feb3",
+      "revId": "9151a3ab57647d12ff0af29edfbb07f0c22aaff8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
