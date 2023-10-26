@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "606be9ad_1edd8c13",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-10-26T15:22:16Z",
+      "side": 1,
+      "message": "strictly speaking, in terms of terminology an application with AID and no filesystem probably doesn\u0027t even have an \"ADF\" to begin with?  Do you agree with that? Do you know any spec reference explaining this?\n\nIf this is true maybe we can find a way in pySim to express this also in the class model... i.e. have something that is *not* a derived class from CardFile which one can select?  Probably not easy, but at least worth thinking about, IMHO",
+      "revId": "54ed35bb9102bb8f41d549811cb1fb4d94a10bc2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
