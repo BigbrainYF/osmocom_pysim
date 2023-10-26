@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "19dba537_a38a2ae9",
+        "filename": "pySim-shell.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-10-26T10:17:42Z",
+      "side": 1,
+      "message": "you\u0027re importing but not using these?",
+      "range": {
+        "startLine": 66,
+        "startChar": 0,
+        "endLine": 67,
+        "endChar": 9
+      },
+      "revId": "42d997fa8f7eb8494c72b38c6fe5a673bcd1a450",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "98603e83_0677d53f",
+        "filename": "pySim-shell.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 605,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-10-26T10:17:42Z",
+      "side": 1,
+      "message": "may be worth moving this into a separate function, to improve readability",
+      "revId": "42d997fa8f7eb8494c72b38c6fe5a673bcd1a450",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
