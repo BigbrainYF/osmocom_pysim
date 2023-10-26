@@ -70,6 +70,24 @@
       "parentUuid": "87ffbe40_b144feb3",
       "revId": "9151a3ab57647d12ff0af29edfbb07f0c22aaff8",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6af40a7e_c5281a03",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-10-26T12:00:02Z",
+      "side": 1,
+      "message": "I have now created a new patch that uses an environment variable based approach, please see: https://gerrit.osmocom.org/c/pysim/+/34903",
+      "parentUuid": "610c4096_c91039bd",
+      "revId": "9151a3ab57647d12ff0af29edfbb07f0c22aaff8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
