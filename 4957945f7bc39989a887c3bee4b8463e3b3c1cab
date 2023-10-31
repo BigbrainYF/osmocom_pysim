@@ -33,6 +33,42 @@
       "message": "I now see that self.selected_adf refers to RuntimeState.  But shouldn\u0027t that be per-lchan state to begin with?",
       "revId": "4957945f7bc39989a887c3bee4b8463e3b3c1cab",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b90a4faf_bc5c0b04",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-10-31T16:36:00Z",
+      "side": 1,
+      "message": "The change I did in RuntimeState is wrong I think. What we do there is probing for the applications on a low level. This is in the startup phase where the file system is created. We do not have to maintain the lchan state in this phase. We also can not use select or select_file either. I think it is ok to access the card from here directly. Also accessing self.selected_adf should not work. It should be self.lchan[0].selected_adf.",
+      "parentUuid": "9729535f_eeff5703",
+      "revId": "4957945f7bc39989a887c3bee4b8463e3b3c1cab",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7ce8ad45_b222a5ac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-10-31T16:36:00Z",
+      "side": 1,
+      "message": "I have had a closer look to select and select_file in runtime.py now. I really had problems to understand what really happens with select and select_file. I have cleaned up the code now: https://gerrit.osmocom.org/c/pysim/+/34932",
+      "parentUuid": "53824b78_54541384",
+      "revId": "4957945f7bc39989a887c3bee4b8463e3b3c1cab",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
