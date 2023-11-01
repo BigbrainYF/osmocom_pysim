@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "67d5d0a2_2a4e2b04",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-11-01T09:37:23Z",
+      "side": 1,
+      "message": "Tabs should not be mixed with spaces. Please configure your editor to use spaces for *.py.",
+      "range": {
+        "startLine": 174,
+        "startChar": 0,
+        "endLine": 174,
+        "endChar": 1
+      },
+      "revId": "1338af96d81d2c8dfa5ba02ff0e09b2a6abbcd39",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7c3a251_b80da082",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-11-01T09:37:23Z",
+      "side": 1,
+      "message": "`Optional[CardFile]`",
+      "range": {
+        "startLine": 296,
+        "startChar": 41,
+        "endLine": 296,
+        "endChar": 49
+      },
+      "revId": "1338af96d81d2c8dfa5ba02ff0e09b2a6abbcd39",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b2f4ed6d_e27573d6",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-11-01T09:37:23Z",
+      "side": 1,
+      "message": "tabs vs spaces",
+      "range": {
+        "startLine": 298,
+        "startChar": 0,
+        "endLine": 298,
+        "endChar": 1
+      },
+      "revId": "1338af96d81d2c8dfa5ba02ff0e09b2a6abbcd39",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db0bba04_ab29f17c",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 375,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-11-01T09:37:23Z",
+      "side": 1,
+      "message": "tabs vs spaces",
+      "range": {
+        "startLine": 375,
+        "startChar": 0,
+        "endLine": 375,
+        "endChar": 1
+      },
+      "revId": "1338af96d81d2c8dfa5ba02ff0e09b2a6abbcd39",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
