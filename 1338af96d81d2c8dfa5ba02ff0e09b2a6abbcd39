@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4549be3a_2151ad5c",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-11-01T13:39:47Z",
+      "side": 1,
+      "message": "yeah, we\u0027ve seen this already several times. This should be done automatically by editor config so we don\u0027t need to waste review cycles on it.",
+      "parentUuid": "67d5d0a2_2a4e2b04",
+      "range": {
+        "startLine": 174,
+        "startChar": 0,
+        "endLine": 174,
+        "endChar": 1
+      },
+      "revId": "1338af96d81d2c8dfa5ba02ff0e09b2a6abbcd39",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b7c3a251_b80da082",
         "filename": "pySim/runtime.py",
         "patchSetId": 1
