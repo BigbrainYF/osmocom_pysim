@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b4ad869f_67aac80d",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1476,
+      "author": {
+        "id": 1000074
+      },
+      "writtenOn": "2023-11-02T09:34:47Z",
+      "side": 1,
+      "message": "you can probably return is_hexstr here.",
+      "revId": "d82c26784fabaf97504454b0d58beed33133e492",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
