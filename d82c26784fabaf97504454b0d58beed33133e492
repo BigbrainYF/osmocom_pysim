@@ -16,6 +16,24 @@
       "message": "you can probably return is_hexstr here.",
       "revId": "d82c26784fabaf97504454b0d58beed33133e492",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75ddfb44_d8428a9d",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1476,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-11-02T23:46:04Z",
+      "side": 1,
+      "message": "nice idea, but the error strings would then be potentially confusing.  Like getting \"Input must be hexadecimal\" when calling is_hexstr_or_decimal, which currently states \"Input must be [hexa]decimal\"...",
+      "parentUuid": "b4ad869f_67aac80d",
+      "revId": "d82c26784fabaf97504454b0d58beed33133e492",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
