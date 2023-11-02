@@ -16,6 +16,24 @@
       "message": "strictly speaking, in terms of terminology an application with AID and no filesystem probably doesn\u0027t even have an \"ADF\" to begin with?  Do you agree with that? Do you know any spec reference explaining this?\n\nIf this is true maybe we can find a way in pySim to express this also in the class model... i.e. have something that is *not* a derived class from CardFile which one can select?  Probably not easy, but at least worth thinking about, IMHO",
       "revId": "54ed35bb9102bb8f41d549811cb1fb4d94a10bc2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e7e218a2_594c5de5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-11-02T10:25:53Z",
+      "side": 1,
+      "message": "Unfortunately I could not find any hard evidence on this but I think you are right here. Probably applications which do not support a file system won\u0027t have an ADF. The only reason why one would want to have an ADF despite this is that an ADF would allow the selection of the application via a 2 byte FID.\n\nThis probably also means that it is incorrect to have the ADF.ARA-M in the file system tree at all. However, it is a very handy extension to have such virtual ADFs. So what would speak against having the proposed has_fs flag that tells pySim that there is no FS behind this ADF?\n\nIf we want to express this in the class model we could have a CardObj that is above CardFile and has the most basic methods and properties that are not file system related in particular.\n\nThen We could create a new type of CardADF that directly inherits from CardObj. We could call it \"CardAPP\". We would still make those appear in the file system tree but with a name that makes clear that it is a normal card applet without file system support.",
+      "parentUuid": "606be9ad_1edd8c13",
+      "revId": "54ed35bb9102bb8f41d549811cb1fb4d94a10bc2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
