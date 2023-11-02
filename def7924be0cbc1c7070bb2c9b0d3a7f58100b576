@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc14d713_e999c6fe",
+        "filename": "docs/shell.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1000074
+      },
+      "writtenOn": "2023-11-02T09:12:18Z",
+      "side": 1,
+      "message": "upon cmd2?",
+      "revId": "def7924be0cbc1c7070bb2c9b0d3a7f58100b576",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
