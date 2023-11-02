@@ -34,6 +34,24 @@
       "parentUuid": "606be9ad_1edd8c13",
       "revId": "54ed35bb9102bb8f41d549811cb1fb4d94a10bc2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd70708c_f72c399d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-11-02T10:36:57Z",
+      "side": 1,
+      "message": "(btw: I noticed that the select response from ADF.ARA-M is just 9000, so it is really different. I think a real ADF should return a UICC-typical response with FCP)",
+      "parentUuid": "e7e218a2_594c5de5",
+      "revId": "54ed35bb9102bb8f41d549811cb1fb4d94a10bc2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
