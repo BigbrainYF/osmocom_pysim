@@ -52,7 +52,7 @@ Launch pySIM:
 
     $ ./pySim-shell.py -p 0
 
-    Using PC/SC reader interface
+    Using PcscSimLink reader interface
     Autodetected card type: sysmoISIM-SJA2
     Welcome to pySim-shell!
     pySIM-shell (00:MF)>
