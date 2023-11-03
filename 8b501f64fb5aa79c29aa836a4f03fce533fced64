@@ -22,6 +22,30 @@
       },
       "revId": "8b501f64fb5aa79c29aa836a4f03fce533fced64",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9725e6c4_31d11845",
+        "filename": "pySim/sysmocom_sja2.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 325,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-11-03T11:14:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0801e19e_19c863eb",
+      "range": {
+        "startLine": 325,
+        "startChar": 12,
+        "endLine": 325,
+        "endChar": 42
+      },
+      "revId": "8b501f64fb5aa79c29aa836a4f03fce533fced64",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
