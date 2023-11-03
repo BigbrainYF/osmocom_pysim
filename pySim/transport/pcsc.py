@@ -18,7 +18,6 @@
 #
 
 import argparse
-import os
 import re
 from typing import Optional
 
@@ -64,11 +63,6 @@ class PcscSimLink(LinkBase):
                 raise ReaderError('No matching reader found for regex %s' % reader_number)
 
         self._con = self._reader.createConnection()
-
-        if os.environ.get('PYSIM_INTEGRATION_TEST') == "1":
-            print("Using PC/SC reader interface")
-        else:
-            print("Using PC/SC reader %s" % self)
 
 
     def __del__(self):
