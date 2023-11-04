@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7093488e_34e7c377",
+        "filename": "pySim/transport/pcsc.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-11-04T15:48:11Z",
+      "side": 1,
+      "message": "you are right.  The point is that the only current caller always passes a string, and that might be an integer or something else.  I forgot that a future other caller might actually pas an int.",
+      "parentUuid": "aaf1e628_331b7156",
+      "range": {
+        "startLine": 50,
+        "startChar": 11,
+        "endLine": 50,
+        "endChar": 38
+      },
+      "revId": "fa9a8603b3bf96e7e35336a86520918ec154b649",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "914df167_f35cc43e",
         "filename": "pySim/transport/pcsc.py",
         "patchSetId": 2
@@ -37,6 +61,30 @@
       "writtenOn": "2023-11-04T12:01:06Z",
       "side": 1,
       "message": "(just a suggestion) maybe keep this argument unchanged (and keep it as `int`), and add another one like `--pcsc-device-regexp` (`type\u003dstr`)?",
+      "range": {
+        "startLine": 132,
+        "startChar": 38,
+        "endLine": 132,
+        "endChar": 52
+      },
+      "revId": "fa9a8603b3bf96e7e35336a86520918ec154b649",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "69384e61_7df80510",
+        "filename": "pySim/transport/pcsc.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-11-04T15:48:11Z",
+      "side": 1,
+      "message": "I thought about this, but sadly the constructor doesn\u0027t get passed the full \u0027opts\u0027 from the argparser, so adding arguments requires also modifications elsewhere.  I\u0027ll have a look and try to clean this up.",
+      "parentUuid": "914df167_f35cc43e",
       "range": {
         "startLine": 132,
         "startChar": 38,
