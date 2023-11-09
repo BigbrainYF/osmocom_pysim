@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4754b4eb_c7667b21",
+        "filename": "pySim/transport/pcsc.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2023-11-09T10:16:52Z",
+      "side": 1,
+      "message": "Linux not mentioned first? ;)",
+      "range": {
+        "startLine": 127,
+        "startChar": 87,
+        "endLine": 128,
+        "endChar": 7
+      },
+      "revId": "9ac781f502de0c3c8fcb0812c89de8238ec1cc85",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
