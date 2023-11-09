@@ -22,6 +22,30 @@
       },
       "revId": "9ac781f502de0c3c8fcb0812c89de8238ec1cc85",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1225bfa0_ccced6a1",
+        "filename": "pySim/transport/pcsc.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-11-09T12:37:53Z",
+      "side": 1,
+      "message": "PC/SC was specified by Microsoft for ... windows :P",
+      "parentUuid": "4754b4eb_c7667b21",
+      "range": {
+        "startLine": 127,
+        "startChar": 87,
+        "endLine": 128,
+        "endChar": 7
+      },
+      "revId": "9ac781f502de0c3c8fcb0812c89de8238ec1cc85",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
