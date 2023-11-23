@@ -55,14 +55,7 @@ def init_card(sl: LinkBase) -> Tuple[RuntimeState, SimCardBase]:
     # Wait up to three seconds for a card in reader and try to detect
     # the card type.
     print("Waiting for card...")
-    try:
-        sl.wait_for_card(3)
-    except NoCardError:
-        print("No card detected!")
-        return None, None
-    except:
-        print("Card not readable!")
-        return None, None
+    sl.wait_for_card(3)
 
     generic_card = False
     card = card_detect(scc)
@@ -73,8 +66,7 @@ def init_card(sl: LinkBase) -> Tuple[RuntimeState, SimCardBase]:
 
     profile = CardProfile.pick(scc)
     if profile is None:
-        print("Unsupported card type!")
-        return None, card
+        raise ValueError("Unsupported card type!")
 
     # ETSI TS 102 221, Table 9.3 specifies a default for the PIN key
     # references, however card manufactures may still decide to pick an
