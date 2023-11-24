@@ -22,6 +22,30 @@
       },
       "revId": "831c04462ee742b5063e463ba3d157bd331af1b7",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ab66c182_1abec21c",
+        "filename": "pySim/app.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-11-24T08:35:20Z",
+      "side": 1,
+      "message": "The question is whether this worked before at all?  Did anyone ever try using pysim-shell with a completely different smart card that\u0027s neither a SIM nor an UICC (with or without USIM, ISIM apps)?  And is it really useful to support this, if all you can do is the \"apdu\" command for raw APDUs?",
+      "parentUuid": "83ab8558_2c1e42ce",
+      "range": {
+        "startLine": 69,
+        "startChar": 8,
+        "endLine": 69,
+        "endChar": 24
+      },
+      "revId": "831c04462ee742b5063e463ba3d157bd331af1b7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
