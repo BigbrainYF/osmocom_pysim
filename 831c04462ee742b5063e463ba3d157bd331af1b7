@@ -46,6 +46,30 @@
       },
       "revId": "831c04462ee742b5063e463ba3d157bd331af1b7",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "917ddcc2_73635f76",
+        "filename": "pySim/app.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-11-24T11:47:10Z",
+      "side": 1,
+      "message": "This is indeed a good catch. Yes it worked and we are sometimes even use pySim on cards that are no SIM/UICC (yet). Think of cards that are not yet provisioned and do not have any files yet (not even an MF). In those cases we would work without a profile until the card is provisioned enough so that the profile is recognized (after the next equip command)",
+      "parentUuid": "ab66c182_1abec21c",
+      "range": {
+        "startLine": 69,
+        "startChar": 8,
+        "endLine": 69,
+        "endChar": 24
+      },
+      "revId": "831c04462ee742b5063e463ba3d157bd331af1b7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
