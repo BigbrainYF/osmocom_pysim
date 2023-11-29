@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9711334_3094391a",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-11-29T13:08:33Z",
+      "side": 1,
+      "message": "I think the improtant bit for the user is not how we access the scc object.  The important bit is that the \u0027apdu\u0027 command bypasses the currentyl selected logical channel.  It might be a good idea to ad this to the docstr of the do_apdu method, so it ends up in the user manual.",
+      "range": {
+        "startLine": 244,
+        "startChar": 10,
+        "endLine": 246,
+        "endChar": 56
+      },
+      "revId": "21ce6e2fbb6ab8b00d84685e094fb7bc229d8cd7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
