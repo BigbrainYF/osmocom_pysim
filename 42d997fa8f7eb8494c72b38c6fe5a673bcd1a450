@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "59d91d78_7a62dabf",
+        "filename": "pySim-shell.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-12-04T12:27:21Z",
+      "side": 1,
+      "message": "Those are from my previous approach, they are indeed not used anymore.",
+      "parentUuid": "19dba537_a38a2ae9",
+      "range": {
+        "startLine": 66,
+        "startChar": 0,
+        "endLine": 67,
+        "endChar": 9
+      },
+      "revId": "42d997fa8f7eb8494c72b38c6fe5a673bcd1a450",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "98603e83_0677d53f",
@@ -37,6 +61,24 @@
       "writtenOn": "2023-10-26T10:17:42Z",
       "side": 1,
       "message": "may be worth moving this into a separate function, to improve readability",
+      "revId": "42d997fa8f7eb8494c72b38c6fe5a673bcd1a450",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "89fd61a3_4ad90555",
+        "filename": "pySim-shell.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 605,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2023-12-04T12:27:21Z",
+      "side": 1,
+      "message": "We can just use the .parent property of the file (I didn\u0027t see that at first).",
+      "parentUuid": "98603e83_0677d53f",
       "revId": "42d997fa8f7eb8494c72b38c6fe5a673bcd1a450",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
