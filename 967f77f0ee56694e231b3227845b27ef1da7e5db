@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "780e95ff_025b0e03",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 357,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-12-07T17:32:34Z",
+      "side": 1,
+      "message": "fails (without \u0027e\u0027)",
+      "range": {
+        "startLine": 357,
+        "startChar": 35,
+        "endLine": 357,
+        "endChar": 41
+      },
+      "revId": "967f77f0ee56694e231b3227845b27ef1da7e5db",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d063036_1f488791",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-12-07T17:32:34Z",
+      "side": 1,
+      "message": "unused? you\u0027re doing `sels[name]` below...",
+      "range": {
+        "startLine": 383,
+        "startChar": 16,
+        "endLine": 383,
+        "endChar": 30
+      },
+      "revId": "967f77f0ee56694e231b3227845b27ef1da7e5db",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
