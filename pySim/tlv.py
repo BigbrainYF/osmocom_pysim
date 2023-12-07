@@ -435,17 +435,33 @@ def flatten_dict_lists(inp):
                 return False
         return True
 
-    def are_elements_unique(lod):
-        set_of_keys = set([list(x.keys())[0] for x in lod])
-        return len(lod) == len(set_of_keys)
+    def add_element_to_newdict(newdict:dict, key:str, element) -> str:
+        newkey = key
+        count = 1
+        while 1:
+            # Test if the new key (which is equal to key at the beginning) is
+            # already in the newdict. If this is a case we append an index
+            # number and try again.
+            if newkey not in newdict and newkey + "_0" not in newdict:
+                # Rename the already existing zeroth element to element_0, so
+                # that we maintain a consistent element counting.
+                if key in newdict and newkey != key:
+                    newdict[key + "_0"] = newdict.pop(key)
+                # Store new element under the new key and leave
+                newdict[newkey] = element
+                return
+
+            # Compute the next key to try
+            newkey = key + "_" + str(count)
+            count = count + 1
 
     if isinstance(inp, list):
-        if are_all_elements_dict(inp) and are_elements_unique(inp):
+        if are_all_elements_dict(inp):
             # flatten into one shared dict
             newdict = {}
             for e in inp:
                 key = list(e.keys())[0]
-                newdict[key] = e[key]
+                add_element_to_newdict(newdict, key, e[key])
             inp = newdict
             # process result as any native dict
             return {k:flatten_dict_lists(inp[k]) for k in inp.keys()}
