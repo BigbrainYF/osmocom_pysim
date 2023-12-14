@@ -173,9 +173,39 @@ class ProprietaryInformation(BER_TLV_IE, tag=0xA5,
                                      ToolkitAccessConditions]):
     pass
 
+@staticmethod
+def fdb_is_df(l):
+    """Check if any instances in a list of BER_TLV_IE instances is a FileDescriptor,
+    and return True if that  FileDescriptor states it is a DF."""
+    for e in l:
+        if not isinstance(e, FileDescriptor):
+            continue
+        if not e.decoded:
+            continue
+        if not 'file_descriptor' in e.decoded:
+            continue
+        if e.decoded['file_descriptor']['file_descriptor_byte']['file_type'] == 'df':
+            return True
+    return False
+
 # ETSI TS 102 221 11.1.1.4.7.1
 class SecurityAttribCompact(BER_TLV_IE, tag=0x8c):
-    _construct = GreedyBytes
+    # see also ISO/IEC 7816-4, section 5.4.3.1, table 16, 17 and 20
+    F = Struct('delete_self'/Flag, 'terminate'/Flag, 'activate'/Flag, 'deactivate'/Flag)
+    FCNT_EF = Struct('write_append_record'/Flag,
+                     'update_erase'/Flag,
+                     'search'/Flag)
+    FCNT_DF = Struct('create_df'/Flag,
+                     'create_ef'/Flag,
+                     'delete_file'/Flag)
+    FCNT = IfThenElse(lambda c: fdb_is_df(c._._.siblings), FCNT_EF, FCNT_DF)
+    _construct = Struct('access_mode'/Select(BitStruct(Const(1, Bit), 'proprietary'/BitsInteger(4), 'file_contents'/FCNT),
+                                             BitStruct(Const(0, Bit), 'file'/F, 'file_contents'/FCNT)),
+                        'security_conditions'/Array(this._.total_len - 1, Select(BitStruct('no_condition'/Const(0x00,BitsInteger(8))),
+                                                                                 BitStruct('never'/Const(0xff, BitsInteger(8))),
+                                                                                 BitStruct('match_all'/Flag, 'secure_msg'/Flag,
+                                                                                           'ext_auth'/Flag, 'user_auth'/Flag,
+                                                                                           'SEID'/BitsInteger(4)))))
 
 # ETSI TS 102 221 11.1.1.4.7.2
 class SecurityAttribExpanded(BER_TLV_IE, tag=0xab):
