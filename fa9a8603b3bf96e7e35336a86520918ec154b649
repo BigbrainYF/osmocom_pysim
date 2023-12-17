@@ -48,6 +48,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9ad1c5b_cd67e7fe",
+        "filename": "pySim/transport/pcsc.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-12-17T11:59:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7093488e_34e7c377",
+      "range": {
+        "startLine": 50,
+        "startChar": 11,
+        "endLine": 50,
+        "endChar": 38
+      },
+      "revId": "fa9a8603b3bf96e7e35336a86520918ec154b649",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "914df167_f35cc43e",
