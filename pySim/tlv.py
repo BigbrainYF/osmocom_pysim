@@ -102,16 +102,16 @@ class Transcodable(abc.ABC):
     def _to_bytes(self):
         raise NotImplementedError('%s._to_bytes' % type(self).__name__)
 
-    def from_bytes(self, do: bytes):
+    def from_bytes(self, do: bytes, context: dict = {}):
         """Convert from binary bytes to internal representation. Store the decoded result
         in the internal state and return it."""
         self.encoded = do
         if self.encoded == b'':
             self.decoded = None
         elif self._construct:
-            self.decoded = parse_construct(self._construct, do)
+            self.decoded = parse_construct(self._construct, do, context=context)
         elif self.__class__._construct:
-            self.decoded = parse_construct(self.__class__._construct, do)
+            self.decoded = parse_construct(self.__class__._construct, do, context=context)
         else:
             self.decoded = self._from_bytes(do)
         return self.decoded
@@ -188,13 +188,13 @@ class IE(Transcodable, metaclass=TlvMeta):
         else:
             return super().to_bytes()
 
-    def from_bytes(self, do: bytes):
+    def from_bytes(self, do: bytes, context: dict = {}):
         """Parse *the value part* from binary bytes to internal representation."""
         if self.nested_collection:
-            self.children = self.nested_collection.from_bytes(do)
+            self.children = self.nested_collection.from_bytes(do, context=context)
         else:
             self.children = []
-            return super().from_bytes(do)
+            return super().from_bytes(do, context=context)
 
 
 class TLV_IE(IE):
@@ -234,7 +234,7 @@ class TLV_IE(IE):
         val = self.to_bytes()
         return self._encode_tag() + self._encode_len(val) + val
 
-    def from_tlv(self, do: bytes):
+    def from_tlv(self, do: bytes, context: dict = {}):
         if len(do) == 0:
             return {}, b''
         (rawtag, remainder) = self.__class__._parse_tag_raw(do)
@@ -248,7 +248,7 @@ class TLV_IE(IE):
         else:
             value = do
             remainder = b''
-        dec = self.from_bytes(value)
+        dec = self.from_bytes(value, context=context)
         return dec, remainder
 
 
@@ -343,7 +343,7 @@ class TLV_IE_Collection(metaclass=TlvCollectionMeta):
         else:
             raise TypeError
 
-    def from_bytes(self, binary: bytes) -> List[TLV_IE]:
+    def from_bytes(self, binary: bytes, context: dict = {}) -> List[TLV_IE]:
         """Create a list of TLV_IEs from the collection based on binary input data.
         Args:
             binary : binary bytes of encoded data
@@ -357,6 +357,7 @@ class TLV_IE_Collection(metaclass=TlvCollectionMeta):
         first = next(iter(self.members_by_tag.values()))
         # iterate until no binary trailer is left
         while len(remainder):
+            context['siblings'] = res
             # obtain the tag at the start of the remainder
             tag, r = first._parse_tag_raw(remainder)
             if tag == None:
@@ -365,7 +366,7 @@ class TLV_IE_Collection(metaclass=TlvCollectionMeta):
                 cls = self.members_by_tag[tag]
                 # create an instance and parse accordingly
                 inst = cls()
-                dec, remainder = inst.from_tlv(remainder)
+                dec, remainder = inst.from_tlv(remainder, context=context)
                 res.append(inst)
             else:
                 # unknown tag; create the related class on-the-fly using the same base class
@@ -376,7 +377,7 @@ class TLV_IE_Collection(metaclass=TlvCollectionMeta):
                 cls._to_bytes = lambda s: bytes.fromhex(s.decoded['raw'])
                 # create an instance and parse accordingly
                 inst = cls()
-                dec, remainder = inst.from_tlv(remainder)
+                dec, remainder = inst.from_tlv(remainder, context=context)
                 res.append(inst)
         self.children = res
         return res
@@ -419,8 +420,8 @@ class TLV_IE_Collection(metaclass=TlvCollectionMeta):
             out += c.to_tlv()
         return out
 
-    def from_tlv(self, do):
-        return self.from_bytes(do)
+    def from_tlv(self, do, context: dict = {}):
+        return self.from_bytes(do, context=context)
 
     def to_tlv(self):
         return self.to_bytes()
