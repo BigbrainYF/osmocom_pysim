@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c0d3df1c_8b1ff0e4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-12-17T13:08:08Z",
+      "side": 1,
+      "message": "is this fixing a different isue than the below patch that was recently merged to master?\n\ncommit 880db3735689b7cc0b7bb0b826b8acd4bf02dcc2\nAuthor: Harald Welte \u003claforge@osmocom.org\u003e\nDate:   Wed Dec 6 09:01:00 2023 +0100\n\n    flatten_dict_lists(): Don\u0027t flatten lists with duplicate keys\n    \n    If we have a list of dicts, and we flatten that into a dict: Only\n    do that if there are no dicts with duplocate key values in the list,\n    as otherwise we will loose information during the transformation.\n    \n    Change-Id: I7f6d03bf323a153f3172853a3ef171cbec8aece7\n    Closes: OS#6288",
+      "revId": "0cda7fc4518780bcbfc1a94a7357b9045c2165a8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
