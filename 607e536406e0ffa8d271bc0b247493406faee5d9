@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0e2c3d9_9e8c7ee4",
+        "filename": "pySim/transport/pcsc.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2023-12-18T12:00:17Z",
+      "side": 1,
+      "message": "Looks like the int() is redundant here, argparse will already store it as int due to the type:\n\n\u003e pySim-prog.py:    parser.add_option(\"-p\", \"--pcsc-device\", dest\u003d\"pcsc_dev\", type\u003d\u0027int\u0027, metavar\u003d\"PCSC\"",
+      "revId": "607e536406e0ffa8d271bc0b247493406faee5d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
