@@ -181,7 +181,8 @@ class ModemATCommandLink(LinkBase):
 
     @staticmethod
     def argparse_add_reader_args(arg_parser: argparse.ArgumentParser):
-        modem_group = arg_parser.add_argument_group('AT Command Modem Reader')
+        modem_group = arg_parser.add_argument_group('AT Command Modem Reader', description=
+        """Use a AT commands to access a SIM card inserted to a cellular modem""")
         modem_group.add_argument('--modem-device', dest='modem_dev', metavar='DEV', default=None,
                                  help='Serial port of modem for Generic SIM Access (3GPP TS 27.007)')
         modem_group.add_argument('--modem-baud', type=int, metavar='BAUD', default=115200,

@@ -104,6 +104,7 @@ class PcscSimLink(LinkBase):
 
     @staticmethod
     def argparse_add_reader_args(arg_parser: argparse.ArgumentParser):
-        pcsc_group = arg_parser.add_argument_group('PC/SC Reader')
+        pcsc_group = arg_parser.add_argument_group('PC/SC Reader', description=
+        """Use a smart card interface via the PC/SC driver middleware of your OS""")
         pcsc_group.add_argument('-p', '--pcsc-device', type=int, dest='pcsc_dev', metavar='PCSC', default=None,
                                 help='PC/SC reader number to use for SIM access')

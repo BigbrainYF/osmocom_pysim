@@ -247,7 +247,8 @@ class SerialSimLink(LinkBase):
 
     @staticmethod
     def argparse_add_reader_args(arg_parser: argparse.ArgumentParser):
-        serial_group = arg_parser.add_argument_group('Serial Reader')
+        serial_group = arg_parser.add_argument_group('Serial Reader', description=
+        """Use a classic "dumb" low-cost serial (RS232) reader to talk to your SIM card""")
         serial_group.add_argument('-d', '--device', metavar='DEV', default='/dev/ttyUSB0',
                                   help='Serial Device for SIM access')
         serial_group.add_argument('-b', '--baud', dest='baudrate', type=int, metavar='BAUD', default=9600,
