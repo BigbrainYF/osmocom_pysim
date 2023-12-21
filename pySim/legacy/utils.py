@@ -34,7 +34,7 @@ def format_xplmn_w_act(hexstr):
             rec_str = "unused"
         else:
             rec_str = "MCC: %s MNC: %s AcT: %s" % (
-                rec_info['mcc'], rec_info['mnc'], ", ".join(rec_info['act']))
+                rec_info['mcc'], rec_info['mnc'], ", ".join(sorted(list(rec_info['act']))))
         s += "\t%s # %s\n" % (rec_data, rec_str)
     return s
 
