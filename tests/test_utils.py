@@ -89,34 +89,34 @@ class DecTestCase(unittest.TestCase):
 			self.assertEqual(utils.enc_plmn("302", "361"), "031263")
 
 	def testDecAct_noneSet(self):
-		self.assertEqual(utils.dec_act("0000"), [])
+		self.assertEqual(utils.dec_act("0000"), set([]))
 
 	def testDecAct_onlyUtran(self):
-		self.assertEqual(utils.dec_act("8000"), ["UTRAN"])
+		self.assertEqual(utils.dec_act("8000"), set(["UTRAN"]))
 
 	def testDecAct_onlyEUtran(self):
-		self.assertEqual(utils.dec_act("4000"), ["E-UTRAN"])
+		self.assertEqual(utils.dec_act("4000"), set(["E-UTRAN WB-S1", "E-UTRAN NB-S1"]))
 
 	def testDecAct_onlyNgRan(self):
-		self.assertEqual(utils.dec_act("0800"), ["NG-RAN"])
+		self.assertEqual(utils.dec_act("0800"), set(["NG-RAN"]))
 
 	def testDecAct_onlyGsm(self):
-		self.assertEqual(utils.dec_act("0080"), ["GSM"])
+		self.assertEqual(utils.dec_act("0084"), set(["GSM"]))
 
 	def testDecAct_onlyGsmCompact(self):
-		self.assertEqual(utils.dec_act("0040"), ["GSM COMPACT"])
+		self.assertEqual(utils.dec_act("0040"), set(["GSM COMPACT"]))
 
 	def testDecAct_onlyCdma2000HRPD(self):
-		self.assertEqual(utils.dec_act("0020"), ["cdma2000 HRPD"])
+		self.assertEqual(utils.dec_act("0020"), set(["cdma2000 HRPD"]))
 
 	def testDecAct_onlyCdma20001xRTT(self):
-		self.assertEqual(utils.dec_act("0010"), ["cdma2000 1xRTT"])
+		self.assertEqual(utils.dec_act("0010"), set(["cdma2000 1xRTT"]))
 
 	def testDecAct_allSet(self):
-		self.assertEqual(utils.dec_act("ffff"), ["UTRAN", "E-UTRAN WB-S1", "E-UTRAN NB-S1", "NG-RAN", "GSM", "GSM COMPACT", "cdma2000 HRPD", "cdma2000 1xRTT"])
+		self.assertEqual(utils.dec_act("ffff"), set(["UTRAN", "E-UTRAN WB-S1", "E-UTRAN NB-S1", "NG-RAN", "GSM", "GSM COMPACT", "EC-GSM-IoT", "cdma2000 HRPD", "cdma2000 1xRTT"]))
 
 	def testDecxPlmn_w_act(self):
-		expected = {'mcc': '295', 'mnc': '10', 'act': ["UTRAN"]}
+		expected = {'mcc': '295', 'mnc': '10', 'act': set(["UTRAN"])}
 		self.assertEqual(utils.dec_xplmn_w_act("92f5018000"), expected)
 
 	def testFormatxPlmn_w_act(self):
