@@ -1460,7 +1460,7 @@ class ADF_USIM(CardADF):
             EF_EXT('6fc8', None, 'EF.EXT6', desc='Extension6 (MBDN)'),
             EF_MBI(service=47),
             EF_MWIS(service=48),
-            EF_ADN('6fcb', None, 'EF.CFIS', desc='Call Forwarding Indication Status', service=49, ext=7),
+            EF_CFIS(service=49, ext=7),
             EF_EXT('6fcc', None, 'EF.EXT7', desc='Extension7 (CFIS)'),
             TransparentEF('6fcd', None, 'EF.SPDI', desc='Service Provider Display Information', service=51),
             EF_MMSN(service=52),
