@@ -253,11 +253,13 @@ class ADF_SD(CardADF):
 
 # Card Application of a Security Domain
 class CardApplicationSD(CardApplication):
+    intermediate = True
     def __init__(self, aid: str, name: str, desc: str):
         super().__init__(name, adf=ADF_SD(aid, name, desc), sw=sw_table)
 
 # Card Application of Issuer Security Domain
 class CardApplicationISD(CardApplicationSD):
+    intermediate = False
     # FIXME: ISD AID is not static, but could be different. One can select the empty
     # application using '00a4040000' and then parse the response FCI to get the ISD AID
     def __init__(self, aid='a000000003000000'):
