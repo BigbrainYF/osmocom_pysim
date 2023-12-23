@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c5121700_d4ad1404",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-12-23T13:25:44Z",
+      "side": 1,
+      "message": "this needs more work. The decode is not very user friendly.  There is no way to correlate the SC bytes with the AM byte bits, and one would have to know which of the SC bytes refers to which condition.",
+      "revId": "b171d786e3d68118062e537dda1bd2d88611df34",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
