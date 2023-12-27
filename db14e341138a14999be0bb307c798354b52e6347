@@ -51,6 +51,24 @@
       "parentUuid": "64b31f36_d293ac57",
       "revId": "db14e341138a14999be0bb307c798354b52e6347",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e31f701_1d59f589",
+        "filename": "pySim/global_platform.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-12-27T21:18:05Z",
+      "side": 1,
+      "message": "thanks, implemented this way.",
+      "parentUuid": "98c6e6a5_f0f8d0c1",
+      "revId": "db14e341138a14999be0bb307c798354b52e6347",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
