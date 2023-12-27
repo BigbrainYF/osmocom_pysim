@@ -16,6 +16,23 @@
       "message": "not sure if there\u0027s a more elegant way to resolve this other than the manual/explicit \u0027intermediate\u0027 class atrribute",
       "revId": "db14e341138a14999be0bb307c798354b52e6347",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64b31f36_d293ac57",
+        "filename": "pySim/global_platform.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-12-27T15:12:14Z",
+      "side": 1,
+      "message": "it\u0027s rather ugly that we have to explicitly set this to False in the \"leaf\" class[es].  Ideally we\u0027d have some kind of attribute that is not inheritable.  Something that only exists in CardApplicationSD but not any derived classes.",
+      "revId": "db14e341138a14999be0bb307c798354b52e6347",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
