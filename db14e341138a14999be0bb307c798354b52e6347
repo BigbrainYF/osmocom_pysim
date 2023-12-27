@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b678a8c3_d60cb989",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-12-27T15:09:52Z",
+      "side": 1,
+      "message": "not sure if there\u0027s a more elegant way to resolve this other than the manual/explicit \u0027intermediate\u0027 class atrribute",
+      "revId": "db14e341138a14999be0bb307c798354b52e6347",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
