@@ -33,6 +33,24 @@
       "message": "it\u0027s rather ugly that we have to explicitly set this to False in the \"leaf\" class[es].  Ideally we\u0027d have some kind of attribute that is not inheritable.  Something that only exists in CardApplicationSD but not any derived classes.",
       "revId": "db14e341138a14999be0bb307c798354b52e6347",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "98c6e6a5_f0f8d0c1",
+        "filename": "pySim/global_platform.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-12-27T16:01:52Z",
+      "side": 1,
+      "message": "\u003e Something that only exists in CardApplicationSD but not any derived classes.\n\nThis can be done by making `intermediate` private by renaming it to `__intermediate`.\nThis prefix makes fields and methods somewhat special:\n\n```\nclass Parent:\n    # this field can be accessed as self.__intermediate by methods of this class,\n    # but not by methods of child classes and not from the outside\n    __intermediate \u003d True\n\nclass Child(Parent):\n    pass\n    \n\u003e\u003e\u003e Parent.__intermediate  # yields AttributeError\n\u003e\u003e\u003e Child.__intermediate  # yields AttributeError\n\n\u003e\u003e\u003e Parent._Parent__intermediate  # True\n\u003e\u003e\u003e Child._Parent__intermediate  # True\n\u003e\u003e\u003e Child._Child__intermediate  # yields AttributeError\n```\n\nAs can be seen, `Child` class still does inherit field `__intermediate`, but Python prepends the parent class name to it. So you can use this when iterating over the sub-classes of `CardApplication`:\n\n```\nif hasattr(app_cls, \u0027_\u0027 + app_cls.__name__ + \u0027__intermediate\u0027):\n    continue  # skip intermediate classes\n```\n\nSee also: https://stackoverflow.com/questions/20261517/inheritance-of-private-and-protected-methods-in-python.",
+      "parentUuid": "64b31f36_d293ac57",
+      "revId": "db14e341138a14999be0bb307c798354b52e6347",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
