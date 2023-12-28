@@ -1,0 +1,2424 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f42e6571_670d089f",
+        "filename": "DPauth/PK_S_SM_DP2auth_ECDSA_BRP.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "56dceba7_040986f2",
+        "filename": "DPauth/PK_S_SM_DP2auth_ECDSA_BRP.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "94738b3e_4394427c",
+        "filename": "DPauth/PK_S_SM_DP2auth_ECDSA_BRP.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "67d2dcf1_feaf9612",
+        "filename": "DPauth/PK_S_SM_DP2auth_ECDSA_BRP.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "1f32e162_2d632a34",
+        "filename": "DPauth/PK_S_SM_DP2auth_ECDSA_NIST.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "a421262c_266bc11d",
+        "filename": "DPauth/PK_S_SM_DP2auth_ECDSA_NIST.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "07dc0ff4_fd3e27d5",
+        "filename": "DPauth/PK_S_SM_DP2auth_ECDSA_NIST.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "b8552e57_a1ae26eb",
+        "filename": "DPauth/PK_S_SM_DP2auth_ECDSA_NIST.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "3332fc6a_a0f92476",
+        "filename": "DPauth/SK_S_SM_DP2auth_ECDSA_BRP.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "ca40668b_7f6ac98a",
+        "filename": "DPauth/SK_S_SM_DP2auth_ECDSA_BRP.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "e551124f_20170f37",
+        "filename": "DPauth/SK_S_SM_DP2auth_ECDSA_BRP.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "ab41f04b_e2a222d8",
+        "filename": "DPauth/SK_S_SM_DP2auth_ECDSA_BRP.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5669e4e8_5a78c5d9",
+        "filename": "DPauth/SK_S_SM_DP2auth_ECDSA_BRP.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "83380eba_d25f324e",
+        "filename": "DPauth/SK_S_SM_DP2auth_ECDSA_BRP.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "b82379d1_01a177a7",
+        "filename": "DPauth/SK_S_SM_DP2auth_ECDSA_BRP.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "b4dda85c_bb17b1d1",
+        "filename": "DPauth/SK_S_SM_DP2auth_ECDSA_BRP.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "ab0712e1_ed122e02",
+        "filename": "DPauth/SK_S_SM_DP2auth_ECDSA_NIST.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "3a310530_042677cd",
+        "filename": "DPauth/SK_S_SM_DP2auth_ECDSA_NIST.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f030a864_7e037c58",
+        "filename": "DPauth/SK_S_SM_DP2auth_ECDSA_NIST.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "df55610d_df7aad7e",
+        "filename": "DPauth/SK_S_SM_DP2auth_ECDSA_NIST.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "12b60fd8_871044a1",
+        "filename": "DPauth/SK_S_SM_DP2auth_ECDSA_NIST.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5eeeb079_67955980",
+        "filename": "DPauth/SK_S_SM_DP2auth_ECDSA_NIST.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "1fc7ce62_64eb8259",
+        "filename": "DPauth/SK_S_SM_DP2auth_ECDSA_NIST.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "bc349051_df737998",
+        "filename": "DPauth/SK_S_SM_DP2auth_ECDSA_NIST.pem",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f4c61735_8d8a253e",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "c2ab5732_ed48780a",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "a43d8744_38fb3410",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "e7c861d1_f9c3daea",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "3ce88fb7_1acdd9de",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f6604bfc_e1f24e6b",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "83e3dff8_2ef0b9c3",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "773c6b5f_63a25519",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "2cb22f40_3aa33676",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "1fb59865_39c806a2",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "2eb5a9d6_7a08bd22",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "1c591eef_2ee4e585",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5011a5f2_8e9aea19",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "00e3b037_89d59023",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5b440464_6eb97868",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "a6329016_08f603ef",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "1aeb0e28_62fa3b1c",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "08d1e2d5_8f4c6362",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "50c764c6_b786799e",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5406f861_368dbb93",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "ee5a9b6a_67809f60",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "76a56a7f_a4167868",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "193dcf0d_64547cca",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "9f511fab_b5fc9e88",
+        "filename": "DPtls/CERT_S_SM_DP2_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "56834260_0335dbfa",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "bc1fc5fd_b2e444aa",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "e110f0a9_a793cb4a",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f822c0de_16414d9a",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "09a55cae_dd8f03f7",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "cdcbb15c_2c7fdfe3",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "cd258c09_4fae2edb",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "50d67c38_ac80c23d",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "279f7955_f42eb0c2",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "dcc10ed0_0c5e661a",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f61747ef_dc3b4eee",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "242a75fe_52fbd035",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f95cfedb_6ef3b3b7",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "604615be_7ac73568",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "e4b1cea1_cafa1fd2",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "2404363e_33e2a173",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "bba64e24_f8e61f06",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "7b7f2a48_bf4dbb93",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "92c5ccd7_cbf61b6e",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "20a6ce91_3a08cfbe",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "40303c38_61ce9a00",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "b6012484_704dd10b",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5f0af76c_140c0b22",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "ad03cfe5_944c2cf3",
+        "filename": "DPtls/CERT_S_SM_DP4_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "44f2ed3e_805a9e27",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "d7510859_0b5e9a9e",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "81f515c3_e1eb1178",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "e26d3221_1894cfa6",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "21a27175_3e072954",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "d61643ce_d19f6805",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "79de799c_a844fae6",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5585f530_88c3f8ff",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "317b0f4c_50bcacc5",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "1616e453_5f51780c",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "53167bfe_b17ca6c1",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "e2e9c8ad_997514ea",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "3a3081da_fc038e65",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "ef95dff7_be6b45c3",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "1c2667aa_cb809454",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "b6c442cd_a0785455",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "8bea2ddc_bd49683f",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5f53190c_16c02672",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f9376729_8c228222",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f3b98af1_53e4498f",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "1d2fbade_0b8f0b28",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5d493734_86824f71",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "190df92a_5677d582",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "9713bd61_2bbf389f",
+        "filename": "DPtls/CERT_S_SM_DP8_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "6e8f287c_2863e8ab",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "096d69d3_d2d8d257",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "feca9397_70b13d04",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "bb6e66c3_efd0380b",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "bd33632a_dc149b03",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "ab3b74e3_8fc8460a",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "c3470d36_30b34fce",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f4262491_0389725e",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "e50658b8_64756b39",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "2c6bf3cf_bdd3cbe8",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.csr.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "25a60253_1069c64b",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "0dbe0b50_bd4fc8dd",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "ea3b6ace_4275f366",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "19b276d9_a5d0492b",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "4948623b_dd2afc7b",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "14c7a024_0758ba15",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "92218a62_eaf8ab97",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "b848a958_132f02bd",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "8df977f2_06194e5b",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "0fd8031b_43b915fe",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "bbb4b213_aad3b950",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "00f3e586_094f01d4",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "a16aa59c_8d665bcb",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "c0274fa0_1ffffd4a",
+        "filename": "DPtls/CERT_S_SM_DP_TLS.ext.cnf",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "DOS line endings",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13356",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13356/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "67bf7ae8_b612d06b",
+        "filename": "sm-dp-http.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2023-12-28T21:03:14Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "0ba8947f5a17407c4746cb57ec83e3a4fe434087",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
