@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7ce5eab6_82f821af",
+        "filename": "pySim/construct.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-12-29T12:34:16Z",
+      "side": 1,
+      "message": "Not critical, but for just one byte I would rather do `bytes([ch])`. Same below.",
+      "range": {
+        "startLine": 79,
+        "startChar": 41,
+        "endLine": 79,
+        "endChar": 73
+      },
+      "revId": "4034757c0d1e8a733a926836f674432d90d468a5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2af102cf_a5d24ce2",
+        "filename": "pySim/construct.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-12-29T12:34:16Z",
+      "side": 1,
+      "message": "We may want to raise an exception if `obj[0]` is neither `0x81` nor `0x82`, rather than returning `None`?",
+      "revId": "4034757c0d1e8a733a926836f674432d90d468a5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
