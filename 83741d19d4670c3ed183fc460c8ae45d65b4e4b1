@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dea8ff98_733ceb71",
+        "filename": "pySim/ts_31_102.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1023,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2023-12-29T12:39:16Z",
+      "side": 1,
+      "message": "It was `service\u003d90` before your patch, are you sure this is correct?",
+      "range": {
+        "startLine": 1023,
+        "startChar": 90,
+        "endLine": 1023,
+        "endChar": 100
+      },
+      "revId": "83741d19d4670c3ed183fc460c8ae45d65b4e4b1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
