@@ -1,0 +1,24 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13460",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13460/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "8faf1298_248eb5f2",
+        "filename": "tests/test_esim_bsp.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-01-05T22:57:51Z",
+      "side": 1,
+      "message": "\u0027pacakge\u0027 may be misspelled - perhaps \u0027package\u0027?",
+      "revId": "f27a2b7b97c642e4586b4c29c405685b623a73bc",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
