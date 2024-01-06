@@ -1,0 +1,291 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "65472293_518984e1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-01-06T19:57:23Z",
+      "side": 1,
+      "message": "None of my comments are critical, mostly nitpicks.",
+      "revId": "edf1159abb2c06cc47e0dd429b24572d25e939e0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ba37f028_2a518555",
+        "filename": "pySim/esim/bsp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-01-06T19:57:23Z",
+      "side": 1,
+      "message": "You can simply do a type declaration here:\n\n```\nblocksize: int\n```\n\nwithout assigning it to `None`. This is the usual way to declare a property, which is expected to be assigned either statically or by the `__init__()` function.",
+      "range": {
+        "startLine": 46,
+        "startChar": 4,
+        "endLine": 46,
+        "endChar": 13
+      },
+      "revId": "edf1159abb2c06cc47e0dd429b24572d25e939e0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "827c94a6_06d8b2da",
+        "filename": "pySim/esim/bsp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-01-06T19:57:23Z",
+      "side": 1,
+      "message": "unused?",
+      "range": {
+        "startLine": 47,
+        "startChar": 4,
+        "endLine": 47,
+        "endChar": 13
+      },
+      "revId": "edf1159abb2c06cc47e0dd429b24572d25e939e0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff19b899_9278e46b",
+        "filename": "pySim/esim/bsp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-01-06T19:57:23Z",
+      "side": 1,
+      "message": "can be removed?",
+      "range": {
+        "startLine": 60,
+        "startChar": 8,
+        "endLine": 60,
+        "endChar": 16
+      },
+      "revId": "edf1159abb2c06cc47e0dd429b24572d25e939e0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df6270e6_442a67f9",
+        "filename": "pySim/esim/bsp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-01-06T19:57:23Z",
+      "side": 1,
+      "message": "why commented out?",
+      "range": {
+        "startLine": 95,
+        "startChar": 6,
+        "endLine": 95,
+        "endChar": 24
+      },
+      "revId": "edf1159abb2c06cc47e0dd429b24572d25e939e0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63f83df4_b9453c92",
+        "filename": "pySim/esim/bsp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-01-06T19:57:23Z",
+      "side": 1,
+      "message": "Can we re-use the parent\u0027s implementation here?\n\n```\nreturn b\u0027\\x80\u0027 + super()._get_padding(in_len + 1, multiple, padding)\n```",
+      "range": {
+        "startLine": 104,
+        "startChar": 8,
+        "endLine": 104,
+        "endChar": 20
+      },
+      "revId": "edf1159abb2c06cc47e0dd429b24572d25e939e0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1465d984_6ced45e1",
+        "filename": "pySim/esim/bsp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-01-06T19:57:23Z",
+      "side": 1,
+      "message": "Can we pre-calculate the ICV once (e.g. in `__init__()`) and then just use it in `self._{en,de}crypt()`? Or is it supposed to change during the lifetime of a class instance?",
+      "range": {
+        "startLine": 124,
+        "startChar": 8,
+        "endLine": 124,
+        "endChar": 16
+      },
+      "revId": "edf1159abb2c06cc47e0dd429b24572d25e939e0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2ac9f9bd_96f1a281",
+        "filename": "pySim/esim/bsp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-01-06T19:57:23Z",
+      "side": 1,
+      "message": "JFYI: when using Python\u0027s logging, you can pass format string arguments directly to the logging function (without having to render the string using `\"...\" % (args...)`). This allows for lazy evaluation.",
+      "range": {
+        "startLine": 132,
+        "startChar": 64,
+        "endLine": 132,
+        "endChar": 100
+      },
+      "revId": "edf1159abb2c06cc47e0dd429b24572d25e939e0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "53a536fa_c2a35705",
+        "filename": "pySim/esim/bsp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-01-06T19:57:23Z",
+      "side": 1,
+      "message": "This still permits negative values, maybe `assert tag in range(256)`?",
+      "range": {
+        "startLine": 153,
+        "startChar": 15,
+        "endLine": 153,
+        "endChar": 25
+      },
+      "revId": "edf1159abb2c06cc47e0dd429b24572d25e939e0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db5b289f_daa33ea0",
+        "filename": "pySim/esim/bsp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-01-06T19:57:23Z",
+      "side": 1,
+      "message": "Maybe use list-comprehension here?\n\n```\nreturn b\u0027\u0027.join([self.demac_and_decrypt_one(x) for x in ciphertext_list])\n```",
+      "range": {
+        "startLine": 299,
+        "startChar": 8,
+        "endLine": 299,
+        "endChar": 39
+      },
+      "revId": "edf1159abb2c06cc47e0dd429b24572d25e939e0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5575602b_efc53722",
+        "filename": "pySim/esim/bsp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-01-06T19:57:23Z",
+      "side": 1,
+      "message": "Maybe use list-comprehension here?\n\n```\nreturn b\u0027\u0027.join([self.demac_only_one(x) for x in ciphertext_list])\n```",
+      "range": {
+        "startLine": 310,
+        "startChar": 8,
+        "endLine": 310,
+        "endChar": 39
+      },
+      "revId": "edf1159abb2c06cc47e0dd429b24572d25e939e0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72ff545f_1ab12b90",
+        "filename": "tests/test_esim_bsp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-01-06T19:57:23Z",
+      "side": 1,
+      "message": "not critical, but maybe use multi-line strings (`\u0027\u0027\u0027 ... \u0027\u0027\u0027`) for those large samples?",
+      "revId": "edf1159abb2c06cc47e0dd429b24572d25e939e0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bfcba2bc_8748f3c1",
+        "filename": "tests/test_esim_bsp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-01-06T19:57:23Z",
+      "side": 1,
+      "message": "cosmetic: tabs vs spaces",
+      "range": {
+        "startLine": 72,
+        "startChar": 0,
+        "endLine": 72,
+        "endChar": 1
+      },
+      "revId": "edf1159abb2c06cc47e0dd429b24572d25e939e0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
