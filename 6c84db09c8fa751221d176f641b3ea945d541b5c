@@ -1,0 +1,24 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13488",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13488/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "0a44c5aa_03117f5a",
+        "filename": "docs/osmo-smdpp.rst",
+        "patchSetId": 10
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-01-07T19:42:19Z",
+      "side": 1,
+      "message": "\u0027reasearch\u0027 may be misspelled - perhaps \u0027research\u0027?",
+      "revId": "6c84db09c8fa751221d176f641b3ea945d541b5c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
