@@ -48,6 +48,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "403279ab_513ea5a3",
+        "filename": "pySim/global_platform.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-01-14T16:33:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a545e02d_86f9431e",
+      "range": {
+        "startLine": 344,
+        "startChar": 41,
+        "endLine": 344,
+        "endChar": 76
+      },
+      "revId": "eb52e2ac376f0a9f8650a64cdba13fe09a983972",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "409b2eab_40ae36f0",
