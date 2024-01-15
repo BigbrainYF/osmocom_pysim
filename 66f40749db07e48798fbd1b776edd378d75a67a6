@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "41346fd9_8dbaa57f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000231
+      },
+      "writtenOn": "2024-01-15T10:10:21Z",
+      "side": 1,
+      "message": "deactivated",
+      "revId": "66f40749db07e48798fbd1b776edd378d75a67a6",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7383d053_0bb53b77",
+        "filename": "docs/shell.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1000231
+      },
+      "writtenOn": "2024-01-15T10:10:21Z",
+      "side": 1,
+      "message": "used?",
+      "range": {
+        "startLine": 415,
+        "startChar": 10,
+        "endLine": 415,
+        "endChar": 13
+      },
+      "revId": "66f40749db07e48798fbd1b776edd378d75a67a6",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
