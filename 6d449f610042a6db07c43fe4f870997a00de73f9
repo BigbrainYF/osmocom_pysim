@@ -1,0 +1,24 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-13732",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/13732/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5576d013_74e7d5b8",
+        "filename": "pySim/esim/x509_cert.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-01-19T20:32:18Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "6d449f610042a6db07c43fe4f870997a00de73f9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
