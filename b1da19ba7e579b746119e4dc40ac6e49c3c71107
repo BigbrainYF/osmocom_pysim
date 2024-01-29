@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6ad8d394_7faa632d",
+        "filename": "pySim/esim/saip/templates.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-01-29T02:24:30Z",
+      "side": 1,
+      "message": "cosmetic: too many params, may of which are optional. I would go for `**kw` here:\n\n```\ndef __init__(self, fid:int, name:str, ftype: str, **kw):\n    # ...\n    self.foo \u003d kw.get(\u0027foo\u0027) # defaults to None\n    self.bar \u003d kw.get(\u0027bar\u0027, True) # defaults to True\n```",
+      "range": {
+        "startLine": 23,
+        "startChar": 8,
+        "endLine": 23,
+        "endChar": 16
+      },
+      "revId": "b1da19ba7e579b746119e4dc40ac6e49c3c71107",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f66bf293_989183cf",
+        "filename": "pySim/esim/saip/templates.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 531,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-01-29T02:24:30Z",
+      "side": 1,
+      "message": "duplicate definition",
+      "range": {
+        "startLine": 531,
+        "startChar": 6,
+        "endLine": 531,
+        "endChar": 22
+      },
+      "revId": "b1da19ba7e579b746119e4dc40ac6e49c3c71107",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
