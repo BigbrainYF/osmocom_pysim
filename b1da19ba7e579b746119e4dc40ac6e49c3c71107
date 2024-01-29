@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "340bdd2f_3d7eb992",
+        "filename": "pySim/esim/saip/templates.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-01-29T07:09:44Z",
+      "side": 1,
+      "message": "i prefer if i can see the parameters in the method declaration and don\u0027t have to read through the body to see what kind of arguments are supported by a given method.",
+      "parentUuid": "6ad8d394_7faa632d",
+      "range": {
+        "startLine": 23,
+        "startChar": 8,
+        "endLine": 23,
+        "endChar": 16
+      },
+      "revId": "b1da19ba7e579b746119e4dc40ac6e49c3c71107",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f66bf293_989183cf",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-01-29T02:24:30Z",
       "side": 1,
       "message": "duplicate definition",
+      "range": {
+        "startLine": 531,
+        "startChar": 6,
+        "endLine": 531,
+        "endChar": 22
+      },
+      "revId": "b1da19ba7e579b746119e4dc40ac6e49c3c71107",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f39380d_b18f9491",
+        "filename": "pySim/esim/saip/templates.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 531,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-01-29T07:09:44Z",
+      "side": 1,
+      "message": "yeah, actually the first definition above is the culprit, it should be FilesUsimDf5GS and this one remains v2.",
+      "parentUuid": "f66bf293_989183cf",
       "range": {
         "startLine": 531,
         "startChar": 6,
