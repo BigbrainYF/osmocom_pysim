@@ -19,7 +19,7 @@ import unittest
 import logging
 
 from pySim.global_platform import *
-from pySim.global_platform.scp02 import SCP02
+from pySim.global_platform.scp02 import *
 from pySim.utils import b2h, h2b
 
 KIC = h2b('100102030405060708090a0b0c0d0e0f') # enc
@@ -63,6 +63,33 @@ class SCP02_Test(unittest.TestCase):
     def test_mac_command(self):
         wrapped = self.scp02.wrap_cmd_apdu(h2b('80f28002024f00'))
         self.assertEqual(b2h(wrapped).upper(), '84F280020A4F00B21AAFA3EB2D1672')
+
+class SCP03_Test_KDF(unittest.TestCase):
+    host_challenge = h2b('73EAE173050D0459')
+    # 00000000000000000000 300370 EE29D4C614C2DE31 CD5153A4F5758F91 00000F
+    card_challenge = h2b('EE29D4C614C2DE31')
+
+    def test_kdf_enc(self):
+        k_enc = h2b('000102030405060708090a0b0c0d0e0f')
+        s_enc = scp03_key_derivation(Scp03SessionKeys.DERIV_CONST_KDERIV_S_ENC, self.host_challenge + self.card_challenge, k_enc)
+        self.assertEqual(b2h(s_enc), 'D948BCF4878524EBC76EA403DC5A2116'.lower())
+
+    def test_kdf_mac(self):
+        k_mac = h2b('101112131415161718191A1B1C1D1E1F')
+        s_mac = scp03_key_derivation(Scp03SessionKeys.DERIV_CONST_KDERIV_S_MAC, self.host_challenge + self.card_challenge, k_mac)
+        self.assertEqual(b2h(s_mac), 'C27EB5E7827A833CA00BD3F436F7B4E5'.lower())
+
+    def test_kdf_rmac(self):
+        k_mac = h2b('101112131415161718191A1B1C1D1E1F')
+        s_rmac = scp03_key_derivation(Scp03SessionKeys.DERIV_CONST_KDERIV_S_RMAC, self.host_challenge + self.card_challenge, k_mac)
+        self.assertEqual(b2h(s_rmac), 'B4797059FD825F2BC824F6EC92052948'.lower())
+
+    def test_cardchallenge(self):
+        k_enc = h2b('000102030405060708090a0b0c0d0e0f')
+        aid = h2b('a0000005591010ffffffff8900000100')
+        counter = h2b('00000f')
+        ch_comp = scp03_key_derivation(Scp03SessionKeys.DERIV_CONST_AUTH_CGRAM_CARD, counter + aid, k_enc, 8*8)
+        self.assertEqual(b2h(ch_comp), b2h(self.card_challenge))
 
 if __name__ == "__main__":
 	unittest.main()
