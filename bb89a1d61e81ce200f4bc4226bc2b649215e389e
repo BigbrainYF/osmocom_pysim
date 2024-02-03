@@ -16,6 +16,24 @@
       "message": "one of the problems here is that this code only adds it to the GlobalPlatform SecurityDomain class.  I think in reality it might be legal for any application to have its own set of SCP02 keys and hence we should permit the shell commands not just after selecting a security domain.\n\nI guess we can leave it for now and solve that at a later point, when the feature is needed.",
       "revId": "bb89a1d61e81ce200f4bc4226bc2b649215e389e",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a1a3f25e_3be5783c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-02-03T12:50:08Z",
+      "side": 1,
+      "message": "I think my assumption was wrong. SCP0x is established towards a certain security domain, and the \"INSTALL [for personalization]\" is used to reach other AIDs.",
+      "parentUuid": "313c16f5_39a8bebb",
+      "revId": "bb89a1d61e81ce200f4bc4226bc2b649215e389e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
