@@ -65,11 +65,23 @@ class SCP02_Test(unittest.TestCase):
         self.assertEqual(b2h(wrapped).upper(), '84F280020A4F00B21AAFA3EB2D1672')
 
 
-class SCP03_Test:
+class SCP03_Test(abc.ABC):
     """some kind of 'abstract base class' for a unittest.UnitTest, implementing common functionality for all
     of our SCP03 test caseses."""
     get_eid_cmd_plain = h2b('80E2910006BF3E035C015A')
     get_eid_rsp_plain = h2b('bf3e125a1089882119900000000000000000000005')
+
+    # must be overridden by derived classes
+    init_upd_cmd = b''
+    init_upd_rsp = b''
+    ext_auth_cmd = b''
+    get_eid_cmd = b''
+    get_eid_rsp = b''
+    keyset = None
+
+    @abc.abstractmethod
+    def assertEqual(self, *a, **k):
+        pass
 
     @property
     def host_challenge(self) -> bytes:
