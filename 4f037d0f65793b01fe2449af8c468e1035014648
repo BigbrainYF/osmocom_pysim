@@ -16,6 +16,24 @@
       "message": "inst_perso_parser",
       "revId": "4f037d0f65793b01fe2449af8c468e1035014648",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "16ff6c5e_2a802411",
+        "filename": "docs/shell.rst",
+        "patchSetId": 6
+      },
+      "lineNbr": 965,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-02-04T16:57:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0962b456_7eef6999",
+      "revId": "4f037d0f65793b01fe2449af8c468e1035014648",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
