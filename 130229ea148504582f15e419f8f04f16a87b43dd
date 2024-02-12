@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2472ab53_ea60855a",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 938,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-02-12T18:04:34Z",
+      "side": 1,
+      "message": "These are non-optional parameters, so the user will have to supply them all.\nDid you think of assigning default values? Just an idea.",
+      "range": {
+        "startLine": 938,
+        "startChar": 8,
+        "endLine": 938,
+        "endChar": 20
+      },
+      "revId": "130229ea148504582f15e419f8f04f16a87b43dd",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
