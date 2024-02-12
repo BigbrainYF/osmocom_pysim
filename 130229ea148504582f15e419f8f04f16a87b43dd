@@ -22,6 +22,30 @@
       },
       "revId": "130229ea148504582f15e419f8f04f16a87b43dd",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "89a77940_0d835517",
+        "filename": "pySim/ts_102_221.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 938,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-02-12T20:37:22Z",
+      "side": 1,
+      "message": "the user must not supply any of those tc_power_grp parameters.  Only if one of them is specified, all of them must be specified.\n\nThere are no default parameters, as this is electrical/hardware details about the sim card reader circuit which pysim has no clue of.\n\nI just added this if anyone ever wants to play with it.  The real reason for this command is the euicc related options.",
+      "parentUuid": "2472ab53_ea60855a",
+      "range": {
+        "startLine": 938,
+        "startChar": 8,
+        "endLine": 938,
+        "endChar": 20
+      },
+      "revId": "130229ea148504582f15e419f8f04f16a87b43dd",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
