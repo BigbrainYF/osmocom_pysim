@@ -1,0 +1,24 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-14478",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/14478/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "930018f8_33eb9a92",
+        "filename": "tests/test_utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-02-18T18:49:38Z",
+      "side": 1,
+      "message": "\u0027chck\u0027 may be misspelled - perhaps \u0027check\u0027?",
+      "revId": "4daa51b0f57446614a934d4f0a0db0ba54931c3d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
