@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1fd7bba4_6dafa2f7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-03-01T18:48:24Z",
+      "side": 1,
+      "message": "This is a proposal. If people like this idea, we should also modify other `Switch` subcons.",
+      "revId": "34adf6666d26ca546a667a8cfeae43e2177b9e17",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
