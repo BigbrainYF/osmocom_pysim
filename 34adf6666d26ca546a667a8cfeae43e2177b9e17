@@ -16,6 +16,24 @@
       "message": "This is a proposal. If people like this idea, we should also modify other `Switch` subcons.",
       "revId": "34adf6666d26ca546a667a8cfeae43e2177b9e17",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0f4ba3c_17a64642",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-03-02T09:15:27Z",
+      "side": 1,
+      "message": "I think it\u0027s not worth the massive extra effort, both in modifying the code as well as generating test cases for it.  Our promise is that whatever we generate during decode can be re-encoded.  It\u0027s big enough a challenge to support that.  Adding multiple different input formats just makes things a hell more complex, particularly as you can not simpyl do a decode -\u003e reencode test, as the decode would always give you the string values",
+      "parentUuid": "1fd7bba4_6dafa2f7",
+      "revId": "34adf6666d26ca546a667a8cfeae43e2177b9e17",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
