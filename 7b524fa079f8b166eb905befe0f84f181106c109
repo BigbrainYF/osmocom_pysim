@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c46c0ae_39f246f6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-03-15T08:34:31Z",
+      "side": 1,
+      "message": "I noticed that when I compared the output from osmo-smdpp to the output from productive SMDP+ servers.",
+      "revId": "7b524fa079f8b166eb905befe0f84f181106c109",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
