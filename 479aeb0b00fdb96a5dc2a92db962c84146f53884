@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "97eb7897_8659adbe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000250
+      },
+      "writtenOn": "2024-03-20T22:08:11Z",
+      "side": 1,
+      "message": "These missing modules caused `pySim-shell.py` to crash on startup for me when I installed pySim using the Arch Linux Package method described in the README.",
+      "revId": "479aeb0b00fdb96a5dc2a92db962c84146f53884",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
