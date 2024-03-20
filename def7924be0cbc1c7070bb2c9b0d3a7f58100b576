@@ -16,6 +16,24 @@
       "message": "upon cmd2?",
       "revId": "def7924be0cbc1c7070bb2c9b0d3a7f58100b576",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "13cfb7bc_e069cfe4",
+        "filename": "docs/shell.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-03-20T09:11:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc14d713_e999c6fe",
+      "revId": "def7924be0cbc1c7070bb2c9b0d3a7f58100b576",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
