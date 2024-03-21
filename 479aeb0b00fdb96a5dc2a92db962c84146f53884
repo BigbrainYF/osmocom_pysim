@@ -34,6 +34,24 @@
       "parentUuid": "97eb7897_8659adbe",
       "revId": "479aeb0b00fdb96a5dc2a92db962c84146f53884",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8bb8f3da_aad8849b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000250
+      },
+      "writtenOn": "2024-03-21T17:41:25Z",
+      "side": 1,
+      "message": "Calling each binary with `--help` during build and checking if it crashes is a fairly simple \"smoke test\" I\u0027ve seen done before. That would have caught the issue fixed by this patch, at least.\n\nIf you\u0027d like me to do that, I\u0027ll add it in a separate patch set.",
+      "parentUuid": "9ef72fc1_069981d5",
+      "revId": "479aeb0b00fdb96a5dc2a92db962c84146f53884",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
