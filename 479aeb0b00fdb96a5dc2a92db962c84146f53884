@@ -52,6 +52,24 @@
       "parentUuid": "9ef72fc1_069981d5",
       "revId": "479aeb0b00fdb96a5dc2a92db962c84146f53884",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "83e03738_834fa48b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-03-21T18:23:01Z",
+      "side": 1,
+      "message": "\u003e Calling each binary with --help during build and checking if it crashes is a fairly simple \"smoke test\" I\u0027ve seen done before. That would have caught the issue fixed by this patch, at least.\n\nSounds like a good idea to me! I was about to mention some important details on how to implement this correctly (e.g. that we actually need to install pySim as a package) in `contrib/jenkins.sh`, but ended up writing a patch myself while exploring possible options ;)\n\nhttps://gerrit.osmocom.org/c/pysim/+/36383 contrib/jenkins.sh: add \u0027distcheck\u0027 job to check package integrity\nhttps://gerrit.osmocom.org/c/osmo-ci/+/36384 gerrit-verifications: execute \u0027distcheck\u0027 job for pysim",
+      "parentUuid": "8bb8f3da_aad8849b",
+      "revId": "479aeb0b00fdb96a5dc2a92db962c84146f53884",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
