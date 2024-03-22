@@ -36,6 +36,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9507cfd1_3603b162",
+        "filename": "contrib/jenkins.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-03-22T10:09:59Z",
+      "side": 1,
+      "message": "\u003e Well, it\u0027s a distribution integrity check. Yes, it\u0027s not exactly identical to what automake is doing when running make check, but still I see nothing wrong calling it this way. Can rename to smoketest if you guys like.\n\nI\u0027m fine with both, just was slightly confused initially that it is called distcheck.\n\n\u003e No, I am not planning to extend it. I just thought it would be cleaner to have a separate job for this additional check, so that one could quickly see what exactly is causing the build verification failure. The existing test is already doing few things: running unit tests, SIM programming tests, and pySim-trace tests. Likewise, if you think it\u0027s better to run the smoketest there, I can amend the patch.\n\nThat is a good argument for having it in a separate job.",
+      "parentUuid": "01851ff7_7dfd4a6d",
+      "revId": "a412c436b4bd399863723056b5607d6af1ae4725",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1dc55eb1_c2b6502d",
@@ -67,6 +85,24 @@
       "side": 1,
       "message": "Not sure if printing help would this be useful, we\u0027re mostly interested to catch errors here.\nIf others find it useful, I can remove the `/dev/null` redirection then.",
       "parentUuid": "1dc55eb1_c2b6502d",
+      "revId": "a412c436b4bd399863723056b5607d6af1ae4725",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ea9ee76e_392a3b04",
+        "filename": "contrib/jenkins.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-03-22T10:09:59Z",
+      "side": 1,
+      "message": "Ack. This isn\u0027t important enough to block the patch, we can also remove it later on if we would find it more useful.",
+      "parentUuid": "4fdb1618_967be187",
       "revId": "a412c436b4bd399863723056b5607d6af1ae4725",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
