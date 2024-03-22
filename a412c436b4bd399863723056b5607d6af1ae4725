@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "01851ff7_7dfd4a6d",
+        "filename": "contrib/jenkins.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-03-22T10:03:28Z",
+      "side": 1,
+      "message": "\u003e I\u0027m not sure if we should call it \"distcheck\". It sounds like \"make distcheck\" from autotools, but it does something else here. Maybe smoketest?\n\nWell, it\u0027s a distribution integrity check. Yes, it\u0027s not exactly identical to what automake is doing when running `make check`, but still I see nothing wrong calling it this way. Can rename to `smoketest` if you guys like.\n\n\u003e If you just want to print --help, maybe just add it at the end of the regular test job (since it will almost take no extra time, and then you can avoid having the test setup time)? Or is the idea to extend it later on and do more?\n\nNo, I am not planning to extend  it. I just thought it would be cleaner to have a separate job for this additional check, so that one could quickly see what exactly is causing the build verification failure. The existing `test` is already doing few things: running unit tests, SIM programming tests, and pySim-trace tests. Likewise, if you think it\u0027s better to run the smoketest there, I can amend the patch.",
+      "parentUuid": "0a11ba60_9c520a53",
+      "revId": "a412c436b4bd399863723056b5607d6af1ae4725",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1dc55eb1_c2b6502d",
         "filename": "contrib/jenkins.sh",
         "patchSetId": 2
@@ -31,6 +49,24 @@
       "writtenOn": "2024-03-22T09:44:29Z",
       "side": 1,
       "message": "why \u003e/dev/null, wouldn\u0027t it be useful to have the output in jenkins, so one can take a look at it?",
+      "revId": "a412c436b4bd399863723056b5607d6af1ae4725",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4fdb1618_967be187",
+        "filename": "contrib/jenkins.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-03-22T10:03:28Z",
+      "side": 1,
+      "message": "Not sure if printing help would this be useful, we\u0027re mostly interested to catch errors here.\nIf others find it useful, I can remove the `/dev/null` redirection then.",
+      "parentUuid": "1dc55eb1_c2b6502d",
       "revId": "a412c436b4bd399863723056b5607d6af1ae4725",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
