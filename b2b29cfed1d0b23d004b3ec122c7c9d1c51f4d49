@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0213c6ee_a007d5d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-04-03T10:55:12Z",
+      "side": 1,
+      "message": "the build failure seems completely unrelated, I created https://osmocom.org/issues/6430",
+      "revId": "b2b29cfed1d0b23d004b3ec122c7c9d1c51f4d49",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
