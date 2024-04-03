@@ -16,6 +16,24 @@
       "message": "the build failure seems completely unrelated, I created https://osmocom.org/issues/6430",
       "revId": "1d1ba8e4cc0cb8c1f862dad04b26e5d4786b924d",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "55bb10e3_05cdd8fe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-04-03T11:50:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "deaf1851_38c4cd02",
+      "revId": "1d1ba8e4cc0cb8c1f862dad04b26e5d4786b924d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
