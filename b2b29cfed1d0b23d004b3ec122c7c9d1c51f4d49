@@ -51,6 +51,24 @@
       "message": "Maybe this is already done somewhere, but if not: it would probably be a good idea to explicitly turn it into a string somewhere. Otherwise code dealing with it may assume it is a string and then could result in an error elsewhere in the code?",
       "revId": "b2b29cfed1d0b23d004b3ec122c7c9d1c51f4d49",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a3bff47c_9445e860",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-04-05T11:42:12Z",
+      "side": 1,
+      "message": "The function is typically used for input validation. ApiParamBase.decode() method first calls verify_encoded(), then _decode(), then verify_decoded().  So verify_decoded is just made a bit more input tolerant. The output type of the overall ApiParamBase.decode() is always an int. \n\nFor encoding: the encode() method returns str(data) and hence always a string, as you request",
+      "parentUuid": "9f2b0307_ebebc57a",
+      "revId": "b2b29cfed1d0b23d004b3ec122c7c9d1c51f4d49",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
