@@ -1,0 +1,24 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-16143",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/16143/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "24981309_89352c25",
+        "filename": "smpp_ota_apdu2.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-05-16T06:34:07Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "5446e1d4e4376e2cf5ee87bae84c4477a1afc0a5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
