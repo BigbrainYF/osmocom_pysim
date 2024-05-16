@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "14516f52_d27fa5dc",
+        "filename": "smpp_ota_apdu2.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-05-16T09:05:39Z",
+      "side": 1,
+      "message": "unrelated to this commit?",
+      "revId": "5446e1d4e4376e2cf5ee87bae84c4477a1afc0a5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
