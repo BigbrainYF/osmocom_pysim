@@ -16,6 +16,24 @@
       "message": "unrelated to this commit?",
       "revId": "5446e1d4e4376e2cf5ee87bae84c4477a1afc0a5",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa3657ed_91518a86",
+        "filename": "smpp_ota_apdu2.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-05-23T14:55:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "14516f52_d27fa5dc",
+      "revId": "5446e1d4e4376e2cf5ee87bae84c4477a1afc0a5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
