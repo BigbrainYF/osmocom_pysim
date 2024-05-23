@@ -1,4 +1,28 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3115adc0_2e0acccc",
+        "filename": "pySim/commands.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-05-23T16:17:13Z",
+      "side": 1,
+      "message": "This looks wrong, as the code preceding this becomes dead/no-op.\nI guess this `raise` should be under another `else`?",
+      "range": {
+        "startLine": 222,
+        "startChar": 12,
+        "endLine": 222,
+        "endChar": 69
+      },
+      "revId": "45b7d0126b82c2bdefeb80ebb2b6b9b41a84789b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ],
   "submitRequirementResults": []
 }
