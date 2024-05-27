@@ -16,6 +16,143 @@
       "message": "this still needs documentation",
       "revId": "cfdab1859eaa5de5ba2f0fcfa064eecef71598f3",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ad518ef_0fce8505",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-05-27T20:10:02Z",
+      "side": 1,
+      "message": "None of my comments are merge blockers, mostly cosmetics.",
+      "revId": "cfdab1859eaa5de5ba2f0fcfa064eecef71598f3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23e659d5_7fcba862",
+        "filename": "contrib/csv-encrypt-columns.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-05-27T20:10:02Z",
+      "side": 1,
+      "message": "typing hint: `-\u003e dict:`",
+      "revId": "cfdab1859eaa5de5ba2f0fcfa064eecef71598f3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "422e01a1_fe6d086e",
+        "filename": "contrib/csv-encrypt-columns.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-05-27T20:10:02Z",
+      "side": 1,
+      "message": "typing hint: `-\u003e Hexstr:`?",
+      "revId": "cfdab1859eaa5de5ba2f0fcfa064eecef71598f3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b16674bf_85935630",
+        "filename": "contrib/csv-encrypt-columns.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-05-27T20:10:02Z",
+      "side": 1,
+      "message": "type hint: `-\u003e None:`",
+      "revId": "cfdab1859eaa5de5ba2f0fcfa064eecef71598f3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "561b5356_52ed67f2",
+        "filename": "contrib/csv-encrypt-columns.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-05-27T20:10:02Z",
+      "side": 1,
+      "message": "Idea: you can do `type\u003dargparse.FileType(\u0027r\u0027)`, so that argparse will `open()` the file for you and fail early if it does not exist. Not sure when it gets `close()d` though (perhaps automatically when the script finishes?). As a bonus, a special value `-` will automatically open `stdin`, but in that case the `self.filename + \u0027.encr` logic above will no longer work.\n\nMaybe generalize this even further, allowing to specify the output file and using `stdin` / `stdout` by default?\n\n```\nparser.add_argument(\u0027-i\u0027, metavar\u003d\u0027FILE\u0027,\n                    type\u003dargparse.FileType(\u0027r\u0027),\n                    default\u003dsys.stdin,\n                    help\u003d\"Input CSV file to be encrypted\")\nparser.add_argument(\u0027-o\u0027, metavar\u003d\u0027FILE\u0027,\n                    type\u003dargparse.FileType(\u0027w\u0027),\n                    default\u003dsys.stdout,\n                    help\u003d\"Output CSV file\")\n```",
+      "range": {
+        "startLine": 60,
+        "startChar": 4,
+        "endLine": 60,
+        "endChar": 56
+      },
+      "revId": "cfdab1859eaa5de5ba2f0fcfa064eecef71598f3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "11e2dd34_48cfb2c5",
+        "filename": "contrib/csv-encrypt-columns.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-05-27T20:10:02Z",
+      "side": 1,
+      "message": "I would remove `default` and put `required\u003dTrue`, since you require at least one argument.",
+      "range": {
+        "startLine": 61,
+        "startChar": 61,
+        "endLine": 61,
+        "endChar": 72
+      },
+      "revId": "cfdab1859eaa5de5ba2f0fcfa064eecef71598f3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e88736f_0a5f7721",
+        "filename": "pySim/card_key_provider.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-05-27T20:10:02Z",
+      "side": 1,
+      "message": "`Hexstr`?",
+      "range": {
+        "startLine": 129,
+        "startChar": 61,
+        "endLine": 129,
+        "endChar": 72
+      },
+      "revId": "cfdab1859eaa5de5ba2f0fcfa064eecef71598f3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
