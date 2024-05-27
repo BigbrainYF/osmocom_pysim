@@ -46,6 +46,30 @@
       },
       "revId": "7f6102365ceac7a5bfb5315e5d3b016b71294bcc",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "945dcb4b_bdf6f414",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 763,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-05-27T19:13:22Z",
+      "side": 1,
+      "message": "For the sake of consistency with `ATR`, which is only present in the dict if available, maybe do not assign `None` above and just do `self._cmd.rs.identity.get(\u0027ICCID\u0027, \u0027(unknown)\u0027)` here?",
+      "parentUuid": "2b825ee6_6e5440cc",
+      "range": {
+        "startLine": 763,
+        "startChar": 41,
+        "endLine": 763,
+        "endChar": 72
+      },
+      "revId": "7f6102365ceac7a5bfb5315e5d3b016b71294bcc",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
