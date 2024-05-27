@@ -22,6 +22,30 @@
       },
       "revId": "7f6102365ceac7a5bfb5315e5d3b016b71294bcc",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b825ee6_6e5440cc",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 763,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-05-27T19:09:46Z",
+      "side": 1,
+      "message": "It will also work as-is and print `ICCID: None` if it\u0027s `None`. I thought `(unknown)` might be less confusing for the end user than `None`, which may create a false impression that a card has no ICCID.",
+      "parentUuid": "edbc8d56_3bcf593e",
+      "range": {
+        "startLine": 763,
+        "startChar": 41,
+        "endLine": 763,
+        "endChar": 72
+      },
+      "revId": "7f6102365ceac7a5bfb5315e5d3b016b71294bcc",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
