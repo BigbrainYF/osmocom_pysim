@@ -173,6 +173,25 @@ class ProfileElement:
         # unneccessarry compliaction by inconsistent naming :(
         if self.type.startswith('opt-'):
             return self.type.replace('-','') + '-header'
+        elif self.type == 'genericFileManagement':
+            return 'gfm-header'
+        elif self.type == 'akaParameter':
+            return 'aka-header'
+        elif self.type == 'cdmaParameter':
+            return 'cdma-header'
+        elif self.type == 'application':
+            return 'app-header'
+        elif self.type == 'header':
+            return None
+        elif self.type == 'pukCodes':
+            # note how they couldn't even consistently captialize the 'header' suffix :(
+            return 'puk-Header'
+        elif self.type == 'pinCodes':
+            # note how they couldn't even consistently captialize the 'header' suffix :(
+            return 'pin-Header'
+        elif self.type == 'securityDomain':
+            # note how they couldn't even consistently captialize the 'header' suffix :(
+            return 'sd-Header'
         return self.type + '-header'
 
     @property
