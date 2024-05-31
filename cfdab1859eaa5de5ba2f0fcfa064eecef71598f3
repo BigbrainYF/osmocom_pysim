@@ -205,6 +205,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e35b5418_d3178900",
+        "filename": "contrib/csv-encrypt-columns.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-05-31T08:13:46Z",
+      "side": 1,
+      "message": "No problem, it was just a random idea :)",
+      "parentUuid": "3304b1c3_4b782e61",
+      "range": {
+        "startLine": 60,
+        "startChar": 4,
+        "endLine": 60,
+        "endChar": 56
+      },
+      "revId": "cfdab1859eaa5de5ba2f0fcfa064eecef71598f3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "11e2dd34_48cfb2c5",
