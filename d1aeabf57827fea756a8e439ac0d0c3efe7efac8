@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "28722650_d5a1ea02",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1000015
+      },
+      "writtenOn": "2024-06-02T15:03:33Z",
+      "side": 1,
+      "message": "you might use a dict for this.\n\nelif self.type in some_dict:\n  return some_dict[self.type]",
+      "revId": "d1aeabf57827fea756a8e439ac0d0c3efe7efac8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
