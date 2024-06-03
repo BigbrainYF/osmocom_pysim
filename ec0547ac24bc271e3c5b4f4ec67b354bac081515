@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4fce9d42_b9b25e36",
+        "filename": "contrib/csv-encrypt-columns.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-03T08:41:41Z",
+      "side": 1,
+      "message": "(commented out code, do you want to keep this?)",
+      "revId": "ec0547ac24bc271e3c5b4f4ec67b354bac081515",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
