@@ -16,6 +16,23 @@
       "message": "(commented out code, do you want to keep this?)",
       "revId": "ec0547ac24bc271e3c5b4f4ec67b354bac081515",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf26b571_13cf9484",
+        "filename": "docs/card-key-provider.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-03T08:43:02Z",
+      "side": 1,
+      "message": "How about having the complete list here? I think that would be slightly more userfriendly",
+      "revId": "ec0547ac24bc271e3c5b4f4ec67b354bac081515",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
