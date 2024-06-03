@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "368a109c_9d946a67",
+        "filename": "docs/card-key-provider.rst",
+        "patchSetId": 2
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-03T08:26:26Z",
+      "side": 1,
+      "message": "be",
+      "range": {
+        "startLine": 19,
+        "startChar": 19,
+        "endLine": 19,
+        "endChar": 20
+      },
+      "revId": "56b601610f4b498e9da0b854eb3b741451061a66",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a289053f_b9142539",
+        "filename": "docs/card-key-provider.rst",
+        "patchSetId": 2
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-03T08:26:26Z",
+      "side": 1,
+      "message": "suffix",
+      "range": {
+        "startLine": 75,
+        "startChar": 50,
+        "endLine": 75,
+        "endChar": 55
+      },
+      "revId": "56b601610f4b498e9da0b854eb3b741451061a66",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
