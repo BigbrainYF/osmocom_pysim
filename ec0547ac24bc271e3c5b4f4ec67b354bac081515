@@ -18,6 +18,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8e59ad46_be071c64",
+        "filename": "contrib/csv-encrypt-columns.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-04T21:19:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4fce9d42_b9b25e36",
+      "revId": "ec0547ac24bc271e3c5b4f4ec67b354bac081515",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cf26b571_13cf9484",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-06-03T08:43:02Z",
       "side": 1,
       "message": "How about having the complete list here? I think that would be slightly more userfriendly",
+      "revId": "ec0547ac24bc271e3c5b4f4ec67b354bac081515",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1dca0c5a_5a30dda6",
+        "filename": "docs/card-key-provider.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-04T21:19:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cf26b571_13cf9484",
       "revId": "ec0547ac24bc271e3c5b4f4ec67b354bac081515",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
