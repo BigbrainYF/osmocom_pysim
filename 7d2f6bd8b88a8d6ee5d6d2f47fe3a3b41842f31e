@@ -18,6 +18,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c93a8b0_77e054bc",
+        "filename": "pySim/esim/es2p.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-05T11:48:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "249d3909_c1d0f35d",
+      "revId": "7d2f6bd8b88a8d6ee5d6d2f47fe3a3b41842f31e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e0aa8384_968070a4",
@@ -31,6 +49,30 @@
       "writtenOn": "2024-06-05T08:00:24Z",
       "side": 1,
       "message": "not really used here",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 11
+      },
+      "revId": "7d2f6bd8b88a8d6ee5d6d2f47fe3a3b41842f31e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "923a7b78_f83f9423",
+        "filename": "pySim/esim/http_json_api.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-05T11:48:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e0aa8384_968070a4",
       "range": {
         "startLine": 22,
         "startChar": 0,
