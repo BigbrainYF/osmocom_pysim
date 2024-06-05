@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2fece790_75ffecb0",
+        "filename": "pySim/esim/es9p.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-06-05T08:08:45Z",
+      "side": 1,
+      "message": "not used in this module",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 7
+      },
+      "revId": "11da7ab127a2c1520888d59b673733e92b281bf7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3eab6ac_e2245199",
+        "filename": "pySim/esim/es9p.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-06-05T08:08:45Z",
+      "side": 1,
+      "message": "cosmetic: class names should follow CamelCase naming",
+      "range": {
+        "startLine": 32,
+        "startChar": 6,
+        "endLine": 32,
+        "endChar": 11
+      },
+      "revId": "11da7ab127a2c1520888d59b673733e92b281bf7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7e9eafdb_a6c4c680",
+        "filename": "pySim/esim/es9p.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-06-05T08:08:45Z",
+      "side": 1,
+      "message": "what\u0027s wrong here?",
+      "range": {
+        "startLine": 153,
+        "startChar": 38,
+        "endLine": 153,
+        "endChar": 48
+      },
+      "revId": "11da7ab127a2c1520888d59b673733e92b281bf7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
