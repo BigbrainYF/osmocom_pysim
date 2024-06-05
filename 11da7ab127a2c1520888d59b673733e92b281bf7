@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ac68f3e_8cec78e7",
+        "filename": "pySim/esim/es9p.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-05T11:52:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2fece790_75ffecb0",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 7
+      },
+      "revId": "11da7ab127a2c1520888d59b673733e92b281bf7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c3eab6ac_e2245199",
@@ -47,6 +71,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "627b7a55_2b13fd5d",
+        "filename": "pySim/esim/es9p.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-05T11:52:06Z",
+      "side": 1,
+      "message": "mh, I\u0027m more using this \u0027class\u0027 here as a group, in a sense like a sub-module.  It\u0027s also done like this in es2p.py that\u0027s already in master.  So if we\u0027d change this, it would have to be done consistently in a separate patch.",
+      "parentUuid": "c3eab6ac_e2245199",
+      "range": {
+        "startLine": 32,
+        "startChar": 6,
+        "endLine": 32,
+        "endChar": 11
+      },
+      "revId": "11da7ab127a2c1520888d59b673733e92b281bf7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7e9eafdb_a6c4c680",
@@ -60,6 +108,30 @@
       "writtenOn": "2024-06-05T08:08:45Z",
       "side": 1,
       "message": "what\u0027s wrong here?",
+      "range": {
+        "startLine": 153,
+        "startChar": 38,
+        "endLine": 153,
+        "endChar": 48
+      },
+      "revId": "11da7ab127a2c1520888d59b673733e92b281bf7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7939c30a_2bd12e27",
+        "filename": "pySim/esim/es9p.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-05T11:52:06Z",
+      "side": 1,
+      "message": "well, it disables SSL certificate validation ;)  Works for testing, but is of course completely insecure.",
+      "parentUuid": "7e9eafdb_a6c4c680",
       "range": {
         "startLine": 153,
         "startChar": 38,
