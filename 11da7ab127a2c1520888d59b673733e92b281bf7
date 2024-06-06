@@ -140,6 +140,30 @@
       },
       "revId": "11da7ab127a2c1520888d59b673733e92b281bf7",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "90daa964_be3ccfc7",
+        "filename": "pySim/esim/es9p.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-06-06T12:17:19Z",
+      "side": 1,
+      "message": "Ok, I was just curious :)",
+      "parentUuid": "7939c30a_2bd12e27",
+      "range": {
+        "startLine": 153,
+        "startChar": 38,
+        "endLine": 153,
+        "endChar": 48
+      },
+      "revId": "11da7ab127a2c1520888d59b673733e92b281bf7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
