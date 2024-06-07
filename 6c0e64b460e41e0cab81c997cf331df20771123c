@@ -1,0 +1,118 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9d258bd_b528f12a",
+        "filename": "contrib/es9p_client.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-07T10:00:36Z",
+      "side": 1,
+      "message": "manually",
+      "range": {
+        "startLine": 40,
+        "startChar": 11,
+        "endLine": 40,
+        "endChar": 18
+      },
+      "revId": "6c0e64b460e41e0cab81c997cf331df20771123c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3cb532af_e267fdb7",
+        "filename": "contrib/es9p_client.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-07T10:00:36Z",
+      "side": 1,
+      "message": "subparsers.required \u003d True\n\nthen argparse will display a nice usage error when it is missing. I recommend this over\n\n```\n    else:\n        sys.exit(2)\n```\n\nat the bottom of this file",
+      "revId": "6c0e64b460e41e0cab81c997cf331df20771123c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2195419e_9ff753d9",
+        "filename": "contrib/es9p_client.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-07T10:00:36Z",
+      "side": 1,
+      "message": "maybe print a note here, that these don\u0027t get verified? same at \"# TODO: verify signature\", \"# TODO: verify transactionId\", etc. below",
+      "revId": "6c0e64b460e41e0cab81c997cf331df20771123c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c6ead7c_1427e3e0",
+        "filename": "contrib/es9p_client.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-07T10:00:36Z",
+      "side": 1,
+      "message": "should this be hardcoded here?",
+      "revId": "6c0e64b460e41e0cab81c997cf331df20771123c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c436087_e60e760e",
+        "filename": "contrib/es9p_client.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-07T10:00:36Z",
+      "side": 1,
+      "message": "debug leftover?",
+      "revId": "6c0e64b460e41e0cab81c997cf331df20771123c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "80d0a3dd_78b849cf",
+        "filename": "pySim/esim/es8p.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-07T10:00:36Z",
+      "side": 1,
+      "message": "sequenceOf86?",
+      "range": {
+        "startLine": 233,
+        "startChar": 46,
+        "endLine": 233,
+        "endChar": 58
+      },
+      "revId": "6c0e64b460e41e0cab81c997cf331df20771123c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
