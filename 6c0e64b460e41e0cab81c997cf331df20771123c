@@ -43,6 +43,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0563b9ac_78a23ec1",
+        "filename": "contrib/es9p_client.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-07T10:27:29Z",
+      "side": 1,
+      "message": "`parser.add_subparsers(…, required\u003dTrue)` like in the other patch also works",
+      "parentUuid": "3cb532af_e267fdb7",
+      "revId": "6c0e64b460e41e0cab81c997cf331df20771123c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2195419e_9ff753d9",
         "filename": "contrib/es9p_client.py",
         "patchSetId": 4
