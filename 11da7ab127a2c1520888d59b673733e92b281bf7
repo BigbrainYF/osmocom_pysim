@@ -164,6 +164,30 @@
       },
       "revId": "11da7ab127a2c1520888d59b673733e92b281bf7",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ccb24aaa_971dc18e",
+        "filename": "pySim/esim/es9p.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-07T09:38:28Z",
+      "side": 1,
+      "message": "maybe print a note that certificate verification is disabled?",
+      "parentUuid": "90daa964_be3ccfc7",
+      "range": {
+        "startLine": 153,
+        "startChar": 38,
+        "endLine": 153,
+        "endChar": 48
+      },
+      "revId": "11da7ab127a2c1520888d59b673733e92b281bf7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
