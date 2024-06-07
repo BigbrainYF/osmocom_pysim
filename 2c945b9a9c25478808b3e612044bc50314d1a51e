@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7826be67_db733953",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 562,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-07T10:17:57Z",
+      "side": 1,
+      "message": "maybe it would be useful if this function printed which instances of NAAs it removed?",
+      "revId": "2c945b9a9c25478808b3e612044bc50314d1a51e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d4e9f6cd_497a73b9",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 574,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-07T10:17:57Z",
+      "side": 1,
+      "message": "just to be sure: it cannot be that `template.prefix_match() is True` for any element of `hdr.decoded[\u0027eUICC-Mandatory-GFSTEList\u0027]`, but at the same time `template not in hdr.decoded[\u0027eUICC-Mandatory-GFSTEList\u0027]`, right?",
+      "range": {
+        "startLine": 573,
+        "startChar": 12,
+        "endLine": 574,
+        "endChar": 144
+      },
+      "revId": "2c945b9a9c25478808b3e612044bc50314d1a51e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
