@@ -18,6 +18,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "431c9bba_bbf3fc4d",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-07T10:26:07Z",
+      "side": 1,
+      "message": "ah nvm, there is already required\u003dTrue",
+      "parentUuid": "12623f6c_780adba5",
+      "revId": "42cc33b7866fcc5c0c734782f017a27c83f2dc0d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5a1a7bb7_35788fd3",
@@ -36,6 +54,29 @@
         "startChar": 0,
         "endLine": 101,
         "endChar": 50
+      },
+      "revId": "42cc33b7866fcc5c0c734782f017a27c83f2dc0d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "80e808b0_054e9070",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-07T10:26:07Z",
+      "side": 1,
+      "message": "this can be removed since opts.command is required",
+      "range": {
+        "startLine": 161,
+        "startChar": 0,
+        "endLine": 163,
+        "endChar": 19
       },
       "revId": "42cc33b7866fcc5c0c734782f017a27c83f2dc0d",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
