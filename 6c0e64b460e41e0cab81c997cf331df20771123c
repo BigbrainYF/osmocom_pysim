@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a8854d4c_dbd9c038",
+        "filename": "contrib/es9p_client.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-09T10:19:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d9d258bd_b528f12a",
+      "range": {
+        "startLine": 40,
+        "startChar": 11,
+        "endLine": 40,
+        "endChar": 18
+      },
+      "revId": "6c0e64b460e41e0cab81c997cf331df20771123c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3cb532af_e267fdb7",
@@ -59,6 +83,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2106af90_bd1f1629",
+        "filename": "contrib/es9p_client.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-09T10:19:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0563b9ac_78a23ec1",
+      "revId": "6c0e64b460e41e0cab81c997cf331df20771123c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2195419e_9ff753d9",
@@ -72,6 +114,24 @@
       "writtenOn": "2024-06-07T10:00:36Z",
       "side": 1,
       "message": "maybe print a note here, that these don\u0027t get verified? same at \"# TODO: verify signature\", \"# TODO: verify transactionId\", etc. below",
+      "revId": "6c0e64b460e41e0cab81c997cf331df20771123c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c372c59_76541d2a",
+        "filename": "contrib/es9p_client.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-09T10:19:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2195419e_9ff753d9",
       "revId": "6c0e64b460e41e0cab81c997cf331df20771123c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
@@ -93,6 +153,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8898cca8_db5f4d7d",
+        "filename": "contrib/es9p_client.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-09T10:19:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5c6ead7c_1427e3e0",
+      "revId": "6c0e64b460e41e0cab81c997cf331df20771123c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2c436087_e60e760e",
@@ -110,6 +188,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c7fb4dd8_191aed9d",
+        "filename": "contrib/es9p_client.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-09T10:19:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2c436087_e60e760e",
+      "revId": "6c0e64b460e41e0cab81c997cf331df20771123c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "80d0a3dd_78b849cf",
@@ -123,6 +219,30 @@
       "writtenOn": "2024-06-07T10:00:36Z",
       "side": 1,
       "message": "sequenceOf86?",
+      "range": {
+        "startLine": 233,
+        "startChar": 46,
+        "endLine": 233,
+        "endChar": 58
+      },
+      "revId": "6c0e64b460e41e0cab81c997cf331df20771123c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0b3d97f8_b9daeb04",
+        "filename": "pySim/esim/es8p.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-09T10:19:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "80d0a3dd_78b849cf",
       "range": {
         "startLine": 233,
         "startChar": 46,
