@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7d618235_a66276df",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 562,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-09T10:15:35Z",
+      "side": 1,
+      "message": "I don\u0027t like printing by library functions in general, this kind of code might very well be executed in an environment without a console.  In tems of returning: The questions is what should it return?  The number of matching NAAs removed would be an idea, but then there are many different items removed at various different locations.  Which one should count, and which not?",
+      "parentUuid": "7826be67_db733953",
+      "revId": "2c945b9a9c25478808b3e612044bc50314d1a51e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d4e9f6cd_497a73b9",
         "filename": "pySim/esim/saip/__init__.py",
         "patchSetId": 3
@@ -31,6 +49,30 @@
       "writtenOn": "2024-06-07T10:17:57Z",
       "side": 1,
       "message": "just to be sure: it cannot be that `template.prefix_match() is True` for any element of `hdr.decoded[\u0027eUICC-Mandatory-GFSTEList\u0027]`, but at the same time `template not in hdr.decoded[\u0027eUICC-Mandatory-GFSTEList\u0027]`, right?",
+      "range": {
+        "startLine": 573,
+        "startChar": 12,
+        "endLine": 574,
+        "endChar": 144
+      },
+      "revId": "2c945b9a9c25478808b3e612044bc50314d1a51e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0cb7572d_08b6127d",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 574,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-09T10:15:35Z",
+      "side": 1,
+      "message": "I\u0027m not following you here, sorry.",
+      "parentUuid": "d4e9f6cd_497a73b9",
       "range": {
         "startLine": 573,
         "startChar": 12,
