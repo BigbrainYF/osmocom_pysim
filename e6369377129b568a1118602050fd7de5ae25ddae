@@ -22,6 +22,30 @@
       },
       "revId": "e6369377129b568a1118602050fd7de5ae25ddae",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7730e1a6_e099f1ff",
+        "filename": "pySim/esim/es9p.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-09T10:18:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8059f20a_2eb32be7",
+      "range": {
+        "startLine": 30,
+        "startChar": 91,
+        "endLine": 30,
+        "endChar": 97
+      },
+      "revId": "e6369377129b568a1118602050fd7de5ae25ddae",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }

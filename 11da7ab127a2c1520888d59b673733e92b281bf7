@@ -188,6 +188,30 @@
       },
       "revId": "11da7ab127a2c1520888d59b673733e92b281bf7",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fdedba04_df9abcf1",
+        "filename": "pySim/esim/es9p.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-06-09T10:18:52Z",
+      "side": 1,
+      "message": "the python requests module will log every time a request is made with verify\u003dFalse",
+      "parentUuid": "ccb24aaa_971dc18e",
+      "range": {
+        "startLine": 153,
+        "startChar": 38,
+        "endLine": 153,
+        "endChar": 48
+      },
+      "revId": "11da7ab127a2c1520888d59b673733e92b281bf7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
