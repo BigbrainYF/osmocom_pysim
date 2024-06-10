@@ -36,6 +36,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "351326ab_1337481d",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 562,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-10T08:11:55Z",
+      "side": 1,
+      "message": "a list of items that were removed could be returned... but it\u0027s not that important, marking as resolved.",
+      "parentUuid": "7d618235_a66276df",
+      "revId": "2c945b9a9c25478808b3e612044bc50314d1a51e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d4e9f6cd_497a73b9",
@@ -73,6 +91,30 @@
       "side": 1,
       "message": "I\u0027m not following you here, sorry.",
       "parentUuid": "d4e9f6cd_497a73b9",
+      "range": {
+        "startLine": 573,
+        "startChar": 12,
+        "endLine": 574,
+        "endChar": 144
+      },
+      "revId": "2c945b9a9c25478808b3e612044bc50314d1a51e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b915c31c_68dc1e43",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 574,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-06-10T08:11:55Z",
+      "side": 1,
+      "message": "I thought if this could possibly miss entries, if `template.prefix_match(x)` is True, but for some reason `template in hdr.decoded[...]` is False. But probably not, nvm.",
+      "parentUuid": "0cb7572d_08b6127d",
       "range": {
         "startLine": 573,
         "startChar": 12,
