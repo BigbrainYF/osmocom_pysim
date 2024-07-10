@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f3745750_bbe8f3c3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-07-10T18:25:45Z",
+      "side": 1,
+      "message": "the pip failure about the mismatching name seems to be not present on later pip versions.  I\u0027ll investigate further. See https://github.com/jookies/smpp.twisted/issues/2",
+      "revId": "67e316fddf3cb7e971fcda5605911d0d27c904f5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
