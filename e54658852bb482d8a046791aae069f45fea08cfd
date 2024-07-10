@@ -1,0 +1,24 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-17003",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/17003/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "9db480c4_eca017e2",
+        "filename": "docs/smpp2sim.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-07-10T17:45:18Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "e54658852bb482d8a046791aae069f45fea08cfd",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
