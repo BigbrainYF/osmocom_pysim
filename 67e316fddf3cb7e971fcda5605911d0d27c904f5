@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "94a00a55_34e2962b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-07-12T17:06:26Z",
+      "side": 1,
+      "message": "strange enough, I can manually install the package using \"pip install git+https://github.com/jookies/smpp.twisted\" on debian11 and debian12 here.  @osmith@sysmocom.de any ideas why our build host would behave differently?",
+      "parentUuid": "f3745750_bbe8f3c3",
+      "revId": "67e316fddf3cb7e971fcda5605911d0d27c904f5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "501d4171_5a319bc1",
         "filename": "pySim-smpp2sim.py",
         "patchSetId": 3
