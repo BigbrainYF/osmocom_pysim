@@ -59,6 +59,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f3c0ac2_24de28bf",
+        "filename": "pySim-smpp2sim.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-07-13T21:09:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "501d4171_5a319bc1",
+      "range": {
+        "startLine": 34,
+        "startChar": 0,
+        "endLine": 34,
+        "endChar": 11
+      },
+      "revId": "67e316fddf3cb7e971fcda5605911d0d27c904f5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b0223980_2b60ec94",
@@ -84,6 +108,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4d98bae2_0d031b15",
+        "filename": "pySim-smpp2sim.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-07-13T21:09:41Z",
+      "side": 1,
+      "message": "I believe it\u0027s an upstraeam dependency of twisted. https://docs.twisted.org/en/twisted-17.5.0/core/howto/components.html",
+      "parentUuid": "b0223980_2b60ec94",
+      "range": {
+        "startLine": 41,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 38
+      },
+      "revId": "67e316fddf3cb7e971fcda5605911d0d27c904f5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5b06594f_beadc2da",
         "filename": "pySim-smpp2sim.py",
         "patchSetId": 3
@@ -95,6 +143,30 @@
       "writtenOn": "2024-07-10T18:32:29Z",
       "side": 1,
       "message": "so you have a module local logger module (which is good), but still mostly using the root logger (`logging.foo()` instead of `logger.foo()`) down below?",
+      "range": {
+        "startLine": 59,
+        "startChar": 0,
+        "endLine": 59,
+        "endChar": 36
+      },
+      "revId": "67e316fddf3cb7e971fcda5605911d0d27c904f5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b51c83ef_1a7910bf",
+        "filename": "pySim-smpp2sim.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-07-13T21:09:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b06594f_beadc2da",
       "range": {
         "startLine": 59,
         "startChar": 0,
