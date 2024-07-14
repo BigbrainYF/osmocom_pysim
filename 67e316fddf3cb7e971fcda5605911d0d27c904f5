@@ -130,6 +130,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d980a673_aa3de1de",
+        "filename": "pySim-smpp2sim.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-07-14T07:45:11Z",
+      "side": 1,
+      "message": "Not sure if it\u0027s a good idea to import packages from indirect dependencies, as we have no control over it. In theory, it can happen that `twisted` removes this dependency, so we end up in a broken state.\n\nNot blocking, just raising a concern.",
+      "parentUuid": "4d98bae2_0d031b15",
+      "range": {
+        "startLine": 41,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 38
+      },
+      "revId": "67e316fddf3cb7e971fcda5605911d0d27c904f5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5b06594f_beadc2da",
@@ -190,6 +214,30 @@
       "writtenOn": "2024-07-10T18:32:29Z",
       "side": 1,
       "message": "unused?",
+      "range": {
+        "startLine": 95,
+        "startChar": 8,
+        "endLine": 95,
+        "endChar": 14
+      },
+      "revId": "67e316fddf3cb7e971fcda5605911d0d27c904f5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "54931dde_55364070",
+        "filename": "pySim-smpp2sim.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-07-14T07:45:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36e53396_371fc409",
       "range": {
         "startLine": 95,
         "startChar": 8,
