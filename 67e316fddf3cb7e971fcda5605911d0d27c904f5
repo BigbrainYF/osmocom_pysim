@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1b3e56fe_22ce6d5b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-07-15T09:50:01Z",
+      "side": 1,
+      "message": "For \"distcheck\" we run \"pip install .\", see contrib/jenkins.sh.\n\nI\u0027ve reproduced it locally, and fixed it like this:\n\n```diff\ndiff --git a/requirements.txt b/requirements.txt\nindex ec04b6e..4e094b2 100644\n--- a/requirements.txt\n+++ b/requirements.txt\n@@ -14,4 +14,4 @@ cryptography\n git+https://github.com/osmocom/asn1tools\n packaging\n git+https://github.com/hologram-io/smpp.pdu\n-git+https://github.com/jookies/smpp.twisted\n+smpp.twisted3 @ git+https://github.com/jookies/smpp.twisted\ndiff --git a/setup.py b/setup.py\nindex e9ffd97..2cd0e8f 100644\n--- a/setup.py\n+++ b/setup.py\n@@ -31,7 +31,7 @@ setup(\n         \"pycryptodomex\",\n         \"packaging\",\n         \"smpp.pdu @ git+https://github.com/hologram-io/smpp.pdu\",\n-        \"smpp.twisted @ git+https://github.com/jookies/smpp.twisted\",\n+        \"smpp.twisted3 @ git+https://github.com/jookies/smpp.twisted\",\n     ],\n     scripts\u003d[\n         \u0027pySim-prog.py\u0027,\n\n```\n\nNOTE: I would suggest referencing a specific commit instead of current master, otherwise it may break at some point in a non-obvious way.",
+      "parentUuid": "94a00a55_34e2962b",
+      "revId": "67e316fddf3cb7e971fcda5605911d0d27c904f5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "501d4171_5a319bc1",
         "filename": "pySim-smpp2sim.py",
         "patchSetId": 3
