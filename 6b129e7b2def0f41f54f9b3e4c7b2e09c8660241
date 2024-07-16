@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a126df97_f2fefdbd",
+        "filename": "pySim/esim/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-07-16T22:28:31Z",
+      "side": 1,
+      "message": "Looks like you want this to be an `enum.IntEnum`?\n\n```\nclass PMO(IntEnum):\n    INSTALL \u003d 0x80\n    ENABLE \u003d 0x40\n    ...\n```\n\nThis gives you int/enum conversion API out of box.\nNot critical.",
+      "range": {
+        "startLine": 7,
+        "startChar": 4,
+        "endLine": 7,
+        "endChar": 17
+      },
+      "revId": "6b129e7b2def0f41f54f9b3e4c7b2e09c8660241",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bda6ef1e_4d4b1396",
+        "filename": "pySim/esim/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-07-16T22:28:31Z",
+      "side": 1,
+      "message": "FYI, this can be implemented as:\n\n* `data.bit_count()` - (Python 3.10 or later)\n* `bin(data).count(\"1\")` - (Python 3.9 or earlier)",
+      "range": {
+        "startLine": 23,
+        "startChar": 8,
+        "endLine": 23,
+        "endChar": 17
+      },
+      "revId": "6b129e7b2def0f41f54f9b3e4c7b2e09c8660241",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a84922e9_5535b32e",
+        "filename": "pySim/esim/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-07-16T22:28:31Z",
+      "side": 1,
+      "message": "If this class was an `enum.IntEnum`, this API would look like:\n\n```\ndef from_int(cls, i: int):\n    cls(i)\n```",
+      "range": {
+        "startLine": 35,
+        "startChar": 8,
+        "endLine": 35,
+        "endChar": 16
+      },
+      "revId": "6b129e7b2def0f41f54f9b3e4c7b2e09c8660241",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "abbc4c44_b264806c",
+        "filename": "pySim/esim/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-07-16T22:28:31Z",
+      "side": 1,
+      "message": "`str` is not a valid type hint for this function, should be `-\u003e \u0027PMO\u0027` I think",
+      "range": {
+        "startLine": 35,
+        "startChar": 33,
+        "endLine": 35,
+        "endChar": 36
+      },
+      "revId": "6b129e7b2def0f41f54f9b3e4c7b2e09c8660241",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
