@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fe1dcb11_f10c30a1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-07-16T15:19:09Z",
+      "side": 1,
+      "message": "This should be correct, I noticed this behavior in the wild as well.",
+      "revId": "e854b949a8ef47bae6e1e69b71b50ca4e0a71b2d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
