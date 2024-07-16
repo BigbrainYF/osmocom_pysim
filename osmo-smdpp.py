@@ -526,6 +526,9 @@ class SmDppHttpServer:
             print("handleNotification: EID %s: %s of %s" % (eid, pmo, iccid))
         else:
             raise ValueError(pendingNotification)
+        # SGP.22 Section 6.3: "A normal notification function execution status (MEP Notification)
+        # SHALL be indicated by the HTTP status code '204' (No Content) with an empty HTTP response body"
+        request.setResponseCode(204)
 
     #@app.route('/gsma/rsp3/es9plus/handleDeviceChangeRequest, methods=['POST']')
     #@rsp_api_wrapper
