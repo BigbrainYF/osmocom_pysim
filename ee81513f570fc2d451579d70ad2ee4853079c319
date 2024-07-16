@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2fb6d86_ded4985b",
+        "filename": "pySim/esim/http_json_api.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 259,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-07-16T08:16:16Z",
+      "side": 1,
+      "message": "this violates the return type hint for this function\nI think it should be `Optional[dict]` now",
+      "range": {
+        "startLine": 259,
+        "startChar": 8,
+        "endLine": 259,
+        "endChar": 19
+      },
+      "revId": "ee81513f570fc2d451579d70ad2ee4853079c319",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
