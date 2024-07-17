@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f286c822_7f0588ae",
+        "filename": "pySim/esim/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-07-17T16:04:04Z",
+      "side": 1,
+      "message": "I just played a bit with the idea, but decided against it. First of all, I want lowercase string names as we use lowercase strings everywhere in our json (and all enum.Enum seems to use uppercase). Second, I\u0027m not entirely sure how I can implement the bitstring-compatibility to it, as enum.Enum and derived classes seems to normally  work with static/class members and not instances?",
+      "parentUuid": "a126df97_f2fefdbd",
+      "range": {
+        "startLine": 7,
+        "startChar": 4,
+        "endLine": 7,
+        "endChar": 17
+      },
+      "revId": "6b129e7b2def0f41f54f9b3e4c7b2e09c8660241",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bda6ef1e_4d4b1396",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-07-16T22:28:31Z",
       "side": 1,
       "message": "FYI, this can be implemented as:\n\n* `data.bit_count()` - (Python 3.10 or later)\n* `bin(data).count(\"1\")` - (Python 3.9 or earlier)",
+      "range": {
+        "startLine": 23,
+        "startChar": 8,
+        "endLine": 23,
+        "endChar": 17
+      },
+      "revId": "6b129e7b2def0f41f54f9b3e4c7b2e09c8660241",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e8ea6c0_b58e2ed3",
+        "filename": "pySim/esim/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-07-17T16:04:04Z",
+      "side": 1,
+      "message": "Thanks. Hoewever, I\u0027m not sure I want to introduce python version checks... it\u0027s not performance critical.",
+      "parentUuid": "bda6ef1e_4d4b1396",
       "range": {
         "startLine": 23,
         "startChar": 8,
@@ -83,6 +131,54 @@
       "writtenOn": "2024-07-16T22:28:31Z",
       "side": 1,
       "message": "`str` is not a valid type hint for this function, should be `-\u003e \u0027PMO\u0027` I think",
+      "range": {
+        "startLine": 35,
+        "startChar": 33,
+        "endLine": 35,
+        "endChar": 36
+      },
+      "revId": "6b129e7b2def0f41f54f9b3e4c7b2e09c8660241",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3165eed2_4a32cdfe",
+        "filename": "pySim/esim/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-07-17T16:04:04Z",
+      "side": 1,
+      "message": "decided against enum",
+      "parentUuid": "a84922e9_5535b32e",
+      "range": {
+        "startLine": 35,
+        "startChar": 8,
+        "endLine": 35,
+        "endChar": 16
+      },
+      "revId": "6b129e7b2def0f41f54f9b3e4c7b2e09c8660241",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6396316_770c3a44",
+        "filename": "pySim/esim/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-07-17T16:04:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "abbc4c44_b264806c",
       "range": {
         "startLine": 35,
         "startChar": 33,
