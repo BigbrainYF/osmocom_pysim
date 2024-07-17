@@ -18,6 +18,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d3abb1f6_1bce817d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-07-17T14:53:18Z",
+      "side": 1,
+      "message": "Also there may be the following situation: A notification may be send out of order through the Cancel Session Procedure for Indirect Profile Download (SGP.32, section 3.2.3.3). So it is possible that a notification arrives late for some reason.",
+      "parentUuid": "b15d25a2_47127d19",
+      "revId": "f494bcfcee6d390d93dede1f75f689bad035a687",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d9b3f5c1_7df2805c",
