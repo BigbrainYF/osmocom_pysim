@@ -16,6 +16,24 @@
       "message": "May it makes sens to print something like \"Tx (empty response)\" for consistency?",
       "revId": "8a4a87caa42eeeea9ed37ff24a0c12b16ac82919",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "351c2979_03c5b4a4",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-07-17T13:23:29Z",
+      "side": 1,
+      "message": "mh, I\u0027m not convinced, sorry.",
+      "parentUuid": "cbce0dad_421d1a0f",
+      "revId": "8a4a87caa42eeeea9ed37ff24a0c12b16ac82919",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
