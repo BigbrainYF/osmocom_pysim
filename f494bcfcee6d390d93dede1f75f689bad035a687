@@ -51,6 +51,24 @@
       "message": "I still see that osmo-smdpp.py is sending status 200 in case it does not find the transactionId here. I wonder if it makes sense to do the setResponseCode earlier?",
       "revId": "f494bcfcee6d390d93dede1f75f689bad035a687",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1edbeec9_34510ea0",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-07-17T16:37:40Z",
+      "side": 1,
+      "message": "done.  I forgot that 204 should also be sent in the erroneous case.",
+      "parentUuid": "d9b3f5c1_7df2805c",
+      "revId": "f494bcfcee6d390d93dede1f75f689bad035a687",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
