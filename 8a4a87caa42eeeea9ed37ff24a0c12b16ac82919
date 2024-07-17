@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cbce0dad_421d1a0f",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-07-17T13:20:47Z",
+      "side": 1,
+      "message": "May it makes sens to print something like \"Tx (empty response)\" for consistency?",
+      "revId": "8a4a87caa42eeeea9ed37ff24a0c12b16ac82919",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
