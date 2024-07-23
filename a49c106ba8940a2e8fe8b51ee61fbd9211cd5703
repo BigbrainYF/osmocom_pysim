@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1f56cf18_435d6338",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-07-23T13:23:13Z",
+      "side": 1,
+      "message": "To me this looks correct. (As far as I understand, the last three bytes of the AID make up the TAR in case implicit TAR is used.",
+      "revId": "a49c106ba8940a2e8fe8b51ee61fbd9211cd5703",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
