@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bd376fc5_be3d35b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-07-25T14:58:47Z",
+      "side": 1,
+      "message": "I have tried this and I can confirm that this fixes the problem with the ARA-M interface.",
+      "revId": "b7b85d7ac31116da4586cd2277d0f3c0ab3942cd",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
