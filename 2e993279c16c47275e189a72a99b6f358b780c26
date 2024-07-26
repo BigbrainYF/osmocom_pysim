@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e2e586c_1bccff2b",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-07-26T06:27:47Z",
+      "side": 1,
+      "message": "python uses no parenthesis around an if statement",
+      "revId": "2e993279c16c47275e189a72a99b6f358b780c26",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
