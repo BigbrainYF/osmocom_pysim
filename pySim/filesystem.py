@@ -530,6 +530,13 @@ class CardADF(CardDF):
         else:
             return self.aid
 
+    @staticmethod
+    def export(as_json: bool, lchan):
+        """
+        Export application specific parameters that are not part of the eUICC filesystem.
+        """
+        return lchan.selected_file.application.export(as_json, lchan)
+
 
 class CardEF(CardFile):
     """EF (Entry File) in the smart card filesystem"""
