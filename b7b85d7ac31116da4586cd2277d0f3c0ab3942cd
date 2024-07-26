@@ -34,6 +34,23 @@
       "parentUuid": "bd376fc5_be3d35b0",
       "revId": "b7b85d7ac31116da4586cd2277d0f3c0ab3942cd",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8176fda5_3b7829a4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-07-26T07:03:43Z",
+      "side": 1,
+      "message": "For a proper fix that doesn\u0027t break all other users of from_dict see https://gerrit.osmocom.org/c/pysim/+/37623 https://gerrit.osmocom.org/c/pysim/+/37624",
+      "revId": "b7b85d7ac31116da4586cd2277d0f3c0ab3942cd",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
