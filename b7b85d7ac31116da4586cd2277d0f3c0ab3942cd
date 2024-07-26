@@ -16,6 +16,24 @@
       "message": "I have tried this and I can confirm that this fixes the problem with the ARA-M interface.",
       "revId": "b7b85d7ac31116da4586cd2277d0f3c0ab3942cd",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1be74c97_b47220ef",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-07-26T06:42:03Z",
+      "side": 1,
+      "message": "I have never argued that this patch fixes one specific problem. But I\u0027m also sure it introduces tons of problems elsewhere at the same time 😊",
+      "parentUuid": "bd376fc5_be3d35b0",
+      "revId": "b7b85d7ac31116da4586cd2277d0f3c0ab3942cd",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
