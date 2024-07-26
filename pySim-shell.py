@@ -54,7 +54,7 @@ from pySim.utils import sanitize_pin_adm, tabulate_str_list, boxed_heading_str, 
 from pySim.utils import is_hexstr_or_decimal, is_hexstr, is_decimal
 from pySim.card_handler import CardHandler, CardHandlerAuto
 
-from pySim.filesystem import CardMF, CardDF, CardADF
+from pySim.filesystem import CardMF, CardEF, CardDF, CardADF
 from pySim.ts_102_221 import pin_names
 from pySim.ts_102_222 import Ts102222Commands
 from pySim.gsm_r import DF_EIRENE
@@ -495,12 +495,21 @@ class PySimCommands(CommandSet):
         self._cmd.poutput(directory_str)
         self._cmd.poutput("%d files" % len(selectables))
 
+    def __walk_action(self, action, file, context, **kwargs):
+        df_before_action = self._cmd.lchan.selected_file
+        action(file, context, **kwargs)
+        # When walking through the file system tree, the action must always restore the currently selected file to the
+        # file that was selected before executing the action() callback.
+        if df_before_action != self._cmd.lchan.selected_file:
+            raise RuntimeError("inconsistent walk, %s is currently selected but expecting %s to be selected"
+                               % (str(self._cmd.lchan.selected_file), str(df_before_action)))
+
     def walk(self, indent=0, action_ef=None, action_df=None, context=None, **kwargs):
         """Recursively walk through the file system, starting at the currently selected DF"""
 
         if isinstance(self._cmd.lchan.selected_file, CardDF):
             if action_df:
-                action_df(context, **kwargs)
+                self.__walk_action(action_df, self._cmd.lchan.selected_file.name, context, **kwargs)
 
         files = self._cmd.lchan.selected_file.get_selectables(
             flags=['FNAMES', 'ANAMES'])
@@ -537,45 +546,35 @@ class PySimCommands(CommandSet):
                     self._cmd.lchan.select_parent(self._cmd)
 
             elif action_ef:
-                df_before_action = self._cmd.lchan.selected_file
-                action_ef(f, context, **kwargs)
-                # When walking through the file system tree the action must not
-                # always restore the currently selected file to the file that
-                # was selected before executing the action() callback.
-                if df_before_action != self._cmd.lchan.selected_file:
-                    raise RuntimeError("inconsistent walk, %s is currently selected but expecting %s to be selected"
-                                       % (str(self._cmd.lchan.selected_file), str(df_before_action)))
+                self.__walk_action(action_ef, f, context, **kwargs)
 
     def do_tree(self, opts):
         """Display a filesystem-tree with all selectable files"""
         self.walk()
 
-    def export_ef(self, filename, context, as_json):
-        """ Select and export a single elementary file (EF) """
+    def __export_file(self, filename, context, as_json):
+        """ Select and export a single file (EF, DF or ADF) """
         context['COUNT'] += 1
-        df = self._cmd.lchan.selected_file
 
-        # The currently selected file (not the file we are going to export)
-        # must always be an ADF or DF. From this starting point we select
-        # the EF we want to export. To maintain consistency we will then
-        # select the current DF again (see comment below).
+        # The currently selected file (not the file we are going to export) must always be an ADF or DF. From this
+        # starting point we select the EF we want to export. To maintain consistency we will then select the current DF
+        # again (see comment below).
+        df = self._cmd.lchan.selected_file
         if not isinstance(df, CardDF):
             raise RuntimeError(
                 "currently selected file %s is not a DF or ADF" % str(df))
 
-        df_path_list = df.fully_qualified_path(True)
         df_path = df.fully_qualified_path_str(True)
         df_path_fid = df.fully_qualified_path_str(False)
-
-        file_str = df_path + "/" + str(filename)
-        self._cmd.poutput(boxed_heading_str(file_str))
-
+        self._cmd.poutput(boxed_heading_str(df_path + "/" + str(filename)))
         self._cmd.poutput("# directory: %s (%s)" % (df_path, df_path_fid))
+
         try:
             fcp_dec = self._cmd.lchan.select(filename, self._cmd)
             self._cmd.poutput("# file: %s (%s)" %
                               (self._cmd.lchan.selected_file.name, self._cmd.lchan.selected_file.fid))
-            self._cmd.poutput("# structure: %s" % self._cmd.lchan.selected_file_structure())
+            if isinstance(self._cmd.lchan.selected_file, CardEF):
+                self._cmd.poutput("# structure: %s" % str(self._cmd.lchan.selected_file_structure()))
             self._cmd.poutput("# RAW FCP Template: %s" % str(self._cmd.lchan.selected_file_fcp_hex))
             self._cmd.poutput("# Decoded FCP Template: %s" % str(self._cmd.lchan.selected_file_fcp))
             self._cmd.poutput("select " + self._cmd.lchan.selected_file.fully_qualified_path_str())
@@ -587,11 +586,10 @@ class PySimCommands(CommandSet):
             context['ERR'] += 1
             context['BAD'].append(bad_file_str)
 
-        # When reading the file is done, make sure the parent file is
-        # selected again. This will be the usual case, however we need
-        # to check before since we must not select the same DF twice
+        # When reading the file is done, make sure the parent file is selected again. This will be the usual case,
+        # however we need to check before since we must not select the parent file twice
         if df != self._cmd.lchan.selected_file:
-            self._cmd.lchan.select(df.fid or df.aid, self._cmd)
+            self._cmd.lchan.select_parent(self._cmd)
 
         self._cmd.poutput("#")
 
@@ -600,6 +598,8 @@ class PySimCommands(CommandSet):
         '--filename', type=str, default=None, help='only export specific file')
     export_parser.add_argument(
         '--json', action='store_true', help='export as JSON (less reliable)')
+    export_parser.add_argument(
+        '--include-df', action='store_true', help='also export DF and ADF files (where possible)')
 
     @cmd2.with_argparser(export_parser)
     def do_export(self, opts):
@@ -610,10 +610,13 @@ class PySimCommands(CommandSet):
         exception_str_add = ""
 
         if opts.filename:
-            self.export_ef(opts.filename, context, **kwargs_export)
+            self.__export_file(opts.filename, context, **kwargs_export)
         else:
             try:
-                self.walk(0, self.export_ef, None, context, **kwargs_export)
+                if opts.include_df:
+                    self.walk(0, self.__export_file, self.__export_file, context, **kwargs_export)
+                else:
+                    self.walk(0, self.__export_file, None, context, **kwargs_export)
             except Exception as e:
                 print("# Stopping early here due to exception: " + str(e))
                 print("#")
