@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c77818b5_571b2542",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 501,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-07-27T08:24:47Z",
+      "side": 1,
+      "message": "I think the code is doing the opposite of what the comment states?  IF the action *must not restore* the selected file, then the code below would always be hit and always generate the RuntimeError",
+      "range": {
+        "startLine": 500,
+        "startChar": 10,
+        "endLine": 501,
+        "endChar": 52
+      },
+      "revId": "e39934427070eb2f18c02edf40c18221ed03ece5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
