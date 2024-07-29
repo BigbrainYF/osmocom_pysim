@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "075c9126_de1c517e",
+        "filename": "pySim/ara_m.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-07-29T08:09:19Z",
+      "side": 1,
+      "message": "you\u0027re actually checking modulo-16 above",
+      "range": {
+        "startLine": 364,
+        "startChar": 47,
+        "endLine": 364,
+        "endChar": 59
+      },
+      "revId": "df161f5245f8c11a9b287ba80e45d7d90f9e7b51",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
