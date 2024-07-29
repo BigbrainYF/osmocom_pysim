@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b17a9e6a_5746c1fa",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 536,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-07-29T08:15:02Z",
+      "side": 1,
+      "message": "is this eUICC specific API?",
+      "range": {
+        "startLine": 536,
+        "startChar": 72,
+        "endLine": 536,
+        "endChar": 77
+      },
+      "revId": "c6b5192a04545eb82dee840de8006ec36118ef71",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
