@@ -22,6 +22,29 @@
       },
       "revId": "e39934427070eb2f18c02edf40c18221ed03ece5",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4a04603_60af47ef",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-07-29T08:13:06Z",
+      "side": 1,
+      "message": "let\u0027s stick to using dash in command line arguments\notherwise it\u0027s inconsistent with the existing arguments",
+      "range": {
+        "startLine": 651,
+        "startChar": 11,
+        "endLine": 651,
+        "endChar": 21
+      },
+      "revId": "e39934427070eb2f18c02edf40c18221ed03ece5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
