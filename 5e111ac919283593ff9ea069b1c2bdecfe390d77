@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ebd59b3_ddd6a0de",
+        "filename": "pySim/ara_m.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-07-29T08:21:51Z",
+      "side": 1,
+      "message": "Too much nesting here, this is making the code harder to read/edit.\nYou can reduce it by inversing  this condition and returning early.\nYou can also add a function for the inner loop body.",
+      "range": {
+        "startLine": 430,
+        "startChar": 8,
+        "endLine": 430,
+        "endChar": 18
+      },
+      "revId": "5e111ac919283593ff9ea069b1c2bdecfe390d77",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68c234fd_1c70ed59",
+        "filename": "pySim/ara_m.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 432,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-07-29T08:21:51Z",
+      "side": 1,
+      "message": "```\nif not res_do_dict.get(\u0027response_all_ref_ar_do\u0027, False):\n    continue\n```",
+      "range": {
+        "startLine": 432,
+        "startChar": 16,
+        "endLine": 432,
+        "endChar": 101
+      },
+      "revId": "5e111ac919283593ff9ea069b1c2bdecfe390d77",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
