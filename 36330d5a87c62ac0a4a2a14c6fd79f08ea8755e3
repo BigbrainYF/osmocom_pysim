@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9251b0ec_8b748f5b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-07-31T20:27:52Z",
+      "side": 1,
+      "message": "works with magicSIM and sysmoSIM-GR1",
+      "revId": "36330d5a87c62ac0a4a2a14c6fd79f08ea8755e3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
