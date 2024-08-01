@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c028354_97fbb931",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-01T11:48:32Z",
+      "side": 1,
+      "message": "https://osmocom.org/issues/6485#note-3",
+      "revId": "7c06bcdd571a907c1ca833be2019f947219c0c48",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
