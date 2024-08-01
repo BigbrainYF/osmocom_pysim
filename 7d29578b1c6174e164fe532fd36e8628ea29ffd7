@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "50445a3e_e6b529ca",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-01T13:21:53Z",
+      "side": 1,
+      "message": "I really don\u0027t understand why we get this\n\n`pySim-shell.py:842:26: E1136: Value \u0027pin_names.inverse\u0027 is unsubscriptable (unsubscriptable-object)`\n\npylint error.  The inverse[] approach is the one documented by the bidict user manual. Also, we\u0027re using it successfully in pySim.cat, pySim.sms and pySim.ts_102_221 without any problems...",
+      "revId": "7d29578b1c6174e164fe532fd36e8628ea29ffd7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "175157e5_a8c8262c",
         "filename": "pySim-shell.py",
         "patchSetId": 1
