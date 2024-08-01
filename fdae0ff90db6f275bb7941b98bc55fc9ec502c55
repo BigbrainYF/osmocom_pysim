@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6bfdbe5c_95925ffd",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 829,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-01T11:52:05Z",
+      "side": 1,
+      "message": "maybe add short `-H` for convenience?",
+      "range": {
+        "startLine": 829,
+        "startChar": 35,
+        "endLine": 829,
+        "endChar": 49
+      },
+      "revId": "fdae0ff90db6f275bb7941b98bc55fc9ec502c55",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
