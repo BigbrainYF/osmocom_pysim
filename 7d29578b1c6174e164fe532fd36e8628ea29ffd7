@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "175157e5_a8c8262c",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 832,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-01T11:55:19Z",
+      "side": 1,
+      "message": "add `default\u003d\u0027ADM1\u0027`?",
+      "range": {
+        "startLine": 832,
+        "startChar": 35,
+        "endLine": 832,
+        "endChar": 48
+      },
+      "revId": "7d29578b1c6174e164fe532fd36e8628ea29ffd7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7773a76a_38327134",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 842,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-01T11:55:19Z",
+      "side": 1,
+      "message": "`reverse()`?",
+      "range": {
+        "startLine": 842,
+        "startChar": 36,
+        "endLine": 842,
+        "endChar": 43
+      },
+      "revId": "7d29578b1c6174e164fe532fd36e8628ea29ffd7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
