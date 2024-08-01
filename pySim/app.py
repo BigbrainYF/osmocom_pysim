@@ -39,6 +39,7 @@ import pySim.ts_31_102
 import pySim.ts_31_103
 import pySim.ts_31_104
 import pySim.ara_m
+import pySim.pkcs15
 import pySim.global_platform
 import pySim.euicc
 
