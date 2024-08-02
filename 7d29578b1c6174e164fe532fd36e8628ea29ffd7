@@ -65,6 +65,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "add00bf8_157a997c",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 832,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-02T09:54:14Z",
+      "side": 1,
+      "message": "Oh, good to know. Maybe clarify this in the help message? Wasn\u0027t obvious to me.\nSomething like `(default is chosen automatically depending on card type; usually 1)`.",
+      "parentUuid": "b9303aba_75aeda5b",
+      "range": {
+        "startLine": 832,
+        "startChar": 35,
+        "endLine": 832,
+        "endChar": 48
+      },
+      "revId": "7d29578b1c6174e164fe532fd36e8628ea29ffd7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7773a76a_38327134",
@@ -102,6 +126,30 @@
       "side": 1,
       "message": "https://bidict.readthedocs.io/en/main/basic-usage.html uses the inverse[] approach.  I couldn\u0027t immediately find a reverse() method documentation?",
       "parentUuid": "7773a76a_38327134",
+      "range": {
+        "startLine": 842,
+        "startChar": 36,
+        "endLine": 842,
+        "endChar": 43
+      },
+      "revId": "7d29578b1c6174e164fe532fd36e8628ea29ffd7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2be6de27_f7ae02b2",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 842,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-02T09:54:14Z",
+      "side": 1,
+      "message": "Oh, I see it\u0027s actually a `bidict`. I was not careful enough and assumed that it\u0027s a list and that you\u0027re getting a value by index. Nevermind.",
+      "parentUuid": "565977c5_73e8e8bc",
       "range": {
         "startLine": 842,
         "startChar": 36,
