@@ -54,6 +54,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fdfb4d3f_ec5c2aa7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-02T12:34:28Z",
+      "side": 1,
+      "message": "thanks for checking; would it make sense to report this to pylint upstream?  If you think it\u0027s useful, please go ahead. You have more knowledge about / experience with it. Thanks!\n\nFor now, I\u0027ll ad the #pylint hack",
+      "parentUuid": "732e7ff8_25bac2df",
+      "revId": "7d29578b1c6174e164fe532fd36e8628ea29ffd7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "175157e5_a8c8262c",
