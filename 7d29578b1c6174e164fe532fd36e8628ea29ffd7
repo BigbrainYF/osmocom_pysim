@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "732e7ff8_25bac2df",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-02T10:15:53Z",
+      "side": 1,
+      "message": "This makes the linter happy:\n\n```diff\ndiff --git a/pySim-shell.py b/pySim-shell.py\nindex 174df62..6ee127e 100755\n--- a/pySim-shell.py\n+++ b/pySim-shell.py\n@@ -839,7 +839,8 @@ class PySimCommands(CommandSet):\n         to get write/update permissions to most of the files on SIM cards.\n         \"\"\"\n         if opts.adm_type:\n-            adm_chv_num \u003d pin_names.inverse[opts.adm_type]\n+            pin_values \u003d dict(pin_names.inverse)\n+            adm_chv_num \u003d pin_values[opts.adm_type]\n         else:\n             adm_chv_num \u003d self._cmd.card._adm_chv_num\n         if opts.ADM:\n```\n\nBut I think we can just do `pylint: disable\u003dunsubscriptable-object`.",
+      "parentUuid": "4abb907e_6c16944c",
+      "revId": "7d29578b1c6174e164fe532fd36e8628ea29ffd7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "175157e5_a8c8262c",
         "filename": "pySim-shell.py",
         "patchSetId": 1
