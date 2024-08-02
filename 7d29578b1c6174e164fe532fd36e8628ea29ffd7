@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4abb907e_6c16944c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-02T10:03:33Z",
+      "side": 1,
+      "message": "Likewise, I find this weird. I am also getting this with pylint v3.2.5.",
+      "parentUuid": "50445a3e_e6b529ca",
+      "revId": "7d29578b1c6174e164fe532fd36e8628ea29ffd7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "175157e5_a8c8262c",
         "filename": "pySim-shell.py",
         "patchSetId": 1
