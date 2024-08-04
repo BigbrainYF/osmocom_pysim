@@ -161,6 +161,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7bdb2a36_3cc9ec26",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 832,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-04T08:48:57Z",
+      "side": 1,
+      "message": "\u003e Oh, good to know. Maybe clarify this in the help message? Wasn\u0027t obvious to me.\n\u003e Something like `(default is chosen automatically depending on card type; usually 1)`.\n\nit already states \"Default is card-model-specific, usually 1\"",
+      "parentUuid": "add00bf8_157a997c",
+      "range": {
+        "startLine": 832,
+        "startChar": 35,
+        "endLine": 832,
+        "endChar": 48
+      },
+      "revId": "7d29578b1c6174e164fe532fd36e8628ea29ffd7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7773a76a_38327134",
