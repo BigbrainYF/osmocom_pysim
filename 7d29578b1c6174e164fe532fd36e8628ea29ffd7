@@ -72,6 +72,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c066f456_64acb0a0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-04T08:40:57Z",
+      "side": 1,
+      "message": "\u003e thanks for checking; would it make sense to report this to pylint upstream? If you think it\u0027s useful, please go ahead. You have more knowledge about / experience with it. Thanks!\n\nI do think it would make sense to report this upstream, but I won\u0027t be able to report it without a GitHub account. Maybe others could help with doing that. We just need to push this commit to a branch, so that they can reproduce it easily.",
+      "parentUuid": "fdfb4d3f_ec5c2aa7",
+      "revId": "7d29578b1c6174e164fe532fd36e8628ea29ffd7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "175157e5_a8c8262c",
