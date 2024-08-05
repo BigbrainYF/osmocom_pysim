@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a46b6dc_58b82f8a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-05T14:31:51Z",
+      "side": 1,
+      "message": "as fsdump was introduced between your original patch and this one, please give fsdump a try and see if it still works.",
+      "revId": "5999cbf25bfeb2634204b1331cb3a72356308ea9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
