@@ -543,7 +543,7 @@ class PySimCommands(CommandSet):
                 # below, so we must not move up.
                 if skip_df == False:
                     self.walk(indent + 1, action_ef, action_df, context, **kwargs)
-                    self._cmd.lchan.select_parent(self._cmd)
+                    self._cmd.lchan.select_file(self._cmd.lchan.selected_file.parent, self._cmd)
 
             elif action_ef:
                 self.__walk_action(action_ef, f, context, **kwargs)
@@ -589,7 +589,7 @@ class PySimCommands(CommandSet):
         # When reading the file is done, make sure the parent file is selected again. This will be the usual case,
         # however we need to check before since we must not select the parent file twice
         if df != self._cmd.lchan.selected_file:
-            self._cmd.lchan.select_parent(self._cmd)
+            self._cmd.lchan.select_file(self._cmd.lchan.selected_file.parent, self._cmd)
 
         self._cmd.poutput("#")
 
