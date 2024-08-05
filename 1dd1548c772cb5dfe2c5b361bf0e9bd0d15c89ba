@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef433b0e_69f514aa",
+        "filename": "pySim/ara_m.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-05T14:34:19Z",
+      "side": 1,
+      "message": "why do we need all those maipulations? it\u0027s a lot of hand-written code which I\u0027d rather avoid (also, all of it in the same style).  I\u0027d hope there is a better way...",
+      "range": {
+        "startLine": 425,
+        "startChar": 1,
+        "endLine": 452,
+        "endChar": 52
+      },
+      "revId": "1dd1548c772cb5dfe2c5b361bf0e9bd0d15c89ba",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
