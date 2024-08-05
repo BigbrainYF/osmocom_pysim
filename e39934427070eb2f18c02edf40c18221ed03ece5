@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7b0ae629_92742cca",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 501,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-05T13:27:43Z",
+      "side": 1,
+      "message": "Thanks. The \"not\" is of course wrong.",
+      "parentUuid": "c77818b5_571b2542",
+      "range": {
+        "startLine": 500,
+        "startChar": 10,
+        "endLine": 501,
+        "endChar": 52
+      },
+      "revId": "e39934427070eb2f18c02edf40c18221ed03ece5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c4a04603_60af47ef",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-07-29T08:13:06Z",
       "side": 1,
       "message": "let\u0027s stick to using dash in command line arguments\notherwise it\u0027s inconsistent with the existing arguments",
+      "range": {
+        "startLine": 651,
+        "startChar": 11,
+        "endLine": 651,
+        "endChar": 21
+      },
+      "revId": "e39934427070eb2f18c02edf40c18221ed03ece5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1d58645_73d2b54f",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-05T13:27:43Z",
+      "side": 1,
+      "message": "We are using this style in many places. Maybe we should go through and fix it everywhere?",
+      "parentUuid": "c4a04603_60af47ef",
       "range": {
         "startLine": 651,
         "startChar": 11,
