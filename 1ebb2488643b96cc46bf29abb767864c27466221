@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2590ecb7_7b50d3f2",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 538,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-05T14:36:02Z",
+      "side": 1,
+      "message": "this assumes that every application will have an \u0027export\u0027 method.  I believe this is not the case (particularly not with this patch alone)?\n\nThere\u0027s two ways I can see:\n* have an Application base class export method that does nothing, and then override that method in the ARA-M application to acutally do something, selectively\n* do a hasattr() here to check if the application has an export method, and only call it in that case.",
+      "range": {
+        "startLine": 538,
+        "startChar": 0,
+        "endLine": 538,
+        "endChar": 2
+      },
+      "revId": "1ebb2488643b96cc46bf29abb767864c27466221",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
