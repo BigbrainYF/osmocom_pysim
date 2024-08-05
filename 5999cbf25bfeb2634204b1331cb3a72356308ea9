@@ -16,6 +16,29 @@
       "message": "as fsdump was introduced between your original patch and this one, please give fsdump a try and see if it still works.",
       "revId": "5999cbf25bfeb2634204b1331cb3a72356308ea9",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36a12910_65485b54",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-05T14:38:42Z",
+      "side": 1,
+      "message": "what is the rationale of making it conditional? Shouldn\u0027t we simply always try to export as much as possible?\n\nAlso, what about applications that have no ADF, but which we have discovered? Shouldn\u0027t every discovered/present CardApplication also have the capability of an export method?",
+      "range": {
+        "startLine": 602,
+        "startChar": 0,
+        "endLine": 602,
+        "endChar": 2
+      },
+      "revId": "5999cbf25bfeb2634204b1331cb3a72356308ea9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
