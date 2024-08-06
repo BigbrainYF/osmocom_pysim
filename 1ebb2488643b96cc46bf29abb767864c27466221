@@ -22,6 +22,30 @@
       },
       "revId": "1ebb2488643b96cc46bf29abb767864c27466221",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cc0ebcda_ab7fba3c",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 538,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-06T13:23:48Z",
+      "side": 1,
+      "message": "I think it is probably the best to put a placeholder method into the base class (CardApplication). This will also make it easier to understand the code. For completeness I will also add a placeholder to the CardFile base class in a separate patch before this one.",
+      "parentUuid": "2590ecb7_7b50d3f2",
+      "range": {
+        "startLine": 538,
+        "startChar": 0,
+        "endLine": 538,
+        "endChar": 2
+      },
+      "revId": "1ebb2488643b96cc46bf29abb767864c27466221",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
