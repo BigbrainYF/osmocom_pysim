@@ -39,6 +39,30 @@
       },
       "revId": "5999cbf25bfeb2634204b1331cb3a72356308ea9",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e9de4b7e_856dc5bd",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-06T07:41:02Z",
+      "side": 1,
+      "message": "I made it conditionally because I the information from the ADF (ADF.ARA-M in this case) are technically not file contents. I thought that those added commands might cause trouble for some use-cases. In any case, If you think we do not need the --include-df option, then I am happy to remove it.\n\nI also think that we should cover the applications that do not have an ADF as well. I will look into the code now and see what we can do there.",
+      "parentUuid": "36a12910_65485b54",
+      "range": {
+        "startLine": 602,
+        "startChar": 0,
+        "endLine": 602,
+        "endChar": 2
+      },
+      "revId": "5999cbf25bfeb2634204b1331cb3a72356308ea9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
