@@ -63,6 +63,30 @@
       },
       "revId": "5999cbf25bfeb2634204b1331cb3a72356308ea9",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33ad01bb_8304118d",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-07T14:11:33Z",
+      "side": 1,
+      "message": "I\u0027d simply include everything by default.  One can always easily delete parts from the output, if one doesn\u0027t want them.",
+      "parentUuid": "e9de4b7e_856dc5bd",
+      "range": {
+        "startLine": 602,
+        "startChar": 0,
+        "endLine": 602,
+        "endChar": 2
+      },
+      "revId": "5999cbf25bfeb2634204b1331cb3a72356308ea9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
