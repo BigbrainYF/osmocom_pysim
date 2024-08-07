@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "43b32c8e_aecaff91",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-07T14:14:50Z",
+      "side": 1,
+      "message": "rid",
+      "range": {
+        "startLine": 15,
+        "startChar": 28,
+        "endLine": 15,
+        "endChar": 30
+      },
+      "revId": "0c07a17f21dc02cbb7970d4e25349328ddef2899",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "80c99edc_38a42b0c",
