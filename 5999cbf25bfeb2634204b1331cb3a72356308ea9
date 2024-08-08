@@ -18,6 +18,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca32361a_1c2109c7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-08T14:25:24Z",
+      "side": 1,
+      "message": "There was indeed a problem but I fixed it and now everything looks good again. I have also done some other improvements in a patch after this one.",
+      "parentUuid": "7a46b6dc_58b82f8a",
+      "revId": "5999cbf25bfeb2634204b1331cb3a72356308ea9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "36a12910_65485b54",
@@ -79,6 +97,30 @@
       "side": 1,
       "message": "I\u0027d simply include everything by default.  One can always easily delete parts from the output, if one doesn\u0027t want them.",
       "parentUuid": "e9de4b7e_856dc5bd",
+      "range": {
+        "startLine": 602,
+        "startChar": 0,
+        "endLine": 602,
+        "endChar": 2
+      },
+      "revId": "5999cbf25bfeb2634204b1331cb3a72356308ea9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e10df676_a7594b6d",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-08T14:25:24Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "33ad01bb_8304118d",
       "range": {
         "startLine": 602,
         "startChar": 0,
