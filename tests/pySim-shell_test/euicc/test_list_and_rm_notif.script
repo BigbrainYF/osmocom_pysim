@@ -1,0 +1,6 @@
+set debug true
+set echo true
+
+select ADF.ISD-R
+list_notification > list_and_rm_notif.tmp
+remove_notification_from_list 0 >> list_and_rm_notif.tmp
