@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30583c3a_624651a6",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-12T10:28:11Z",
+      "side": 1,
+      "message": "I have checked this again in the GlobalPlatform spec. We may leave the class byte as it is.",
+      "revId": "8597b64ee6a0640be88627e140e051f6ab4c99ec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
