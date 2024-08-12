@@ -1,0 +1,13 @@
+{
+    "profile_info_seq": {
+        "profile_info": {
+            "iccid": "8949449999999990023f",
+            "isdp_aid": "a0000005591010ffffffff8900001000",
+            "profile_state": "enabled",
+            "profile_nickname": "this-is-a-testprofile",
+            "service_provider_name": "OsmocomSPN",
+            "profile_name": "TS48V1-A-UNIQUE",
+            "profile_class": "operational"
+        }
+    }
+}
