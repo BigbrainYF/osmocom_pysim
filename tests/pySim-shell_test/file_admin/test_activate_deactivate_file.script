@@ -1,0 +1,11 @@
+set debug true
+
+verify_adm
+
+select /ADF.USIM/EF.LOCI > activate_deactivate_file.tmp
+deactivate_file
+select /ADF.USIM/EF.LOCI >> activate_deactivate_file.tmp
+activate_file EF.LOCI
+select /ADF.USIM/EF.LOCI >> activate_deactivate_file.tmp
+
+quit

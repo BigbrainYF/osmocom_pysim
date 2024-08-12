@@ -1,0 +1,6 @@
+set debug true
+
+select ADF.ISD-R
+get_profiles_info > get_profiles_info.tmp
+
+quit
