@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dca71239_960bb2ce",
+        "filename": "pySim/pkcs15.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-12T17:46:02Z",
+      "side": 1,
+      "message": "might be worth adding a TODO / FIXME comment about this needing code to discover the files at runtime.  I think we already have similar comments in other locations where this hapepns, like EF.ICON in DF.GRAPHICS or other instances?",
+      "revId": "d73f646332f8f39405584c74582349609939dadd",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
