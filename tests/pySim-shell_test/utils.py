@@ -1,0 +1,288 @@
+#!/usr/bin/env python3
+
+# Testsuite for pySim-shell.py
+#
+# (C) 2024 by sysmocom - s.f.m.c. GmbH
+# All Rights Reserved
+#
+# Author: Philipp Maier
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 2 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program.  If not, see <http://www.gnu.org/licenses/>.
+
+import os
+import sys
+import re
+import unittest
+import yaml
+import csv
+from smartcard.CardType import ATRCardType
+from smartcard.CardRequest import CardRequest
+from smartcard.util import toHexString, toBytes
+from smartcard.System import readers
+from string import Template
+from pySim.utils import i2h, h2i, dec_iccid
+
+
+# Paths must originate at the top directory of the project repository
+CONFIG_TOML="/tests/pySim-shell_test/config.toml"
+CONFIG_YAML="/tests/pySim-shell_test/config.yaml"
+CARD_DATA_CSV="/tests/pySim-shell_test/card_data.csv"
+
+class UnittestUtils(unittest.TestCase):
+
+    # Set to true to regenerate .ok files during test-run
+    regenerate = False
+
+    # The absolute path to the testcase that we are executing (where we find the .ok and .script files along with the
+    # concrete testcase implementation
+    test_dir = None
+
+    # The absolute path to the top level directory (where we also find pySim-shell.py)
+    top_dir = None
+
+    # All cards installed in this test-rig will get a record in this dict that will contain the data from config.toml
+    # and card_data.csv.
+    cards = {}
+
+    def __init__(self, *kwargs):
+        super().__init__(*kwargs)
+        self.maxDiff = None
+
+    def __find_card(self, name:str, atr:str, iccid:str, eid:str) -> int:
+        """ Find a card by its ATR and ICCID (name only for reference) """
+        reader_list=readers()
+        for i in range(len(reader_list)):
+            # TODO: This also has to work for eUICCs, there we must read the eID instead of the ICCID
+
+            # Connect to card reader
+            try:
+                reader_connection = reader_list[i].createConnection()
+                reader_connection.connect()
+            except:
+                continue
+
+            # Match ATR
+            atr_found = i2h(reader_connection.getATR())
+            if atr_found.lower() != atr.lower():
+                reader_connection.disconnect()
+                continue
+
+            # Match ICCID
+            if iccid:
+                response, sw1, sw2 = reader_connection.transmit(h2i("00a40004022fe2"))
+                if sw1 != 0x61:
+                    raise RuntimeError("unable to select EF.ICCID on card %s" % name)
+                response, sw1, sw2 = reader_connection.transmit(h2i("00b000000a"))
+                if [sw1, sw2] != [0x90, 0x00]:
+                    raise RuntimeError("unable to read EF.ICCID from card %s" % name)
+                iccid_found = dec_iccid(i2h(response))
+                if iccid_found.lower() != iccid.lower():
+                    reader_connection.disconnect()
+                    continue
+            elif eid:
+                # TODO
+                response, sw1, sw2 = reader_connection.transmit(h2i("0070000100"))
+                if [sw1, sw2] != [0x90, 0x00]:
+                    raise RuntimeError("unable to open lchan 1 on card %s" % name)
+                response, sw1, sw2 = reader_connection.transmit(h2i("01A4040410A0000005591010FFFFFFFF8900000100"))
+                if sw1 != 0x61:
+                    raise RuntimeError("unable to select ISD-R on card %s" % name)
+                response, sw1, sw2 = reader_connection.transmit(h2i("81E2910006BF3E035C015A"))
+                if [sw1, sw2] != [0x61, 0x15]:
+                    raise RuntimeError("unable to retrive EID on card %s" % name)
+                response, sw1, sw2 = reader_connection.transmit(h2i("01C0000015"))
+                if [sw1, sw2] != [0x90, 0x00]:
+                    raise RuntimeError("unable to read EID from card %s" % name)
+                eid_found = i2h(response[5:])
+                if eid_found.lower() != eid.lower():
+                    reader_connection.disconnect()
+                    continue
+
+            # We found the card we were looking for!
+            reader_connection.disconnect()
+            return i
+
+        raise RuntimeError("missing card %s (atr:%s, eid:%s, iccid:%s), check test setup and configuration file (%s)" %
+              (name, atr, eid, iccid, CONFIG_YAML))
+
+    def __read_card_data(self, name, iccid, eid):
+        """ Find card data by EID or ICCID (name only for reference) """
+
+        if eid:
+            key = 'eid'
+            value = eid
+        elif iccid:
+            key = 'iccid'
+            value = iccid
+        else:
+            raise RuntimeError("iccid and eid parameter missing for card %s, check test setup and configuration file (%s)" % (name, CONFIG_YAML))
+
+        with open(self.top_dir + CARD_DATA_CSV, newline='') as csvfile:
+            csv_reader = csv.DictReader(csvfile)
+            for row in csv_reader:
+                if row.get(key) == value:
+                    return row
+        raise RuntimeError("missing data for card %s (%s:%s), check card data file (%s)" % (name, key, value, CARD_DATA_CSV))
+
+    def setup(self, testcasepath:str):
+        """ Initialize testsuite. This method reads the test configuration file, finds and sets the working directory of
+        the executed testcase and ensures that the required card are present. The API user should call this method at
+        the beginning of each unittest testcase """
+
+        print("")
+        print("######################################################################")
+        print("#                      pySim-shell test suite                        #")
+        print("######################################################################")
+
+        # Find directories
+        self.test_dir = os.path.dirname(testcasepath)
+        print ("Test directory: " + self.test_dir)
+        self.top_dir = os.path.abspath(self.test_dir + "/../../../")
+        print ("Top directory: " + self.top_dir)
+
+        # Read test config
+        with open(self.top_dir + CONFIG_YAML, "r") as cfg:
+            config = yaml.load(cfg, Loader=yaml.FullLoader)
+
+        # Discover cards
+        print("Cards:")
+        cards = config['cards']
+        for card in cards:
+            name = card['name']
+            atr = card['atr']
+            iccid = card.get('iccid', None)
+            eid = card.get('eid', None)
+            del card['name']
+            reader = self.__find_card(name, atr, iccid, eid)
+            card_data = self.__read_card_data(name, iccid, eid)
+            self.cards[name] = {**{'reader':reader}, **card, **card_data}
+            print(" %s in reader Nr. %d" % (name, reader))
+
+        print("initialization done -- continuing with testcase ...")
+        print("----------------------------------------------------------------------")
+        os.chdir(self.test_dir)
+
+    def __rm_from_lines(self, text:str, regex_list:str):
+        """ Remove data from text lines using a regex_list """
+        if regex_list is None:
+            return text
+
+        text_lines_filtered = []
+        text_lines = text.splitlines()
+
+        regex_compiled_list = []
+        for regex in regex_list:
+            regex_compiled_list.append(re.compile(regex))
+
+        for line in text_lines:
+            for regex_compiled in regex_compiled_list:
+                line = re.sub(regex_compiled, "", line).strip()
+            if line != "":
+                text_lines_filtered.append(line)
+
+        return "\n".join(text_lines_filtered)
+
+    def cleanup(self):
+        print("----------------------------------------------------------------------")
+        print("testcase execution done -- cleaning up ...")
+        os.system("rm -f ./*.tmp")
+        os.system("rm -f ./*.log")
+
+    def runPySimShell(self, cardname:str, script:str,
+                      logfile:str = "pySim-shell.log",
+                      add_adm:bool = False,
+                      add_cardKeyProvider:bool = False):
+
+        # Form basic commandline
+        if cardname not in self.cards:
+            raise RuntimeError("unknown cardname %s, check test setup and configuration file (%s)" % (cardname, CONFIG_YAML))
+        reader = self.cards[cardname]['reader']
+        cmdline = self.top_dir + "/pySim-shell.py -p " + str(reader) + " --script " + str(script)
+
+        # Add optional arguments
+        if add_adm:
+            adm1 = self.cards['sysmoISIM-SJA5']['adm1']
+            cmdline += " --pin-adm " + str(adm1)
+        if add_cardKeyProvider:
+            adm1 = self.cards['sysmoISIM-SJA5']['adm1']
+            cmdline += " --csv " + self.top_dir + CARD_DATA_CSV
+
+        # Execute commandline
+        cmdline += " > " + logfile + " 2>&1"
+        print("Executing: " + cmdline)
+        os.system(cmdline)
+
+    def assertEqualFiles(self, out_file_path:str, ok_file_path:str,
+                         ignore_regex_list:str = None,
+                         print_compare_contents:bool = False):
+        """ Compare an out-file against an ok-file. If differences are detected an assertion is thrown and the
+        testcase fails. This method can also be used to re-generate the ok-file when self.regenerate is set to
+        True. """
+
+        # Read/regenerate files
+        out_file = open(out_file_path)
+        out_file_content = out_file.read()
+        out_file.close()
+        if self.regenerate:
+            print("File comparison: regenerating (overwriting) content of %s with content of %s" %
+                  (os.path.basename(out_file_path), os.path.basename(ok_file_path)))
+            ok_file = open(ok_file_path, "w")
+            ok_file.write(out_file_content)
+            ok_file.close()
+            return
+        ok_file = open(ok_file_path)
+        ok_file_content = ok_file.read()
+        ok_file.close()
+
+        # Apply line based filters
+        out_file_content = self.__rm_from_lines(out_file_content, ignore_regex_list)
+        ok_file_content = self.__rm_from_lines(ok_file_content, ignore_regex_list)
+        if print_compare_contents:
+            print("Comparing")
+            print("-----------------------8<-----------------------")
+            print(out_file_content)
+            print("-----------------------8<-----------------------")
+            print("With")
+            print("-----------------------8<-----------------------")
+            print(ok_file_content)
+            print("-----------------------8<-----------------------")
+
+        # Final comparison
+        if out_file_content == ok_file_content:
+            print("File comparison: content of %s matches content of %s -- ok" %
+                  (os.path.basename(out_file_path), os.path.basename(ok_file_path)))
+            return
+
+        # Generate test error (this assertion will always fail, we just use it to generate an error message and a diff)
+        self.assertEqual(ok_file_content, out_file_content,
+                         "File comparison: content %s does not match content of %s -- test failed" %
+                         (os.path.basename(out_file_path), os.path.basename(ok_file_path)))
+
+
+    def equipTemplate(self, output_path:str, template_path:str, **kwargs):
+        """ Equip a template file with useful contents. A template may contain placeholders in the form of $MY_VAR (see
+        also https://docs.python.org/2/library/string.html#template-strings). """
+
+        print("Template: using template %s to generate file %s" % (template_path, output_path))
+
+        template_file = open(template_path)
+        template_content = template_file.read()
+        template_file.close()
+
+        output_template = Template(template_content)
+        output_content = output_template.substitute(**kwargs)
+
+        output_file = open(output_path, "w")
+        output_file.write(output_content)
+        output_file.close()

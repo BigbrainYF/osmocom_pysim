@@ -1,0 +1,32 @@
+set debug true
+
+# Select an arbitrary file to work with
+select /ADF.USIM/EF.BDN
+
+# Clear file contents
+update_record 1 ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+read_record 1 > test_record.tmp
+
+# Write some short pattern to the file, expect tail to be padded with 0xff
+update_record 1 abcdef
+read_record 1 >> test_record.tmp
+
+# Write some pattern to three different records
+update_record 1 0123456789abcdef0123456789abcdef0123456789abcdef0123456789
+update_record 5 0123456789abcdef0123456789abcdef0123456789abcdef0123456789
+update_record 10 0123456789abcdef0123456789abcdef0123456789abcdef0123456789
+read_records >> test_record.tmp
+
+# Write some json encoded content to three different records
+update_record_decoded 1 '{ "alpha_id": "", "len_of_bcd": 7, "ton_npi": { "ext": true, "type_of_number": "reserved_for_extension", "numbering_plan_id": "reserved_for_extension" }, "dialing_nr": "1234567", "cap_conf_id": 42, "ext4_record_id": 23 }'
+update_record_decoded 5 '{ "alpha_id": "", "len_of_bcd": 7, "ton_npi": { "ext": true, "type_of_number": "reserved_for_extension", "numbering_plan_id": "reserved_for_extension" }, "dialing_nr": "1234567", "cap_conf_id": 42, "ext4_record_id": 23 }'
+update_record_decoded 10 '{ "alpha_id": "", "len_of_bcd": 7, "ton_npi": { "ext": true, "type_of_number": "reserved_for_extension", "numbering_plan_id": "reserved_for_extension" }, "dialing_nr": "1234567", "cap_conf_id": 42, "ext4_record_id": 23 }'
+read_records_decoded >> test_record.tmp
+read_record_decoded 1 >> test_record.tmp
+
+# Restore default content
+update_record 1 ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+update_record 5 ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+update_record 10 ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+
+quit
