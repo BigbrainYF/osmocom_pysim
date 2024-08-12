@@ -1,0 +1,5 @@
+set debug true
+set echo true
+
+select ADF.ISD-R
+set_nickname --profile-nickname "this-is-a-testprofile" 8949449999999990023f > set_nickname.tmp
