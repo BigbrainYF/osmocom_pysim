@@ -1,0 +1,6 @@
+set debug true
+
+# Export the entire file system
+export > export.script.tmp
+
+quit
