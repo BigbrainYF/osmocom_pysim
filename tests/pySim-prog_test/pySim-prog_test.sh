@@ -20,13 +20,15 @@
 # You should have received a copy of the GNU General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-PYSIM_PROG=../pySim-prog.py
-PYSIM_READ=../pySim-read.py
+# All paths relative to the location of this script
+PYSIM_PROG=../../pySim-prog.py
+PYSIM_READ=../../pySim-read.py
 TEMPFILE=temp.tmp
 PYTHON=python3
 
 export PYSIM_INTEGRATION_TEST=1
 set -e
+cd $(dirname `realpath $0`)
 
 echo "pySim-prog_test - a test program to test pySim-prog.py"
 echo "======================================================"
