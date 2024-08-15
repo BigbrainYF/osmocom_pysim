@@ -16,6 +16,23 @@
       "message": "I am currently working on a testsuite for pySim-shell in python. This is currently work in progress but comments and suggestions are welcome already.",
       "revId": "a27887f6a2c6803e89f16296ce0df6c73f419171",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5824ffc2_5f4cf926",
+        "filename": "tests/pySim-shell_test/config.toml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-15T08:08:56Z",
+      "side": 1,
+      "message": "I am not happy with the adm in config.toml and card_cata.csv. Maybe we should parse the ADM from card_data.csv? But then we have to put some key here to connect the entries.",
+      "revId": "a27887f6a2c6803e89f16296ce0df6c73f419171",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
