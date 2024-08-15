@@ -55,6 +55,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "1b83bab3_8504b321",
+        "filename": "tests/pySim-shell_test/config.toml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-15T15:41:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f89777ec_447b4a11",
+      "revId": "a27887f6a2c6803e89f16296ce0df6c73f419171",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "273f8698_2efa1c8a",
         "filename": "tests/pySim-shell_test/export_adf_ara_m/test.script",
         "patchSetId": 1
@@ -99,6 +117,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b378629e_70873604",
+        "filename": "tests/pySim-shell_test/export_fs/export.script.ok",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-15T15:41:50Z",
+      "side": 1,
+      "message": "I wasn\u0027t sure about the comments, yes, let\u0027s drop them. This simplifies things a lot.",
+      "parentUuid": "f43ff457_2b898c5a",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 2
+      },
+      "revId": "a27887f6a2c6803e89f16296ce0df6c73f419171",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ca3c4841_45acf5b8",
@@ -112,6 +154,30 @@
       "writtenOn": "2024-08-15T08:54:06Z",
       "side": 1,
       "message": "ah, ok. you already have ignore-regexes.    MAybe simply ignore all comments here?",
+      "range": {
+        "startLine": 35,
+        "startChar": 14,
+        "endLine": 35,
+        "endChar": 34
+      },
+      "revId": "a27887f6a2c6803e89f16296ce0df6c73f419171",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ebe02f4f_88495d70",
+        "filename": "tests/pySim-shell_test/export_fs/test.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-15T15:41:50Z",
+      "side": 1,
+      "message": "Yes, the \"problem\" here is that the .ok file should be auto-generateable with minimal effort. To re-generate the .ok file we simply tell the testsuite to do so and run it once.",
+      "parentUuid": "ca3c4841_45acf5b8",
       "range": {
         "startLine": 35,
         "startChar": 14,
