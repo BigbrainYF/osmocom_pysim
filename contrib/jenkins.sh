@@ -9,7 +9,7 @@
 
 export PYTHONUNBUFFERED=1
 
-if [ ! -d "./pysim-testdata/" ] ; then
+if [ ! -d "./tests/" ] ; then
 	echo "###############################################"
 	echo "Please call from pySim-prog top directory"
 	echo "###############################################"
@@ -28,9 +28,9 @@ case "$JOB_TYPE" in
 	python -m unittest discover -v -s tests/unittests
 
 	# Run the test with physical cards
-	cd pysim-testdata
-	../tests/pySim-prog_test.sh
-	cd ..
+	cd tests/pySim-prog_test/
+	tests/pySim-prog_test/pySim-prog_test.sh
+	cd ../../
 
 	# Run pySim-trace test
 	tests/pySim-trace_test/pySim-trace_test.sh
