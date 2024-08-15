@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-17725",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/17725/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "2535b2d8_ad1b9141",
+        "filename": "tests/pySim-shell_test/README.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-08-15T07:57:57Z",
+      "side": 1,
+      "message": "\u0027specfic\u0027 may be misspelled - perhaps \u0027specific\u0027?",
+      "revId": "a27887f6a2c6803e89f16296ce0df6c73f419171",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-17725",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/17725/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "00f66755_76c39d7c",
+        "filename": "tests/pySim-shell_test/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-08-15T07:57:57Z",
+      "side": 1,
+      "message": "\u0027requred\u0027 may be misspelled - perhaps \u0027required\u0027?",
+      "revId": "a27887f6a2c6803e89f16296ce0df6c73f419171",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
