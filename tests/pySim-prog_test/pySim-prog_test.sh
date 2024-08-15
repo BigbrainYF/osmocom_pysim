@@ -20,8 +20,9 @@
 # You should have received a copy of the GNU General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-PYSIM_PROG=../pySim-prog.py
-PYSIM_READ=../pySim-read.py
+# All paths relative to the location of this script
+PYSIM_PROG=../../pySim-prog.py
+PYSIM_READ=../../pySim-read.py
 TEMPFILE=temp.tmp
 PYTHON=python3
 
@@ -183,7 +184,7 @@ function usage {
 # Make sure that the pathes to the python scripts always work, regardless from
 # where the script is called.
 CURDIR=$PWD
-SCRIPTDIR=$(dirname $0)
+SCRIPTDIR=$(dirname `realpath $0`)
 cd $SCRIPTDIR
 PYSIM_PROG=$(realpath $PYSIM_PROG)
 PYSIM_READ=$(realpath $PYSIM_READ)
