@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "94601496_9d6db4a2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-16T17:02:23Z",
+      "side": 1,
+      "message": "admittedly, I ever only tested the ADM and SCP02/SCP03 key retrieval from CSV CardKeyProvider. thanks.",
+      "revId": "1506a30b0462c9aede321668bb916d450ed55570",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
