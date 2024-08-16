@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e227c77_360ed745",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-16T16:59:50Z",
+      "side": 1,
+      "message": "I agree this needs a fix - but I think the proper solution for this is to handle this generically within the scc layer.  It should offer two flavours of the send_apdu_checksw() method: one that patches CLA with the lchan number, and one that doesn\u0027t.  This could be two methods, or an optional argument to the existing method.  The default should be to do the lchan-patching; only special commands should be excempt from it (like the OPEN CHANNEL).  This way we can avoid exposing all those low-level details to other modules in the code base.",
+      "revId": "003d151ccfe43c4727072ee0d39b2478b72f9e3d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
