@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "31ffa4e8_7065ba14",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 974,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-16T17:05:05Z",
+      "side": 1,
+      "message": "Id\u0027d have assumed raising a ValueError is more correct, as it\u0027s a wrong value.  We might also handle this already at the argparse level by introducig a more specific \u0027type\u0027 than \u0027int\u0027.  This is what we do in the type\u003dis_hexstr case. \n\nWe could have a is_lchan_nr method which checks for a valid number (not zero, not too high).\n\nHandling those kind of things in argparse is more elegant, IMHO.  It avoids open-coding checks all over the code.",
+      "revId": "b301895eac9e6323612617a5fadb63b869625784",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
