@@ -970,6 +970,8 @@ class Iso7816Commands(CommandSet):
     @cmd2.with_argparser(open_chan_parser)
     def do_open_channel(self, opts):
         """Open a logical channel."""
+        if opts.chan_nr == 0:
+            raise RuntimeError("Cannot create (always existing) basic logical lchan 0")
         (data, sw) = self._cmd.lchan.scc.manage_channel(
             mode='open', lchan_nr=opts.chan_nr)
         # this is executed only in successful case, as unsuccessful raises exception
@@ -982,6 +984,8 @@ class Iso7816Commands(CommandSet):
     @cmd2.with_argparser(close_chan_parser)
     def do_close_channel(self, opts):
         """Close a logical channel."""
+        if opts.chan_nr == 0:
+            raise RuntimeError("Cannot close (always existing) basic logical lchan 0")
         (data, sw) = self._cmd.lchan.scc.manage_channel(
             mode='close', lchan_nr=opts.chan_nr)
         # this is executed only in successful case, as unsuccessful raises exception
