@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-17790",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/17790/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "ac2a76c0_52463423",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1708,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-08-17T13:41:52Z",
+      "side": 1,
+      "message": "\u0027apropriate\u0027 may be misspelled - perhaps \u0027appropriate\u0027?",
+      "revId": "9c50a87e896c02624bfec9d7d99c965d83fc7456",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-17790",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/17790/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "0e79dc69_1b55d655",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1724,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-08-17T13:41:52Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "9c50a87e896c02624bfec9d7d99c965d83fc7456",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
