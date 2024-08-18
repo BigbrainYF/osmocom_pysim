@@ -45,6 +45,30 @@
       },
       "revId": "9c50a87e896c02624bfec9d7d99c965d83fc7456",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc3d2a43_99325262",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-18T13:22:36Z",
+      "side": 1,
+      "message": "yes, at least for now. I clarified it in the updated version.",
+      "parentUuid": "42c781f6_2fe4ea56",
+      "range": {
+        "startLine": 139,
+        "startChar": 8,
+        "endLine": 139,
+        "endChar": 17
+      },
+      "revId": "9c50a87e896c02624bfec9d7d99c965d83fc7456",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
