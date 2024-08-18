@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "31679e21_358f4fef",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-18T13:37:05Z",
+      "side": 1,
+      "message": "I meant making the constructor accept `**kw` rather than adding even more `Optional` parameters:\n\n```\ndef __init__(self, pename: str, **kw):\n    self.foo: FooType \u003d kw.get(\u0027foo\u0027)\n    self.bar: BarType \u003d kw.get(\u0027bar\u0027)\n    if \u0027l\u0027 in kw:\n        self.from_tuples(kw[\u0027l\u0027])\n```\n\nThis way the method declaration is more readable.\nThis is a usual practice in Python. Not critical.",
+      "parentUuid": "c945018f_bd760c24",
+      "range": {
+        "startLine": 100,
+        "startChar": 0,
+        "endLine": 101,
+        "endChar": 2
+      },
+      "revId": "9c50a87e896c02624bfec9d7d99c965d83fc7456",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "42c781f6_2fe4ea56",
         "filename": "pySim/esim/saip/__init__.py",
         "patchSetId": 1
