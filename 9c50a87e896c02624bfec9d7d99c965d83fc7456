@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3def40f0_c6efb131",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-18T06:06:26Z",
+      "side": 1,
+      "message": "Not really related to this patch, but looks like you want to use `**kwargs` here to pass optional parameters. Also, you\u0027re missing to add a docstring for the new `name` param.",
+      "range": {
+        "startLine": 100,
+        "startChar": 0,
+        "endLine": 101,
+        "endChar": 2
+      },
+      "revId": "9c50a87e896c02624bfec9d7d99c965d83fc7456",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "42c781f6_2fe4ea56",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-18T06:06:26Z",
+      "side": 1,
+      "message": "Intentional?",
+      "range": {
+        "startLine": 139,
+        "startChar": 8,
+        "endLine": 139,
+        "endChar": 17
+      },
+      "revId": "9c50a87e896c02624bfec9d7d99c965d83fc7456",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
