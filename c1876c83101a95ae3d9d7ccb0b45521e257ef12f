@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "45b92490_f10991bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-19T20:36:41Z",
+      "side": 1,
+      "message": "How about using a shorter name, i.e. `tests/trace`?",
+      "revId": "c1876c83101a95ae3d9d7ccb0b45521e257ef12f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
