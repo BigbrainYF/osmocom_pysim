@@ -1,0 +1,24 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-17952",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/17952/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "57618a72_7fd3a419",
+        "filename": "tests/pysim-shell-test.sh",
+        "patchSetId": 16
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-08-21T13:13:59Z",
+      "side": 1,
+      "message": "\u0027pathes\u0027 may be misspelled - perhaps \u0027paths\u0027?",
+      "revId": "529b699b74c90b54bf8d8ed0e3f0d2c0a07495b5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
