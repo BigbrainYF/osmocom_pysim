@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5fb50fcd_164719e4",
+        "filename": "pySim-shell.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 868,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-21T19:57:39Z",
+      "side": 1,
+      "message": "Why are you moving positional arguments before the optional `--pin-nr`? It\u0027s not critical, but makes the patch a bit harder to read. It also brings inconsistency, because below you keep it under the `--pin-nr`. I guess this also affects argument order in the help message?",
+      "revId": "96e2f713db1c77879f01cee500a9cbdde3a097a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f4d9ba02_bcb5f360",
+        "filename": "pySim-shell.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 902,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-21T19:57:39Z",
+      "side": 1,
+      "message": "You\u0027re breaking compatibility by changing the ordering here: currently it\u0027s `OLD NEW`, but your patch is changing it to `NEW OLD`. Let\u0027s keep the old (more logical, IMO) ordering to avoid breaking scripts for people. It\u0027s also inconsistent with `unblock_chv_parser`, where you have `PUK NEWPIN`.",
+      "revId": "96e2f713db1c77879f01cee500a9cbdde3a097a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
