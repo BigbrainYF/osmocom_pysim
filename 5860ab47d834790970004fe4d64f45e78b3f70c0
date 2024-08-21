@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "821461ed_fe9c1710",
+        "filename": "pySim-shell.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 968,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-21T20:03:37Z",
+      "side": 1,
+      "message": "(just to be sure) the new value range is `[1, 2, 3]` (excluding `4`), correct?\n\nLooking at the code (specifically `lchan_nr_to_cla()`), I see that 0..3 is the \"standard logical channel number\" and 4..16 is the \"extended logical channel number\". Do you permit only the standard one for a reason?",
+      "range": {
+        "startLine": 968,
+        "startChar": 40,
+        "endLine": 968,
+        "endChar": 59
+      },
+      "revId": "5860ab47d834790970004fe4d64f45e78b3f70c0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
