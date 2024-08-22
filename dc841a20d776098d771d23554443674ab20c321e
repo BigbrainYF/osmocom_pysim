@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7bc8ae21_8c531056",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-22T11:01:18Z",
+      "side": 1,
+      "message": "I think if you make apply_lchan\u003dTrue the default (to which I agree!), then you have to audit the existing code to set apply_lchan\u003dFalse on all commands where it must not be set.  Off my head, this would at least be the command for opening a logical channel (MANAGE CHANNEL).\n\nYou can possibl use the libosmocore/src/sim/class_tables.c file as a helper.  If it is correct, uicc_ins_tbl_80 is registered with mask FF, so TERMINAL PROFILE, ENVELOPE, FETCH, TERMINAL RESPONS, SUSPEND UICC and EXCHANGE CAPABILITIES would also not report any non-zero lchan.",
+      "revId": "dc841a20d776098d771d23554443674ab20c321e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
