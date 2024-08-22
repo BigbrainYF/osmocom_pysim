@@ -22,6 +22,30 @@
       },
       "revId": "5860ab47d834790970004fe4d64f45e78b3f70c0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a885ec85_7a068070",
+        "filename": "pySim-shell.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 968,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-22T10:00:02Z",
+      "side": 1,
+      "message": "Yes, range(1,4) excludes the 4 (i find that a bit confusing, bit it seems to be some half open interval thing...)\n\nI noticed that only lchan 1-3 were working properly, so my impression was that we would only support the standard logical channel numbers. However, when I look at the code I get the impression that in some cases the extended logical channels are supported as well. I think it is probably better to allow standard and extended lchan numbers in the command arguments.",
+      "parentUuid": "821461ed_fe9c1710",
+      "range": {
+        "startLine": 968,
+        "startChar": 40,
+        "endLine": 968,
+        "endChar": 59
+      },
+      "revId": "5860ab47d834790970004fe4d64f45e78b3f70c0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
