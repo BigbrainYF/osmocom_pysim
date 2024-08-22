@@ -18,6 +18,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d212fe9a_e72623be",
+        "filename": "pySim-shell.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 868,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-22T10:00:02Z",
+      "side": 1,
+      "message": "Its the same with verify ADM. I have changed it so that it is consistent with verify_adm. I guess this means I have to go through all parser definitions to see if it is wrong elsewhere.",
+      "parentUuid": "5fb50fcd_164719e4",
+      "revId": "96e2f713db1c77879f01cee500a9cbdde3a097a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f4d9ba02_bcb5f360",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-08-21T19:57:39Z",
       "side": 1,
       "message": "You\u0027re breaking compatibility by changing the ordering here: currently it\u0027s `OLD NEW`, but your patch is changing it to `NEW OLD`. Let\u0027s keep the old (more logical, IMO) ordering to avoid breaking scripts for people. It\u0027s also inconsistent with `unblock_chv_parser`, where you have `PUK NEWPIN`.",
+      "revId": "96e2f713db1c77879f01cee500a9cbdde3a097a1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6743a4f6_818f9fea",
+        "filename": "pySim-shell.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 902,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-22T10:00:02Z",
+      "side": 1,
+      "message": "This is intentional. Since we no longer use the placeholders, we must put NEW as first positional parameter so that we can leave OLD out to in case we want to get OLD from the CardKeyProvider.",
+      "parentUuid": "f4d9ba02_bcb5f360",
       "revId": "96e2f713db1c77879f01cee500a9cbdde3a097a1",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
