@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1f4038e_33d15643",
+        "filename": "pySim/commands.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-22T10:00:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2ea2afe6_b17be3f1",
+      "range": {
+        "startLine": 113,
+        "startChar": 37,
+        "endLine": 113,
+        "endChar": 60
+      },
+      "revId": "50d316f8c797c90ad548743a2e549f1686e4cf65",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6914c269_37353c44",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-08-21T20:10:09Z",
       "side": 1,
       "message": "... so you apply even if `apply_lchan \u003d\u003d False`?",
+      "range": {
+        "startLine": 124,
+        "startChar": 8,
+        "endLine": 124,
+        "endChar": 48
+      },
+      "revId": "50d316f8c797c90ad548743a2e549f1686e4cf65",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "58c6023d_6f5fae66",
+        "filename": "pySim/commands.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-22T10:00:02Z",
+      "side": 1,
+      "message": "looks like I forgot to put an if here, thanks!",
+      "parentUuid": "6914c269_37353c44",
       "range": {
         "startLine": 124,
         "startChar": 8,
@@ -70,6 +118,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "aabca5ec_0e12986e",
+        "filename": "pySim/commands.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-22T10:00:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b5f0f8bd_57833410",
+      "range": {
+        "startLine": 130,
+        "startChar": 70,
+        "endLine": 130,
+        "endChar": 93
+      },
+      "revId": "50d316f8c797c90ad548743a2e549f1686e4cf65",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e06e14f5_0b9fa5b2",
@@ -83,6 +155,30 @@
       "writtenOn": "2024-08-21T20:10:09Z",
       "side": 1,
       "message": "Maybe move this param to the constructor and set `self.apply_lchan`?",
+      "range": {
+        "startLine": 178,
+        "startChar": 60,
+        "endLine": 178,
+        "endChar": 83
+      },
+      "revId": "50d316f8c797c90ad548743a2e549f1686e4cf65",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7299a8ef_1478e12e",
+        "filename": "pySim/commands.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-22T10:00:02Z",
+      "side": 1,
+      "message": "I think that does not work. The idea is that that the API user can decide to override the lchan CLA byte patching at any time.",
+      "parentUuid": "e06e14f5_0b9fa5b2",
       "range": {
         "startLine": 178,
         "startChar": 60,
