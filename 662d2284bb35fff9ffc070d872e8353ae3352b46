@@ -16,6 +16,24 @@
       "message": "is this really a cosmetic change?  I would expect that before this change, the --opts would have to come after the APDU, while now they would have to come before the APDU?  If this is the case, this would break tons of scripts I have here, e.g. for card personalization.\n\nPlease verify that this change still accepts the existing/old argument ordering.",
       "revId": "662d2284bb35fff9ffc070d872e8353ae3352b46",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e777c8f_33725b6e",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-23T15:36:35Z",
+      "side": 1,
+      "message": "To my experience this will not change the command syntax. To my experience it does not matter if positional arguments come first or last. I have tested it now again:\n\napdu 00a40004023f00 --expect-sw 9000\napdu --expect-sw 9000 00a40004023f00\n\nboth commands work the same. I also tried it out manually with some python code. The result is the same.",
+      "parentUuid": "8b29a5ca_b1d7fa21",
+      "revId": "662d2284bb35fff9ffc070d872e8353ae3352b46",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
