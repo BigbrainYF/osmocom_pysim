@@ -16,6 +16,24 @@
       "message": "I think if you make apply_lchan\u003dTrue the default (to which I agree!), then you have to audit the existing code to set apply_lchan\u003dFalse on all commands where it must not be set.  Off my head, this would at least be the command for opening a logical channel (MANAGE CHANNEL).\n\nYou can possibl use the libosmocore/src/sim/class_tables.c file as a helper.  If it is correct, uicc_ins_tbl_80 is registered with mask FF, so TERMINAL PROFILE, ENVELOPE, FETCH, TERMINAL RESPONS, SUSPEND UICC and EXCHANGE CAPABILITIES would also not report any non-zero lchan.",
       "revId": "dc841a20d776098d771d23554443674ab20c321e",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "45fcb727_4167b680",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-23T15:36:35Z",
+      "side": 1,
+      "message": "This is interesting. I have looked up MANAGE CHANNEL in ETSI TS 102.221. I could not find any hint that MANAGE CHANNEL has to be exclusively used on lchan 0. Also when I look at the code [1] it seems that we already use the CLA byte of the lchan for MANAGE CHANNEL. I wonder if I am misunderstanding something here. \n\n[1] https://gitea.osmocom.org/sim-card/pysim/src/branch/master/pySim/commands.py#L670",
+      "parentUuid": "7bc8ae21_8c531056",
+      "revId": "dc841a20d776098d771d23554443674ab20c321e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
