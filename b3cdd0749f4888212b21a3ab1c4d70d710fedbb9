@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1bf7e3a5_4007a79a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-23T15:41:59Z",
+      "side": 1,
+      "message": "I am not 100% sure if it is correct to always use the ICCID as scp_key_identity. At least on eUICCs I see an ADF.ISD-R and on UICCs I see an ADF.ISD. So ADF.ISD-R would use \"EID\" as scp_key_identity and ADF.ISD would use \"ICCID\" as scp_key_identity, but I am not sure if this is correct.",
+      "revId": "b3cdd0749f4888212b21a3ab1c4d70d710fedbb9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
