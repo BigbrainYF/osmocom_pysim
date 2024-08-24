@@ -1,0 +1,64 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-18058",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/18058/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "b28bc303_135fafee",
+        "filename": "contrib/fsdump-diff-apply.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-08-24T13:11:36Z",
+      "side": 1,
+      "message": "\u0027pleaes\u0027 may be misspelled - perhaps \u0027please\u0027?",
+      "revId": "b99424c395faad1149de1f021c5ead128b28877a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-18058",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/18058/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "8b26df3b_755277ac",
+        "filename": "contrib/fsdump-diff-apply.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-08-24T13:11:36Z",
+      "side": 1,
+      "message": "\u0027pleaes\u0027 may be misspelled - perhaps \u0027please\u0027?",
+      "revId": "b99424c395faad1149de1f021c5ead128b28877a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-18058",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/18058/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "73d00f23_08a45dc6",
+        "filename": "contrib/fsdump-diff-apply.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-08-24T13:11:36Z",
+      "side": 1,
+      "message": "\u0027pleaes\u0027 may be misspelled - perhaps \u0027please\u0027?",
+      "revId": "b99424c395faad1149de1f021c5ead128b28877a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
