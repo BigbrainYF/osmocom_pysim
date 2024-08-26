@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a93a18d6_ed1e14ef",
+        "filename": "pySim/apdu_source/stdin_hex.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-26T08:10:30Z",
+      "side": 1,
+      "message": "Unneeded assignments?",
+      "range": {
+        "startLine": 35,
+        "startChar": 8,
+        "endLine": 36,
+        "endChar": 23
+      },
+      "revId": "4143f3b314d832082705a97ea8bc48322a860fe0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6b207f0b_9bd335c8",
+        "filename": "pySim/apdu_source/stdin_hex.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-26T08:10:30Z",
+      "side": 1,
+      "message": "How do we get here? IIUC, only an exception can break out the loop, like a `KeyboardInterrupt`. But you\u0027re not catching exceptions here, so I am not sure if this code is reachable at all.",
+      "range": {
+        "startLine": 41,
+        "startChar": 8,
+        "endLine": 41,
+        "endChar": 27
+      },
+      "revId": "4143f3b314d832082705a97ea8bc48322a860fe0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
