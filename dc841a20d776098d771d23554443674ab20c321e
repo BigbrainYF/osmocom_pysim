@@ -34,6 +34,24 @@
       "parentUuid": "7bc8ae21_8c531056",
       "revId": "dc841a20d776098d771d23554443674ab20c321e",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "711a4603_505b1e18",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-26T07:20:10Z",
+      "side": 1,
+      "message": "Ok, I was mistaken (was recalling this from memory). MANAGE CHANNEL is not affected.  However, TS 102 221 Table 10.5 states several other instructions that must have CLA\u003d80 and hence do not support logical channels: TERMINAL PROFILE, TERMINAL RESPONSE, FETCH, ENVELOPE and SUSPEND UICC.  Rel 17 now also has EXCHANGE CAPABILITIES and MANAGE LSI, but we don\u0027t support those yet.  Other specs may at least in theory also have similar constraaints in the table defining their CLA bytes.",
+      "parentUuid": "45fcb727_4167b680",
+      "revId": "dc841a20d776098d771d23554443674ab20c321e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
