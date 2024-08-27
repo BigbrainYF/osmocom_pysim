@@ -70,6 +70,24 @@
       "parentUuid": "711a4603_505b1e18",
       "revId": "dc841a20d776098d771d23554443674ab20c321e",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eb595b2b_31363143",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-27T15:56:33Z",
+      "side": 1,
+      "message": "I didn\u0027t forget about this, the new patch set versions are probably created because I have re-based the patch set.\n\nThanks for pointing me at the table. This is really confusing: In section 11.2.1 (TERMINAL PROFILE) they say CLA As specified in clause 10.1.1. And then in 10.1.1 they happily describe the coding of logical channels. Table 10.5 is in section 10.1.2, which is also referenced, but for the INS byte. In any case, now I know where to look at.",
+      "parentUuid": "e3faa4fb_6c0f37e3",
+      "revId": "dc841a20d776098d771d23554443674ab20c321e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
