@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c4baa08_496bc272",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-27T14:20:43Z",
+      "side": 1,
+      "message": "did you check the spec and determie that this truncation is required/intended?  IF yes, it would be great to add a comment with the spec reference to the code [optionally also the commit log]. Thanks.",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 49
+      },
+      "revId": "87ee28acc39d34e285b1744c4f5aac97dede3b21",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
