@@ -46,6 +46,30 @@
       },
       "revId": "5860ab47d834790970004fe4d64f45e78b3f70c0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4cd0fa48_d493a729",
+        "filename": "pySim-shell.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 968,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-27T14:15:11Z",
+      "side": 1,
+      "message": "sysmocom cards only support basic logical channels, while pySim contains  (untested) support for extended logical channels. The ATR tells us about the support:\n\n```\nATR: 3B 9F 96 80 1F 87 80 31 E0 73 FE 21 1B 67 4A 35 75 30 35 02 51 CC\n...\n      Command chaining, length fields and logical channels: 1B\n        - Logical channel number assignment: by the interface device and card\n        - Maximum number of logical channels: 4\n```",
+      "parentUuid": "a885ec85_7a068070",
+      "range": {
+        "startLine": 968,
+        "startChar": 40,
+        "endLine": 968,
+        "endChar": 59
+      },
+      "revId": "5860ab47d834790970004fe4d64f45e78b3f70c0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
