@@ -52,6 +52,24 @@
       "parentUuid": "45fcb727_4167b680",
       "revId": "dc841a20d776098d771d23554443674ab20c321e",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3faa4fb_6c0f37e3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-27T14:18:04Z",
+      "side": 1,
+      "message": "I saw there\u0027s v8 of the patch, but it doesn\u0027t address this.  If I look at one example (pySim/commands.py: terminal_profile), then it uses send_apdu_checksw which currently forces CLA to 0x80.  With your patch applied, apply_lchan would be implicitly true and hence cause a bug.\n\nThat\u0027s why I wrote we need to make sure all commands that do not work over logical channels need to be changed to include that explicit apply_lchan\u003dFalse",
+      "parentUuid": "711a4603_505b1e18",
+      "revId": "dc841a20d776098d771d23554443674ab20c321e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
