@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eafee1fb_8dfb9374",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-27T14:22:07Z",
+      "side": 1,
+      "message": "I would prefer something like --nointeractive or --noprompt over --headless, but I guess those are small details. What do you think?",
+      "revId": "b029d317e7dacc92aa524a4cb767c9aaab712d79",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
