@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-18100",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/18100/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "67280401_8609e4fc",
+        "filename": "tests/pySim-shell_test/utils.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-08-28T12:49:36Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "f17bd53f7f7e6de48578f8e66e5132a682a1f257",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-18100",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/18100/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "24afae2c_6bf215e4",
+        "filename": "tests/pySim-shell_test/utils.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 393,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-08-28T12:49:36Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "f17bd53f7f7e6de48578f8e66e5132a682a1f257",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
