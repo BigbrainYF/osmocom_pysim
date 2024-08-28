@@ -22,6 +22,30 @@
       },
       "revId": "87ee28acc39d34e285b1744c4f5aac97dede3b21",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74c33d5e_037b1da9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-28T12:48:55Z",
+      "side": 1,
+      "message": "Yes, I have checked it. It seems to be an implementation detail of pyCryptoDome. They say: \"key (bytes/bytearray/memoryview) – The secret key to use in the symmetric cipher. It must be 8 byte long. The parity bits will be ignored.\"\n\nIn other code locations one can find the truncation as well. I have now put a reference to the pyCryptoDome manual into the commit message. I don\u0027t think that we need an extra comment in the code, since it is only a pyCryptoDome related.",
+      "parentUuid": "8c4baa08_496bc272",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 49
+      },
+      "revId": "87ee28acc39d34e285b1744c4f5aac97dede3b21",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
