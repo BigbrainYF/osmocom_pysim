@@ -16,6 +16,24 @@
       "message": "I would prefer something like --nointeractive or --noprompt over --headless, but I guess those are small details. What do you think?",
       "revId": "b029d317e7dacc92aa524a4cb767c9aaab712d79",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40189d50_21c9921d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-08-28T12:48:55Z",
+      "side": 1,
+      "message": "I think --noprompt is also fine",
+      "parentUuid": "eafee1fb_8dfb9374",
+      "revId": "b029d317e7dacc92aa524a4cb767c9aaab712d79",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
