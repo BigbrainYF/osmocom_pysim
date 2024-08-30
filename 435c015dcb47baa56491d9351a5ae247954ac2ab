@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "432bfaae_35d94fd2",
+        "filename": "tests/pySim-shell_test/ara_m/test.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-30T04:59:07Z",
+      "side": 1,
+      "message": "Calling this in each test case can be avoided by defining method `setUp` in `UnittestUtils`. See https://docs.python.org/3/library/unittest.html#unittest.TestCase.setUp.",
+      "range": {
+        "startLine": 27,
+        "startChar": 8,
+        "endLine": 27,
+        "endChar": 28
+      },
+      "revId": "435c015dcb47baa56491d9351a5ae247954ac2ab",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "58c7aafc_c33e7283",
+        "filename": "tests/pySim-shell_test/ara_m/test.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-08-30T04:59:07Z",
+      "side": 1,
+      "message": "Likewise, calling this in each test case can be avoided by defining method `tearDown` in `UnittestUtils`. See https://docs.python.org/3/library/unittest.html#unittest.TestCase.tearDown.",
+      "range": {
+        "startLine": 35,
+        "startChar": 8,
+        "endLine": 35,
+        "endChar": 22
+      },
+      "revId": "435c015dcb47baa56491d9351a5ae247954ac2ab",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
