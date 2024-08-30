@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3230a724_70f6c677",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-08-30T05:04:04Z",
+      "side": 1,
+      "message": "I think it\u0027s actually confusing to read apply_lchan\u003dFalse in such commands.  This can easily raise the impression that a given command will not work over lchans.  I\u0027d keep it as-is, if it\u0027s only a cosmetic issue.  Alterntaively, we might also consider removing the cla_byte @property lchan patching and leave it to the lower layers?",
+      "revId": "9af2d9fb3800c8d313301b410d491100463527de",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
