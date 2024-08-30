@@ -24,7 +24,7 @@ setup(
         "jsonpath-ng",
         "construct >= 2.9.51",
         "bidict",
-        "gsm0338",
+        "osmocom",
         "pyyaml >= 5.1",
         "termcolor",
         "colorlog",
