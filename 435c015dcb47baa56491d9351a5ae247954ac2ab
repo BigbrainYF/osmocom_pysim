@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "69069bf7_d6eafdb6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 15
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-02T09:45:12Z",
+      "side": 1,
+      "message": "a",
+      "revId": "435c015dcb47baa56491d9351a5ae247954ac2ab",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "432bfaae_35d94fd2",
@@ -38,6 +55,30 @@
       "side": 1,
       "message": "Initially I had it in the constructor of UnittestUtils, but I ran into problems because I want t display the unittest name, which I deduct from the file name. Since I could not get the file name through inspection methods I gave up and opted for having this setup method. Do you have any ideas? I would love to get rid of this method call.",
       "parentUuid": "432bfaae_35d94fd2",
+      "range": {
+        "startLine": 27,
+        "startChar": 8,
+        "endLine": 27,
+        "endChar": 28
+      },
+      "revId": "435c015dcb47baa56491d9351a5ae247954ac2ab",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f421a278_40b93c6c",
+        "filename": "tests/pySim-shell_test/ara_m/test.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-02T09:45:12Z",
+      "side": 1,
+      "message": "`inspect.getfile(MyClass)` or `inspect.getfile(inst.__class__)` should give you the file name.",
+      "parentUuid": "007c70ef_b4cb60d7",
       "range": {
         "startLine": 27,
         "startChar": 8,
