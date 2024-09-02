@@ -91,6 +91,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "01c1a29e_f8a8ed30",
+        "filename": "tests/pySim-shell_test/ara_m/test.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-09-02T12:34:56Z",
+      "side": 1,
+      "message": "Either what @laforge@osmocom.org suggested, or adding a class variable should work.\n\n```\nclass test_case(UnittestUtils):\n    testcasepath \u003d __file__\n```",
+      "parentUuid": "f421a278_40b93c6c",
+      "range": {
+        "startLine": 27,
+        "startChar": 8,
+        "endLine": 27,
+        "endChar": 28
+      },
+      "revId": "435c015dcb47baa56491d9351a5ae247954ac2ab",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "58c7aafc_c33e7283",
         "filename": "tests/pySim-shell_test/ara_m/test.py",
         "patchSetId": 15
