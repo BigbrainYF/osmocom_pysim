@@ -1,0 +1,24 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-18260",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/18260/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "b9d4857b_141d5423",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 398,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-09-03T15:30:11Z",
+      "side": 1,
+      "message": "\u0027retrun\u0027 may be misspelled - perhaps \u0027return\u0027?",
+      "revId": "8edcf52b8742a36a72dce85e6a6faf942be85f21",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
