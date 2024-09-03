@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b70c3e78_44636570",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-03T15:40:06Z",
+      "side": 1,
+      "message": "this smells a bit like:\n* we should make sure to never assign upper case strings to the \u0027identity\u0027 dict in the first place\n* we should possibly make hex-strings a first-class citizen, i.e. have a `class hexstr(str)` which then has a `def str(self)` that performs the lower-case conversion.  This way every time somebody prints a hexstr, it should be implicitly converted to lowercase.",
+      "revId": "385233ff538c5c9b34519acc353c88e4c7dbbe54",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
