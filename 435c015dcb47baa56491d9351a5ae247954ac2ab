@@ -113,6 +113,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ee8e6d4a_ad5d6d31",
+        "filename": "tests/pySim-shell_test/ara_m/test.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-03T15:13:22Z",
+      "side": 1,
+      "message": "Thanks for your hints. Now it works!",
+      "parentUuid": "01c1a29e_f8a8ed30",
+      "range": {
+        "startLine": 27,
+        "startChar": 8,
+        "endLine": 27,
+        "endChar": 28
+      },
+      "revId": "435c015dcb47baa56491d9351a5ae247954ac2ab",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "58c7aafc_c33e7283",
@@ -174,6 +198,30 @@
       "side": 1,
       "message": "I would prefer a solution that does not have to define a class variable in every derived class (testcase class).  that\u0027s almost as cumbersome as calling the setup method from each derived class. Solving it without any extra lines here, in a generic way, should be preferable.",
       "parentUuid": "ce417b64_c80a97cd",
+      "range": {
+        "startLine": 35,
+        "startChar": 8,
+        "endLine": 35,
+        "endChar": 22
+      },
+      "revId": "435c015dcb47baa56491d9351a5ae247954ac2ab",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "11e90de4_e5f687d8",
+        "filename": "tests/pySim-shell_test/ara_m/test.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-03T15:13:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b4d8befa_4af41374",
       "range": {
         "startLine": 35,
         "startChar": 8,
