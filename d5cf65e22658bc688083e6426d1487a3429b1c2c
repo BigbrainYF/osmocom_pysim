@@ -1,0 +1,24 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-18248",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/18248/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "3bf5a437_cc02af4e",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 3
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-09-03T15:14:22Z",
+      "side": 1,
+      "message": "\u0027specifiy\u0027 may be misspelled - perhaps \u0027specify\u0027?",
+      "revId": "d5cf65e22658bc688083e6426d1487a3429b1c2c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
