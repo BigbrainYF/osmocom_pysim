@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "527f64f5_b111243e",
+        "filename": "docs/suci-tutorial.rst",
+        "patchSetId": 3
+      },
+      "lineNbr": 210,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-03T15:43:22Z",
+      "side": 1,
+      "message": "\"not accessed\" means like \"it\u0027s there but could be accessed, but it is not\".  In reality the point is of course that it\u0027s impossible for the UE to read/access the key.  The entire point is that the key is never exposed outside of the USIM.",
+      "range": {
+        "startLine": 210,
+        "startChar": 62,
+        "endLine": 210,
+        "endChar": 70
+      },
+      "revId": "d5cf65e22658bc688083e6426d1487a3429b1c2c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
