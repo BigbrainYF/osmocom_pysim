@@ -34,6 +34,24 @@
       "parentUuid": "b70c3e78_44636570",
       "revId": "385233ff538c5c9b34519acc353c88e4c7dbbe54",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b43c6c1_94626a92",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-04T10:08:15Z",
+      "side": 1,
+      "message": "trying to address this in https://gerrit.osmocom.org/c/python/pyosmocom/+/38023",
+      "parentUuid": "6a8d214c_24efa157",
+      "revId": "385233ff538c5c9b34519acc353c88e4c7dbbe54",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
