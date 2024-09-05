@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "77f92075_e73fa80c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-05T11:31:39Z",
+      "side": 1,
+      "message": "let\u0027s merge this for now and convert over to the pyosmocore hexstr where likely large parts of pySim will need conversion/porting...",
+      "revId": "42a1499ad9bb4b6c3525803746e4d478b460e037",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
