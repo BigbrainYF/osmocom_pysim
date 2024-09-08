@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c25b7152_be7c22b3",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 258,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-09-08T16:02:46Z",
+      "side": 1,
+      "message": "Wondering when this condition is true. Perhaps something for an upcoming patch?",
+      "range": {
+        "startLine": 258,
+        "startChar": 31,
+        "endLine": 258,
+        "endChar": 54
+      },
+      "revId": "241d65db126ea3c9e22415ef65c9055261331b26",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
