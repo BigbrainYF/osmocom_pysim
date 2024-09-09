@@ -1,0 +1,24 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-18392",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/18392/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f3c22950_59cbfb00",
+        "filename": "tests/pySim-shell_test/README.txt",
+        "patchSetId": 18
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-09-09T11:12:56Z",
+      "side": 1,
+      "message": "\u0027separatly\u0027 may be misspelled - perhaps \u0027separately\u0027?",
+      "revId": "c99e2650c5330110ff116bd11f34ce1107fe53d5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
