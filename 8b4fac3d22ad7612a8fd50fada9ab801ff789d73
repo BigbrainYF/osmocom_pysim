@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b193ea5c_7d686da1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-10T14:50:17Z",
+      "side": 1,
+      "message": "I have checked back the spec, the status word in the successful case is 9000, so everything looks correct.",
+      "revId": "8b4fac3d22ad7612a8fd50fada9ab801ff789d73",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "35250192_52cc1886",
+        "filename": "pySim/commands.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 798,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-10T14:50:17Z",
+      "side": 1,
+      "message": "maybe put a spec ref on top of the method? Something like:\n\nGPC_SPE_034 11.3",
+      "revId": "8b4fac3d22ad7612a8fd50fada9ab801ff789d73",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
