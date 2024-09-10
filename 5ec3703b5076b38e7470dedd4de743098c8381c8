@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cc9cb772_a6b80d7e",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-10T14:59:17Z",
+      "side": 1,
+      "message": "class DummySimLink(LinkBase) in pySim-trace.py still lacks this method. That is why the jenkins tests fail.",
+      "revId": "5ec3703b5076b38e7470dedd4de743098c8381c8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
