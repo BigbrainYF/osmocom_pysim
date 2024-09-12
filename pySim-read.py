@@ -42,7 +42,7 @@ from pySim.commands import SimCardCommands
 from pySim.transport import init_reader, argparse_add_reader_args
 from pySim.exceptions import SwMatchError
 from pySim.legacy.cards import card_detect, SimCard, UsimCard, IsimCard
-from pySim.utils import dec_imsi, dec_iccid, dec_msisdn
+from pySim.utils import dec_imsi, dec_iccid
 from pySim.legacy.utils import format_xplmn_w_act, dec_st
 
 option_parser = argparse.ArgumentParser(description='Legacy tool for reading some parts of a SIM card',
@@ -207,9 +207,12 @@ if __name__ == '__main__':
     try:
         (res, sw) = card.read_msisdn()
         if sw == '9000':
-            # (npi, ton, msisdn) = res
             if res is not None:
-                print("MSISDN (NPI=%d ToN=%d): %s" % res)
+                alpha_id, npi, ton, dialing_nr = res
+                if alpha_id == "":
+                    print("MSISDN (NPI=%d ToN=%d): %s" % (npi, ton, dialing_nr))
+                else:
+                    print("MSISDN (Alpha-Identifier=\"%s\" NPI=%d ToN=%d): %s" % (alpha_id, npi, ton, dialing_nr))
             else:
                 print("MSISDN: Not available")
         else:

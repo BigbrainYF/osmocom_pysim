@@ -7,7 +7,7 @@ from smartcard.util import toBytes
 from pytlv.TLV import *
 
 from pySim.cards import SimCardBase, UiccCardBase
-from pySim.utils import dec_iccid, enc_iccid, dec_imsi, enc_imsi, dec_msisdn, enc_msisdn
+from pySim.utils import dec_iccid, enc_iccid, dec_imsi, enc_imsi
 from pySim.utils import enc_plmn, get_addr_type
 from pySim.utils import is_hex, h2b, b2h, h2s, s2h, lpad, rpad
 from pySim.legacy.utils import enc_ePDGSelection, format_xplmn_w_act, format_xplmn, dec_st, enc_st
@@ -15,8 +15,12 @@ from pySim.legacy.utils import format_ePDGSelection, dec_addr_tlv, enc_addr_tlv
 from pySim.legacy.ts_51_011 import EF, DF
 from pySim.legacy.ts_31_102 import EF_USIM_ADF_map
 from pySim.legacy.ts_31_103 import EF_ISIM_ADF_map
+from pySim.ts_51_011 import EF_MSISDN
 
 from pySim.ts_51_011 import EF_AD, EF_SPN
+from osmocom.construct import TypeOfNumber, NumberingPlan
+from construct import BitStruct, Padding
+
 
 def format_addr(addr: str, addr_type: str) -> str:
     """
@@ -236,7 +240,19 @@ class SimCard(SimCardBase):
     def read_msisdn(self):
         (res, sw) = self._scc.read_record(EF['MSISDN'], 1)
         if sw == '9000':
-            return (dec_msisdn(res), sw)
+            abstract_data = EF_MSISDN().decode_record_hex(res)
+            alpha_id = abstract_data['alpha_id']
+            ton_npi = abstract_data['ton_npi']
+            ton = ton_npi['type_of_number']
+            npi = ton_npi['numbering_plan_id']
+            dialing_nr = abstract_data['dialing_nr']
+            TypeOfNumberBits = BitStruct(Padding(5), 'type_of_number'/TypeOfNumber)
+            NumberingPlanBits = BitStruct(Padding(4), 'numbering_plan_id'/NumberingPlan)
+            dec = (alpha_id,
+                   int(TypeOfNumberBits.build({'type_of_number' :ton})[0]),
+                   int(NumberingPlanBits.build({'numbering_plan_id' :npi})[0]),
+                   dialing_nr)
+            return (dec, sw)
         else:
             return (None, sw)
 
@@ -993,11 +1009,14 @@ class SysmoUSIMSJS1(UsimCard):
         # TODO: Capability/Configuration1 Record Identifier
         # TODO: Extension1 Record Identifier
         if p.get('msisdn') is not None:
-            msisdn = enc_msisdn(p['msisdn'])
-            data = 'ff' * 20 + msisdn
-
+            abstract_data = {"alpha_id": "", "len_of_bcd": len(p['msisdn']),
+                             "ton_npi": {"ext": True, "type_of_number": "network_specific",
+                                         "numbering_plan_id": "isdn_e164"},
+                             "dialing_nr": p['msisdn']}
+            msisdn = EF_MSISDN()
+            content = msisdn.encode_record_hex(abstract_data, 1)
             r = self._scc.select_path(['3f00', '7f10'])
-            data, sw = self._scc.update_record('6F40', 1, data, force_len=True)
+            data, sw = self._scc.update_record('6F40', 1, content, force_len=True)
 
 
 class FairwavesSIM(UsimCard):
@@ -1400,9 +1419,12 @@ class SysmoISIMSJA2(UsimCard, IsimCard):
         # TODO: Capability/Configuration1 Record Identifier
         # TODO: Extension1 Record Identifier
         if p.get('msisdn') is not None:
-            msisdn = enc_msisdn(p['msisdn'])
-            content = 'ff' * 20 + msisdn
-
+            abstract_data = {"alpha_id": "", "len_of_bcd": len(p['msisdn']),
+                             "ton_npi": {"ext": True, "type_of_number": "network_specific",
+                                         "numbering_plan_id": "isdn_e164"},
+                             "dialing_nr": p['msisdn']}
+            msisdn = EF_MSISDN()
+            content = msisdn.encode_record_hex(abstract_data, 1)
             r = self._scc.select_path(['3f00', '7f10'])
             data, sw = self._scc.update_record(
                 '6F40', 1, content, force_len=True)
