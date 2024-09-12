@@ -157,20 +157,26 @@ class DecTestCase(unittest.TestCase):
 		self.assertEqual(msisdn_encoded, "ffffffffffffffffffffffffffff")
 		msisdn_encoded = utils.enc_msisdn("+", npi=0x01, ton=0x03)
 		self.assertEqual(msisdn_encoded, "ffffffffffffffffffffffffffff")
+		msisdn_encoded = utils.enc_msisdn("+4917279119183", npi=0x01, ton=0x01, alpha_id="Eigene Rufnummer", rec_len=34)
+		self.assertEqual(msisdn_encoded, "456967656e65205275666e756d6d6572ffffffff0891947172199181f3ffffffffff")
 
 	def testDec_msisdn(self):
 		msisdn_decoded = utils.dec_msisdn("0891946110325476f8ffffffffff")
-		self.assertEqual(msisdn_decoded, (1, 1, "+4916012345678"))
+		self.assertEqual(msisdn_decoded, (None, 1, 1, "+4916012345678"))
 		msisdn_decoded = utils.dec_msisdn("04b1214365ffffffffffffffffff")
-		self.assertEqual(msisdn_decoded, (1, 3, "123456"))
+		self.assertEqual(msisdn_decoded, (None, 1, 3, "123456"))
 		msisdn_decoded = utils.dec_msisdn("0bb121436587092143658709ffff")
-		self.assertEqual(msisdn_decoded, (1, 3, "12345678901234567890"))
+		self.assertEqual(msisdn_decoded, (None, 1, 3, "12345678901234567890"))
 		msisdn_decoded = utils.dec_msisdn("ffffffffffffffffffffffffffff")
 		self.assertEqual(msisdn_decoded, None)
 		msisdn_decoded = utils.dec_msisdn("00112233445566778899AABBCCDDEEFF001122330bb121436587092143658709ffff")
-		self.assertEqual(msisdn_decoded, (1, 3, "12345678901234567890"))
+		self.assertEqual(msisdn_decoded, ('\x00\x11"3DUfw\x88\x99ª»ÌÝî\x00\x11"3', 1, 3, "12345678901234567890"))
 		msisdn_decoded = utils.dec_msisdn("ffffffffffffffffffffffffffffffffffffffff0bb121436587092143658709ffff")
-		self.assertEqual(msisdn_decoded, (1, 3, "12345678901234567890"))
+		self.assertEqual(msisdn_decoded, (None, 1, 3, "12345678901234567890"))
+		msisdn_decoded = utils.dec_msisdn("456967656e65205275666e756d6d6572ffffffff0891947172199181f3ffffffffff")
+		self.assertEqual(msisdn_decoded, ( "Eigene Rufnummer", 1, 1, "+4917279119183" ))
+		msisdn_decoded = utils.dec_msisdn("456967656e65205275666e756d6d65720891947172199181f3ffffffffff")
+		self.assertEqual(msisdn_decoded, ( "Eigene Rufnummer", 1, 1, "+4917279119183" ))
 
 class TestLuhn(unittest.TestCase):
     def test_verify(self):

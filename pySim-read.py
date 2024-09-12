@@ -209,7 +209,11 @@ if __name__ == '__main__':
         if sw == '9000':
             # (npi, ton, msisdn) = res
             if res is not None:
-                print("MSISDN (NPI=%d ToN=%d): %s" % res)
+                alpha_id, npi, ton, dialing_nr = res
+                if alpha_id is None:
+                    print("MSISDN (NPI=%d ToN=%d): %s" % (npi, ton, dialing_nr))
+                else:
+                    print("MSISDN (Alpha-Identifier=\"%s\" NPI=%d ToN=%d): %s" % (alpha_id, npi, ton, dialing_nr))
             else:
                 print("MSISDN: Not available")
         else:
