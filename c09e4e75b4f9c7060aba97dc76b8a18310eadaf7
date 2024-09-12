@@ -16,6 +16,24 @@
       "message": "I think this is incompatible with earlier versions of pySim, right?  So if somebody has existing scripts to update the MSISDN, it would not work with the new format.  I know we did that quite a bit in the early development of pySim-shell days, but today I would say we have many more users and existing manuals / documentations / scripts / ... \n\nAt the same time we don\u0027t want to prevent improvements.\n\nThe best is probably to start some kind of changelog where we document incompatible changes.\n\nAlternatively, at least in this case, we could add some kind of compatibility wrapper.  if the caller provides a dict with \u0027msisdn\u0027 as key, we know it\u0027s the old format and we could convert that to the new json format before calling the encoder?",
       "revId": "c09e4e75b4f9c7060aba97dc76b8a18310eadaf7",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3960179e_336bb8c5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-12T15:21:42Z",
+      "side": 1,
+      "message": "We can try that, but before we must resolve some issues with construct. (see ticket) I will keep this suggestion in mind.",
+      "parentUuid": "565a66a2_5f62da64",
+      "revId": "c09e4e75b4f9c7060aba97dc76b8a18310eadaf7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
