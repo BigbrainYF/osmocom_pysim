@@ -209,7 +209,7 @@ if __name__ == '__main__':
         if sw == '9000':
             # (npi, ton, msisdn) = res
             if res is not None:
-                print("MSISDN (NPI=%d ToN=%d): %s" % res)
+                print("MSISDN (Alpha-Identifier=\"%s\" NPI=%d ToN=%d): %s" % res)
             else:
                 print("MSISDN: Not available")
         else:
