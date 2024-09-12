@@ -355,8 +355,11 @@ def dec_msisdn(ef_msisdn: Hexstr) -> Optional[Tuple[int, int, Optional[str]]]:
     if len(ef_msisdn) < 14:
         raise ValueError("EF.MSISDN is too short")
 
-    # Skip optional Alpha Identifier
+    # Decode and skip optional Alpha Identifier
     xlen = len(ef_msisdn) - 14
+    alpha_id = h2s(b2h(ef_msisdn[0:xlen]))
+    if alpha_id == "":
+        alpha_id = None
     msisdn_lhv = ef_msisdn[xlen:]
 
     # Parse the length (in bytes) of the BCD encoded number
@@ -382,23 +385,28 @@ def dec_msisdn(ef_msisdn: Hexstr) -> Optional[Tuple[int, int, Optional[str]]]:
     if ton == 0x01:
         msisdn = '+' + msisdn
 
-    return (npi, ton, msisdn)
+    return (alpha_id, npi, ton, msisdn)
 
 
-def enc_msisdn(msisdn: str, npi: int = 0x01, ton: int = 0x03) -> Hexstr:
+def enc_msisdn(msisdn: str, npi: int = 0x01, ton: int = 0x03, alpha_id: str = None, rec_len: int = 14) -> Hexstr:
     """
     Encode MSISDN as LHV so it can be stored to EF.MSISDN.
-    See 3GPP TS 31.102, section 4.2.26 and 4.4.2.3. (The result
-    will not contain the optional Alpha Identifier at the beginning.)
+    See 3GPP TS 31.102, section 4.2.26 and 4.4.2.3.
 
     Default NPI / ToN values:
       - NPI: ISDN / telephony numbering plan (E.164 / E.163),
       - ToN: network specific or international number (if starts with '+').
+      - alpha_id: human readable string that serves a label for the MSISDN
+      - rec_len: overall record length of the encoded result (>= 14)
     """
 
-    # If no MSISDN is supplied then encode the file contents as all "ff"
+    # The resulting record length must have a length of at least 14 bytes.
+    if rec_len < 14:
+        raise ValueError("record length must be at least 14 bytess")
+
+    # If no MSISDN is supplied then encode the record contents as all "ff"
     if msisdn in ["", "+"]:
-        return "ff" * 14
+        return "ff" * rec_len
 
     # Leading '+' indicates International Number
     if msisdn[0] == '+':
@@ -418,7 +426,18 @@ def enc_msisdn(msisdn: str, npi: int = 0x01, ton: int = 0x03) -> Hexstr:
     npi_ton = (npi & 0x0f) | ((ton & 0x07) << 4) | 0x80
     bcd = rpad(swap_nibbles(msisdn), 10 * 2)  # pad to 10 octets
 
-    return ('%02x' % bcd_len) + ('%02x' % npi_ton) + bcd + ("ff" * 2)
+    # Encode Alpha identifier
+    if alpha_id is not None:
+        alpha_id_enc = s2h(alpha_id)
+        alpha_id_padding_len = rec_len - 14 - len(alpha_id)
+    else:
+        alpha_id_enc = ""
+        alpha_id_padding_len = rec_len - 14
+    if alpha_id_padding_len < 0:
+        raise ValueError("alpha_id too long, increase rec_len")
+    alpha_id_padding = "ff" * alpha_id_padding_len
+
+    return alpha_id_enc + alpha_id_padding + ('%02x' % bcd_len) + ('%02x' % npi_ton) + bcd + ("ff" * 2)
 
 
 def sanitize_pin_adm(pin_adm, pin_adm_hex=None) -> Hexstr:
