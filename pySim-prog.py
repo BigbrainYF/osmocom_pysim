@@ -622,6 +622,7 @@ def read_params_csv(opts, imsi=None, iccid=None):
 
 
 def write_params_hlr(opts, params):
+    # FIXME: The format of the osmo-hlr database has evolved, so that the code below will no longer work.
     # SQLite3 OpenBSC HLR
     if opts.write_hlr:
         import sqlite3
