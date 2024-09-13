@@ -219,13 +219,21 @@ def parse_options():
             parser.error(
                 "Can't give ICCID/IMSI for batch mode, need to use automatic parameters ! see --num and --secret for more information")
 
+    if options.secret is None:
+        options.secret = ''.join(random.choices(string.ascii_letters + string.digits, k=32))
+    if options.num is None:
+        options.num = random.randrange(1000000)
+
     return options
 
 
-def _digits(secret, usage, len, num):
+def _digits(secret, usage, len, num, hex = False):
     seed = secret + usage + '%d' % num
     s = hashlib.sha1(seed.encode())
-    d = ''.join(['%02d' % x for x in s.digest()])
+    if hex:
+        d = ''.join(['%02x' % x for x in s.digest()])
+    else:
+        d = ''.join(['%02d' % x for x in s.digest()])
     return d[0:len]
 
 
@@ -431,7 +439,7 @@ def gen_parameters(opts):
         if not re.match('^[0-9a-fA-F]{32}$', ki):
             raise ValueError('Ki needs to be 128 bits, in hex format')
     else:
-        ki = ''.join(['%02x' % random.randrange(0, 256) for i in range(16)])
+        ki = _digits(opts.secret, 'ki', 32, opts.num, hex = True)
 
     # OPC (random)
     if opts.opc is not None:
@@ -442,7 +450,7 @@ def gen_parameters(opts):
     elif opts.op is not None:
         opc = derive_milenage_opc(ki, opts.op)
     else:
-        opc = ''.join(['%02x' % random.randrange(0, 256) for i in range(16)])
+        opc = _digits(opts.secret, 'opc', 32, opts.num, hex = True)
 
     pin_adm = sanitize_pin_adm(opts.pin_adm, opts.pin_adm_hex)
 
