@@ -34,6 +34,24 @@
       "parentUuid": "656d0fc1_f3dffc89",
       "revId": "25ca2b2b484bcfbd9d81cd965771d65475b7d802",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b09bbe0_5ac589cb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-16T16:39:33Z",
+      "side": 1,
+      "message": "If we wanted to *properly* solve the problem, we should use an established and well-cryptanalyzed KDF (key derivation function) for deriving keys from a master key/seed.  However, given that pySim-prog is legacy I really don\u0027t want us to spend more time on it.  We should rather be working on a replacement for batch-programming based on pySim-shell and get rid of pySim-{read,prog}.\n\nSince nobody has reported a problem with how the K/OPc are generated so far, I would just keep it as-is (without your patch).  If anyone feels different, let us know here.",
+      "parentUuid": "7afc3810_5486b813",
+      "revId": "25ca2b2b484bcfbd9d81cd965771d65475b7d802",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
