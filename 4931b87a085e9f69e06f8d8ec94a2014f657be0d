@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "95d453dc_2b1263cb",
+        "filename": "pySim/euicc.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 580,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-16T11:26:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3c597a2e_3663e855",
+      "range": {
+        "startLine": 580,
+        "startChar": 46,
+        "endLine": 580,
+        "endChar": 55
+      },
+      "revId": "4931b87a085e9f69e06f8d8ec94a2014f657be0d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8f9cd7f0_b497fca6",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-09-16T08:14:10Z",
       "side": 1,
       "message": "(just some ideas below, not blocking)\n\nMaybe use `@classmethod` instead, so that you can do:\n\n```\n@classmethod\ndef match_with_card(cls, scc: SimCardCommands) -\u003e bool:\n    return match_helper(scc, cls._match_with_card)\n```\n\nPros: no need to specify the class name and thus less risk of copy-paste errors.\n\nThis method can then go to the parent class `CardProfileUICC` to avoid duplication.\nThe `_match_with_card()` can then become an abstract static method.",
+      "range": {
+        "startLine": 586,
+        "startChar": 4,
+        "endLine": 586,
+        "endChar": 17
+      },
+      "revId": "4931b87a085e9f69e06f8d8ec94a2014f657be0d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "96a691bb_81bb2bec",
+        "filename": "pySim/euicc.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 586,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-16T11:26:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8f9cd7f0_b497fca6",
       "range": {
         "startLine": 586,
         "startChar": 4,
@@ -83,6 +131,30 @@
       "writtenOn": "2024-09-16T08:14:10Z",
       "side": 1,
       "message": "likewise, change to `-\u003e None`?",
+      "range": {
+        "startLine": 616,
+        "startChar": 46,
+        "endLine": 616,
+        "endChar": 55
+      },
+      "revId": "4931b87a085e9f69e06f8d8ec94a2014f657be0d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a5f28ee5_176bbe11",
+        "filename": "pySim/euicc.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 616,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-16T11:26:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "01f92e4c_a4b824e1",
       "range": {
         "startLine": 616,
         "startChar": 46,
