@@ -118,6 +118,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f7a8ba9_d3c55612",
+        "filename": "pySim/euicc.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 598,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-16T11:27:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fff61958_19c6526e",
+      "range": {
+        "startLine": 598,
+        "startChar": 46,
+        "endLine": 598,
+        "endChar": 55
+      },
+      "revId": "4931b87a085e9f69e06f8d8ec94a2014f657be0d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "01f92e4c_a4b824e1",
