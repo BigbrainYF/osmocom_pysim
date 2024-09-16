@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "690b09de_c821043e",
+        "filename": "docs/legacy.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-16T11:55:25Z",
+      "side": 1,
+      "message": "Let\u0027s keep this one open until we made a decision.",
+      "parentUuid": "38cd3a96_1a4f3de6",
+      "range": {
+        "startLine": 46,
+        "startChar": 4,
+        "endLine": 46,
+        "endChar": 11
+      },
+      "revId": "059432313108f34eb2f73f69940d15fc5aaeea6a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "12cbdc88_71e22aab",
         "filename": "docs/legacy.rst",
         "patchSetId": 1
@@ -37,6 +61,30 @@
       "writtenOn": "2024-09-16T10:54:35Z",
       "side": 1,
       "message": "I guess those should be alphabetically sorted?",
+      "range": {
+        "startLine": 62,
+        "startChar": 1,
+        "endLine": 74,
+        "endChar": 12
+      },
+      "revId": "059432313108f34eb2f73f69940d15fc5aaeea6a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c40e4be_2e7f0c14",
+        "filename": "docs/legacy.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-16T11:55:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "12cbdc88_71e22aab",
       "range": {
         "startLine": 62,
         "startChar": 1,
@@ -60,6 +108,30 @@
       "writtenOn": "2024-09-16T10:54:35Z",
       "side": 1,
       "message": "extra comma should probably be removed",
+      "range": {
+        "startLine": 110,
+        "startChar": 4,
+        "endLine": 110,
+        "endChar": 5
+      },
+      "revId": "059432313108f34eb2f73f69940d15fc5aaeea6a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4682013_0dc218cf",
+        "filename": "docs/legacy.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-16T11:55:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "df312d9f_53caae9c",
       "range": {
         "startLine": 110,
         "startChar": 4,
