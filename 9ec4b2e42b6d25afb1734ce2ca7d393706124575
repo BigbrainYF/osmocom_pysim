@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0e470390_c274d340",
+        "filename": "docs/osmo-smdpp.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1000074
+      },
+      "writtenOn": "2024-09-16T09:45:40Z",
+      "side": 1,
+      "message": "are stored",
+      "revId": "9ec4b2e42b6d25afb1734ce2ca7d393706124575",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
