@@ -16,6 +16,24 @@
       "message": "the question is whether this wasn\u0027t intended as a security mechansim (keys should always be random)?",
       "revId": "25ca2b2b484bcfbd9d81cd965771d65475b7d802",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7afc3810_5486b813",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-16T11:55:25Z",
+      "side": 1,
+      "message": "When we use the the _digits function, then we have the advantage that we can identify the entire dataset via the num parameter. Otherweise the dataset basically lacks the key material. Each programming cycle will generate new keys.\n\nHowever, I also see that there may be security concerns. I can not say how easy it is to restore the secret random seed from let\u0027s say a few IMSIs, which were also generated with the same seed.",
+      "parentUuid": "656d0fc1_f3dffc89",
+      "revId": "25ca2b2b484bcfbd9d81cd965771d65475b7d802",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
