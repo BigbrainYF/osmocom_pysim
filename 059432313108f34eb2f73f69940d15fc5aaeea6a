@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "38cd3a96_1a4f3de6",
+        "filename": "docs/legacy.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-16T10:54:35Z",
+      "side": 1,
+      "message": "depends on whether we merge the patch you just added to derive those from the \u0027secret\u0027...",
+      "range": {
+        "startLine": 46,
+        "startChar": 4,
+        "endLine": 46,
+        "endChar": 11
+      },
+      "revId": "059432313108f34eb2f73f69940d15fc5aaeea6a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12cbdc88_71e22aab",
+        "filename": "docs/legacy.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-16T10:54:35Z",
+      "side": 1,
+      "message": "I guess those should be alphabetically sorted?",
+      "range": {
+        "startLine": 62,
+        "startChar": 1,
+        "endLine": 74,
+        "endChar": 12
+      },
+      "revId": "059432313108f34eb2f73f69940d15fc5aaeea6a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df312d9f_53caae9c",
+        "filename": "docs/legacy.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-16T10:54:35Z",
+      "side": 1,
+      "message": "extra comma should probably be removed",
+      "range": {
+        "startLine": 110,
+        "startChar": 4,
+        "endLine": 110,
+        "endChar": 5
+      },
+      "revId": "059432313108f34eb2f73f69940d15fc5aaeea6a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
