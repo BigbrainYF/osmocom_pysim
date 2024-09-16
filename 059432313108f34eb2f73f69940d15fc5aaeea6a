@@ -1,0 +1,24 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-18561",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/18561/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "fea01649_fddd3bb4",
+        "filename": "docs/legacy.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-09-16T10:27:05Z",
+      "side": 1,
+      "message": "\u0027relevent\u0027 may be misspelled - perhaps \u0027relevant\u0027?",
+      "revId": "059432313108f34eb2f73f69940d15fc5aaeea6a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
