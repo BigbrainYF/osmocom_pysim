@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "656d0fc1_f3dffc89",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-16T10:51:43Z",
+      "side": 1,
+      "message": "the question is whether this wasn\u0027t intended as a security mechansim (keys should always be random)?",
+      "revId": "25ca2b2b484bcfbd9d81cd965771d65475b7d802",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
