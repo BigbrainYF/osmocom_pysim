@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f7b7ab37_3e307c9c",
+        "filename": "pySim/euicc.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 572,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-09-16T14:13:51Z",
+      "side": 1,
+      "message": "unused variable?",
+      "range": {
+        "startLine": 572,
+        "startChar": 8,
+        "endLine": 572,
+        "endChar": 12
+      },
+      "revId": "95f51c937e120bc33d749648f0ef57380faf45b3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}

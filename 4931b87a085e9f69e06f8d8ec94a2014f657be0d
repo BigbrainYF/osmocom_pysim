@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2597b3bc_99856f7b",
+        "filename": "pySim/euicc.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 580,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-09-16T14:13:51Z",
+      "side": 1,
+      "message": "Not addressed.",
+      "parentUuid": "95d453dc_2b1263cb",
+      "range": {
+        "startLine": 580,
+        "startChar": 46,
+        "endLine": 580,
+        "endChar": 55
+      },
+      "revId": "4931b87a085e9f69e06f8d8ec94a2014f657be0d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8f9cd7f0_b497fca6",
         "filename": "pySim/euicc.py",
         "patchSetId": 6
@@ -144,6 +168,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "30fed825_86a4e874",
+        "filename": "pySim/euicc.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 598,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-09-16T14:13:51Z",
+      "side": 1,
+      "message": "Not addressed.",
+      "parentUuid": "3f7a8ba9_d3c55612",
+      "range": {
+        "startLine": 598,
+        "startChar": 46,
+        "endLine": 598,
+        "endChar": 55
+      },
+      "revId": "4931b87a085e9f69e06f8d8ec94a2014f657be0d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "01f92e4c_a4b824e1",
         "filename": "pySim/euicc.py",
         "patchSetId": 6
@@ -179,6 +227,30 @@
       "side": 1,
       "message": "Done",
       "parentUuid": "01f92e4c_a4b824e1",
+      "range": {
+        "startLine": 616,
+        "startChar": 46,
+        "endLine": 616,
+        "endChar": 55
+      },
+      "revId": "4931b87a085e9f69e06f8d8ec94a2014f657be0d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44cbb78e_d61f0499",
+        "filename": "pySim/euicc.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 616,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-09-16T14:13:51Z",
+      "side": 1,
+      "message": "Not addressed.",
+      "parentUuid": "a5f28ee5_176bbe11",
       "range": {
         "startLine": 616,
         "startChar": 46,
