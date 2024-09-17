@@ -1,0 +1,84 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "de34e383_98a0ce51",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-17T18:25:04Z",
+      "side": 1,
+      "message": "unrelated cosmetic change. Not critical, but in case you are doing another version of this patch anyway, this should be removed.",
+      "range": {
+        "startLine": 182,
+        "startChar": 57,
+        "endLine": 182,
+        "endChar": 58
+      },
+      "revId": "a7c43566eb192081ecb15c229ec2ad1587ce0adf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "336e860e_8ae0f3e4",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 747,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-17T18:25:04Z",
+      "side": 1,
+      "message": "this could deserve some documentation (doc-string or comment).  For somebody not super familiar with every bit of the code (I guess everyone ecxcept me and now you) the functionality will not be obvious.  You could also do it like this\n\n```\nif total_len is not None: # caller has provided the on-card size\n...\nelif self.size[1] is not None: # use the recommended size\n...\nelif self.size[0] is not None: # use the minimum size\n```\n\nbtw: I\u0027m not entirely sure if self.size could be None, at whcih point self.size[1] or [0] would cause an exception.",
+      "revId": "a7c43566eb192081ecb15c229ec2ad1587ce0adf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "839cddea_3246df69",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1043,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-17T18:25:04Z",
+      "side": 1,
+      "message": "why do we have double-underscores here but single-underscore for _get_size() above?  Also: please add comments/documentation like for _get_size, as I requested above.",
+      "range": {
+        "startLine": 1043,
+        "startChar": 8,
+        "endLine": 1043,
+        "endChar": 21
+      },
+      "revId": "a7c43566eb192081ecb15c229ec2ad1587ce0adf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4c2b572_564fe968",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1266,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-17T18:25:04Z",
+      "side": 1,
+      "message": "Did you test that? I think a _get_rec_len() would actually be required here.  Calling _get_size() of the parent class (TransparentEF) will return the total file size, ad not the size of an individual record.\n\nThe TransRecEf.encode_record_{hex,bin} should only include a single record.  The TransRecEF._encode_bin() below then iterates over all records.",
+      "revId": "a7c43566eb192081ecb15c229ec2ad1587ce0adf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
