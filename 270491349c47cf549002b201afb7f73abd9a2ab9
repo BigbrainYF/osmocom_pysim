@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f7c0e21_a5ac505e",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 783,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-17T17:59:42Z",
+      "side": 1,
+      "message": "one might also add the total/max file size of a BerTlvEF here. (can be a separate patch in the future).",
+      "revId": "270491349c47cf549002b201afb7f73abd9a2ab9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
