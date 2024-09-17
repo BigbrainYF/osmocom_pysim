@@ -22,6 +22,30 @@
       },
       "revId": "a072b1f005f7044bf0194545378e51988218e220",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aab5c7fd_92eb1560",
+        "filename": "pySim-prog.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-17T08:40:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4ce2bf45_e22319bf",
+      "range": {
+        "startLine": 627,
+        "startChar": 24,
+        "endLine": 627,
+        "endChar": 30
+      },
+      "revId": "a072b1f005f7044bf0194545378e51988218e220",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
