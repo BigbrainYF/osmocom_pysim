@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "650b4c9f_e9415ab5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-18T17:37:09Z",
+      "side": 1,
+      "message": "I wouldn\u0027t have bothered, sorry. Why invest time in changing pySim.legacy.* at all, unless there\u0027s a clear bug that needs fixing?  Likewiese, the same applies to pySim-{read,prog}.  Those tools are designated legacy for a reason.  Any change will just invest time in something that is scheduled for removal - and at the same time it risks breaking something in a suble way.\n\nSo the question to me is: Is this fixing a bug?  If yes, then let\u0027s merge it.  If not, then my suggestion would be to move {enc,dec}_msisdn from pySim.utils to pySim.legacy.utils which means it will be removed when we remove all of the legacy.",
+      "revId": "20656330e102a85f708618436253ce478979da21",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
