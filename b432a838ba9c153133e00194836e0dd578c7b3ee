@@ -16,6 +16,24 @@
       "message": "do we really want to continue to use those functions if we have proper construct encoder/decoder in place, which handle all scenarios?  I\u0027d rathe say as soon as we\u0027ve converted all users, we shoul remove {enc,dec}_msisdn?",
       "revId": "b432a838ba9c153133e00194836e0dd578c7b3ee",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c3c2c8e2_7cabd159",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-18T14:59:16Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "3d450717_381a02b9",
+      "revId": "b432a838ba9c153133e00194836e0dd578c7b3ee",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
