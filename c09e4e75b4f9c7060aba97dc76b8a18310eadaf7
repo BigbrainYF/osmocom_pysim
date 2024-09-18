@@ -34,6 +34,24 @@
       "parentUuid": "565a66a2_5f62da64",
       "revId": "c09e4e75b4f9c7060aba97dc76b8a18310eadaf7",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a510026f_b91dfba4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-18T10:12:35Z",
+      "side": 1,
+      "message": "I wonder how the compatibility layer should be implemented. What I could think of is a function that we define a method inside the file object definition (similar to the _encode_record_hex() function). This method would recognize if there is an old format pass and transform it.\n\nThe encode_record_hex in filesystem.py would then check if the method exists and call it to transform the abstract_data to the recent format. Then things would continue normally.",
+      "parentUuid": "3960179e_336bb8c5",
+      "revId": "c09e4e75b4f9c7060aba97dc76b8a18310eadaf7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
