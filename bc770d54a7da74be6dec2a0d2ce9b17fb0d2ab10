@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "78a510af_4f403d82",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-18T12:52:14Z",
+      "side": 1,
+      "message": "Interesting: The construct version on the tester was 2.10.68, on my workstation where the pySim-trace test is passing it was 2.10.70. Presumably this older version has problems to evaluate the COptional correctly and was letting 0xFF bytes into the GSM0338 decoder.\n\nAlso the file contents in the trace look wild:\nff0791942143658709ffffffffffffffffffffffffffffffffffffffffffffffffff\n\nIn any case, the decoding works now!",
+      "revId": "bc770d54a7da74be6dec2a0d2ce9b17fb0d2ab10",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
