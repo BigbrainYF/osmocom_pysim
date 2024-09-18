@@ -132,6 +132,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "11de1800_b42b75ff",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1043,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-18T17:31:40Z",
+      "side": 1,
+      "message": "I\u0027m not following your argument here.  In general, I think double-underscores in python are (should be?) reserved for python internal stuff like __str__ __init__, etc.\n\nAs we do not have a _get_rec_len with one underscore, why should we add one with two?",
+      "parentUuid": "dc4c591c_8901a3cc",
+      "range": {
+        "startLine": 1043,
+        "startChar": 8,
+        "endLine": 1043,
+        "endChar": 21
+      },
+      "revId": "a7c43566eb192081ecb15c229ec2ad1587ce0adf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c4c2b572_564fe968",
         "filename": "pySim/filesystem.py",
         "patchSetId": 1
@@ -161,6 +185,24 @@
       "side": 1,
       "message": "I see, we can not use _get_size here. As far as I understand now I would have to use the rec_len as an alternative value.\n\nI wonder how to test this. As it seems TransRecEF registers the command set from TransparentEF, so I only get the normal update_binary commands.",
       "parentUuid": "c4c2b572_564fe968",
+      "revId": "a7c43566eb192081ecb15c229ec2ad1587ce0adf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4de91a69_da1076d8",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1266,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-18T17:31:40Z",
+      "side": 1,
+      "message": "TransRecEF registeres the cdm2 command-set form TransparentEF, yes.  It will call lchan.update_binary_dec() which in turn will call TransparentEF.encode_hex() which will call self._encode_bin() which is TransRecEF._encode_bin() which iterates over self.encode_record_bin() for all the given records in the input data.\n\nSo I don\u0027t understand the question about \"how to test\". Any update on a TransRecEF should exercise the above-mentioned methods, as long as the speicifc TransRecEF derived class only provides a _construct and does not override the _encode_{hex,bin} inherited from TransRecordEF.",
+      "parentUuid": "e04af2b8_86fc99d6",
       "revId": "a7c43566eb192081ecb15c229ec2ad1587ce0adf",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
