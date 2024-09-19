@@ -52,6 +52,24 @@
       "parentUuid": "3960179e_336bb8c5",
       "revId": "c09e4e75b4f9c7060aba97dc76b8a18310eadaf7",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2a5873f6_1f271700",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-19T12:46:32Z",
+      "side": 1,
+      "message": "the mechanism you describe already exists: You keep the he _{en,de}code_record_hex methods, and in the function you check if you need to transform the data.  If yes, transform it.  And then call the parse_build construct from that method.  The object would not have a _construct attribute then.",
+      "parentUuid": "a510026f_b91dfba4",
+      "revId": "c09e4e75b4f9c7060aba97dc76b8a18310eadaf7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
