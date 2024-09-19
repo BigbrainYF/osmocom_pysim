@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb0a4300_36e58f66",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1346,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-19T12:43:06Z",
+      "side": 1,
+      "message": "you are not passing the total_len as argument to the self.{encode,decode}_record_bin here.  This means the actual file size will not be used, and we will always call self.__get_rec_len(None)\n\nIn order to have the total_len available, the calls to _{encode,decode}_bin must be extended with an additional argument, just like the build_construct gets passed the context.  (note: there are likely other derived classes that have their own _{en,de}code_bin methods, as they don\u0027t use _construct.  So you need to change all \u0027def _{en,de}code_bin\u0027 and \u0027def _{en,de}code_hex\u0027 methods of all derived classes to accept the extra argument.\n\nThis doesn\u0027t cause an error in the test suite, as we don\u0027t have tests where the file size is larger than the data we want to write to it. All our tests have fixed-size records and decode/encode to the exact same size, so you don\u0027t ever use this.*total_len in the _construct.\n\nSo IMHO it\u0027s just a lack of test coverage that hides the bug here.",
+      "range": {
+        "startLine": 1338,
+        "startChar": 1,
+        "endLine": 1346,
+        "endChar": 31
+      },
+      "revId": "4d68accf003642bd991a842d81959d04f31d85e9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
