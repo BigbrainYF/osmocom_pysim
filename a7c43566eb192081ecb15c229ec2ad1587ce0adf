@@ -178,6 +178,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e2ac5f02_73b350c9",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1043,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-19T12:33:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8217c92e_3554c5d8",
+      "range": {
+        "startLine": 1043,
+        "startChar": 8,
+        "endLine": 1043,
+        "endChar": 21
+      },
+      "revId": "a7c43566eb192081ecb15c229ec2ad1587ce0adf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c4c2b572_564fe968",
@@ -245,6 +269,24 @@
       "side": 1,
       "message": "I still not seeing entirely through here. I thought TransRecEF were transparent files with multiple fixed length records. But its actually the other way around? I was expected to get the record oriented command set but I get the command set for transparent files but with multiple records in the JSON struct.\n\nIn any case, I have tested it and it seems to work fine. The files get updated properly. Also the unittests seem to have coverage, so I think everything should be ok here.",
       "parentUuid": "4de91a69_da1076d8",
+      "revId": "a7c43566eb192081ecb15c229ec2ad1587ce0adf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4a36e838_555088b7",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1266,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-19T12:33:46Z",
+      "side": 1,
+      "message": "The current purpose of the TransRecEF is that our _construct only needs to specify the encoding of a single record, instead of N* a record over the entire file. The shell commands are still read_binary / update_binary as IMHO it would be too confusing to have record-oriented shell commands on a transparent file.  That could of course be done, but it\u0027s not how the current code works.",
+      "parentUuid": "ca762fc4_fa7dd7f5",
       "revId": "a7c43566eb192081ecb15c229ec2ad1587ce0adf",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
