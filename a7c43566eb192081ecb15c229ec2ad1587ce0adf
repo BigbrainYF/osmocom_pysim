@@ -156,6 +156,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8217c92e_3554c5d8",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1043,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-19T09:51:48Z",
+      "side": 1,
+      "message": "I have put the double underscore to make the method as private. Also I don\u0027t think that the double underscore is exclusively reserved for python internal stuff. At least I haven\u0027t read that anywhere yet.\n\nI found an interesting article about the underscore topic:\nhttps://medium.com/python-explainers/single-and-double-underscores-in-python-explained-63a805ef34db",
+      "parentUuid": "11de1800_b42b75ff",
+      "range": {
+        "startLine": 1043,
+        "startChar": 8,
+        "endLine": 1043,
+        "endChar": 21
+      },
+      "revId": "a7c43566eb192081ecb15c229ec2ad1587ce0adf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c4c2b572_564fe968",
         "filename": "pySim/filesystem.py",
         "patchSetId": 1
@@ -203,6 +227,24 @@
       "side": 1,
       "message": "TransRecEF registeres the cdm2 command-set form TransparentEF, yes.  It will call lchan.update_binary_dec() which in turn will call TransparentEF.encode_hex() which will call self._encode_bin() which is TransRecEF._encode_bin() which iterates over self.encode_record_bin() for all the given records in the input data.\n\nSo I don\u0027t understand the question about \"how to test\". Any update on a TransRecEF should exercise the above-mentioned methods, as long as the speicifc TransRecEF derived class only provides a _construct and does not override the _encode_{hex,bin} inherited from TransRecordEF.",
       "parentUuid": "e04af2b8_86fc99d6",
+      "revId": "a7c43566eb192081ecb15c229ec2ad1587ce0adf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca762fc4_fa7dd7f5",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1266,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-19T09:51:48Z",
+      "side": 1,
+      "message": "I still not seeing entirely through here. I thought TransRecEF were transparent files with multiple fixed length records. But its actually the other way around? I was expected to get the record oriented command set but I get the command set for transparent files but with multiple records in the JSON struct.\n\nIn any case, I have tested it and it seems to work fine. The files get updated properly. Also the unittests seem to have coverage, so I think everything should be ok here.",
+      "parentUuid": "4de91a69_da1076d8",
       "revId": "a7c43566eb192081ecb15c229ec2ad1587ce0adf",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
