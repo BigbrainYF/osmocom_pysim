@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "deb24148_11396b05",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-23T12:06:49Z",
+      "side": 1,
+      "message": "This seems to be a problem with the eUICC itself. There is not much that it reports, other than error code \"undefinedError\". I suggest that we temporarily disable that specific testcase until we have investigated what went wrong. I will try to to reproduce the problem with another eUICC of the same type/lot locally.",
+      "revId": "d96d04718e3e4937379a5f646f7c8e25c41b81f2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
