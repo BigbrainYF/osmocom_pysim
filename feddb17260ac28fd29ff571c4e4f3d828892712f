@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "21eee8d9_deda4058",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-23T11:03:05Z",
+      "side": 1,
+      "message": "I now did a test run with a stopwatch to measure this. It takes 7:31 for all 7 cards. I wonder if there is any logic that would allow us to run the sanitizer only on the first patch (the one closest to master) of a patch set.",
+      "parentUuid": "23cb64f2_85756a6d",
+      "revId": "feddb17260ac28fd29ff571c4e4f3d828892712f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "11c3fa2b_e5cc2d65",
         "filename": "tests/card_sanitizer/card_sanitizer.py",
         "patchSetId": 1
@@ -31,6 +49,30 @@
       "writtenOn": "2024-09-23T10:02:44Z",
       "side": 1,
       "message": "unused imports",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 2
+      },
+      "revId": "feddb17260ac28fd29ff571c4e4f3d828892712f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b82378c6_30570f01",
+        "filename": "tests/card_sanitizer/card_sanitizer.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-23T11:03:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "11c3fa2b_e5cc2d65",
       "range": {
         "startLine": 33,
         "startChar": 0,
@@ -54,6 +96,30 @@
       "writtenOn": "2024-09-23T09:55:07Z",
       "side": 1,
       "message": "I don\u0027t like this approach with a global file in /var/tmp.  What if for some reason there\u0027s two jobs running by accident?  what if somebody else can write to that file?\n\nIf you must use a temp file, I would suggest it to be created with mkstem(3) or mktemp(1) or some python equivalent thereof.\n\nBut wouldn\u0027t it be much simpler to introduce something like a @-e@ command line argument to pySim-shell, which could be used multiple times to specify multiple commands?  Then you could do `pySim-shell -e verify_adm -e run_script /my/path/to/full.script \u003e /dev/null`\n\nSee https://gerrit.osmocom.org/c/pysim/+/38255",
+      "range": {
+        "startLine": 3,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 2
+      },
+      "revId": "feddb17260ac28fd29ff571c4e4f3d828892712f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "418e4c78_e9bbb182",
+        "filename": "tests/card_sanitizer/restore.script",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-23T11:03:05Z",
+      "side": 1,
+      "message": "That was a good idea, it simplifies things a lot.",
+      "parentUuid": "70dea27c_d511b702",
       "range": {
         "startLine": 3,
         "startChar": 0,
