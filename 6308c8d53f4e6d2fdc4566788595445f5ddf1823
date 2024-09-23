@@ -33,6 +33,24 @@
       "message": "I gave it a quick try, for some reason I get:\n\nTypeError: \u0027NoneType\u0027 object is not iterable\n\nwhen there is no -e option used.",
       "revId": "6308c8d53f4e6d2fdc4566788595445f5ddf1823",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "80b8492b_253b1912",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1128,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-23T10:07:41Z",
+      "side": 1,
+      "message": "I think when -e is not used opts.execute_command is none, then the for refuses to iterate.",
+      "parentUuid": "d9acbe67_cd57baba",
+      "revId": "6308c8d53f4e6d2fdc4566788595445f5ddf1823",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
