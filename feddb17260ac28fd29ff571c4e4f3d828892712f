@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23cb64f2_85756a6d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-23T09:55:07Z",
+      "side": 1,
+      "message": "Do we have some information how much time the restore of all cards takes?",
+      "revId": "feddb17260ac28fd29ff571c4e4f3d828892712f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70dea27c_d511b702",
+        "filename": "tests/card_sanitizer/restore.script",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-23T09:55:07Z",
+      "side": 1,
+      "message": "I don\u0027t like this approach with a global file in /var/tmp.  What if for some reason there\u0027s two jobs running by accident?  what if somebody else can write to that file?\n\nIf you must use a temp file, I would suggest it to be created with mkstem(3) or mktemp(1) or some python equivalent thereof.\n\nBut wouldn\u0027t it be much simpler to introduce something like a @-e@ command line argument to pySim-shell, which could be used multiple times to specify multiple commands?  Then you could do `pySim-shell -e verify_adm -e run_script /my/path/to/full.script \u003e /dev/null`\n\nSee https://gerrit.osmocom.org/c/pysim/+/38255",
+      "range": {
+        "startLine": 3,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 2
+      },
+      "revId": "feddb17260ac28fd29ff571c4e4f3d828892712f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
