@@ -22,6 +22,30 @@
       },
       "revId": "4d68accf003642bd991a842d81959d04f31d85e9",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63d2106f_d68471e6",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1346,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-23T16:16:40Z",
+      "side": 1,
+      "message": "Thanks for the explaination, I think I got my head around this now.\n\nI have now revisited the code and have added a total_len parameter to the _encode_bin and _encode_hex methods. I also thing that we should also have total_len parameters on the _encode_record_hex and _encode_record_bin methods, in case someone needs the total_len parameter in one of those custom methods.\n\nAll derived classes with custom encoder methods should now accept a total_len parameters. I have put a kwargs on each method that does not use the total_len parameter. I have seen that _encode_record_bin/hex have kwargs as well, so I think that makes sense.",
+      "parentUuid": "fb0a4300_36e58f66",
+      "range": {
+        "startLine": 1338,
+        "startChar": 1,
+        "endLine": 1346,
+        "endChar": 31
+      },
+      "revId": "4d68accf003642bd991a842d81959d04f31d85e9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
