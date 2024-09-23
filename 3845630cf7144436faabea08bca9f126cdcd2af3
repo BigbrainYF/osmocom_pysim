@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d522bcd0_86c573a6",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1128,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-23T11:53:43Z",
+      "side": 1,
+      "message": "there\u0027s a more elegant solution, I\u0027ll upload another version.",
+      "range": {
+        "startLine": 1128,
+        "startChar": 0,
+        "endLine": 1128,
+        "endChar": 2
+      },
+      "revId": "3845630cf7144436faabea08bca9f126cdcd2af3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
