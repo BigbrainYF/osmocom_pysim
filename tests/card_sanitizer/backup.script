@@ -1,0 +1,3 @@
+verify_adm
+echo "creating restore script..."
+export > /var/tmp/restore.script.tmp > /dev/null

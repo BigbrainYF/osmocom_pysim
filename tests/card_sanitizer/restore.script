@@ -1,0 +1,3 @@
+verify_adm
+echo "running restore script..."
+run_script /var/tmp/restore.script.tmp > /dev/null
