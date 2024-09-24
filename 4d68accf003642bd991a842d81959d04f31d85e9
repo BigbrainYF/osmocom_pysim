@@ -46,6 +46,30 @@
       },
       "revId": "4d68accf003642bd991a842d81959d04f31d85e9",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85398d26_0eeb58bd",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1346,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-24T10:44:58Z",
+      "side": 1,
+      "message": "I am still not sure about the kwargs scheme used with the methods. I wonder if it makes sense to have this. We probably won\u0027t add new parameters all too often. Maybe it makes more sense to have explicit keyword parameters instead. Let me know what you think.",
+      "parentUuid": "63d2106f_d68471e6",
+      "range": {
+        "startLine": 1338,
+        "startChar": 1,
+        "endLine": 1346,
+        "endChar": 31
+      },
+      "revId": "4d68accf003642bd991a842d81959d04f31d85e9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
