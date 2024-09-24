@@ -33,6 +33,24 @@
       "message": "as the tests indicate it also changes the output of the tests with real cards.  I\u0027d vote to simply move the {enc,dec}_msisdn to pySim.legacy and not change anything except the import statements in legacy tools.",
       "revId": "20656330e102a85f708618436253ce478979da21",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02ac264c_6e340606",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-24T14:05:25Z",
+      "side": 1,
+      "message": "The MSISDN support in enc/dec_msisdn was a byproduct of my attempts to fix the problems we had with EF.MSISDN. I thought that we could use it somehow in the legacy code anyway. I have now moved both functions to legacy.utils.",
+      "parentUuid": "650b4c9f_e9415ab5",
+      "revId": "20656330e102a85f708618436253ce478979da21",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
