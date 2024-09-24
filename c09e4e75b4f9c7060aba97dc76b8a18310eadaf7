@@ -70,6 +70,24 @@
       "parentUuid": "a510026f_b91dfba4",
       "revId": "c09e4e75b4f9c7060aba97dc76b8a18310eadaf7",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0a5d365_641f69f6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-24T13:21:28Z",
+      "side": 1,
+      "message": "Thanks for the hint. I have done it now slightly different by overloading encode_record_hex. This is probably easier since calling build_construct directly would require access to __get_rec_len() and this is a private method for good reason.",
+      "parentUuid": "2a5873f6_1f271700",
+      "revId": "c09e4e75b4f9c7060aba97dc76b8a18310eadaf7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
