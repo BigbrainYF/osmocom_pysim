@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "784f5468_9ad6295d",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 746,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-24T14:19:09Z",
+      "side": 1,
+      "message": "so this function now actually doesn\u0027t return the size, but it  returns a dict with a single element `{\u0027total_len\u0027: xxx}`.  This is\n\na) odd API design.  I would expect suhc a method to return just the `Optional[int]`, i.e. an integer or None\nb) down below you actually use it with named arguments like return `method(..., total_len \u003d self.__get_size()`  This means you are also passing a dict and not an integer to that argument...",
+      "range": {
+        "startLine": 746,
+        "startChar": 8,
+        "endLine": 746,
+        "endChar": 18
+      },
+      "revId": "a59fe6dcf61dad15da693cbcbb1f4c3312dd5aa3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "81646b5e_437ea613",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 1343,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-24T14:19:09Z",
+      "side": 1,
+      "message": "this also doesn\u0027t really match the code above.  total_len is *not* receiving an integer value but a dict `{\u0027total_len\u0027: Optional[int]}`.",
+      "revId": "a59fe6dcf61dad15da693cbcbb1f4c3312dd5aa3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fad1ca6d_82873551",
+        "filename": "pySim/gsm_r.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-24T14:19:09Z",
+      "side": 1,
+      "message": "_encode_record_bin now just has **kwargs, while the _encode_bin has a dedicated total_len argument.  I think it should be consistent.  Either both methods take a **kwargs as new argument (and then have to use `kwargs.get(\u0027total_len\u0027, None)` to get to the actual value), OR they should both be extended with an explicity `, total_len: Optional[int] \u003d None, **kwargs`.  But let\u0027s not make them inconsistent.\n\n_encode_record_bin should have the same signature as _encode_bin, with the exception that [of course] a record number must be passed to the former and not to the latter.",
+      "revId": "a59fe6dcf61dad15da693cbcbb1f4c3312dd5aa3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
