@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c11083f_e8b068e2",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 746,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-26T09:37:13Z",
+      "side": 1,
+      "message": "Yes, that\u0027s really odd. I thought it would simplify things a bit when we were using it only with build_construct(), but now we use it in other places too. I have changed it now.",
+      "parentUuid": "784f5468_9ad6295d",
+      "range": {
+        "startLine": 746,
+        "startChar": 8,
+        "endLine": 746,
+        "endChar": 18
+      },
+      "revId": "a59fe6dcf61dad15da693cbcbb1f4c3312dd5aa3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "81646b5e_437ea613",
@@ -41,6 +65,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5cec70e2_a0facbdf",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 1343,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-26T09:37:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "81646b5e_437ea613",
+      "revId": "a59fe6dcf61dad15da693cbcbb1f4c3312dd5aa3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fad1ca6d_82873551",
@@ -54,6 +96,24 @@
       "writtenOn": "2024-09-24T14:19:09Z",
       "side": 1,
       "message": "_encode_record_bin now just has **kwargs, while the _encode_bin has a dedicated total_len argument.  I think it should be consistent.  Either both methods take a **kwargs as new argument (and then have to use `kwargs.get(\u0027total_len\u0027, None)` to get to the actual value), OR they should both be extended with an explicity `, total_len: Optional[int] \u003d None, **kwargs`.  But let\u0027s not make them inconsistent.\n\n_encode_record_bin should have the same signature as _encode_bin, with the exception that [of course] a record number must be passed to the former and not to the latter.",
+      "revId": "a59fe6dcf61dad15da693cbcbb1f4c3312dd5aa3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "92766fc6_cf8b1b28",
+        "filename": "pySim/gsm_r.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-26T09:37:13Z",
+      "side": 1,
+      "message": "I think we should use **kwargs to transfer total_len. In most cases total_len is not needed at all, so I think **kwargs is the better option here.",
+      "parentUuid": "fad1ca6d_82873551",
       "revId": "a59fe6dcf61dad15da693cbcbb1f4c3312dd5aa3",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
