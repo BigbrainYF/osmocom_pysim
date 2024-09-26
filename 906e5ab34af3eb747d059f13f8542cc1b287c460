@@ -1,0 +1,101 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "02a07e3b_39a04274",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-26T21:33:49Z",
+      "side": 1,
+      "message": "I think what we see from the several last few iterations of this patchset is that there is a lack of testing.  I argue the code of patchset 5 and 6 are broken - yet we do not detect this in unit tests.  Please add some tests that exercise those code paths.",
+      "revId": "906e5ab34af3eb747d059f13f8542cc1b287c460",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "be057514_7059e409",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 746,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-26T21:33:49Z",
+      "side": 1,
+      "message": "must be `-\u003e Optional[int]` as it also may return `None`",
+      "revId": "906e5ab34af3eb747d059f13f8542cc1b287c460",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0884379a_54f82d98",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1054,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-26T21:33:49Z",
+      "side": 1,
+      "message": "likewise: `-\u003e Optional[int]`",
+      "revId": "906e5ab34af3eb747d059f13f8542cc1b287c460",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "25bd5ecf_253bd16c",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1274,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-26T21:33:49Z",
+      "side": 1,
+      "message": "here we still don\u0027t return an Optional[int] but a dict?  I think that\u0027s inconsistent comparing the __get_size situation above with the one here for record oriented EF?",
+      "range": {
+        "startLine": 1274,
+        "startChar": 0,
+        "endLine": 1274,
+        "endChar": 2
+      },
+      "revId": "906e5ab34af3eb747d059f13f8542cc1b287c460",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1cf177e7_df86be34",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1303,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-26T21:33:49Z",
+      "side": 1,
+      "message": "and this will again break.  Your __get_rec_len() method wil return a dict and you\u0027re prefixing that with total_len, so the result is something like `{\u0027total_len\u0027: {\u0027total_len\u0027: 23}`",
+      "range": {
+        "startLine": 1303,
+        "startChar": 0,
+        "endLine": 1303,
+        "endChar": 2
+      },
+      "revId": "906e5ab34af3eb747d059f13f8542cc1b287c460",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
