@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10dc5393_c09c3c99",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-26T21:35:43Z",
+      "side": 1,
+      "message": "plese also add some test vectors for the letacy case with `{\u0027msisdn\u0027...` so we know that doesn\u0027t break.",
+      "revId": "ea8a1ecffabaf46fe4dc2fcd18a81f33b5aa8778",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
