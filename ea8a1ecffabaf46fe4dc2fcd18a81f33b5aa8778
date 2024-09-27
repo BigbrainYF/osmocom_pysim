@@ -16,6 +16,24 @@
       "message": "plese also add some test vectors for the letacy case with `{\u0027msisdn\u0027...` so we know that doesn\u0027t break.",
       "revId": "ea8a1ecffabaf46fe4dc2fcd18a81f33b5aa8778",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d70075b0_82acf8b2",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-27T14:17:39Z",
+      "side": 1,
+      "message": "I have done this now. I have taken the encoding results from current master pySim-shell, so we can be sure nothing is off.",
+      "parentUuid": "10dc5393_c09c3c99",
+      "revId": "ea8a1ecffabaf46fe4dc2fcd18a81f33b5aa8778",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
