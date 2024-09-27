@@ -18,6 +18,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "05ebc5bf_d248b050",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-27T14:17:39Z",
+      "side": 1,
+      "message": "I also think that we should have some specific unittests. I have now created a comprehensive unittest that verifies the encoding of all three file types in all its variants. The tests also verify if total_len is correctly passed. I also verified that the tests detect bugs that were overlooked in the current patchset.",
+      "parentUuid": "02a07e3b_39a04274",
+      "revId": "906e5ab34af3eb747d059f13f8542cc1b287c460",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "be057514_7059e409",
@@ -35,6 +53,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a660f0e0_3c42b118",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 746,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-27T14:17:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "be057514_7059e409",
+      "revId": "906e5ab34af3eb747d059f13f8542cc1b287c460",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0884379a_54f82d98",
@@ -48,6 +84,41 @@
       "writtenOn": "2024-09-26T21:33:49Z",
       "side": 1,
       "message": "likewise: `-\u003e Optional[int]`",
+      "revId": "906e5ab34af3eb747d059f13f8542cc1b287c460",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30d0f39a_22249f27",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1054,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-27T14:17:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0884379a_54f82d98",
+      "revId": "906e5ab34af3eb747d059f13f8542cc1b287c460",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ba0839d_88d56015",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1099,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-27T14:17:39Z",
+      "side": 1,
+      "message": "I think we have overlooked files that use _tlv. Shouldn\u0027t padd to total_len here?",
       "revId": "906e5ab34af3eb747d059f13f8542cc1b287c460",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
@@ -75,6 +146,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d53f8fa_27aaf2e0",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1274,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-27T14:17:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "25bd5ecf_253bd16c",
+      "range": {
+        "startLine": 1274,
+        "startChar": 0,
+        "endLine": 1274,
+        "endChar": 2
+      },
+      "revId": "906e5ab34af3eb747d059f13f8542cc1b287c460",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1cf177e7_df86be34",
@@ -88,6 +183,30 @@
       "writtenOn": "2024-09-26T21:33:49Z",
       "side": 1,
       "message": "and this will again break.  Your __get_rec_len() method wil return a dict and you\u0027re prefixing that with total_len, so the result is something like `{\u0027total_len\u0027: {\u0027total_len\u0027: 23}`",
+      "range": {
+        "startLine": 1303,
+        "startChar": 0,
+        "endLine": 1303,
+        "endChar": 2
+      },
+      "revId": "906e5ab34af3eb747d059f13f8542cc1b287c460",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ebf1bfe_7586fcdc",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1303,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-09-27T14:17:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1cf177e7_df86be34",
       "range": {
         "startLine": 1303,
         "startChar": 0,
