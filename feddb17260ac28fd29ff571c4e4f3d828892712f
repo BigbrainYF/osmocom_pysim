@@ -56,6 +56,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "73ab7aa5_d30aaaf4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-30T16:51:49Z",
+      "side": 1,
+      "message": "actually, even the tests could probably run in parallel for each of the cards?  There\u0027s no need to execute them sequentially.  That should give a nice speed-up.  The output should of course not be mixed, but each concurrent test run output should be redirected to a file, which could then be concatenated one after each other _after_ all of them have terminated?",
+      "parentUuid": "70512ea7_ae197d42",
+      "revId": "feddb17260ac28fd29ff571c4e4f3d828892712f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "11c3fa2b_e5cc2d65",
         "filename": "tests/card_sanitizer/card_sanitizer.py",
         "patchSetId": 1
