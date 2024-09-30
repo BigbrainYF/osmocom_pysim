@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "70512ea7_ae197d42",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-09-30T16:50:06Z",
+      "side": 1,
+      "message": "we could also start with running this \u0027sanitizer\u0027 only once every night? This way any breakage would at least auto-recover? @osmith@sysmocom.de\n\nAlso: @pmaier You could actually restore all cards in parallel, given that each reader is separate and can be accessed concurrently.",
+      "parentUuid": "21eee8d9_deda4058",
+      "revId": "feddb17260ac28fd29ff571c4e4f3d828892712f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "11c3fa2b_e5cc2d65",
         "filename": "tests/card_sanitizer/card_sanitizer.py",
         "patchSetId": 1
