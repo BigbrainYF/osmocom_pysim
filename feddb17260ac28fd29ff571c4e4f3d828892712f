@@ -74,6 +74,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "50068a40_26273cd7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-10-01T09:52:03Z",
+      "side": 1,
+      "message": "Restoring the cards in parallel should be possible. I see no problem there.\n\nFor the testsuite things are more difficult. First of all we would need to figure out how we can run python tests in parallel. Then we would need some semaphore mechanism so that only one testcase can access one card at a time.\n\nOr do you mean the classic pySim-prog tests? I think for those it should be easy.",
+      "parentUuid": "73ab7aa5_d30aaaf4",
+      "revId": "feddb17260ac28fd29ff571c4e4f3d828892712f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "11c3fa2b_e5cc2d65",
         "filename": "tests/card_sanitizer/card_sanitizer.py",
         "patchSetId": 1
