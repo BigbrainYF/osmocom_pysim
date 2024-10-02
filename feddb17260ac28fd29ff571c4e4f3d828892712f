@@ -90,6 +90,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c3081b4_31819657",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-10-02T10:02:23Z",
+      "side": 1,
+      "message": "As discussed with dexter, added a separate jenkins job that runs nightly and can be triggered manually if needed:\n* https://jenkins.osmocom.org/jenkins/job/simtester-sanitize/\n* https://gerrit.osmocom.org/c/osmo-ci/+/38318",
+      "parentUuid": "50068a40_26273cd7",
+      "revId": "feddb17260ac28fd29ff571c4e4f3d828892712f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "11c3fa2b_e5cc2d65",

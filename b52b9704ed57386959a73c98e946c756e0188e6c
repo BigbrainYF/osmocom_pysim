@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8405cc9c_089aad9c",
+        "filename": "contrib/jenkins.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-10-02T10:02:23Z",
+      "side": 1,
+      "message": "this needs to be removed, as discussed a separate jenkins job calls the script now.\n\n* https://jenkins.osmocom.org/jenkins/job/simtester-sanitize/\n* https://gerrit.osmocom.org/c/osmo-ci/+/38318",
+      "revId": "b52b9704ed57386959a73c98e946c756e0188e6c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
