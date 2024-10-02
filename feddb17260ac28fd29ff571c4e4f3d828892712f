@@ -108,6 +108,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "018a57e7_3eecfb3d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-10-02T13:14:57Z",
+      "side": 1,
+      "message": "I think we should merge this patch for now and do the multi threading patch in a followup patch. Maybe we can get good enough performance that we can afford to run the sanitizer before every test cycle.",
+      "parentUuid": "0c3081b4_31819657",
+      "revId": "feddb17260ac28fd29ff571c4e4f3d828892712f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "11c3fa2b_e5cc2d65",
