@@ -22,6 +22,30 @@
       },
       "revId": "8f289234f74045496c3752bf1bb9397302f3e912",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cff01c75_faa2b96e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-10-04T08:13:39Z",
+      "side": 1,
+      "message": "right, this commit message made sense in the first version of the patch. instead of running it in jenkins.sh, it now runs with a separate, nightly jenkins job.",
+      "parentUuid": "ba9a9eca_cc3bfbbb",
+      "range": {
+        "startLine": 14,
+        "startChar": 25,
+        "endLine": 15,
+        "endChar": 24
+      },
+      "revId": "8f289234f74045496c3752bf1bb9397302f3e912",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
