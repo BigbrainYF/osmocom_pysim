@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a893fb29_7bed4c95",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2024-10-11T14:09:10Z",
+      "side": 1,
+      "message": "This is needed, so when a patch changes requirements.txt, the new dependencies get installed during the gerrit review job. Otherwise it will use the requirements.txt from the time the docker image was built, which may e.g. have an older pyosmocom version.",
+      "revId": "7c62fc5ec402f29344092fc54bfd36d62578bb2e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
