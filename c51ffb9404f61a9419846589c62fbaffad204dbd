@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "334b7def_43a59877",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-10-24T14:38:17Z",
+      "side": 1,
+      "message": "As far as I can see at the moment, the reason why this patch fails the tests is that something broke current master, or there is some other error with the tester. I will investigate this.",
+      "revId": "c51ffb9404f61a9419846589c62fbaffad204dbd",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
