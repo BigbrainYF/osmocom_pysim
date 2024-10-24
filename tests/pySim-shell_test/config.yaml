@@ -1,5 +1,5 @@
 regenerate: False
-keepfiles: False
+keepfiles: True
 print_content: False
 cards:
  - name : "sysmoISIM-SJA5-S17"
