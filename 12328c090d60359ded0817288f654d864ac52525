@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3cea1d70_a4605f62",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-10-25T16:23:15Z",
+      "side": 1,
+      "message": "All tests pass now. The patch changes the output in some integration tests. I have added the changes of the .ok file.",
+      "revId": "12328c090d60359ded0817288f654d864ac52525",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
