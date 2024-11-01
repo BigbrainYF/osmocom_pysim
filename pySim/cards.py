@@ -168,6 +168,7 @@ class UiccCardBase(SimCardBase):
         return (None, None)
 
 def card_detect(scc: SimCardCommands) -> Optional[CardBase]:
+
     # UICC always has higher preference, as a UICC might also contain a SIM application
     uicc = UiccCardBase(scc)
     if uicc.probe():
