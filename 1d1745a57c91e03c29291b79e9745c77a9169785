@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8ad9dee3_69775d9f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-11-02T07:30:29Z",
+      "side": 1,
+      "message": "(BTW, the line length limit for `COMMIT_MSG` is 72 characters.)",
+      "revId": "1d1745a57c91e03c29291b79e9745c77a9169785",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
