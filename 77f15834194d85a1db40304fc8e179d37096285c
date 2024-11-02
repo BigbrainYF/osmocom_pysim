@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87f598ca_c9362326",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-11-02T07:38:36Z",
+      "side": 1,
+      "message": "Maybe call it \"--blank-card\" or \"--skip-card-init\"?",
+      "range": {
+        "startLine": 7,
+        "startChar": 43,
+        "endLine": 7,
+        "endChar": 47
+      },
+      "revId": "77f15834194d85a1db40304fc8e179d37096285c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e8749ef_10e0ffb2",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-11-02T07:38:36Z",
+      "side": 1,
+      "message": "ws",
+      "revId": "77f15834194d85a1db40304fc8e179d37096285c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
