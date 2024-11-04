@@ -16,6 +16,24 @@
       "message": "might make sense to add a generic javacard to the pysim-tester?",
       "revId": "167ba5d3148e4be963e416f13814fae7747703d8",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "65726dcc_7bd8b11e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-11-04T10:29:46Z",
+      "side": 1,
+      "message": "I think we should do that to make sure the T\u003d1 keeps working. In any case, we should add a test where we start with --skip-card-init (follow up patch) and then try an APDU and a reset and then we use the \"equip\" command to see if we can level up to the full featured mode.",
+      "parentUuid": "8051bdb2_4653d843",
+      "revId": "167ba5d3148e4be963e416f13814fae7747703d8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
