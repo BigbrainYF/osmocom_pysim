@@ -1,0 +1,24 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-19577",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/19577/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "8d9ee5dd_d4fc7f36",
+        "filename": "tests/pySim-shell_test/utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-11-04T09:46:02Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "e86b0d29c6f0861e770cf1b2c4d8107ba3778122",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
