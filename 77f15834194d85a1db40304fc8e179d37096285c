@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "246ec135_3cd2807c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-11-04T01:04:35Z",
+      "side": 1,
+      "message": "Yeah, I\u0027m also not happy with the --pure name. \"--skip-card-init\" sounds even better than the \"--raw\" that cam to my mind.",
+      "parentUuid": "87f598ca_c9362326",
+      "range": {
+        "startLine": 7,
+        "startChar": 43,
+        "endLine": 7,
+        "endChar": 47
+      },
+      "revId": "77f15834194d85a1db40304fc8e179d37096285c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8e8749ef_10e0ffb2",
         "filename": "pySim/cards.py",
         "patchSetId": 1
