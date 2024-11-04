@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8051bdb2_4653d843",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-11-04T01:03:37Z",
+      "side": 1,
+      "message": "might make sense to add a generic javacard to the pysim-tester?",
+      "revId": "167ba5d3148e4be963e416f13814fae7747703d8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
