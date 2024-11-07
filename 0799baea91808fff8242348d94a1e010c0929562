@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "38ab019f_c867026c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-11-07T04:39:17Z",
+      "side": 1,
+      "message": "I think this new command with its argparse needs to be added to the user manual?\n\nAlso, what about an alternative approach of always measuring the time of execution of a single command and printing it (depending on a settable variable like \"set timestamping true\") together with the results of the command?\n\nThis way we wouldn\u0027t need to maintain an explicit counter that can be set and updated/reset.  I understand there are specific use cases for it, so maybe both options make sense by themselves....\n\nA third idea would be to introduce a \"time\" command like on the shell.  So you could execute something like \"time select ADF.USIM\" and it would perform whatever command you specify as well as printing the execution time once completed.  I guess this can be difficult to implement from a command parser / tab completion point of view, but still wanted to share the idea.",
+      "revId": "0799baea91808fff8242348d94a1e010c0929562",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
