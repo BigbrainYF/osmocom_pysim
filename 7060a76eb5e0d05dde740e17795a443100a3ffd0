@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "cd123772_c21f52f0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-11-08T11:48:01Z",
+      "side": 1,
+      "message": "Add `Related: pyosmocom.git I3811b227d629bd4e051a480c9622967e31f8a376`",
+      "revId": "7060a76eb5e0d05dde740e17795a443100a3ffd0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2d542351_083c3f15",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
