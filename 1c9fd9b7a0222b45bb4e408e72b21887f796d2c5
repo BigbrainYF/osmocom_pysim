@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7d232cc8_2bd6f256",
+        "filename": "pySim/global_platform/scp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-11-12T19:02:56Z",
+      "side": 1,
+      "message": "Adding another indention level does not make functions more readable either...\n\nMaybe do an early return?\n\n```\nif not self.do_cmac:\n    return apdu\n```",
+      "range": {
+        "startLine": 279,
+        "startChar": 8,
+        "endLine": 279,
+        "endChar": 24
+      },
+      "revId": "1c9fd9b7a0222b45bb4e408e72b21887f796d2c5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f6535e88_3a633a76",
+        "filename": "pySim/global_platform/scp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 482,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-11-12T19:02:56Z",
+      "side": 1,
+      "message": "Likewise, maybe do an early return?\n\n```\nif not self.do_cmac:\n    return apdu\n```",
+      "range": {
+        "startLine": 482,
+        "startChar": 8,
+        "endLine": 482,
+        "endChar": 24
+      },
+      "revId": "1c9fd9b7a0222b45bb4e408e72b21887f796d2c5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
