@@ -41,6 +41,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2193af2f_e7b49cf0",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-11-12T15:26:14Z",
+      "side": 1,
+      "message": "Sure we can do that. Then let\u0027s have a LinkBase base class and a class LinkBaseTpdu that inherits from it. We inherit LinkBase directly in cases where the transport layer implementation works on APDU level. In cases where the transport layer implementation requires TPDUs, would inherit a class LinkBaseTpdu.",
+      "parentUuid": "00c573d0_4899aaf9",
+      "range": {
+        "startLine": 243,
+        "startChar": 0,
+        "endLine": 243,
+        "endChar": 2
+      },
+      "revId": "ecc0eec1d233a2b46e4622a6cdfa156a73dd75cc",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f1d6907c_6e8f6978",
@@ -54,6 +78,30 @@
       "writtenOn": "2024-11-07T04:31:10Z",
       "side": 1,
       "message": "I\u0027m not actually sure there is anything T\u003d1 specific here.  It is just sending an APDU.  The same would IMHO apply in case of a contactless card using T\u003d15 (ISO14443).  So naming wise, I\u0027m not sure if we should talk about T\u003d1 / T1 in situations where we\u0027re not absolutely sure that protocol is involved (e.g. by explicitly instructing PC/SC to use it).",
+      "range": {
+        "startLine": 320,
+        "startChar": 8,
+        "endLine": 320,
+        "endChar": 22
+      },
+      "revId": "ecc0eec1d233a2b46e4622a6cdfa156a73dd75cc",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f95ca15_28441478",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-11-12T15:26:14Z",
+      "side": 1,
+      "message": "Yes, this is true, there is no T\u003d1 specific stuff happening in the method. It just passes the APDUs as TPDUs transparently. we may call this method differently so that it is more generic. So should we add T15 support one day, we won\u0027t have to add a __send_apdu_T15 method which would be just a copy of __send_apdu_T1 then.",
+      "parentUuid": "f1d6907c_6e8f6978",
       "range": {
         "startLine": 320,
         "startChar": 8,
