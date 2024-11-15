@@ -18,6 +18,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad83ef0b_308b956d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-11-15T10:20:38Z",
+      "side": 1,
+      "message": "I have tested it with one of those classic serial readers that came with the magic sim cards. This works fine. (I have updated the commit message)",
+      "parentUuid": "34d7a6b0_7be1b3dc",
+      "revId": "ecc0eec1d233a2b46e4622a6cdfa156a73dd75cc",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "00c573d0_4899aaf9",
