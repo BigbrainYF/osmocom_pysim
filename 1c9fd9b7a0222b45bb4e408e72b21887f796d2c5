@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2911f128_39abb87c",
+        "filename": "pySim/global_platform/scp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-11-15T09:37:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7d232cc8_2bd6f256",
+      "range": {
+        "startLine": 279,
+        "startChar": 8,
+        "endLine": 279,
+        "endChar": 24
+      },
+      "revId": "1c9fd9b7a0222b45bb4e408e72b21887f796d2c5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f6535e88_3a633a76",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-11-12T19:02:56Z",
       "side": 1,
       "message": "Likewise, maybe do an early return?\n\n```\nif not self.do_cmac:\n    return apdu\n```",
+      "range": {
+        "startLine": 482,
+        "startChar": 8,
+        "endLine": 482,
+        "endChar": 24
+      },
+      "revId": "1c9fd9b7a0222b45bb4e408e72b21887f796d2c5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cf9c83f2_c5671f9a",
+        "filename": "pySim/global_platform/scp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 482,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-11-15T09:37:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f6535e88_3a633a76",
       "range": {
         "startLine": 482,
         "startChar": 8,
