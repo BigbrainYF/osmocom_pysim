@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c7ad083_23c79dbc",
+        "filename": "docs/sim-rest.rst",
+        "patchSetId": 3
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1000231
+      },
+      "writtenOn": "2024-11-26T11:44:21Z",
+      "side": 1,
+      "message": "Is it ok to revile keys of these sim cards here?",
+      "range": {
+        "startLine": 102,
+        "startChar": 50,
+        "endLine": 102,
+        "endChar": 55
+      },
+      "revId": "d1ddb1e3520bc56428beded8a3cdaab7b6b1bdc2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
