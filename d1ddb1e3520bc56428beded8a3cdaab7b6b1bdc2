@@ -22,6 +22,30 @@
       },
       "revId": "d1ddb1e3520bc56428beded8a3cdaab7b6b1bdc2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f495f283_96689a78",
+        "filename": "docs/sim-rest.rst",
+        "patchSetId": 3
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-11-26T20:28:43Z",
+      "side": 1,
+      "message": "valid point.  I presume I was using cards that I only used for my internal development at the time this documentation was written (years ago, just never as part of this manual).\n\nAs the change is now in gerrit, it\u0027s too late now anyway...",
+      "parentUuid": "4c7ad083_23c79dbc",
+      "range": {
+        "startLine": 102,
+        "startChar": 50,
+        "endLine": 102,
+        "endChar": 55
+      },
+      "revId": "d1ddb1e3520bc56428beded8a3cdaab7b6b1bdc2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
