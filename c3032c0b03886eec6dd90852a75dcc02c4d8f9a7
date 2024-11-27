@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1189a005_d770e466",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-11-27T07:24:13Z",
+      "side": 1,
+      "message": "are we sure all instances of \u0027reset\u0027 or \u0027detecting a new card\u0027 (equip, ...) will always go through this method? I have a gut feeling there are other instances in the code...",
+      "range": {
+        "startLine": 301,
+        "startChar": 0,
+        "endLine": 301,
+        "endChar": 2
+      },
+      "revId": "c3032c0b03886eec6dd90852a75dcc02c4d8f9a7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
