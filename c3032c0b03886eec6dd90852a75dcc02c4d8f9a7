@@ -46,6 +46,30 @@
       },
       "revId": "c3032c0b03886eec6dd90852a75dcc02c4d8f9a7",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "32ee3710_eaa75e5c",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-11-27T14:00:13Z",
+      "side": 1,
+      "message": "(My browser setup died, the last paragraph should be something entirely different)\n\nI wanted to say that I have moved the adm_verified state into the rs object. Since we normally call the reset method of this object, the state can be reset by that method much safer. Also we get a new rs object when we call init_card.",
+      "parentUuid": "431c6180_8f8e0803",
+      "range": {
+        "startLine": 301,
+        "startChar": 0,
+        "endLine": 301,
+        "endChar": 2
+      },
+      "revId": "c3032c0b03886eec6dd90852a75dcc02c4d8f9a7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
