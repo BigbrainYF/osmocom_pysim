@@ -22,6 +22,30 @@
       },
       "revId": "c3032c0b03886eec6dd90852a75dcc02c4d8f9a7",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "431c6180_8f8e0803",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-11-27T12:05:42Z",
+      "side": 1,
+      "message": "Your gut feeling is correct. There is/was indeed a problem with equip. I have fixed this now. Also I noticed that equip by itself does not reset the card, even though it resets all kinds of states in pySim-shell and even selects the MF. I have corrected this in a separate patch.\n\nSo, we do reset the adm_verifed state on reset, we reset it in the equip method, which is called from do_equip and also from the code that does the bulk script execution.",
+      "parentUuid": "1189a005_d770e466",
+      "range": {
+        "startLine": 301,
+        "startChar": 0,
+        "endLine": 301,
+        "endChar": 2
+      },
+      "revId": "c3032c0b03886eec6dd90852a75dcc02c4d8f9a7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
