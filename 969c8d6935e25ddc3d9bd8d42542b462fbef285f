@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f69e6142_5ba71542",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-12-02T22:06:34Z",
+      "side": 1,
+      "message": "I think in order to really maintain those changes and ensure interoperability for this CSIm driver, we\u0027d need some kind of physical CI setup with Modems. currently we only have pcsc readers. I don\u0027t think it would be a good use of our limited R\u0026D resources unless there were customers with support contract requiring this feature.",
+      "revId": "969c8d6935e25ddc3d9bd8d42542b462fbef285f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
