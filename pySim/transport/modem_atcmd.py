@@ -56,7 +56,8 @@ class ModemATCommandLink(LinkBaseTpdu):
         if hasattr(self, '_sl'):
             self._sl.close()
 
-    def send_at_cmd(self, cmd, timeout=0.2, patience=0.002):
+    def send_at_cmd(self, cmd, timeout=1.5, patience=0.1):
+        _timeout = timeout
         # Convert from string to bytes, if needed
         bcmd = cmd if isinstance(cmd, bytes) else cmd.encode()
         bcmd += b'\r'
@@ -76,6 +77,7 @@ class ModemATCommandLink(LinkBaseTpdu):
         its = 1
         t_start = time.time()
         while True:
+            time.sleep(patience)
             rsp = rsp + self._sl.read(self._sl.in_waiting)
             lines = rsp.split(b'\r\n')
             if len(lines) >= 2:
@@ -86,13 +88,14 @@ class ModemATCommandLink(LinkBaseTpdu):
                 if res == b'ERROR' or res.startswith(b'+CME ERROR:'):
                     log.error('Command failed with result: %s', res)
                     break
-                if lines[-1].startswith(b'+CSIM:'): # Sequans Monarch GM02S Long APDU response is OK and then all multiple +CSIM
-                    t_start = time.time() # Reset the timer on each additional +CSIM received
+                if res.startswith(b'+CSIM:'): # Sequans Monarch GM02S Long APDU response is OK and then followed by multiple +CSIM
+                    if not res.startswith(b'+CSIM: 516'): # If max length, then high probability of one more incoming +CSIM
+                        break
+                    _timeout = timeout * (len(lines)-2)
 
-            if time.time() - t_start >= timeout:
-                log.info('Command finished with timeout >= %ss', timeout)
+            if time.time() - t_start >= _timeout:
+                log.info('Command finished with timeout >= %ss', _timeout)
                 break
-            time.sleep(patience)
             its += 1
         log.debug('Command took %0.6fs (%d cycles a %fs)', time.time() - t_start, its, patience)
 
@@ -104,6 +107,9 @@ class ModemATCommandLink(LinkBaseTpdu):
 
         log.debug('Got response from modem: %s', rsp)
         return rsp
+
+    def get_atr(self) -> Hexstr:
+        return Hexstr('')
 
     def _check_echo(self):
         """Verify the correct response to 'AT' command
@@ -128,6 +134,13 @@ class ModemATCommandLink(LinkBaseTpdu):
         raise ReaderError('Interface \'%s\' does not respond to \'AT\' command' % self._device)
 
     def _reset_card(self):
+        # Rebooting the modem to force card reset
+        cfun = self.send_at_cmd('AT+CFUN?') # Reading current operation mode
+        if cfun[-1] != b'OK':
+            raise ReaderError('Failed to read modem operation mode')
+        if cfun[0].startswith(b'+CFUN:'):
+            self.send_at_cmd(f'AT+CFUN={cfun[0][-1]-0x30},1',timeout=3.5,patience=1)
+
         # Reset the modem, just to be sure
         if self.send_at_cmd('ATZ') != [b'OK']:
             raise ReaderError('Failed to reset the modem')

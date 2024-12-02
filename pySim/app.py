@@ -17,6 +17,7 @@
 from typing import Tuple
 
 from pySim.transport import LinkBase
+from pySim.transport.modem_atcmd import ModemATCommandLink
 from pySim.commands import SimCardCommands
 from pySim.filesystem import CardModel, CardApplication
 from pySim.cards import card_detect, SimCardBase, UiccCardBase, CardBase
@@ -63,12 +64,19 @@ def init_card(sl: LinkBase, skip_card_init: bool = False) -> Tuple[RuntimeState,
     if skip_card_init:
         return None, CardBase(scc)
 
-    generic_card = False
+    # Avoid using channel 0 with a Modem to avoid context conflicts.
+    if isinstance(sl,ModemATCommandLink) and scc.lchan_nr == 0:
+        scc.cla_byte = '00'
+        (chan,sw) = scc.manage_channel('open')
+        scc.lchan_nr = int(chan)
+
     card = card_detect(scc)
     if card is None:
         print("Warning: Could not detect card type - assuming a generic card type...")
         card = SimCardBase(scc)
         generic_card = True
+    else:
+        generic_card = False
 
     profile = CardProfile.pick(scc)
     if profile is None:
