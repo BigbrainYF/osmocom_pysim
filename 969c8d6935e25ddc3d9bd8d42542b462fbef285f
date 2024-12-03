@@ -16,6 +16,115 @@
       "message": "I think in order to really maintain those changes and ensure interoperability for this CSIm driver, we\u0027d need some kind of physical CI setup with Modems. currently we only have pcsc readers. I don\u0027t think it would be a good use of our limited R\u0026D resources unless there were customers with support contract requiring this feature.",
       "revId": "969c8d6935e25ddc3d9bd8d42542b462fbef285f",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dec48992_b24d473e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-12-03T11:59:26Z",
+      "side": 1,
+      "message": "This patch should be split into smaller ones, ideally with some description and motivation in their COMMIT_MSGs.",
+      "revId": "969c8d6935e25ddc3d9bd8d42542b462fbef285f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf65b68a_87491944",
+        "filename": "pySim/cards.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-12-03T11:59:26Z",
+      "side": 1,
+      "message": "This change looks suspicious. The type hint for this function is `Optional[Hexstr]`, indicating that it returns either a `Hexstr` or `None`. Now you\u0027re changing it to return a `list` instead of `None`. Why? What\u0027s the goal?",
+      "range": {
+        "startLine": 43,
+        "startChar": 8,
+        "endLine": 43,
+        "endChar": 35
+      },
+      "revId": "969c8d6935e25ddc3d9bd8d42542b462fbef285f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "afe707b3_cd79d3ee",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-12-03T11:59:26Z",
+      "side": 1,
+      "message": "This should be proposed in a separate patch with some explanation why the values need to be increased.",
+      "range": {
+        "startLine": 59,
+        "startChar": 31,
+        "endLine": 59,
+        "endChar": 56
+      },
+      "revId": "969c8d6935e25ddc3d9bd8d42542b462fbef285f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "94c922c9_75f0d08a",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-12-03T11:59:26Z",
+      "side": 1,
+      "message": "This also looks like a separate patch. I see we also have `get_atr()` in `PcscSimLink` and `SerialSimLink`, but not in `CalypsoSimLink`. Neither this method is defined in `LinkBase` (the abstract class). I don\u0027t remember seeing this method when writing this module...",
+      "range": {
+        "startLine": 111,
+        "startChar": 4,
+        "endLine": 111,
+        "endChar": 32
+      },
+      "revId": "969c8d6935e25ddc3d9bd8d42542b462fbef285f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8643752e_9d3cd0b3",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-12-03T11:59:26Z",
+      "side": 1,
+      "message": "AFAICS, you\u0027re reading the current `AT+CFUN` (operational) mode and then sending `AT+CFUN` with exactly that same mode value that was read. Could you explain and/or give a spec. reference on how is that supposed to reset the card?\n\nI would expect doing `AT+CFUN\u003d0` followed by `AT+CFUN\u003d1` to reset the card, since the modem would likely power off the card to ensure that the \"minimum power is drawn\".",
+      "range": {
+        "startLine": 137,
+        "startChar": 10,
+        "endLine": 137,
+        "endChar": 49
+      },
+      "revId": "969c8d6935e25ddc3d9bd8d42542b462fbef285f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
