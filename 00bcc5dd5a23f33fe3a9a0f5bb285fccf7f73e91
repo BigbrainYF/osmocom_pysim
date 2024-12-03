@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6c539209_9610c578",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-12-03T11:34:07Z",
+      "side": 1,
+      "message": "Please change to `modem_atcmd: Handling Long APDU response` so that the commit message clearly tells where you\u0027re adding handling of long APDU response(s).",
+      "revId": "00bcc5dd5a23f33fe3a9a0f5bb285fccf7f73e91",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f6631eb8_7682131f",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-12-03T11:34:07Z",
+      "side": 1,
+      "message": "You\u0027re removing the `+` sign here (was `b\u0027+CME ERROR:\u0027`), is this intentional?",
+      "range": {
+        "startLine": 172,
+        "startChar": 30,
+        "endLine": 172,
+        "endChar": 43
+      },
+      "revId": "00bcc5dd5a23f33fe3a9a0f5bb285fccf7f73e91",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
