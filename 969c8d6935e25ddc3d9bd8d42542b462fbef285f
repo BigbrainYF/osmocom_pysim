@@ -125,6 +125,29 @@
       },
       "revId": "969c8d6935e25ddc3d9bd8d42542b462fbef285f",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bad1c9c5_66a5ba09",
+        "filename": "pySim/transport/modem_atcmd.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2024-12-03T12:26:35Z",
+      "side": 1,
+      "message": "Oh, BTW. I am all for using f-strings, but pySim generally aims to support old Python versions. We should probably bump the minimum Python version requirement, but for now I would avoid using f-strings.",
+      "range": {
+        "startLine": 142,
+        "startChar": 29,
+        "endLine": 142,
+        "endChar": 31
+      },
+      "revId": "969c8d6935e25ddc3d9bd8d42542b462fbef285f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
