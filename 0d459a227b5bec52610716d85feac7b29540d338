@@ -1,0 +1,24 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "jenkins-gerrit-lint-20423",
+      "url": "https://jenkins.osmocom.org/jenkins/job/gerrit-lint/20423/",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "9f98c0c9_dadd5b8a",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2024-12-05T15:41:18Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "0d459a227b5bec52610716d85feac7b29540d338",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
