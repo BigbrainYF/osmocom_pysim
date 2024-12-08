@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "95072831_3763e7af",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-12-08T11:26:50Z",
+      "side": 1,
+      "message": "why would we do this? Have we ever done so in other location? are we not always simply using hex-strings \"as-is\" e.g. for K, OPc, etc?  It\u0027s not like those strings contain spaces or tabs...",
+      "revId": "95e574a74c49dfffb68e4b678f99f565073d7f26",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
