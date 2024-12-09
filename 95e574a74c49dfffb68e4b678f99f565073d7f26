@@ -16,6 +16,24 @@
       "message": "why would we do this? Have we ever done so in other location? are we not always simply using hex-strings \"as-is\" e.g. for K, OPc, etc?  It\u0027s not like those strings contain spaces or tabs...",
       "revId": "95e574a74c49dfffb68e4b678f99f565073d7f26",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0436f00_ccdeeb19",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2024-12-09T10:44:01Z",
+      "side": 1,
+      "message": "Its due to an aesthetic conflict with the patch after this one. The problem is with the option --aid. When I want to put an empty AID, I must write --aid \"\". and then I have \"\" on one option and not on the others. I don\u0027t think that this looks very good, that is why I thought that we should put all parameters in \"\" by default.",
+      "parentUuid": "95072831_3763e7af",
+      "revId": "95e574a74c49dfffb68e4b678f99f565073d7f26",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
