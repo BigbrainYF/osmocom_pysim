@@ -34,6 +34,24 @@
       "parentUuid": "95072831_3763e7af",
       "revId": "95e574a74c49dfffb68e4b678f99f565073d7f26",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c725937b_027e147b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-12-10T23:15:07Z",
+      "side": 1,
+      "message": "I am not convinced, sorry.  I\u0027d rather keep things in-line with how we do it elsewhere.  I think it\u0027s fine to quote only the empty string case.",
+      "parentUuid": "c0436f00_ccdeeb19",
+      "revId": "95e574a74c49dfffb68e4b678f99f565073d7f26",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
