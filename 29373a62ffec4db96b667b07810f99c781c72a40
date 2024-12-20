@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3f8a363_d43eb964",
+        "filename": "pySim/javacard.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-12-20T17:23:22Z",
+      "side": 1,
+      "message": "can we somehow check easily if a file is extended and in that case print a meaningful error message?",
+      "range": {
+        "startLine": 45,
+        "startChar": 0,
+        "endLine": 45,
+        "endChar": 2
+      },
+      "revId": "29373a62ffec4db96b667b07810f99c781c72a40",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b0437ce_47f40f21",
+        "filename": "pySim/javacard.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-12-20T17:23:22Z",
+      "side": 1,
+      "message": "doesn\u0027t it make sense to use a dict here, indexed by the component type? Just a thought.",
+      "range": {
+        "startLine": 47,
+        "startChar": 1,
+        "endLine": 58,
+        "endChar": 60
+      },
+      "revId": "29373a62ffec4db96b667b07810f99c781c72a40",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3afdc52_db227642",
+        "filename": "pySim/javacard.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-12-20T17:23:22Z",
+      "side": 1,
+      "message": "IMHO, this looks like a lot of copy+paste / typing work in something that can be implemented more elegantly and programmatically:\n```\nif not filename.lower().endswith(\u0027.cap\u0027)\n   continue\nsetattr(self, \u0027__component_\u0027 + filename.removesuffix(.cap), cap.read(filename))\n```",
+      "range": {
+        "startLine": 86,
+        "startChar": 12,
+        "endLine": 109,
+        "endChar": 59
+      },
+      "revId": "29373a62ffec4db96b667b07810f99c781c72a40",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af30a855_e085077b",
+        "filename": "pySim/javacard.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2024-12-20T17:23:22Z",
+      "side": 1,
+      "message": "likewise here, that\u0027s a lot of code to  write.  Why not simply have a\n```\nrequired_components \u003d [\u0027header\u0027, \u0027directory\u0027, ...]\nfor comp in required_components:\n    ...\n```",
+      "range": {
+        "startLine": 113,
+        "startChar": 8,
+        "endLine": 130,
+        "endChar": 79
+      },
+      "revId": "29373a62ffec4db96b667b07810f99c781c72a40",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
