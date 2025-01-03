@@ -1,0 +1,84 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d23a8c26_74996a17",
+        "filename": "pySim/javacard.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-01-03T11:09:46Z",
+      "side": 1,
+      "message": "AFAICT, you are basically declaring a _class_ variable here.  It will be identical across all the instances of the class.  However, it seems more like you\u0027re storing per-instance state in it?",
+      "range": {
+        "startLine": 47,
+        "startChar": 4,
+        "endLine": 47,
+        "endChar": 15
+      },
+      "revId": "248aa2a7d29ef8ceafb2500e433bfd0782a01c77",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a1e56aa_74c4dc93",
+        "filename": "pySim/javacard.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-01-03T11:09:46Z",
+      "side": 1,
+      "message": "I think a generic implementation of a CAP file support shouldn\u0027t return the loadfile as hex-string but as bytes.  The fact that whatever downstream apdu user we have may need hexstr should not have implications on a generic CAP file parser.  Also, the function signature is missing the declaration of the return type (\"-\u003e Hexstr\" in the current one, \"-\u003e bytes\" in my proposal).",
+      "range": {
+        "startLine": 99,
+        "startChar": 0,
+        "endLine": 99,
+        "endChar": 2
+      },
+      "revId": "248aa2a7d29ef8ceafb2500e433bfd0782a01c77",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "336b0932_b5d57075",
+        "filename": "pySim/javacard.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-01-03T11:09:46Z",
+      "side": 1,
+      "message": "missing declaration of return type (-\u003e Hexstr)",
+      "revId": "248aa2a7d29ef8ceafb2500e433bfd0782a01c77",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e63bc638_b2b51e22",
+        "filename": "pySim/javacard.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-01-03T11:09:46Z",
+      "side": 1,
+      "message": "missing declaration of return type (-\u003e Hexstr)",
+      "revId": "248aa2a7d29ef8ceafb2500e433bfd0782a01c77",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
