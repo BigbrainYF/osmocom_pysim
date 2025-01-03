@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "04b83e25_fb799e51",
+        "filename": "pySim/javacard.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-03T09:45:18Z",
+      "side": 1,
+      "message": "I think we could just check if there are any .capx components in the file. When this is the case, we can throw an exception.",
+      "parentUuid": "e3f8a363_d43eb964",
+      "range": {
+        "startLine": 45,
+        "startChar": 0,
+        "endLine": 45,
+        "endChar": 2
+      },
+      "revId": "29373a62ffec4db96b667b07810f99c781c72a40",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2b0437ce_47f40f21",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-12-20T17:23:22Z",
       "side": 1,
       "message": "doesn\u0027t it make sense to use a dict here, indexed by the component type? Just a thought.",
+      "range": {
+        "startLine": 47,
+        "startChar": 1,
+        "endLine": 58,
+        "endChar": 60
+      },
+      "revId": "29373a62ffec4db96b667b07810f99c781c72a40",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b0be06c_9ebd2329",
+        "filename": "pySim/javacard.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-03T09:45:18Z",
+      "side": 1,
+      "message": "I think that is a great idea. Then we also won\u0027t need setattr()",
+      "parentUuid": "2b0437ce_47f40f21",
       "range": {
         "startLine": 47,
         "startChar": 1,
@@ -70,6 +118,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "86a4712a_7a4a6362",
+        "filename": "pySim/javacard.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-03T09:45:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a3afdc52_db227642",
+      "range": {
+        "startLine": 86,
+        "startChar": 12,
+        "endLine": 109,
+        "endChar": 59
+      },
+      "revId": "29373a62ffec4db96b667b07810f99c781c72a40",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "af30a855_e085077b",
@@ -83,6 +155,30 @@
       "writtenOn": "2024-12-20T17:23:22Z",
       "side": 1,
       "message": "likewise here, that\u0027s a lot of code to  write.  Why not simply have a\n```\nrequired_components \u003d [\u0027header\u0027, \u0027directory\u0027, ...]\nfor comp in required_components:\n    ...\n```",
+      "range": {
+        "startLine": 113,
+        "startChar": 8,
+        "endLine": 130,
+        "endChar": 79
+      },
+      "revId": "29373a62ffec4db96b667b07810f99c781c72a40",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4a1825c4_8acf2da1",
+        "filename": "pySim/javacard.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-03T09:45:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "af30a855_e085077b",
       "range": {
         "startLine": 113,
         "startChar": 8,
