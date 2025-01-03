@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "71ff0037_95300485",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-01-03T11:12:16Z",
+      "side": 1,
+      "message": "SJS is upper case in the product name.",
+      "range": {
+        "startLine": 19,
+        "startChar": 37,
+        "endLine": 19,
+        "endChar": 41
+      },
+      "revId": "e4d8a77d4824e8489538e62d764aa6a93fc4bfb8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f71be127_ae786cb1",
         "filename": "pySim/global_platform/scp.py",
         "patchSetId": 2
