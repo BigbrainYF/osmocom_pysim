@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f71be127_ae786cb1",
+        "filename": "pySim/global_platform/scp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-03T10:30:35Z",
+      "side": 1,
+      "message": "This is something I do not fully understand, why do we have a hard restriction on the KVN range? Is there any spec that explicitly restricts the ranges? Apparantly it is not uncommon to use a custom range/kvn (we do it). Maybe we should only print a warning and not throw an exception when the range is violated?",
+      "revId": "e4d8a77d4824e8489538e62d764aa6a93fc4bfb8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
