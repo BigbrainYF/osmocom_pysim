@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0b0fac03_f44c0dd1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-06T15:58:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "71ff0037_95300485",
+      "range": {
+        "startLine": 19,
+        "startChar": 37,
+        "endLine": 19,
+        "endChar": 41
+      },
+      "revId": "e4d8a77d4824e8489538e62d764aa6a93fc4bfb8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f71be127_ae786cb1",
@@ -55,6 +79,24 @@
       "side": 1,
       "message": "AFACT, the spec says [somewhere] that SCP02 uses 2x and SCP03 uses 3x - we just have some products that support other KVN (the 7x is a key that\u0027s used for both SCP80 and SCP02, AFAIR).",
       "parentUuid": "f71be127_ae786cb1",
+      "revId": "e4d8a77d4824e8489538e62d764aa6a93fc4bfb8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0e3eee03_f247ef3c",
+        "filename": "pySim/global_platform/scp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-06T15:58:43Z",
+      "side": 1,
+      "message": "I have tried to find some more information about those ranges, but I couldn\u0027t find any information about this.\n\nHowever, in GPC_SPE_034, section 7.5.1 there I find the following:\n\nThere is no restriction and no pre-defined order in assigning Key Version Numbers and Key Identifiers to keys, including non-sequential Key Version Numbers and Key Identifiers within the same Security Domain.\n\nI would keep the range checking and turn the exception into a warning. This would allow us to use any KVN with pySim-shell.",
+      "parentUuid": "e567b425_4448729c",
       "revId": "e4d8a77d4824e8489538e62d764aa6a93fc4bfb8",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
