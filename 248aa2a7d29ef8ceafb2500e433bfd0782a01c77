@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa80b4d3_e333a8c8",
+        "filename": "pySim/javacard.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-06T15:58:43Z",
+      "side": 1,
+      "message": "I have now looked it up. Python seems to have a very wired understanding of those class variables. As far as I understand now, a class variable in python is indeed shared over all instances, but when I change it, it become shadowed by an instance variable. Maybe class variables as python understands them are intended to be used for constants or parameters with default values that are rarely changed?",
+      "parentUuid": "d23a8c26_74996a17",
+      "range": {
+        "startLine": 47,
+        "startChar": 4,
+        "endLine": 47,
+        "endChar": 15
+      },
+      "revId": "248aa2a7d29ef8ceafb2500e433bfd0782a01c77",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0a1e56aa_74c4dc93",
@@ -37,6 +61,30 @@
       "writtenOn": "2025-01-03T11:09:46Z",
       "side": 1,
       "message": "I think a generic implementation of a CAP file support shouldn\u0027t return the loadfile as hex-string but as bytes.  The fact that whatever downstream apdu user we have may need hexstr should not have implications on a generic CAP file parser.  Also, the function signature is missing the declaration of the return type (\"-\u003e Hexstr\" in the current one, \"-\u003e bytes\" in my proposal).",
+      "range": {
+        "startLine": 99,
+        "startChar": 0,
+        "endLine": 99,
+        "endChar": 2
+      },
+      "revId": "248aa2a7d29ef8ceafb2500e433bfd0782a01c77",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3df51909_b33604ce",
+        "filename": "pySim/javacard.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-06T15:58:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0a1e56aa_74c4dc93",
       "range": {
         "startLine": 99,
         "startChar": 0,
@@ -64,6 +112,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "897c1830_1cdb64c7",
+        "filename": "pySim/javacard.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-06T15:58:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "336b0932_b5d57075",
+      "revId": "248aa2a7d29ef8ceafb2500e433bfd0782a01c77",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e63bc638_b2b51e22",
@@ -77,6 +143,24 @@
       "writtenOn": "2025-01-03T11:09:46Z",
       "side": 1,
       "message": "missing declaration of return type (-\u003e Hexstr)",
+      "revId": "248aa2a7d29ef8ceafb2500e433bfd0782a01c77",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c43e2f7_79b893d1",
+        "filename": "pySim/javacard.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-06T15:58:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e63bc638_b2b51e22",
       "revId": "248aa2a7d29ef8ceafb2500e433bfd0782a01c77",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
