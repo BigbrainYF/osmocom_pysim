@@ -99,6 +99,24 @@
       "parentUuid": "e567b425_4448729c",
       "revId": "e4d8a77d4824e8489538e62d764aa6a93fc4bfb8",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e5d033c_48ccc764",
+        "filename": "pySim/global_platform/scp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-01-08T11:29:56Z",
+      "side": 1,
+      "message": "the spec reference you indicated just talks about KVN / KID within the same SD.  The check I implemented originally is about deriving the SCP version from the KVN.  The spec quote says nothing about those.\n\n* TS 102 225 Annex A.1 states KVN 0x01..0x0F shall be used for SCP80\n* GPC_GUI_003 states\n  * For the Issuer Security Domain, this is initially Key Version Number \u0027FF\u0027 which has been deliberately chosen to be outside of the allowable range (\u002701\u0027 to \u00277F\u0027) for a Key Version Number.\n  * It is logical that the initial keys in the Issuer Security Domain be replaced by an initial issuer Key Version Number in the range \u002701\u0027 to \u00276F\u0027.\n  * Key Version Numbers \u002770\u0027 to \u002772\u0027 and \u002774\u0027 to \u00277F\u0027 are reserved for future use.\n  * On an implementation supporting Supplementary Security Domains, the RSA public key with a Key Version Number \u002773\u0027 and a Key Identifier of \u002701\u0027 has the following functionality in a Supplementary Security\nDomain with the DAP Verification privilege [...]\n* GPC_GUI_010 V1.0.1 Section 6 states\n  * Key Version number range (\u002720\u0027 to \u00272F\u0027) is reserved for SCP02\n  * Key Version \u0027FF\u0027 is reserved for use by an Issuer Security Domain supporting SCP02, and cannot be used for SCP80. This initial key set shall be replaced by a key set with a Key Version Number in the (\u002720\u0027 to \u00272F\u0027) range.\n  * Key Version number range (\u002701\u0027 to \u00270F\u0027) is reserved for SCP80\n  * Key Version number \u002770\u0027 with Key Identifier \u002701\u0027 is reserved for the Token Key, which is either a RSA public key or a DES key\n  * Key Version number \u002771\u0027 with Key Identifier \u002701\u0027 is reserved for the Receipt Key, which is a DES key\n  * Key Version Number \u002711\u0027 is reserved for DAP as specified in ETSI TS 102 226 [2]\n  * Key Version Number \u002773\u0027 with Key Identifier \u002701\u0027 is reserved for the DAP verification key as specified in sections 3.3.3 and 4 of [4], which is either an RSA public key or DES key\n  * Key Version Number \u002774\u0027 is reserved for the CASD Keys (cf. section 9.2)\n  * Key Version Number \u002775\u0027 with Key Identifier \u002701\u0027 is reserved for the key used to decipher the Ciphered Load File Data Block described in section 4.8 of [5].\n  \nSadly I don\u0027t have the UICC Configuration 2.0 document, and GP charges 1495 USD for a copy, so I\u0027m currently unable to \"officially\" confirm that the \u002730 .. 3F\u0027 range is reserved for SCP03.\n\nGiven I did all the above research now durign this patch review, please add a commit that copy+pastes the above KVN ranges somewhere into the pySim source code for further reference.",
+      "parentUuid": "0e3eee03_f247ef3c",
+      "revId": "e4d8a77d4824e8489538e62d764aa6a93fc4bfb8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
