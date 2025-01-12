@@ -18,7 +18,7 @@
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 from typing import Optional, Tuple
-from osmocom.utils import h2b, i2h, is_hex, Hexstr
+from osmocom.utils import h2b, i2h, is_hex, Hexstr, hexstr
 from osmocom.tlv import bertlv_parse_one
 
 from pySim.exceptions import *
@@ -141,7 +141,7 @@ class RuntimeState:
                 continue
             del self.lchan[lchan_nr]
         self.adm_verified = False
-        atr = i2h(self.card.reset())
+        atr = hexstr(self.card.reset())
         if cmd_app:
             cmd_app.lchan = self.lchan[0]
         # select MF to reset internal state and to verify card really works
