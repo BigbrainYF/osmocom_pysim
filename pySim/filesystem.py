@@ -35,7 +35,7 @@ import cmd2
 from cmd2 import CommandSet, with_default_category
 from smartcard.util import toBytes
 
-from osmocom.utils import h2b, b2h, is_hex, auto_int, auto_uint8, auto_uint16, is_hexstr, JsonEncoder
+from osmocom.utils import h2b, b2h, is_hex, auto_int, auto_uint8, auto_uint16, is_hexstr, JsonEncoder, hexstr
 from osmocom.tlv import bertlv_parse_one
 from osmocom.construct import filter_dict, parse_construct, build_construct
 
@@ -1528,10 +1528,9 @@ class CardModel(abc.ABC):
     @classmethod
     def match(cls, scc: SimCardCommands) -> bool:
         """Test if given card matches this model."""
-        card_atr = scc.get_atr()
+        card_atr = hexstr(scc.get_atr())
         for atr in cls._atrs:
-            atr_bin = toBytes(atr)
-            if atr_bin == card_atr:
+            if hexstr(atr) == card_atr:
                 print("Detected CardModel:", cls.__name__)
                 return True
         return False
