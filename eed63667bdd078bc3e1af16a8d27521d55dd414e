@@ -16,6 +16,24 @@
       "message": "I\u0027ts great that you\u0027re adding a separate tutorial, but I think in addition to that you also need to add the command reference of the newly-introduced command to the normal manual?",
       "revId": "eed63667bdd078bc3e1af16a8d27521d55dd414e",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "511ff22b_595f9475",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-15T15:01:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b66bcbe8_676e4344",
+      "revId": "eed63667bdd078bc3e1af16a8d27521d55dd414e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
