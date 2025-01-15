@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e9f2cca_06572ecf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-01-15T12:37:25Z",
+      "side": 1,
+      "message": "I think the manual will need an update to cover this new command?",
+      "revId": "571829aa3af242dbf8c259890f1a85b512ae7b3c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
