@@ -16,6 +16,24 @@
       "message": "I think the manual will need an update to cover this new command?",
       "revId": "571829aa3af242dbf8c259890f1a85b512ae7b3c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "00b54a94_48ab5100",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-15T15:01:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5e9f2cca_06572ecf",
+      "revId": "571829aa3af242dbf8c259890f1a85b512ae7b3c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
