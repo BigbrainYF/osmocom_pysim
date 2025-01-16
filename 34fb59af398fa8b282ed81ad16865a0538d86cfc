@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44d70710_93c9fc65",
+        "filename": "docs/shell.rst",
+        "patchSetId": 6
+      },
+      "lineNbr": 1058,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-01-16T13:28:16Z",
+      "side": 1,
+      "message": "does this work if the line is not as long as the word above it? I never tried...",
+      "range": {
+        "startLine": 1058,
+        "startChar": 0,
+        "endLine": 1058,
+        "endChar": 4
+      },
+      "revId": "34fb59af398fa8b282ed81ad16865a0538d86cfc",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
