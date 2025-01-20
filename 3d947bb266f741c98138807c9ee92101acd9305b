@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e70f3a56_000afc68",
+        "filename": "docs/cap-tutorial.rst",
+        "patchSetId": 7
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-01-20T12:37:22Z",
+      "side": 1,
+      "message": "\"do support ... support\"",
+      "range": {
+        "startLine": 5,
+        "startChar": 36,
+        "endLine": 5,
+        "endChar": 43
+      },
+      "revId": "3d947bb266f741c98138807c9ee92101acd9305b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b844dd9_e0495a8a",
+        "filename": "docs/cap-tutorial.rst",
+        "patchSetId": 7
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-01-20T12:37:22Z",
+      "side": 1,
+      "message": "shouldn\u0027t there be an additional indention level?",
+      "range": {
+        "startLine": 54,
+        "startChar": 1,
+        "endLine": 54,
+        "endChar": 55
+      },
+      "revId": "3d947bb266f741c98138807c9ee92101acd9305b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "151e93f6_b121b29e",
+        "filename": "pySim/global_platform/__init__.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 868,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-01-20T12:37:22Z",
+      "side": 1,
+      "message": "looks like copy paste. Maybe clarify that it\u0027s one of the installation params setting the volatile memory quota?",
+      "range": {
+        "startLine": 868,
+        "startChar": 46,
+        "endLine": 868,
+        "endChar": 110
+      },
+      "revId": "3d947bb266f741c98138807c9ee92101acd9305b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e771db3a_fe185277",
+        "filename": "pySim/global_platform/__init__.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 872,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-01-20T12:37:22Z",
+      "side": 1,
+      "message": "Like in previous patch, define them as mutually exclusive params?\nhttps://docs.python.org/3/library/argparse.html#mutual-exclusion.",
+      "range": {
+        "startLine": 865,
+        "startChar": 0,
+        "endLine": 872,
+        "endChar": 2
+      },
+      "revId": "3d947bb266f741c98138807c9ee92101acd9305b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "525ddd5a_7316dc97",
+        "filename": "pySim/global_platform/install_param.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-01-20T12:37:22Z",
+      "side": 1,
+      "message": "none of these used?",
+      "range": {
+        "startLine": 20,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 2
+      },
+      "revId": "3d947bb266f741c98138807c9ee92101acd9305b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7cf3087c_1252dfb5",
+        "filename": "tests/unittests/test_globalplatform.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-01-20T12:37:22Z",
+      "side": 1,
+      "message": "you only need `gen_install_parameters()`, so import it alone?\nOtherwise you\u0027re importing everything, including imports of the given module.",
+      "range": {
+        "startLine": 24,
+        "startChar": 48,
+        "endLine": 24,
+        "endChar": 49
+      },
+      "revId": "3d947bb266f741c98138807c9ee92101acd9305b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
