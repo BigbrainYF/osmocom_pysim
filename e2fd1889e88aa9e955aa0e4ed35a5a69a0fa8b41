@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e121e2d_cb2e3367",
+        "filename": "pySim/global_platform/__init__.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-01-20T12:13:01Z",
+      "side": 1,
+      "message": "unused import?\n(hm, why doesn\u0027t the linter complain?)",
+      "range": {
+        "startLine": 20,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 9
+      },
+      "revId": "e2fd1889e88aa9e955aa0e4ed35a5a69a0fa8b41",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "622c3a16_f8831d53",
+        "filename": "pySim/global_platform/__init__.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 772,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-01-20T12:13:01Z",
+      "side": 1,
+      "message": "This is basically LV structure. Given that it\u0027s used several times and can be useful in other places, maybe define it somewhere? Wait, actually it\u0027s already defined in pyosmocom:\n\n```\n# here we collect some shared / common definitions of data types\nLV \u003d Prefixed(Int8ub, HexAdapter(GreedyBytes))\n```\n\nIt\u0027s a bit different, but I assume it works the same way?",
+      "range": {
+        "startLine": 772,
+        "startChar": 65,
+        "endLine": 772,
+        "endChar": 93
+      },
+      "revId": "e2fd1889e88aa9e955aa0e4ed35a5a69a0fa8b41",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9020f333_a7771748",
+        "filename": "pySim/global_platform/__init__.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 824,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-01-20T12:13:01Z",
+      "side": 1,
+      "message": "why not using `type\u003dis_hexstr` here?",
+      "range": {
+        "startLine": 824,
+        "startChar": 32,
+        "endLine": 824,
+        "endChar": 44
+      },
+      "revId": "e2fd1889e88aa9e955aa0e4ed35a5a69a0fa8b41",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "391df02d_45717cef",
+        "filename": "pySim/global_platform/__init__.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 826,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-01-20T12:13:01Z",
+      "side": 1,
+      "message": "If these params are mutually-exclusive (only one of these must be supplied), please create a group using `add_mutually_exclusive_group()` and make that group `mandatory\u003dTrue`.",
+      "range": {
+        "startLine": 824,
+        "startChar": 0,
+        "endLine": 826,
+        "endChar": 2
+      },
+      "revId": "e2fd1889e88aa9e955aa0e4ed35a5a69a0fa8b41",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e066d0cc_23d5c223",
+        "filename": "pySim/global_platform/__init__.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 833,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-01-20T12:13:01Z",
+      "side": 1,
+      "message": "formatting",
+      "range": {
+        "startLine": 833,
+        "startChar": 12,
+        "endLine": 833,
+        "endChar": 20
+      },
+      "revId": "e2fd1889e88aa9e955aa0e4ed35a5a69a0fa8b41",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ededfac_4e9b9779",
+        "filename": "pySim/global_platform/__init__.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 835,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-01-20T12:13:01Z",
+      "side": 1,
+      "message": "BTW, argparse does have: https://docs.python.org/3/library/argparse.html#filetype-objects",
+      "range": {
+        "startLine": 835,
+        "startChar": 16,
+        "endLine": 835,
+        "endChar": 53
+      },
+      "revId": "e2fd1889e88aa9e955aa0e4ed35a5a69a0fa8b41",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
