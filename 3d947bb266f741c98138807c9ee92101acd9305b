@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "33ed55df_7175f973",
+        "filename": "docs/cap-tutorial.rst",
+        "patchSetId": 7
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-01-21T16:52:35Z",
+      "side": 1,
+      "message": "The phrasing is still weird here. You write \"cards [do] support ... support\" (support twice). The \"do support\" was fine, I would remove the second \"support\".",
+      "parentUuid": "eedb4d95_b3c5cd35",
+      "range": {
+        "startLine": 5,
+        "startChar": 36,
+        "endLine": 5,
+        "endChar": 43
+      },
+      "revId": "3d947bb266f741c98138807c9ee92101acd9305b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "3b844dd9_e0495a8a",
         "filename": "docs/cap-tutorial.rst",
         "patchSetId": 7
