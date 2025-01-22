@@ -39,6 +39,30 @@
       },
       "revId": "32a5fa31d060029bf5612819a16d651cc950e2ec",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9333bb4_44415b97",
+        "filename": "pySim/global_platform/__init__.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 824,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-22T15:47:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b7dcc821_8288bca1",
+      "range": {
+        "startLine": 824,
+        "startChar": 43,
+        "endLine": 824,
+        "endChar": 71
+      },
+      "revId": "32a5fa31d060029bf5612819a16d651cc950e2ec",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
