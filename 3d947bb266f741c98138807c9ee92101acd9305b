@@ -72,6 +72,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cec72e45_141dbe9f",
+        "filename": "docs/cap-tutorial.rst",
+        "patchSetId": 7
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-22T15:47:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "33ed55df_7175f973",
+      "range": {
+        "startLine": 5,
+        "startChar": 36,
+        "endLine": 5,
+        "endChar": 43
+      },
+      "revId": "3d947bb266f741c98138807c9ee92101acd9305b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3b844dd9_e0495a8a",
