@@ -8,6 +8,7 @@ setup(
         'pySim.apdu',
         'pySim.apdu_source',
         'pySim.esim',
+        'pySim.esim.saip',
         'pySim.global_platform',
         'pySim.legacy',
         'pySim.transport',
