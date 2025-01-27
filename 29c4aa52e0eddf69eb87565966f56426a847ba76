@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6124d80e_49c67aa8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-27T12:28:34Z",
+      "side": 1,
+      "message": "I am sure your implementation is correct.\n\nHowever, I have the feeling that almost all cards have issues with that commend. When I try an eSIM-me card for example, the card/os crashed and now I get this:\n\npySIM-shell (00:MF/ADF.ISD-R)\u003e euicc_memory_reset --delete-operational \n-\u003e 80E2910006 bf340382018000\n\u003c- 9000: bf340380017f\n{\n    \"reset_result\": \"undefinedError\"\n}\npySIM-shell (00:MF/ADF.ISD-R)\u003e \n\nDid it work for you? I would expect that when a card has (operational) profiles on it, that those profiles should vanish when I do \"euicc_memory_reset --delete-operational\"",
+      "revId": "29c4aa52e0eddf69eb87565966f56426a847ba76",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
