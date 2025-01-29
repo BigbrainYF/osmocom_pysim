@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d1c153b_8d8e51b5",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1531,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-29T11:12:33Z",
+      "side": 1,
+      "message": "scc.get_atr() already returns an hexstring, so we do not need hexstr() around it.",
+      "revId": "4f8ba79ebe4afbd7ac9530b45543583a2aa350b0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "64698bb4_b48b2d6c",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1533,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-29T11:12:33Z",
+      "side": 1,
+      "message": "I have addressed the root problem in a patch before this one, so we do not need this mangling anymore.",
+      "revId": "4f8ba79ebe4afbd7ac9530b45543583a2aa350b0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "19bda4b6_5def72d8",
+        "filename": "pySim/legacy/cards.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-29T11:12:33Z",
+      "side": 1,
+      "message": "I have addressed the root problem in a patch before this one, so we do not need the hexstr() anymore. We can just remove the toBytes() and compare directly.",
+      "revId": "4f8ba79ebe4afbd7ac9530b45543583a2aa350b0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "65fbde7b_8463a3b2",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-29T11:12:33Z",
+      "side": 1,
+      "message": "we already have an hexstr here, so there is no need for an extra hexstr(). All we need to do is to drop the i2h().",
+      "revId": "4f8ba79ebe4afbd7ac9530b45543583a2aa350b0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f45c941_7c7a5840",
+        "filename": "pySim/transport/pcsc.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-29T11:12:33Z",
+      "side": 1,
+      "message": "This is correct!",
+      "revId": "4f8ba79ebe4afbd7ac9530b45543583a2aa350b0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c94633a6_38a13341",
+        "filename": "pySim/transport/serial.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-01-29T11:12:33Z",
+      "side": 1,
+      "message": "This is correct!",
+      "revId": "4f8ba79ebe4afbd7ac9530b45543583a2aa350b0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
