@@ -223,6 +223,29 @@ class DecimalHexParam(DecimalParam):
         return h2b(val)
 
 
+class BinaryParam(ConfigurableParameter):
+    allow_types = (str, io.BytesIO, bytes, bytearray)
+    allow_chars = '0123456789abcdefABCDEF'
+    strip_chars = ' \t\r\n'
+
+    @classmethod
+    def validate_val(cls, val):
+        # take care that min_len and max_len are applied to the binary length by converting to bytes first
+        if isinstance(val, str):
+            if cls.strip_chars is not None:
+                val = ''.join(c for c in val if c not in cls.strip_chars)
+            if len(val) & 1:
+                raise ValueError('Invalid hexadecimal string, must have even number of digits:'
+                                 f' {val!r} {len(val)=}')
+            try:
+                val = h2b(val)
+            except ValueError as e:
+                raise ValueError(f'Invalid hexadecimal string: {val!r} {len(val)=}') from e
+
+        val = super().validate_val(val)
+        return bytes(val)
+
+
 class Iccid(DecimalParam):
     """ICCID Parameter. Input: string of decimal digits.
     If the string of digits is only 18 digits long, add a Luhn check digit."""
@@ -489,7 +512,6 @@ class Adm1(Pin):
 class Adm2(Pin):
     keyReference = 0x0B
 
-
 class AlgoConfig(ConfigurableParameter):
     algo_config_key = None
 
@@ -521,7 +543,10 @@ class AlgorithmID(DecimalParam, AlgoConfig):
         return val
 
 
-class K(AlgoConfig):
+class K(BinaryParam, AlgoConfig):
+    """use validate_val() from BinaryParam, and apply_val() from AlgoConfig"""
     algo_config_key = 'key'
-class Opc(AlgoConfig):
+    allow_len = int(128/8) # length in bytes (from BinaryParam)
+
+class Opc(K):
     algo_config_key = 'opc'
