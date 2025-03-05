@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "74b5f73a_309b70cb",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1231,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-03-05T14:29:22Z",
+      "side": 1,
+      "message": "I would think this is too harsh.  I would instead simply treat any too-short trailer as invalid data.  At the very least we should accept shorter-than-needed trailers if they contain 0xff padding.\n\nOr can you find any specific spec reference that would mandate/require the size to be always 3*N where 3 is the size of an element?  I think I know that some EFs are specified that way, but I\u0027m not sure if that\u0027s universally true...",
+      "revId": "2982044ce6a4f03ba9a7025bf405c7d4323412c9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
