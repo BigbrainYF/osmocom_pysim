@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6bfeb158_820c56a8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-03-07T17:57:16Z",
+      "side": 1,
+      "message": "(not yet submitted here,\nsee https://gerrit.osmocom.org/plugins/gitiles/pysim/+/79ab8d2aee40c711b798b657d62bc5849e04a6f4%5E%21/\n)",
+      "revId": "085abb1880b595c9349055bddc9b73364260c489",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
