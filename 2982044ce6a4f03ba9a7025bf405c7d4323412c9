@@ -16,6 +16,24 @@
       "message": "I would think this is too harsh.  I would instead simply treat any too-short trailer as invalid data.  At the very least we should accept shorter-than-needed trailers if they contain 0xff padding.\n\nOr can you find any specific spec reference that would mandate/require the size to be always 3*N where 3 is the size of an element?  I think I know that some EFs are specified that way, but I\u0027m not sure if that\u0027s universally true...",
       "revId": "2982044ce6a4f03ba9a7025bf405c7d4323412c9",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f8cd1c89_e1f07128",
+        "filename": "pySim/filesystem.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1231,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-03-07T16:09:23Z",
+      "side": 1,
+      "message": "I think I don\u0027t get what you mean by that. The too-short trailer is output as raw data (e.g. {\"raw\": \"ffffffff\"}). So technically it is treated as invalid data.\n\nOr do you mean the decoder function should do the check and sort out any invalid input? In this case that would be utils:dec_xplmn_w_act.\n\n(I am not aware of an explicit specification that TransRecEFs must always have a length that is a multiple of the record length, however it would make sense.)",
+      "parentUuid": "74b5f73a_309b70cb",
+      "revId": "2982044ce6a4f03ba9a7025bf405c7d4323412c9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
