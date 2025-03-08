@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89006f02_7a8d2745",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-03-08T10:30:20Z",
+      "side": 0,
+      "message": "Why are you removing this? The COMMIT_MSG says you\u0027re dropping `ClassVarMeta`, but you\u0027re also removing abstract class/method qualifiers. This is still an abstract method, that must be implemented by derived classes, isn\u0027t it?",
+      "range": {
+        "startLine": 61,
+        "startChar": 4,
+        "endLine": 61,
+        "endChar": 23
+      },
+      "revId": "cabb8edd53a0676902176f904e53ba7bb608f03b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5485987c_5061b1ec",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-03-08T10:30:20Z",
+      "side": 0,
+      "message": "IMO, the old approach is much more compact and thus more readable.",
+      "revId": "cabb8edd53a0676902176f904e53ba7bb608f03b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
