@@ -922,6 +922,7 @@ class MilenageRotationConstants(BinaryParam, AlgoConfig):
     """rotation constants r1,r2,r3,r4,r5 of Milenage, Range 0..127. See 3GPP TS 35.206 Sections 2.3 + 5.3.
     Provided as octet-string concatenation of all 5 constants.  Expects a bytes-like object of length 5, with
     each byte in the range of 0..127.  The default value by 3GPP is '4000204060' (hex notation)"""
+    is_abstract = False
     name = 'MilenageRotation'
     algo_config_key = 'rotationConstants'
     allow_len = 5 # length in bytes (from BinaryParam)
@@ -947,6 +948,7 @@ class MilenageXoringConstants(BinaryParam, AlgoConfig):
      00000000000000000000000000000004
      00000000000000000000000000000008
     """
+    is_abstract = False
     name = 'MilenageXOR'
     algo_config_key = 'xoringConstants'
     allow_len = 80 # length in bytes (from BinaryParam)
@@ -954,6 +956,7 @@ class MilenageXoringConstants(BinaryParam, AlgoConfig):
 
 class TuakNumberOfKeccak(IntegerParam, AlgoConfig):
     """Number of iterations of Keccak-f[1600] permutation as recomended by Section 7.2 of 3GPP TS 35.231"""
+    is_abstract = False
     name = 'KECCAK-N'
     algo_config_key = 'numberOfKeccak'
     min_val = 1
