@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "02568da7_49ca10eb",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-03-10T11:59:16Z",
+      "side": 1,
+      "message": "(let\u0027s keep one of the two conversations; closing this one)",
+      "parentUuid": "ccb75a2c_7aceb2db",
+      "range": {
+        "startLine": 40,
+        "startChar": 4,
+        "endLine": 40,
+        "endChar": 69
+      },
+      "revId": "e18592a85b5f1169134ca780bb06785ca8308854",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "019f762a_45736791",
@@ -37,6 +61,30 @@
       "writtenOn": "2025-03-08T10:38:30Z",
       "side": 1,
       "message": "... and this would have been obvious if you just defined it as follows:\n\n```\n@classmethod\n@abc.abstractmethod\ndef apply_val(...):\n    \u0027\u0027\u0027 ... \u0027\u0027\u0027\n```",
+      "range": {
+        "startLine": 42,
+        "startChar": 4,
+        "endLine": 42,
+        "endChar": 61
+      },
+      "revId": "e18592a85b5f1169134ca780bb06785ca8308854",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0e6db77_0254e4db",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-03-10T11:59:16Z",
+      "side": 1,
+      "message": "when i tried to detect whether a class is abstract, it didn\u0027t work.\nI think i tried introspect.isabstract() or similar.\n\nThere is no need to enforce the abstractness. It\u0027s fine to call the abstract method, even. it is only \"semantically\" abstract, not in the strict language sense, like in C++ where a function pointer is actually NULL.\n\nIn the code I\u0027m working with, there are tons of abstract methods, but i see no abc.\n\nIf I don\u0027t need enforcing, it doesn\u0027t work as is_abstract(), and i can just write \"abstract\" in the comment, then i can reduce this code cruft without any disadvantage.\n\nright?",
+      "parentUuid": "019f762a_45736791",
       "range": {
         "startLine": 42,
         "startChar": 4,
