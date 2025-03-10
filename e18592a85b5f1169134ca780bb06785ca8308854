@@ -93,6 +93,30 @@
       },
       "revId": "e18592a85b5f1169134ca780bb06785ca8308854",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ade6f2a3_1c874123",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-03-10T12:08:12Z",
+      "side": 1,
+      "message": "(re \"it didn\u0027t work\": in two ways: i could not get is_abstract() to return True, and also it turned out that what i planned to probe the abstract-ness for will not work out, because some \"abstract\" classes actually implement the function with generic parts that subclasses call. So the \"semantic\" abstractness concept in the end actually needs to be a boolean flag. Simplest, easiest.)",
+      "parentUuid": "c0e6db77_0254e4db",
+      "range": {
+        "startLine": 42,
+        "startChar": 4,
+        "endLine": 42,
+        "endChar": 61
+      },
+      "revId": "e18592a85b5f1169134ca780bb06785ca8308854",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
