@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6cdfdcea_7678817d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-03-10T17:00:12Z",
+      "side": 1,
+      "message": "I\u0027m not entirely sure why the new approach is considered better or an advantage over the old one.  For example, the \u0027name\u0027 attribute is no longer being set automatically, which is something I wanted to use for CSV based personalization.  Keep in mind this code was not written for the eSIM personalization web platform but with other use cases in mind.",
+      "revId": "4bacd6dba8339e378334dabbc3a6e047f25bf4bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
