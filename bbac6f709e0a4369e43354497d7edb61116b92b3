@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9188e789_e4c36d73",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 408,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-03-10T17:06:16Z",
+      "side": 1,
+      "message": "this seems a bit like a reimplementation of the ProfileElementList.pe_by_type convenience dict?",
+      "revId": "bbac6f709e0a4369e43354497d7edb61116b92b3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5570315_80fb5929",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-03-10T17:06:16Z",
+      "side": 1,
+      "message": "so according to this type annotation, \u0027pe\u0027 is a single ProfileElement. But then belwo you pass it into the method that expects a list (obtain_all_pe_from_pelist)?",
+      "revId": "bbac6f709e0a4369e43354497d7edb61116b92b3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
