@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "151a4be1_e6157a5d",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-03-10T17:13:13Z",
+      "side": 1,
+      "message": "ist that universally true? I think for MILENAGE yes, but for TUAK it can have different length?",
+      "revId": "f10aeae76248e845ce98d1f4befc6eed8ae439d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
