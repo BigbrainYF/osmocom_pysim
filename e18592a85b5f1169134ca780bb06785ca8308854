@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "961622f8_19b2221d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-03-10T12:33:05Z",
+      "side": 1,
+      "message": "if there are only cosmetic comments that refer to changes from the previous patch, then i would appreciate a +1, ouch -- or let\u0027s have some comments on the actual functional changes in this patch, thanks",
+      "revId": "e18592a85b5f1169134ca780bb06785ca8308854",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ccb75a2c_7aceb2db",
         "filename": "pySim/esim/saip/personalization.py",
         "patchSetId": 4
