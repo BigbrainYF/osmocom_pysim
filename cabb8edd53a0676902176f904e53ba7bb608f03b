@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "98345a6c_03268920",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-03-10T12:21:59Z",
+      "side": 0,
+      "message": "i commented on this on the subsequent commit, TL;DR: no noticeable difference and no need to have it.\n\nIf you insist i can put back the @abc.abstractmethod decorator.\nCan you explain why is @abstractmethod not a python built-in!?\n\n(The ClassVarMeta is not something I am willing to bring back, see below.)",
+      "parentUuid": "89006f02_7a8d2745",
+      "range": {
+        "startLine": 61,
+        "startChar": 4,
+        "endLine": 61,
+        "endChar": 23
+      },
+      "revId": "cabb8edd53a0676902176f904e53ba7bb608f03b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5485987c_5061b1ec",
         "filename": "pySim/esim/saip/personalization.py",
         "patchSetId": 4
@@ -37,6 +61,24 @@
       "writtenOn": "2025-03-08T10:30:20Z",
       "side": 0,
       "message": "IMO, the old approach is much more compact and thus more readable.",
+      "revId": "cabb8edd53a0676902176f904e53ba7bb608f03b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9830d14d_d5d00c50",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-03-10T12:21:59Z",
+      "side": 0,
+      "message": "IMHO absolutely not.\nAll members in one line?\n\nWith future extensions in upcoming patches, it will look like this\n\n    class SdKeyScp81_01Psk(SdKeyScp81_01, is_abstract \u003d False, name \u003d \u0027SCP81.01-PSK\u0027,\n             key_id \u003d 0x01, key_type \u003d KeyType.tls_psk # 0x85, key_usage_qual \u003d 0x3C):\n         pass\n         \nyou cannot seriously prefer that.\n\nSo let\u0027s make it more readable\n\n\n    class SdKeyScp81_01Psk(SdKeyScp81_01, \n            is_abstract \u003d False,\n            name \u003d \u0027SCP81.01-PSK\u0027,\n            key_id \u003d 0x01,\n            key_type \u003d KeyType.tls_psk, # 0x85\n            key_usage_qual \u003d 0x3C):\n         pass\n         \nCongratulations, that is almost standard python, but messed up. I prefer a million times:\n\n    class SdKeyScp81_01Psk(SdKeyScp81_01):\n        is_abstract \u003d False\n        name \u003d \u0027SCP81.01-PSK\u0027\n        key_id \u003d 0x01\n        key_type \u003d KeyType.tls_psk # 0x85\n        key_usage_qual \u003d 0x3C\n        \nIt\u0027s standard, shorter, doesn\u0027t need messing with the builtin __new__() method.\nComplete no-brainer to me.",
+      "parentUuid": "5485987c_5061b1ec",
       "revId": "cabb8edd53a0676902176f904e53ba7bb608f03b",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
