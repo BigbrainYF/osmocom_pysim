@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad197780_4b7cd295",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-03-10T15:44:46Z",
+      "side": 1,
+      "message": "To me everything looks correct. The code is also well documented.",
+      "revId": "c846e7675ba3acc8e1a07d1a185b33568e249518",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "60435238_55e6b80b",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-03-10T15:44:46Z",
+      "side": 1,
+      "message": "This comment reads like if it were the API users task to call self.validate if self.value is none. But in the code below it is automatically done. I think that is also what you want to explain here.",
+      "revId": "c846e7675ba3acc8e1a07d1a185b33568e249518",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
