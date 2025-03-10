@@ -48,6 +48,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a389e38b_aaeb18f3",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-03-10T13:01:25Z",
+      "side": 0,
+      "message": "@abc.abstractmethod is back",
+      "parentUuid": "98345a6c_03268920",
+      "range": {
+        "startLine": 61,
+        "startChar": 4,
+        "endLine": 61,
+        "endChar": 23
+      },
+      "revId": "cabb8edd53a0676902176f904e53ba7bb608f03b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5485987c_5061b1ec",
