@@ -1006,6 +1006,21 @@ ARA-M applet.  Use it with caution, there is no undo.  Any rules later
 intended must be manually inserted again using :ref:`aram_store_ref_ar_do`
 
 
+aram_lock
+~~~~~~~~~
+Newer versions (50f092037a) of the ara-m applet (Bertrand Martel) allow to lock
+the access to the STORE DATA command. This renders all access rules stored within
+the ARA-M applet effectively read-only. The lock can only be removed via a secure
+channel to the security domain and is therefore suitable to prevent unauthorized
+changes to ARA-M rules.
+
+Removal of the lock:
+::
+
+  pySIM-shell (SCP02[01]:00:MF/ADF.ISD)> install_for_personalization A00000015141434C00
+  pySIM-shell (SCP02[01]:00:MF/ADF.ISD)> apdu --expect-sw 9000 80E2900001A2
+
+
 GlobalPlatform commands
 -----------------------
 
