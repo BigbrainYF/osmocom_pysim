@@ -33,6 +33,24 @@
       "message": "This comment reads like if it were the API users task to call self.validate if self.value is none. But in the code below it is automatically done. I think that is also what you want to explain here.",
       "revId": "c846e7675ba3acc8e1a07d1a185b33568e249518",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "510ae754_497088fe",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-03-13T22:08:16Z",
+      "side": 1,
+      "message": "I see how this creates a misunderstanding: I always write API docs in the \"imperative mood\", which is like instructing someone who is implementing the function. Like\n~~~\nIterate all numbers from 0 to max and return a list of prime numbers in that range.\n~~~\nBecause this form is concise, the shortest possible form, compare:\n~~~\nThis function interates all numbers from 0 to max and then returns a list of prime numbes in that range.\n~~~\n\nBut this may sound like the caller should do it:\n~~~\nfirst call self.validate()\n~~~\nThe intention was the opposite.\n\nI guess this is a case where the imperative mood doesn\u0027t work so well... \n~~~\nImplicitly call self.validate() when self.value is None.\n~~~\nkind of works, but:\n~~~\nself.validate() is called implicitly when...\n~~~\n\nthanks!",
+      "parentUuid": "60435238_55e6b80b",
+      "revId": "c846e7675ba3acc8e1a07d1a185b33568e249518",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
