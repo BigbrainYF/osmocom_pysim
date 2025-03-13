@@ -16,6 +16,24 @@
       "message": "If you want to make this method more private you can apply __ underscores instead of one _. (__ is still not a real private method, but the name mangling will give it a nasty prefix)",
       "revId": "0fa1a7a56fe1313170f5c67720ba694b60495c16",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ccd47056_e6bd6df5",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-03-13T22:23:36Z",
+      "side": 1,
+      "message": "erm gerrit is formatting this comment so that i can only guess. Can you encaps your underscores in backticks like\n~~~\n`__`\n~~~\n\nDid you mean double underscores?\nIf yes, then no. Double underscores are reserved for python interpreter internals! We may override doublescored functions and mess with python internals, but we should not make up new names with double underscores.\n\nThe standard way of marking a private function is a single underscore at the start.\nIt\u0027s not enforced, of course, because how could you enforce ANYTHING in python, we can even override `__getattr__()` and get a dir() of absolutely everything.\n\nHope i did understand correctly!",
+      "parentUuid": "5f8e7d84_46dc025f",
+      "revId": "0fa1a7a56fe1313170f5c67720ba694b60495c16",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
