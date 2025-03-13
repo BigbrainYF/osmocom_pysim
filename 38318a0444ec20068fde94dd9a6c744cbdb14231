@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "748c44a9_3ad4fdf9",
+        "filename": "docs/shell.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 1011,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-03-13T09:54:30Z",
+      "side": 1,
+      "message": "maybe we shoud tag a release and name the version here? But before we can do that we must first get https://gerrit.osmocom.org/c/aram-applet/+/39781 through.",
+      "revId": "38318a0444ec20068fde94dd9a6c744cbdb14231",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
