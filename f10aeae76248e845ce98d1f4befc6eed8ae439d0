@@ -16,6 +16,24 @@
       "message": "ist that universally true? I think for MILENAGE yes, but for TUAK it can have different length?",
       "revId": "f10aeae76248e845ce98d1f4befc6eed8ae439d0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07a3a3bc_9b3ff747",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-03-13T22:14:00Z",
+      "side": 1,
+      "message": "You mean the length of 128 bit? I have no idea!! Will have to check, thanks!\nLet me know if you already have a spec reference...",
+      "parentUuid": "151a4be1_e6157a5d",
+      "revId": "f10aeae76248e845ce98d1f4befc6eed8ae439d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
