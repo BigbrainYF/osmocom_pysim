@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3f2c4e54_a9a4b3ed",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 408,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-03-13T21:15:58Z",
+      "side": 1,
+      "message": "No!\n\nFirst, apply_val() looks up\n\n~~~\npes.pes_by_naa[\u0027mf\u0027]\n~~~\n   \nThe result looks like this:\n\n~~~\n\u003e\u003e\u003e mf \u003d pes.pes_by_naa[\u0027mf\u0027]\n\u003e\u003e\u003e pprint.pprint(mf)\n[[\u003cpySim.esim.saip.ProfileElementMF object at 0x7fcd2285e3c0\u003e,\n  \u003cpySim.esim.saip.ProfileElementPuk object at 0x7fcd2285e900\u003e,\n  \u003cpySim.esim.saip.ProfileElementPin object at 0x7fcd2285ea50\u003e,\n  \u003cpySim.esim.saip.ProfileElementTelecom object at 0x7fcd2285eba0\u003e,\n  \u003cpySim.esim.saip.ProfileElementGFM object at 0x7fcd2285ee40\u003e,\n  \u003cpySim.esim.saip.ProfileElementPin object at 0x7fcd22856850\u003e,\n  \u003cpySim.esim.saip.ProfileElementGFM object at 0x7fcd22856990\u003e]]\n~~~\n\nIt then picks the first element [0] which is now a\n\n~~~\n\u003e\u003e\u003e type(mf[0])\n\u003cclass \u0027list\u0027\u003e\n~~~\n\nSo now we have just a py list of various ProfileElement subclass instances.\nNot a ProfileElementSequence.\n\nI can do\n\n~~~\n\u003e\u003e\u003e all_pincodes \u003d pes.pe_by_type[\u0027pinCodes\u0027]\n\u003e\u003e\u003e pprint.pprint(all_pincodes)\n[\u003cpySim.esim.saip.ProfileElementPin object at 0x7fcd2285ea50\u003e,\n \u003cpySim.esim.saip.ProfileElementPin object at 0x7fcd22856850\u003e,\n \u003cpySim.esim.saip.ProfileElementPin object at 0x7fcd22856ad0\u003e,\n \u003cpySim.esim.saip.ProfileElementPin object at 0x7fcd22845cd0\u003e,\n \u003cpySim.esim.saip.ProfileElementPin object at 0x7fcd22845940\u003e]\n ~~~\n\nBut the result is different from the code I found, which looks up only the \u0027mf\u0027 naa:\n\n~~~\n\u003e\u003e\u003e mf_pincodes \u003d list(pe for pe in mf[0] if pe.type \u003d\u003d \u0027pinCodes\u0027)\n\u003e\u003e\u003e pprint.pprint(mf_pincodes)\n[\u003cpySim.esim.saip.ProfileElementPin object at 0x7fcd2285ea50\u003e,\n \u003cpySim.esim.saip.ProfileElementPin object at 0x7fcd22856850\u003e]\n~~~\n\nThere are two questions for me:\n\n1. Is it correct to limit to \u0027mf\u0027? Until now I didn\u0027t know there were other pinCodes in other naas too. (I did not create this code, just working with code I got)\n\n2. the pySim API: it seems slightly quirky design to have a ProfileElementSequence class, that in turn contains plain lists. That way those lookup members of ProfileElementSequence are not available in inner list levels. Would it make sense to use ProfileElementSequence instances on all inner lists, too? I think not, because it falls out of the asn1 decoding like this, right? Does it maybe make sense to have *only* global lookup functions that work on both ProfileElementSequence and list(ProfileElement) to avoid code dup? that would then defy those lookup dicts. Then again, are those dicts important, like, do they dramatically decrease lookup time?\n\nIf we answer 1. with yes, limit to \u0027mf\u0027, and 2 with no, it\u0027s fine just as it is, then this patch is also fine as it is -- besides maybe moving the new function to a more prominent place.\n\nWhat are your thoughts? Thanks!",
+      "parentUuid": "ff328eb7_29d500b2",
+      "revId": "bbac6f709e0a4369e43354497d7edb61116b92b3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b5570315_80fb5929",
         "filename": "pySim/esim/saip/personalization.py",
         "patchSetId": 3
@@ -49,6 +67,24 @@
       "writtenOn": "2025-03-10T17:06:16Z",
       "side": 1,
       "message": "so according to this type annotation, \u0027pe\u0027 is a single ProfileElement. But then belwo you pass it into the method that expects a list (obtain_all_pe_from_pelist)?",
+      "revId": "bbac6f709e0a4369e43354497d7edb61116b92b3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d1ea426_9bf78ee5",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-03-13T21:15:58Z",
+      "side": 1,
+      "message": "it is indeed a List[ProfileElement] as i found out now .. related to my long comment. closing this speech bubble so we have one place to discuss.",
+      "parentUuid": "b5570315_80fb5929",
       "revId": "bbac6f709e0a4369e43354497d7edb61116b92b3",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
