@@ -16,6 +16,24 @@
       "message": "I\u0027m not entirely sure why the new approach is considered better or an advantage over the old one.  For example, the \u0027name\u0027 attribute is no longer being set automatically, which is something I wanted to use for CSV based personalization.  Keep in mind this code was not written for the eSIM personalization web platform but with other use cases in mind.",
       "revId": "4bacd6dba8339e378334dabbc3a6e047f25bf4bb",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fcc32cf1_4a8c6b48",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-03-13T21:52:36Z",
+      "side": 1,
+      "message": "Name:\nAh, I think this is an artifact from polishing and rebasing the commits on my branch. It seems this patch is removing the \u0027name\u0027, and then \u0027name\u0027 is added back in a commit still waiting on my branch. The intention was to have a slight tweak of \u0027name\u0027, all in one commit: to keep the autmatic name as it is now, but also have the option of using an explicit string name in a subclass, so we\u0027re not limited to py syntax. \u0027name\u0027 will definitely stay!\n\nAbout why the branch is even touching the name part: I was at first working with the class names themselves (the automatic \u0027name\u0027), but figured that the typical format is, for example, \"PIN1\", not \"Pin1\". For the SdKey subclasses, we probably will want names that are more complex than python class name syntax permits. We might also want to rename class K to a more normal class syntax like AkaKey? Anyway IMHO it is better to keep the personalization API+UI namespace separate from python code internals.\n\nCSV matching: I do use the \u0027name\u0027 in our web platform code to match CSV columns to parameter names -- but only to aid the user with picking which column to feed to which parameter. The CSV column matching code so far is intended to not migrate to the pysim repos; pysim will have all the code for feeding explicitly selected CSV columns to explicitly selected parameters, only. But I guess we could also move that automatic column matching code here to pysim.git in some way or other. (For that matching, it does not matter if the name is \"Pin1\" or \"PIN1\" or even \"~pin: 1~\", it is comparing only lowercased and sanitized to [a-z0-9])\n\n\"Approach\": you mean using ClassVarMeta is better than plain standard python? If yes then I disagree, otherwise I am not comprehending and please elaborate.\nMy opinion against ClassVarMeta is that future patches add more members, and I do not think it is a good idea to add all those as kwargs fed to a messed-with `__new__()` builtin. Plain class members work just as well AFAICT, so i do want to stick with plain python and proper inheritance and normal access to class members where one is initialized from the value of the other like\n\n~~~\nclass Pin(ConfigurableParameter):\n    min_len \u003d 4\n    default_value \u003d \u00270\u0027 * min_len\n~~~",
+      "parentUuid": "6cdfdcea_7678817d",
+      "revId": "4bacd6dba8339e378334dabbc3a6e047f25bf4bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
