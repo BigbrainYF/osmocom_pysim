@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ff328eb7_29d500b2",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 408,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-03-13T20:45:53Z",
+      "side": 1,
+      "message": "ProfileElementSequence.pe_by_type, yes! and also ProfileElementSequence.get_pes_for_type(), as i see now. Thanks, missed those for some reason back when i started.",
+      "parentUuid": "9188e789_e4c36d73",
+      "revId": "bbac6f709e0a4369e43354497d7edb61116b92b3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b5570315_80fb5929",
         "filename": "pySim/esim/saip/personalization.py",
         "patchSetId": 3
