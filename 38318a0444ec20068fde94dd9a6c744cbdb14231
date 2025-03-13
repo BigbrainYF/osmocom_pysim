@@ -34,6 +34,23 @@
       "parentUuid": "748c44a9_3ad4fdf9",
       "revId": "38318a0444ec20068fde94dd9a6c744cbdb14231",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "91897487_565a3ebd",
+        "filename": "pySim/ara_m.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 393,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-03-13T14:56:31Z",
+      "side": 1,
+      "message": "this needs some note explaining that this is not a Global Platform standard command, but a proprietary extension of the sysmocom fork of Bertrand Martels\u0027 ARA-M applet, and hence will only work with that.",
+      "revId": "38318a0444ec20068fde94dd9a6c744cbdb14231",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
