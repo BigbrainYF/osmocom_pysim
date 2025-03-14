@@ -34,6 +34,24 @@
       "parentUuid": "6cdfdcea_7678817d",
       "revId": "4bacd6dba8339e378334dabbc3a6e047f25bf4bb",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ffdf300_a8d29416",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-03-14T08:53:25Z",
+      "side": 1,
+      "message": "So many letters here... is it a comment by Mychaela? Oh, no, it\u0027s Neels!\n\nJust a few cents from me: if properly implemented, a metaclass allows you to pass variables in both ways:\n\n```\n# like this\nclass Foo(metaclass\u003dMetaFoo, a\u003d1, b\u003d2):\n    \u0027\u0027\u0027 ... \u0027\u0027\u0027\n   \n# and like this\n# like this\nclass Foo(metaclass\u003dMetaFoo):\n    a \u003d 1\n    b \u003d 2\n    \n# or both at the same time\nclass Foo(metaclass\u003dMetaFoo, a\u003d1):\n    b \u003d 2\n```\n\nThis can be achieved as follows:\n\n```\nclass MetaFoo(abc.ABCMeta):\n    def __new__(mcs, name, bases, namespace, **kwargs):\n        x \u003d super().__new__(mcs, name, bases, namespace)\n        x.a \u003d namespace.get(\u0027a\u0027, kwargs.get(\u0027a\u0027, None))\n        x.b \u003d namespace.get(\u0027b\u0027, kwargs.get(\u0027b\u0027, None))\n        return x\n```\n\nA good example is `ApduCommandMeta`.",
+      "parentUuid": "fcc32cf1_4a8c6b48",
+      "revId": "4bacd6dba8339e378334dabbc3a6e047f25bf4bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
