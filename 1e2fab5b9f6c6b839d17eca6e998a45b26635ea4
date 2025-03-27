@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4207e90f_5ada36ac",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-03-27T13:07:56Z",
+      "side": 1,
+      "message": "I am not sure here, As far as I know there can be multiple securityDomain PEs in a profile. If this really is the case, we have to add a parameter to identify the security domain. If not, we should be fine.",
+      "range": {
+        "startLine": 349,
+        "startChar": 30,
+        "endLine": 349,
+        "endChar": 32
+      },
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e9288f2b_b340e7fb",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 375,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-03-27T13:07:56Z",
+      "side": 1,
+      "message": "I wonder if it is better to put this in a method in ProfileElementApplication?",
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
