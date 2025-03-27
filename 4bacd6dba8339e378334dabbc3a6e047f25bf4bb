@@ -52,6 +52,24 @@
       "parentUuid": "fcc32cf1_4a8c6b48",
       "revId": "4bacd6dba8339e378334dabbc3a6e047f25bf4bb",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d5abe7a8_1bc1c632",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-03-27T19:43:14Z",
+      "side": 1,
+      "message": "CSV matching: I have other use cases than you do.  My CSV/name matching doesn\u0027t have to be related at all at what you do.  All I want to make sure is that the classes still have a \u0027name\u0027 member with a human-readable name for the parameter, irrespective of the automatic class-name python uses for referencing the class.\n\nAbout the other topics: I sadly do not remotely have sufficient time to investigate or comment for several weeks already, sorry.",
+      "parentUuid": "4ffdf300_a8d29416",
+      "revId": "4bacd6dba8339e378334dabbc3a6e047f25bf4bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
