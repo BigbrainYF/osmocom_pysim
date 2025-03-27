@@ -56,6 +56,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7ef4d6b0_4e20244d",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 408,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-03-27T19:56:56Z",
+      "side": 1,
+      "message": "* I think from an ISO7816 and UICC point of view it\u0027s sadly not correct to limit to MF.  The MF has PINs, and each application on a card (e.g. USIM or ISIM application on a typical telecom card) may have its own set of application PINs.  I haven\u0027t really seen any use of that, though. And I\u0027m not sure what eSIM profiles support in that regard, please check the SAIP spec.\n* Regarding the ProfileElementList: I think we have to distinguish an acutal plain list in the python sense, from the decoded asn.1 structures of the SAIP PEList definition.  If you  come up with a better way to name and/or logically represent those two in the code: be my guest.  For sure it would be elegant not having to reimplement things.",
+      "parentUuid": "3f2c4e54_a9a4b3ed",
+      "revId": "bbac6f709e0a4369e43354497d7edb61116b92b3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b5570315_80fb5929",
         "filename": "pySim/esim/saip/personalization.py",
         "patchSetId": 3
