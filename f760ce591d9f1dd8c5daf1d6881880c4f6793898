@@ -16,6 +16,29 @@
       "message": "I am not sure if we really need this. I added this because I wanted to try something out.",
       "revId": "f760ce591d9f1dd8c5daf1d6881880c4f6793898",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dfefc56b_167d88a4",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1356,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-03-27T20:52:48Z",
+      "side": 1,
+      "message": "Maybe it\u0027s worth letting the user know that they\u0027re trying to remove something that is not present in the service list, rather than doing nothing and not even printing a warning?",
+      "range": {
+        "startLine": 1356,
+        "startChar": 8,
+        "endLine": 1356,
+        "endChar": 75
+      },
+      "revId": "f760ce591d9f1dd8c5daf1d6881880c4f6793898",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
