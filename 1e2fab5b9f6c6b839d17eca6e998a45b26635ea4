@@ -1,6 +1,63 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa50fe6e_bf381b38",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-03-27T17:22:40Z",
+      "side": 1,
+      "message": "In general what we\u0027re seeing is that it may probably make sense to eventually (at a later point, unrelated to this patch) switch to something like a \u0027saip-shell\u0027 which has various commands.  This way the user could start saip-shell with a UPP in DER format, and then navigate the PEs, update/remove/reorder/whatever and save at the end.  Those steps then could also be performed with scripts, like pySim-shell supports.",
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a793ac1c_15e913b6",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-03-27T17:22:40Z",
+      "side": 1,
+      "message": "shouldn\u0027t we simply make this part of the \u0027info\u0027 command? We already display some basic information about applications there.  If you\u0027re worried about verbosity, we could add a \u0027--verbose\u0027",
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "75d235ac_f93364e0",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-03-27T17:22:40Z",
+      "side": 1,
+      "message": "I think this line should be removed, it\u0027s likely just a debug aid?",
+      "range": {
+        "startLine": 272,
+        "startChar": 0,
+        "endLine": 272,
+        "endChar": 2
+      },
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4207e90f_5ada36ac",
@@ -26,6 +83,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ad77b270_2aa23f46",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-03-27T17:22:40Z",
+      "side": 1,
+      "message": "There can be multiple security domains.  It\u0027s probably unusual, but legal AFAIR.  I suggest to check if there\u0027s only one and abort if there are multiple printing a message that this is currently not yet supported.",
+      "parentUuid": "4207e90f_5ada36ac",
+      "range": {
+        "startLine": 349,
+        "startChar": 30,
+        "endLine": 349,
+        "endChar": 32
+      },
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e9288f2b_b340e7fb",
         "filename": "contrib/saip-tool.py",
         "patchSetId": 1
@@ -37,6 +118,24 @@
       "writtenOn": "2025-03-27T13:07:56Z",
       "side": 1,
       "message": "I wonder if it is better to put this in a method in ProfileElementApplication?",
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "383cc264_2fd3faf4",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 375,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-03-27T17:22:40Z",
+      "side": 1,
+      "message": "yes, I think a method would be better style.",
+      "parentUuid": "e9288f2b_b340e7fb",
       "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
