@@ -20,6 +20,52 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bf59f361_b00e6312",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-03-27T20:44:47Z",
+      "side": 1,
+      "message": "The type hint `:dict` suggests that it cannot be `None`, change to `Optional[dict]` then?",
+      "range": {
+        "startLine": 250,
+        "startChar": 8,
+        "endLine": 250,
+        "endChar": 30
+      },
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ba8d4bce_3c0ba022",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 256,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-03-27T20:44:47Z",
+      "side": 1,
+      "message": "Looks like a no-op branch that can be removed without any consequences?",
+      "range": {
+        "startLine": 255,
+        "startChar": 0,
+        "endLine": 256,
+        "endChar": 2
+      },
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a793ac1c_15e913b6",
         "filename": "contrib/saip-tool.py",
         "patchSetId": 1
@@ -31,6 +77,29 @@
       "writtenOn": "2025-03-27T17:22:40Z",
       "side": 1,
       "message": "shouldn\u0027t we simply make this part of the \u0027info\u0027 command? We already display some basic information about applications there.  If you\u0027re worried about verbosity, we could add a \u0027--verbose\u0027",
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5109e147_a6e47968",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-03-27T20:44:47Z",
+      "side": 1,
+      "message": "You can drop `app_index` above and use `enumerate()` instead:\n\n```\nfor app_index, app_pe in enumerate(apps):\n```\n\nThis way there\u0027s no need to maintain the counter manually.",
+      "range": {
+        "startLine": 268,
+        "startChar": 4,
+        "endLine": 268,
+        "endChar": 23
+      },
       "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
@@ -53,6 +122,29 @@
         "startChar": 0,
         "endLine": 272,
         "endChar": 2
+      },
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ec99c16_30eea229",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-03-27T20:44:47Z",
+      "side": 1,
+      "message": "Likewise, use `enumerate()` here.",
+      "range": {
+        "startLine": 283,
+        "startChar": 8,
+        "endLine": 283,
+        "endChar": 59
       },
       "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
