@@ -22,6 +22,30 @@
       },
       "revId": "e54658852bb482d8a046791aae069f45fea08cfd",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "05516c8d_b2e0ca8b",
+        "filename": "setup.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-03-28T08:23:04Z",
+      "side": 1,
+      "message": "I\u0027d like to merge it now but I actually would like to eventually want to split some stuff into separate python packages (Adn hence repos), like for example the OTA / SMPP related applications, which introduce this dependency.\n\nLikewise we could think of migrating all the esim stuff (introducing dependencies) into a separate repo + python module (pySim.esim.*) - but that would mean we\u0027d have to be more release-happy with pysim.git and make use of pypi, etc. - something we have started with pyosmocom already.",
+      "parentUuid": "c4385c12_4320d9da",
+      "range": {
+        "startLine": 34,
+        "startChar": 9,
+        "endLine": 34,
+        "endChar": 21
+      },
+      "revId": "e54658852bb482d8a046791aae069f45fea08cfd",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
