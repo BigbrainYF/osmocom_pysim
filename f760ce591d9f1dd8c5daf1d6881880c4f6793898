@@ -39,6 +39,30 @@
       },
       "revId": "f760ce591d9f1dd8c5daf1d6881880c4f6793898",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4001c70f_734520cc",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1356,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-03-31T15:00:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dfefc56b_167d88a4",
+      "range": {
+        "startLine": 1356,
+        "startChar": 8,
+        "endLine": 1356,
+        "endChar": 75
+      },
+      "revId": "f760ce591d9f1dd8c5daf1d6881880c4f6793898",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
