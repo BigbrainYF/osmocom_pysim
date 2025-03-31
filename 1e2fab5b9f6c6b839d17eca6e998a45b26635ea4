@@ -41,6 +41,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "826493e5_ecb72e93",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-03-31T15:00:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bf59f361_b00e6312",
+      "range": {
+        "startLine": 250,
+        "startChar": 8,
+        "endLine": 250,
+        "endChar": 30
+      },
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ba8d4bce_3c0ba022",
@@ -54,6 +78,30 @@
       "writtenOn": "2025-03-27T20:44:47Z",
       "side": 1,
       "message": "Looks like a no-op branch that can be removed without any consequences?",
+      "range": {
+        "startLine": 255,
+        "startChar": 0,
+        "endLine": 256,
+        "endChar": 2
+      },
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f8c71f2c_c22570f8",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 256,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-03-31T15:00:46Z",
+      "side": 1,
+      "message": "Not really, but there is a bug. If value is none, then we must not try to hexdump value. I forgot a return statement. Maybe it is more clear now.",
+      "parentUuid": "ba8d4bce_3c0ba022",
       "range": {
         "startLine": 255,
         "startChar": 0,
@@ -81,6 +129,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "40ee142e_85ccb2c8",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-03-31T15:00:46Z",
+      "side": 1,
+      "message": "When I was using the list-apps sub-command I was happy to see only the application related output and not any additional information. So I think that it is a good idea to have a --apps parameter that only prints the application related output while hiding the basic info. This is also good when we add more PE specific info commands in the future.",
+      "parentUuid": "a793ac1c_15e913b6",
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5109e147_a6e47968",
@@ -94,6 +160,30 @@
       "writtenOn": "2025-03-27T20:44:47Z",
       "side": 1,
       "message": "You can drop `app_index` above and use `enumerate()` instead:\n\n```\nfor app_index, app_pe in enumerate(apps):\n```\n\nThis way there\u0027s no need to maintain the counter manually.",
+      "range": {
+        "startLine": 268,
+        "startChar": 4,
+        "endLine": 268,
+        "endChar": 23
+      },
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e35c7a25_1b717df5",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-03-31T15:00:46Z",
+      "side": 1,
+      "message": "Thanks, I didn\u0027t know that before.",
+      "parentUuid": "5109e147_a6e47968",
       "range": {
         "startLine": 268,
         "startChar": 4,
@@ -127,6 +217,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3c7dc52e_830efa3b",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-03-31T15:00:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "75d235ac_f93364e0",
+      "range": {
+        "startLine": 272,
+        "startChar": 0,
+        "endLine": 272,
+        "endChar": 2
+      },
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4ec99c16_30eea229",
@@ -140,6 +254,30 @@
       "writtenOn": "2025-03-27T20:44:47Z",
       "side": 1,
       "message": "Likewise, use `enumerate()` here.",
+      "range": {
+        "startLine": 283,
+        "startChar": 8,
+        "endLine": 283,
+        "endChar": 59
+      },
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c97c1dd_cc6a4211",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-03-31T15:00:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4ec99c16_30eea229",
       "range": {
         "startLine": 283,
         "startChar": 8,
@@ -197,6 +335,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e02a5c24_650ff460",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-03-31T15:00:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ad77b270_2aa23f46",
+      "range": {
+        "startLine": 349,
+        "startChar": 30,
+        "endLine": 349,
+        "endChar": 32
+      },
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e9288f2b_b340e7fb",
@@ -228,6 +390,24 @@
       "side": 1,
       "message": "yes, I think a method would be better style.",
       "parentUuid": "e9288f2b_b340e7fb",
+      "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f7ac1421_26b1e98c",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 375,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-03-31T15:00:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "383cc264_2fd3faf4",
       "revId": "1e2fab5b9f6c6b839d17eca6e998a45b26635ea4",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
