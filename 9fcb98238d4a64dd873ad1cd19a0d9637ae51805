@@ -16,6 +16,24 @@
       "message": "\"ARA-M Locking is a proprietary feature that is specific to sysmocom\u0027s fork of Bertrand Martel\u0027s ARA-M...\" - or did Bertrand actually merge this upstream?",
       "revId": "9fcb98238d4a64dd873ad1cd19a0d9637ae51805",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e7141efd_406dc6a8",
+        "filename": "docs/shell.rst",
+        "patchSetId": 2
+      },
+      "lineNbr": 1022,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-04-01T11:07:48Z",
+      "side": 1,
+      "message": "As far as I can see there is no activity on the original repo.",
+      "parentUuid": "c4ac38ee_deb671d7",
+      "revId": "9fcb98238d4a64dd873ad1cd19a0d9637ae51805",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
