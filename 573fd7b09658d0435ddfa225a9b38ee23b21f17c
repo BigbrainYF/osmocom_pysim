@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1aeeab4f_0675acba",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-02T07:37:55Z",
+      "side": 1,
+      "message": "\"set\" sounds like it is setting (overwriting) the list.  Add/remove however are incremental operations, so I think it\u0027s a bit of a misnomer.\n\nI\u0027d suggest to rename to edit-mandatory-service-list, edit-mand-service-list or something like that, or \"modify\" instead of \"edit\". or if you think it\u0027s too long, {edit,modify}-mand-srv-list?",
+      "range": {
+        "startLine": 104,
+        "startChar": 37,
+        "endLine": 104,
+        "endChar": 40
+      },
+      "revId": "573fd7b09658d0435ddfa225a9b38ee23b21f17c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
