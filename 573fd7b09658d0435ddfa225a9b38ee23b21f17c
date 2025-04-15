@@ -93,6 +93,30 @@
       },
       "revId": "573fd7b09658d0435ddfa225a9b38ee23b21f17c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87eb568c_2e1f65db",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-15T16:33:46Z",
+      "side": 1,
+      "message": "```\n\u003e\u003e\u003e from pySim.esim import saip\n\u003e\u003e\u003e [t.name for t in saip.asn1.types[\u0027ServicesList\u0027].type.root_members]\n\n[\u0027contactless\u0027, \u0027usim\u0027, \u0027isim\u0027, \u0027csim\u0027, \u0027milenage\u0027, \u0027tuak128\u0027, \u0027cave\u0027, \u0027gba-usim\u0027, \u0027gba-isim\u0027, \u0027mbms\u0027, \u0027eap\u0027, \u0027javacard\u0027, \u0027multos\u0027, \u0027multiple-usim\u0027, \u0027multiple-isim\u0027, \u0027multiple-csim\u0027, \u0027tuak256\u0027, \u0027usim-test-algorithm\u0027, \u0027ber-tlv\u0027, \u0027dfLink\u0027, \u0027cat-tp\u0027, \u0027get-identity\u0027, \u0027profile-a-x25519\u0027, \u0027profile-b-p256\u0027, \u0027suciCalculatorApi\u0027, \u0027dns-resolution\u0027, \u0027scp11ac\u0027, \u0027scp11c-authorization-mechanism\u0027, \u0027s16mode\u0027, \u0027eaka\u0027]\n```",
+      "parentUuid": "a1a3ba19_6318b1fe",
+      "range": {
+        "startLine": 106,
+        "startChar": 51,
+        "endLine": 106,
+        "endChar": 57
+      },
+      "revId": "573fd7b09658d0435ddfa225a9b38ee23b21f17c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
