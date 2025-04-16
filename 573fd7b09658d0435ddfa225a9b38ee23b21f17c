@@ -117,6 +117,30 @@
       },
       "revId": "573fd7b09658d0435ddfa225a9b38ee23b21f17c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b4e619d_99377229",
+        "filename": "contrib/saip-tool.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-16T07:03:04Z",
+      "side": 1,
+      "message": "for the record, I didn\u0027t read any documentation, just interactively played with the ship.asn1 in the python3 shell",
+      "parentUuid": "87eb568c_2e1f65db",
+      "range": {
+        "startLine": 106,
+        "startChar": 51,
+        "endLine": 106,
+        "endChar": 57
+      },
+      "revId": "573fd7b09658d0435ddfa225a9b38ee23b21f17c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
