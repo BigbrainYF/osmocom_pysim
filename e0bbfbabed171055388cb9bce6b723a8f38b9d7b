@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "77dfcdc5_a3eee2d7",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-19T16:11:45Z",
+      "side": 1,
+      "message": "shouldn\u0027t that be a double-equals (also below)?  to me it looks like an assignment rather than a comparison?",
+      "range": {
+        "startLine": 67,
+        "startChar": 48,
+        "endLine": 67,
+        "endChar": 49
+      },
+      "revId": "e0bbfbabed171055388cb9bce6b723a8f38b9d7b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a0f0005a_ad7564bd",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-19T16:11:45Z",
+      "side": 1,
+      "message": "Does the comma with empty element imply that None is a vaid input value?  In that case, I\u0027d prefer an explicit None. Not critical.  Just saying I don\u0027t understand the way that code is written.",
+      "revId": "e0bbfbabed171055388cb9bce6b723a8f38b9d7b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
