@@ -72,6 +72,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ef7717e_f3b9e05f",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 408,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-04-19T21:57:13Z",
+      "side": 1,
+      "message": "This patch is trying to not modify prior behavior.\nThe aim is to remove code dup between class Pin and class AppPin.\n\n- Prior code happens to limit to MF for PIN1.\n- Prior API happens to produce a mix of ProfileElementList and plain py lists.\n\nIf these prior conditions are wrong, I would like to fix them outside of this patch.\n\nI created issue https://osmocom.org/issues/6770 for the MF question.\nand https://osmocom.org/issues/6771 for the lists question.",
+      "parentUuid": "7ef4d6b0_4e20244d",
+      "revId": "bbac6f709e0a4369e43354497d7edb61116b92b3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b5570315_80fb5929",
