@@ -70,6 +70,24 @@
       "parentUuid": "4ffdf300_a8d29416",
       "revId": "4bacd6dba8339e378334dabbc3a6e047f25bf4bb",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "60e70d34_472d8e95",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-04-19T20:59:45Z",
+      "side": 1,
+      "message": "In this new patch set, the name and camel_to_snake() are back (they were lost by accident from branch rebasing).\n\nreasons in my decision against a meta class:\n- i don\u0027t understand what purpose a meta class serves.\n- fixeria\u0027s example shows that the shortest way to achieve class attributes is\n~~~\nclass Foo:\n    a \u003d 1\n    b \u003d 2\n~~~\n  I like this plain python better than kwargs juggling.\n- upcoming patches add a lot of class attributes, and i would like to consistently use one way. I chose the \"normal python\" way, so as a first step, this patch drops the meta class.\n\n- name: i would like to set explicit names like \u0027IMSI\u0027 instead of \u0027imsi\u0027,\n  Hence i change to using an explicit \u0027name\u0027 attribute instead of getattr magic.\n  When no explicit name is set, all still behaves as before this patch.\n\nI hope that I\u0027ve made my point, so i am now, in a hopeful way, resolving this thread.\nPlease -1 again if i should change it.",
+      "parentUuid": "d5abe7a8_1bc1c632",
+      "revId": "4bacd6dba8339e378334dabbc3a6e047f25bf4bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
