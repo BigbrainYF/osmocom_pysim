@@ -34,6 +34,24 @@
       "parentUuid": "5f8e7d84_46dc025f",
       "revId": "0fa1a7a56fe1313170f5c67720ba694b60495c16",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "628f5a6c_eb8e07ec",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-04-19T22:14:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ccd47056_e6bd6df5",
+      "revId": "0fa1a7a56fe1313170f5c67720ba694b60495c16",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
