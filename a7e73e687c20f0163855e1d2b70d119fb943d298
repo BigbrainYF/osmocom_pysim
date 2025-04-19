@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f3b91bd8_214049bb",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-19T16:07:25Z",
+      "side": 1,
+      "message": "I\u0027m still somewhat doubtful that this is an improvement.  You\u0027re turning something that was a very nice single-line syntax into something that now needs three lines to declare something.  The original syntax was almost like a table, with columns listing each key_id and key_usage_qual at the same positinin of each line...\n\nWhat I really fail to see is some kind of argument in the commit log how the new approach is better than the old one.\n\nI really don\u0027t want to spend weeks or months arguing about this.  I just want to understand what is the improvement here.  \"Not using a metaclass\" doesn\u0027t seem like a qualitative improvement of the code.  What was the problem caused by the metaclass?  Why is it desirable to not use one?  The questions are not rhethorical.  I tend to use metaclasses quite a bit in pySim and elsewhere, and so far nobody has argued in code review that anything is wrong about this.",
+      "revId": "a7e73e687c20f0163855e1d2b70d119fb943d298",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
