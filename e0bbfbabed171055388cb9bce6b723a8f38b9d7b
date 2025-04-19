@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0538f7c2_358f139f",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-04-19T21:17:47Z",
+      "side": 1,
+      "message": "wow, a log string in a printf in example code in an api comment ...  \u003d)\nbut ok",
+      "parentUuid": "77dfcdc5_a3eee2d7",
+      "range": {
+        "startLine": 67,
+        "startChar": 48,
+        "endLine": 67,
+        "endChar": 49
+      },
+      "revId": "e0bbfbabed171055388cb9bce6b723a8f38b9d7b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a0f0005a_ad7564bd",
@@ -37,6 +61,24 @@
       "writtenOn": "2025-04-19T16:11:45Z",
       "side": 1,
       "message": "Does the comma with empty element imply that None is a vaid input value?  In that case, I\u0027d prefer an explicit None. Not critical.  Just saying I don\u0027t understand the way that code is written.",
+      "revId": "e0bbfbabed171055388cb9bce6b723a8f38b9d7b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5946cd5_28545b40",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-04-19T21:17:47Z",
+      "side": 1,
+      "message": "no, the trailing comma does not add a third item.\nIt\u0027s just that i like trailing commas for easier editing and use them where i can.\n\nAlso I have this behavior from:\na single-entry list *does* work as my_list \u003d [foo], but tuple braces don\u0027t.\nThis makes a single-entry tuple:\n\n    my_tuple \u003d (23, )\n    another_tuple \u003d tuple((23, ))\n  \nThis not:\n\n    not_my_tuple \u003d (23)    # an int\n    also_not \u003d tuple(23)   # TypeError",
+      "parentUuid": "a0f0005a_ad7564bd",
       "revId": "e0bbfbabed171055388cb9bce6b723a8f38b9d7b",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
