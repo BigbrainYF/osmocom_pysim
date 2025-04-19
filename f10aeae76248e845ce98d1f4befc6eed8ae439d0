@@ -52,6 +52,24 @@
       "parentUuid": "07a3a3bc_9b3ff747",
       "revId": "f10aeae76248e845ce98d1f4befc6eed8ae439d0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d2c44a7d_af409c41",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-04-19T22:13:23Z",
+      "side": 1,
+      "message": "I\u0027m sorry, I do not comprehend this code snippet at all...\nCan you decipher for me, I just need to know: what valid lengths can any K have for TUAK (and any other algo)?\n\n(matching a K length to a chosen algo will have to be done by a later integrity check, because there currently is no relation between separate ConfigurableParameters)\n\nWe could also merge this patch now, because it supports Milenage, and fix TUAK later...?",
+      "parentUuid": "23d923bc_40a42058",
+      "revId": "f10aeae76248e845ce98d1f4befc6eed8ae439d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
