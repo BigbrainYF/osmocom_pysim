@@ -88,6 +88,24 @@
       "parentUuid": "d5abe7a8_1bc1c632",
       "revId": "4bacd6dba8339e378334dabbc3a6e047f25bf4bb",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f78b4738_da5cf767",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-04-20T08:06:01Z",
+      "side": 1,
+      "message": "I find it funny that you\u0027re saying \"normal python\" / \"plain standard python\", as if this was some kind of dialect or a language on top of Python. But the metaclasses are part of the language. PEP 3115 (https://peps.python.org/pep-3115/) dates back to 07-Mar-2007.\n\nAs I commented earlier:\n\n\u003e IMO, the old approach is much more compact and thus more readable.\n\nso I would vote against this kind of refactoring, sorry.\n\n\u003e i don\u0027t understand what purpose a meta class serves.\n\nIn this particular case it allows assigning class attributes in a compact way.\n\n\u003e * fixeria\u0027s example shows that the shortest way to achieve class attributes is\n\nYou say it\u0027s shorter, but looking at this patch I see the modified classes taking nearly twice more lines than the old code. My example simply shows a metaclass `MetaFoo` implementation, that allows to assign class attributes in both ways. But you don\u0027t seem to like the idea of mixing up different styles.\n\n\u003e * upcoming patches add a lot of class attributes, and i would like to consistently use one way. I chose the \"normal python\" way, so as a first step, this patch drops the meta class.\n\nConsistency does sound like a solid argument, ok. And indeed, the approach of using metaclasses becomes less readable when you have a lot of attributes. But this can be avoided by creating intermediate classes (like you already do). And by having less attributes, e.g. `len \u003d (min, max)` instead of `min_len` + `max_len`.\n\nNot willing to block you, just sharing my view. Leaving the final decision up to @laforge@osmocom.org.",
+      "parentUuid": "60e70d34_472d8e95",
+      "revId": "4bacd6dba8339e378334dabbc3a6e047f25bf4bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
