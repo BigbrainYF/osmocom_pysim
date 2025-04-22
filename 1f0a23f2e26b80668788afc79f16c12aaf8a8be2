@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a795be7_1cd1fe6e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-22T08:57:18Z",
+      "side": 1,
+      "message": "I retain my position that I don\u0027t understand why this change is made in the first place, and where it improves upon the existing code.  \"Not using metaclasses\" is not something I understand as an improvement, and clearly the readability has also not improved.\n\nI\u0027m also a bit dissatisfied by the fact that this is the first change you introduce as part of your work on this task.  It\u0027s not a functional change or anything that adds a feature, but it\u0027s a change that is mostly cosmetic and alters the existing code to be more to your personal preference without rendering a [AFAICT, and apparently fixeria agrees] clear advantage.",
+      "revId": "1f0a23f2e26b80668788afc79f16c12aaf8a8be2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f7d2351_753b426c",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-22T08:57:18Z",
+      "side": 1,
+      "message": "why is the new ConfugirableParameter not an ABC anymore? Can it be used directly, without further inheriting from it?",
+      "revId": "1f0a23f2e26b80668788afc79f16c12aaf8a8be2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
