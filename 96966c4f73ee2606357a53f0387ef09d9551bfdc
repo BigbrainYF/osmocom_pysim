@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ae2b002_e9c557b9",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 497,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-22T08:43:28Z",
+      "side": 1,
+      "message": "I guess a minor syntactic improvement would be implementation via a decorator instead of a class variable?  Not critical at all, just my two cents.",
+      "revId": "96966c4f73ee2606357a53f0387ef09d9551bfdc",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
