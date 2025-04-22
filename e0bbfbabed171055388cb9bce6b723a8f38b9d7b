@@ -81,6 +81,24 @@
       "parentUuid": "a0f0005a_ad7564bd",
       "revId": "e0bbfbabed171055388cb9bce6b723a8f38b9d7b",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "be49d769_ab10cb9e",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-22T08:53:29Z",
+      "side": 1,
+      "message": "Thanks for your explanation. If I was in your shoes, I\u0027d be a bit more hesitant in intoducing personal coding style preferences into a pre-existing large code base that AFAICT doesn\u0027t use this anywhere so far.",
+      "parentUuid": "d5946cd5_28545b40",
+      "revId": "e0bbfbabed171055388cb9bce6b723a8f38b9d7b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
