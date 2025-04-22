@@ -1,0 +1,141 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "02406a05_f38afaab",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-22T08:41:26Z",
+      "side": 1,
+      "message": "I beg to differ. Filling default values is dangerous as it makes the form validate without the user having provided reasonable input to all of them.\n\nIn other words, having default values is likely to make it easy for users to personalize profiles with something they don\u0027t want?\n\nIt might depend on the actual parameter, but for sure something like IMSI or K/OPc should never have a default, as there is no reasonable default that is true for most use cases.  Those are always individual...",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 43
+      },
+      "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc3446be_48aa8fe5",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-22T08:41:26Z",
+      "side": 1,
+      "message": "there\u0027s no point of an all-zero default ICCID.",
+      "range": {
+        "startLine": 278,
+        "startChar": 4,
+        "endLine": 278,
+        "endChar": 17
+      },
+      "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36215e1a_5cff6661",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-22T08:41:26Z",
+      "side": 1,
+      "message": "I also think there\u0027s no point in having a default for the IMSI",
+      "range": {
+        "startLine": 299,
+        "startChar": 0,
+        "endLine": 299,
+        "endChar": 2
+      },
+      "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "decfdbb0_d7ea037e",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-22T08:41:26Z",
+      "side": 1,
+      "message": "I\u0027m not sure why any security key / pin should have any default value at all. This seems more like its introducing a security issue as anyone not explicitly setting a PUK would get 00000000 instead of a warning/error/exception?",
+      "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1fe8be5_64b46f16",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-22T08:41:26Z",
+      "side": 1,
+      "message": "same here",
+      "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1382f00c_548564dc",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 565,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-22T08:41:26Z",
+      "side": 1,
+      "message": "here I agree that a default actually does make sense.",
+      "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "16919990_827bb8c0",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-04-22T08:41:26Z",
+      "side": 1,
+      "message": "no cryptographic key should have any default value. It\u0027s just creating security nightmares.",
+      "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
