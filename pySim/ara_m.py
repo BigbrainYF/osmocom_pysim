@@ -39,7 +39,7 @@ import pySim.global_platform
 
 class AidRefDO(BER_TLV_IE, tag=0x4f):
     # GPD_SPE_013 v1.1 Table 6-3
-    _construct = HexAdapter(GreedyBytes)
+    _construct = GreedyBytes
 
 
 class AidRefEmptyDO(BER_TLV_IE, tag=0xc0):
@@ -49,7 +49,7 @@ class AidRefEmptyDO(BER_TLV_IE, tag=0xc0):
 
 class DevAppIdRefDO(BER_TLV_IE, tag=0xc1):
     # GPD_SPE_013 v1.1 Table 6-4
-    _construct = HexAdapter(GreedyBytes)
+    _construct = GreedyBytes
 
 
 class PkgRefDO(BER_TLV_IE, tag=0xca):
@@ -116,7 +116,7 @@ class NfcArDO(BER_TLV_IE, tag=0xd1):
 class PermArDO(BER_TLV_IE, tag=0xdb):
     # Android UICC Carrier Privileges specific extension, see https://source.android.com/devices/tech/config/uicc
     # based on Table 6-8 of GlobalPlatform Device API Access Control v1.0
-    _construct = Struct('permissions'/HexAdapter(Bytes(8)))
+    _construct = Struct('permissions'/Bytes(8))
 
 
 class ArDO(BER_TLV_IE, tag=0xe3, nested=[ApduArDO, NfcArDO, PermArDO]):
@@ -141,7 +141,7 @@ class ResponseArDO(BER_TLV_IE, tag=0xff50, nested=[ArDO]):
 
 class ResponseRefreshTagDO(BER_TLV_IE, tag=0xdf20):
     # GPD_SPE_013 v1.1 Table 4-4
-    _construct = Struct('refresh_tag'/HexAdapter(Bytes(8)))
+    _construct = Struct('refresh_tag'/Bytes(8))
 
 
 class DeviceInterfaceVersionDO(BER_TLV_IE, tag=0xe6):
