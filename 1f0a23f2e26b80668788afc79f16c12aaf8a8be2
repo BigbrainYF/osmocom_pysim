@@ -33,6 +33,24 @@
       "message": "why is the new ConfugirableParameter not an ABC anymore? Can it be used directly, without further inheriting from it?",
       "revId": "1f0a23f2e26b80668788afc79f16c12aaf8a8be2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "312057c6_a67bea8f",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-05-04T23:59:39Z",
+      "side": 1,
+      "message": "I do not understand what ABC is for; this is an educated \"i do not understand\" as in, i have yet to be explained what class of problem is solved by it. Why do i not see ABC anywhere in, for example, Django\u0027s abstract classes, or in any other python library code i read.\n\nThe abstract concept that I need could not be satisfied by ABC, i did test it. Instead, i introduce an explicit is_abstract flag in I4970657294130b6b65d50ff19ffbb9ebab3be609 -- i\u0027m pushing more of the branch now so the patch is visible here on gerrit as well.\n\nI feel that i have reasoned this before, would welcome some trust in my judgement...?\nOtherwise we should schedule a call because this is circling too often.\n\nIn my POV this is one tiny very early meaningless patch in a large series that I feel makes a lot of sense as a whole, and it is only split as it is here because i spent a lot of time on not submitting a code bomb. Hence you don\u0027t see the end result, and we get stuck in language evangelism... maybe a code bomb would be better in this instance?",
+      "parentUuid": "6f7d2351_753b426c",
+      "revId": "1f0a23f2e26b80668788afc79f16c12aaf8a8be2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
