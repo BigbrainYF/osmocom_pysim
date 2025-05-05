@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7461fd98_1d84b152",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-05-05T00:01:26Z",
+      "side": 1,
+      "message": "so far one +1 .. i would like to place a \"trivial\" +2 on this patch soon, because it naturally follows earlier patches",
+      "revId": "81a7189867b166d738d0beaec688fca6b351a9da",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
