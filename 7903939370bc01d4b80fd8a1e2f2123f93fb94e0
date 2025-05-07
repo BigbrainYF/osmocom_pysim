@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e8e68213_b1ccdae9",
+        "filename": "pySim/esim/saip/templates.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-05-07T08:36:05Z",
+      "side": 1,
+      "message": "This looks weird. Copy-paste?",
+      "range": {
+        "startLine": 243,
+        "startChar": 0,
+        "endLine": 244,
+        "endChar": 2
+      },
+      "revId": "7903939370bc01d4b80fd8a1e2f2123f93fb94e0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
