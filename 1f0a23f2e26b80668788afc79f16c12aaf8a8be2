@@ -51,6 +51,24 @@
       "parentUuid": "6f7d2351_753b426c",
       "revId": "1f0a23f2e26b80668788afc79f16c12aaf8a8be2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9bbf8092_deda38af",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-05-16T14:25:43Z",
+      "side": 1,
+      "message": "There\u0027s no point about discussion whether abstract base classes and the python library are useful or not.  They are a standard language feature.  OTher code you reference may simply predate it, or the authors had different opinions.  We\u0027ve been using ABC quite a bit in pySim, and it does solve real problems.\n\nMaybe I don\u0027t understand the problem.  Can you then please make it very clear what exactly did not work and how it did not work? Do you have your code where you try to use ABC but it fails?\n\nBasically I see this sequence of events:\n* you try to do something not being familiar with ABC\n* you rewrite the code to avoid ABC and see it as an improvement\n* multiple others, including me as the original author disagree\n\nWhat ideally should have happened is a concise example of what exactly you were trying to achieve, and how, and how it failed, so that people with more ABC knowledge can see if it has a solution.\n\nI just don\u0027t think we should merge code refactoring that multiple people consider a step backwards unless the very exact technical reason is crystal clear.",
+      "parentUuid": "312057c6_a67bea8f",
+      "revId": "1f0a23f2e26b80668788afc79f16c12aaf8a8be2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
