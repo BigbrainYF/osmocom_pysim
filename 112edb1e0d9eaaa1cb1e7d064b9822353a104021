@@ -16,6 +16,24 @@
       "message": "why would 18 digits be permitted?  According to the wikpedia \"SIM card\" page, *In practice, this means that on GSM cards there are 20-digit (19+1) and 19-digit (18+1) ICCIDs in use*.  \n\nE.118 actually doesn\u0027t really specify a minimum length. It just states that the IIN at the beginning is variable-length (max 7 digits) and there are a variable number of account identification numbers following it up to the max. length of 19 digits.  GSM Phase 1 violated that max-19 by using 20 digits.\n\nSo I think we should either keep it 19-or-20 digits [practical] or allow anything up to 20 digits [narrow reading of E.118 plus phase1 compat].",
       "revId": "112edb1e0d9eaaa1cb1e7d064b9822353a104021",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7df446bd_54adf231",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-05-29T15:48:46Z",
+      "side": 1,
+      "message": "ping?",
+      "parentUuid": "f2a0ebeb_dd9f40d5",
+      "revId": "112edb1e0d9eaaa1cb1e7d064b9822353a104021",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
