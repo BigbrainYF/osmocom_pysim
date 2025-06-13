@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8ee3f68c_cb5173a0",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-06-13T20:24:39Z",
+      "side": 1,
+      "message": "note that all of the existing code covers SGP.22 v2.x and hence only supports \"O\".  All the other variants with intermediate certs are SGP.22 v3.x which is not yet supported in osmo-smdpp and not really used much in practice in general.",
+      "range": {
+        "startLine": 76,
+        "startChar": 3,
+        "endLine": 76,
+        "endChar": 31
+      },
+      "revId": "9c38f86db570f825287bb1f462c396cb6dab13c2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
