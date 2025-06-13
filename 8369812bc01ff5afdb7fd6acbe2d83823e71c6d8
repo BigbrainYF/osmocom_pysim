@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f74ff691_7942e2fb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-06-13T20:25:37Z",
+      "side": 1,
+      "message": "I found it rather useful to log all that traffic as part of the publicly hosted instance at test.rsp.sysmocom.de in order to potentially debug any issues reported by users.",
+      "revId": "8369812bc01ff5afdb7fd6acbe2d83823e71c6d8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
