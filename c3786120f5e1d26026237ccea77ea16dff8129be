@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d8343576_08e73196",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-06-13T20:15:35Z",
+      "side": 1,
+      "message": "the general idea was to *not* include all of osmo-smdpp\u0027s dependencies in pysim, as 99.9% of all uses just want pySim-{shell,trace,prog} and not any esim related stuff.\n\nSome of the more modern python packaging supports optional/conditional dependenices, AFAICT.\n\nThe proper solution is to move osmo-smdpp to a seaparate git repo (+ python package), depending on the pySim.esim library code.",
+      "revId": "c3786120f5e1d26026237ccea77ea16dff8129be",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
