@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "13559a5d_4b2c4ee5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-06-13T20:23:09Z",
+      "side": 1,
+      "message": "the commit misses to state the most important question of every commit: why.\n\nWe can see from the diff that it replaces certs.  but why.  Also: Where does that zip file originate from (URI, ...).",
+      "revId": "578c430cdee1181db17b34f2100b85b7810ce1ef",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
