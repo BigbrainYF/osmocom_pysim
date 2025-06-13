@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "50dc9281_0afb0457",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-06-13T20:21:22Z",
+      "side": 1,
+      "message": "I\u0027m not sure how re-generating the SGP.26 CI certificates would work _unless_ you were to re-use the SGP.26 CI private key?  The point of SGP.26 is that they all are derived from the same well-known CI, and all derived certificates can be validated against the exact SGP.26 CA certificate that is published.",
+      "revId": "7f25f74275c4ee55cc87475ceafb8852ac0bcd3e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "51e89c38_e807ad06",
+        "filename": "contrib/generate_certs.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-06-13T20:21:22Z",
+      "side": 1,
+      "message": "maybe a bit more context here (that this is about certificates for osmo-smdpp)?  The name could also be called generate_smdpp_certs.py to make it obvious what kind of certs we\u0027re referring to?",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 2
+      },
+      "revId": "7f25f74275c4ee55cc87475ceafb8852ac0bcd3e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
