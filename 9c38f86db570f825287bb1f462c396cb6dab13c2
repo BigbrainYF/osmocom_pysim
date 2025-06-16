@@ -22,6 +22,30 @@
       },
       "revId": "9c38f86db570f825287bb1f462c396cb6dab13c2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "de695b98_c3bd272f",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1000161
+      },
+      "writtenOn": "2025-06-16T10:04:10Z",
+      "side": 1,
+      "message": "I had to look at the weird abuse of nameconstraints which always gets treated like a name in openssl if it just slightly looks like it could be a name and interferes with convenient verification so I wondered if someone felt like doing it properly in the newer versions so I just added that as well and gave it a try with 3.x certs. In practice the only other change is a few more intermediate certs, so it should still work with newer versions, the actual length of the chain does not really matter after all (unless constrained by pathlen).",
+      "parentUuid": "8ee3f68c_cb5173a0",
+      "range": {
+        "startLine": 76,
+        "startChar": 3,
+        "endLine": 76,
+        "endChar": 31
+      },
+      "revId": "9c38f86db570f825287bb1f462c396cb6dab13c2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
