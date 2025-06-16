@@ -18,6 +18,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d79d959d_9d7ee5a2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000161
+      },
+      "writtenOn": "2025-06-16T11:09:47Z",
+      "side": 1,
+      "message": "It is concise, executable documentation for the generation of all certs, no one is forcing you to generate all certs. Feel free to generate a subset using keys we have.",
+      "parentUuid": "50dc9281_0afb0457",
+      "revId": "7f25f74275c4ee55cc87475ceafb8852ac0bcd3e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "51e89c38_e807ad06",
@@ -31,6 +49,30 @@
       "writtenOn": "2025-06-13T20:21:22Z",
       "side": 1,
       "message": "maybe a bit more context here (that this is about certificates for osmo-smdpp)?  The name could also be called generate_smdpp_certs.py to make it obvious what kind of certs we\u0027re referring to?",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 2
+      },
+      "revId": "7f25f74275c4ee55cc87475ceafb8852ac0bcd3e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c9289f5_860b1031",
+        "filename": "contrib/generate_certs.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000161
+      },
+      "writtenOn": "2025-06-16T11:09:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "51e89c38_e807ad06",
       "range": {
         "startLine": 4,
         "startChar": 0,
