@@ -16,6 +16,24 @@
       "message": "I found it rather useful to log all that traffic as part of the publicly hosted instance at test.rsp.sysmocom.de in order to potentially debug any issues reported by users.",
       "revId": "8369812bc01ff5afdb7fd6acbe2d83823e71c6d8",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b7d30469_03ff8d8e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000161
+      },
+      "writtenOn": "2025-06-16T11:14:00Z",
+      "side": 1,
+      "message": "Then just add -v? The average user is not your single server, and getting the whole bpp and everything else dumped into the console is not useful if you just want to look at the \"what is happening\" part unless you are secretly moonlighting as a scroll wheel manufacturer...",
+      "parentUuid": "f74ff691_7942e2fb",
+      "revId": "8369812bc01ff5afdb7fd6acbe2d83823e71c6d8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
