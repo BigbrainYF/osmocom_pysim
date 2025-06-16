@@ -16,6 +16,24 @@
       "message": "the commit misses to state the most important question of every commit: why.\n\nWe can see from the diff that it replaces certs.  but why.  Also: Where does that zip file originate from (URI, ...).",
       "revId": "578c430cdee1181db17b34f2100b85b7810ce1ef",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e03d151_3beaf756",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000161
+      },
+      "writtenOn": "2025-06-16T11:07:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "13559a5d_4b2c4ee5",
+      "revId": "578c430cdee1181db17b34f2100b85b7810ce1ef",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
