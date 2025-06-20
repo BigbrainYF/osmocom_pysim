@@ -1,0 +1,140 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f9df50d_d11bf332",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-06-20T13:32:27Z",
+      "side": 1,
+      "message": "I have tried the patchset and it works with SSL and with --nossl + nginx. I have tried the generate_smdp_certs.py script. It generates certificates but they don\u0027t work. I guess this is expected as it is intended only for testing.",
+      "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb007d48_299cdf51",
+        "filename": "contrib/generate_smdpp_certs.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-06-20T13:32:27Z",
+      "side": 1,
+      "message": "To me this looks like an independent tool. Maybe putting it in a separate patch would make sense?",
+      "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a83bdf3b_75f41048",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-06-20T13:32:27Z",
+      "side": 1,
+      "message": "You have moved a lot of those imports from another code location. Maybe it would make sense to first move the imports in a patch before this one and then do the modifications?",
+      "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9285f4f8_bc9ab8b4",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-06-20T13:32:27Z",
+      "side": 1,
+      "message": "We now support SSL and we have means to point to different certificate sub directories. Maybe we should make those two values configurable as well?",
+      "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b4e22531_288cac31",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 586,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-06-20T13:32:27Z",
+      "side": 1,
+      "message": "Maybe 8443, since we now support SSL?",
+      "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1718c6f7_858f8dfb",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 587,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-06-20T13:32:27Z",
+      "side": 1,
+      "message": "I think --certpath is a bit irritating as one may thing that it is possible to provide an absolute path to a random location in the file system, which actually not the case. The option describes a sub directory in smdp-data. Maybe something like --certdir would be more suitable?",
+      "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e4e6df34_a36a4e8d",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 588,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-06-20T13:32:27Z",
+      "side": 1,
+      "message": "I wonder if this may break anything when osmo-smdpp suddenly supports SSL by default. In any case I think that a --nossl option should be preferred over an --ssl option as SSL is the default and it should be on by default. So users will have to adopt.",
+      "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2dc15cc_5c8f1ae4",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 591,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-06-20T13:32:27Z",
+      "side": 1,
+      "message": "(see above) Maybe having DATA_DIR as a commandline parameter would be a good idea.",
+      "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
