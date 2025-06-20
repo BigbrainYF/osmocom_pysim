@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "82855353_b1ea5269",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-06-20T11:50:34Z",
+      "side": 1,
+      "message": "I was looking forward to a patch like this. Unfortunately the story will repeat itself on 08/11/2025.",
+      "revId": "873fb815a4a0f6b9a79d74bf1c9e65a4a92c08b2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
