@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ca988042_3cd6771e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-06-20T13:43:26Z",
+      "side": 1,
+      "message": "This is quite a complex patch. Maybe it would be helpful to write one or two lines on what it does and why it is needed? (I know this but maybe others who read the commit log have no clue.)",
+      "revId": "1e47ea74a9946e3abf0aa57cf6edbc061742e60c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8290a439_d515c7fd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-06-20T13:43:26Z",
+      "side": 1,
+      "message": "This looks ok to me. I have tried it out and it works fine. I would suggest to put the verification code into a separate module.",
+      "revId": "1e47ea74a9946e3abf0aa57cf6edbc061742e60c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "356bd6af_df41c0be",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-06-20T13:43:26Z",
+      "side": 1,
+      "message": "Interesting, never saw this print(f\"... thing before.",
+      "revId": "1e47ea74a9946e3abf0aa57cf6edbc061742e60c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
