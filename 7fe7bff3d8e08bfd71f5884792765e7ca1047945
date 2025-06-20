@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e1a66e6_a7281452",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-06-20T11:15:03Z",
+      "side": 1,
+      "message": "Unrelated to this patch, but I think we have a problem with the handling of the dependencies. We have setup.py, we have the readme.md and we have requirements.txt. They all list dependencies. As a first time user who wants to try osmo-smdpp.py I would be very confused.",
+      "revId": "7fe7bff3d8e08bfd71f5884792765e7ca1047945",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
