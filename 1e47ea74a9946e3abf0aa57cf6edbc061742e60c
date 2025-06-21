@@ -50,6 +50,24 @@
       "message": "Interesting, never saw this print(f\"... thing before.",
       "revId": "1e47ea74a9946e3abf0aa57cf6edbc061742e60c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "534790f2_b8653c15",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-06-21T12:20:44Z",
+      "side": 1,
+      "message": "it\u0027s a regular python format-string, the actually more pythonic way of printing values than what we tend to do (percent operator)",
+      "parentUuid": "356bd6af_df41c0be",
+      "revId": "1e47ea74a9946e3abf0aa57cf6edbc061742e60c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
