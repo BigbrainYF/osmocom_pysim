@@ -16,6 +16,23 @@
       "message": "I think this should be fine. Makes a lot of sense to me.",
       "revId": "de77d7befc74e5019348aedf30a5b81ee1977ff2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b995c7c_9745ef29",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-06-22T14:31:30Z",
+      "side": 1,
+      "message": "please rebase the pending changes on master, ideally those with +2 first followed by the remaining [tls] one that still has a few comments by pmaier.",
+      "revId": "de77d7befc74e5019348aedf30a5b81ee1977ff2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
