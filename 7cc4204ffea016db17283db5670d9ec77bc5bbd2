@@ -35,6 +35,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "339f62a9_c8663cc1",
+        "filename": "contrib/generate_smdpp_certs.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000161
+      },
+      "writtenOn": "2025-06-25T08:51:06Z",
+      "side": 1,
+      "message": "no, this is the tool and these are the options, these things belong together and make absolutely no sense as single commits with random mystery options and useless certs.",
+      "parentUuid": "bb007d48_299cdf51",
+      "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a83bdf3b_75f41048",
@@ -48,6 +66,24 @@
       "writtenOn": "2025-06-20T13:32:27Z",
       "side": 1,
       "message": "You have moved a lot of those imports from another code location. Maybe it would make sense to first move the imports in a patch before this one and then do the modifications?",
+      "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4382ca7d_ea805b69",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1000161
+      },
+      "writtenOn": "2025-06-25T08:51:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a83bdf3b_75f41048",
       "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
@@ -69,6 +105,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc8c1331_3407f1b1",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1000161
+      },
+      "writtenOn": "2025-06-25T08:51:06Z",
+      "side": 1,
+      "message": "not related to this patch at all, we cann add stuff if we need it later.",
+      "parentUuid": "9285f4f8_bc9ab8b4",
+      "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b4e22531_288cac31",
@@ -82,6 +136,24 @@
       "writtenOn": "2025-06-20T13:32:27Z",
       "side": 1,
       "message": "Maybe 8443, since we now support SSL?",
+      "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ee98918_c7b38b8d",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 586,
+      "author": {
+        "id": 1000161
+      },
+      "writtenOn": "2025-06-25T08:51:06Z",
+      "side": 1,
+      "message": "no, because that is being used by something else on my system, we really do not want to default to a port commonly used for anything like https for a toy smdpp.",
+      "parentUuid": "b4e22531_288cac31",
       "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
@@ -103,6 +175,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3817ef0e_da2c40d3",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 587,
+      "author": {
+        "id": 1000161
+      },
+      "writtenOn": "2025-06-25T08:51:06Z",
+      "side": 1,
+      "message": "Done .. the help line literally explains that it is relative",
+      "parentUuid": "1718c6f7_858f8dfb",
+      "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e4e6df34_a36a4e8d",
@@ -120,6 +210,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a7b3dcc9_fe1f3390",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 588,
+      "author": {
+        "id": 1000161
+      },
+      "writtenOn": "2025-06-25T08:51:06Z",
+      "side": 1,
+      "message": "The number of users is probably... low.. anyway.",
+      "parentUuid": "e4e6df34_a36a4e8d",
+      "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a2dc15cc_5c8f1ae4",
@@ -133,6 +241,24 @@
       "writtenOn": "2025-06-20T13:32:27Z",
       "side": 1,
       "message": "(see above) Maybe having DATA_DIR as a commandline parameter would be a good idea.",
+      "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5aa1340_7306aee3",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 591,
+      "author": {
+        "id": 1000161
+      },
+      "writtenOn": "2025-06-25T08:51:06Z",
+      "side": 1,
+      "message": "I dont\u0027t need it, and it is not related to this patch either.",
+      "parentUuid": "a2dc15cc_5c8f1ae4",
       "revId": "7cc4204ffea016db17283db5670d9ec77bc5bbd2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
