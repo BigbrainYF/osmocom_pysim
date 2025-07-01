@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe755d09_6e09e9cf",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1000015
+      },
+      "writtenOn": "2025-07-01T13:08:02Z",
+      "side": 1,
+      "message": "Should this debug? Or not could you drop the line?",
+      "revId": "67995146eb289e4e23be795043154eedd315dd13",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d910e1e8_ea275842",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1000015
+      },
+      "writtenOn": "2025-07-01T13:08:02Z",
+      "side": 1,
+      "message": "Should this debug? Or not could you drop the line?",
+      "revId": "67995146eb289e4e23be795043154eedd315dd13",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ab4caee_de9dd93b",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 362,
+      "author": {
+        "id": 1000015
+      },
+      "writtenOn": "2025-07-01T13:08:02Z",
+      "side": 1,
+      "message": "logger.debug()? or remove the line?",
+      "revId": "67995146eb289e4e23be795043154eedd315dd13",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20fed223_eb34ca1a",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1000015
+      },
+      "writtenOn": "2025-07-01T13:08:02Z",
+      "side": 1,
+      "message": "Is this an expensive operations because the object is huge (json.dumps)?\n\nYou could use `logger.debug(\"foo %s\", foo), the logger will do the string replacement if debug is enabled.\nTo save the json.dumps() in case debug is not present, you could hide it behind an if.\n\n`if logger.isEnabledFor(logging.DEBUG):\n   logger.debug(\"Tx JSON: %s\" % json.dumps(output)[:200])\n`",
+      "revId": "67995146eb289e4e23be795043154eedd315dd13",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
