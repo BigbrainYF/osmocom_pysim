@@ -139,6 +139,24 @@
       "parentUuid": "20fed223_eb34ca1a",
       "revId": "67995146eb289e4e23be795043154eedd315dd13",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a91458ea_95a41cde",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-07-03T18:41:02Z",
+      "side": 1,
+      "message": "I still see % being used and no \"if clause\".  I think @lynxis point was to either move from % to comma or use the if-clause?",
+      "parentUuid": "662ef91a_bf689b6b",
+      "revId": "67995146eb289e4e23be795043154eedd315dd13",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
