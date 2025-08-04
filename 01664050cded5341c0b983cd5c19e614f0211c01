@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7d871308_60acd266",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-08-04T17:27:55Z",
+      "side": 1,
+      "message": "I think it looks odd in this patch because i later on separated the patch from the ParamSource patch. The defaults make more sense when you realize that, in practice, they mostly indicate the lengths for automatically generated digits.\n\nFor example, for Pin1 + RandomDigitSource, the user input is just \u00270000\u0027 to get a four digit random PIN, or \u0027000000\u0027 to get a six digit pin.\n\nA default value makes sense to indicate the input format to the user.\nIndicating IMSI as \u00270010100000000000\u0027 + IncrementingDigitSource:\nit is obvious that it is not a usual IMSI that I entered,\nand it greatly clarifies what to enter to get a useful result.\n\nA default value can make sense to indicate the most secure / most likely option,\nlike suggesting the longest allowed (random) key length, or choosing Milenage by default.\n\nIf I remove all defaults from sysmo-esim-mgr, then a user as to manually enter digits for all of K. Opc, Pin, Adm, all SdKeys before generating is possible.\nIt is infinitely more helpful to have a default of e.g. \u00270*16\u0027+RandomDigitSource set for K, so users don\u0027t have to look it up.\n\nNote, assigning a default value is not actually done in pysim, it is merely up to a caller to use the default value paired with a param source. code wise, it is very useful to place the info here, not in the caller.",
+      "parentUuid": "02406a05_f38afaab",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 43
+      },
+      "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "dc3446be_48aa8fe5",
         "filename": "pySim/esim/saip/personalization.py",
         "patchSetId": 2
@@ -37,6 +61,30 @@
       "writtenOn": "2025-04-22T08:41:26Z",
       "side": 1,
       "message": "there\u0027s no point of an all-zero default ICCID.",
+      "range": {
+        "startLine": 278,
+        "startChar": 4,
+        "endLine": 278,
+        "endChar": 17
+      },
+      "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64b7939f_cdedf895",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-08-04T17:27:55Z",
+      "side": 1,
+      "message": "that\u0027s true, it\u0027s a copy paste artifact from the random parameters...\nin the esim mgr, we never let a user enter an ICCID so i never noticed.\n\nI think it\u0027s still the most useful indicator for number of digits, if anyone ever used it.\nWe can set an empty default... but why drop the informational example?",
+      "parentUuid": "dc3446be_48aa8fe5",
       "range": {
         "startLine": 278,
         "startChar": 4,
@@ -70,6 +118,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "22716676_d37c6a14",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-08-04T17:27:55Z",
+      "side": 1,
+      "message": "I explained my IMSI point above, let\u0027s continue the discussion there",
+      "parentUuid": "36215e1a_5cff6661",
+      "range": {
+        "startLine": 299,
+        "startChar": 0,
+        "endLine": 299,
+        "endChar": 2
+      },
+      "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "decfdbb0_d7ea037e",
@@ -87,6 +159,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e590015_d58515a1",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-08-04T17:27:55Z",
+      "side": 1,
+      "message": "I made the point above: it goes with a RandomDigitSource, let\u0027s continue the discussion there",
+      "parentUuid": "decfdbb0_d7ea037e",
+      "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d1fe8be5_64b46f16",
@@ -100,6 +190,24 @@
       "writtenOn": "2025-04-22T08:41:26Z",
       "side": 1,
       "message": "same here",
+      "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "faf7649c_757c13aa",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-08-04T17:27:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d1fe8be5_64b46f16",
       "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
@@ -134,6 +242,24 @@
       "writtenOn": "2025-04-22T08:41:26Z",
       "side": 1,
       "message": "no cryptographic key should have any default value. It\u0027s just creating security nightmares.",
+      "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a75bdfec_0b31fbde",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-08-04T17:27:55Z",
+      "side": 1,
+      "message": "I made the point above: it is just a length indicator for a RandomDigitSource. Let\u0027s continue the discussion there",
+      "parentUuid": "16919990_827bb8c0",
       "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
