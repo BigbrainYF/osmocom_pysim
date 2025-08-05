@@ -1,0 +1,23 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "",
+      "url": "",
+      "key": {
+        "uuid": "68419ca3_39b35105",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-08-05T02:07:42Z",
+      "side": 1,
+      "message": "\u0027occurence\u0027 may be misspelled - perhaps \u0027occurrence\u0027?",
+      "revId": "7bee2ddfdd9bb8e0ac5c041fd784c09feb8a7a49",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
