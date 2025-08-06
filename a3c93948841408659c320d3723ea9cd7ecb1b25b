@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "184e7b34_c6b81a61",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 571,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-08-06T12:09:44Z",
+      "side": 1,
+      "message": "actually, the  previuos comment is not resolved yet: TUAK allows different key length.",
+      "revId": "a3c93948841408659c320d3723ea9cd7ecb1b25b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
