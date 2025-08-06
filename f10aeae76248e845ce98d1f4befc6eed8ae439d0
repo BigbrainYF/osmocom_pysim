@@ -70,6 +70,24 @@
       "parentUuid": "23d923bc_40a42058",
       "revId": "f10aeae76248e845ce98d1f4befc6eed8ae439d0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4f9b95d_de22b546",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-08-06T12:08:37Z",
+      "side": 1,
+      "message": "the bit lengths are specified in the construct: key length can be 128 or 256 bits",
+      "parentUuid": "d2c44a7d_af409c41",
+      "revId": "f10aeae76248e845ce98d1f4befc6eed8ae439d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
