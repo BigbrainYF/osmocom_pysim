@@ -69,6 +69,24 @@
       "parentUuid": "312057c6_a67bea8f",
       "revId": "1f0a23f2e26b80668788afc79f16c12aaf8a8be2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e4f16f47_c731ac46",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-08-06T12:00:30Z",
+      "side": 1,
+      "message": "I continue to see new patch versions with this change without seeing the above adressed.",
+      "parentUuid": "9bbf8092_deda38af",
+      "revId": "1f0a23f2e26b80668788afc79f16c12aaf8a8be2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
