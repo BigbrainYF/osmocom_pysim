@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5a0d0620_f6c77562",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-08-06T12:19:26Z",
+      "side": 1,
+      "message": "For parameters that actually have a sane default value, I agree it makes sense to have them stored here.  But for those that do not, or even worse, where a default would have critical security implications, there should not be a default.\n\nIf you want to indicate an input format or an example, then that would be an \"example content\" or \"input format\" class member, but no a default value.",
+      "parentUuid": "7d871308_60acd266",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 43
+      },
+      "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "dc3446be_48aa8fe5",
         "filename": "pySim/esim/saip/personalization.py",
         "patchSetId": 2
@@ -85,6 +109,30 @@
       "side": 1,
       "message": "that\u0027s true, it\u0027s a copy paste artifact from the random parameters...\nin the esim mgr, we never let a user enter an ICCID so i never noticed.\n\nI think it\u0027s still the most useful indicator for number of digits, if anyone ever used it.\nWe can set an empty default... but why drop the informational example?",
       "parentUuid": "dc3446be_48aa8fe5",
+      "range": {
+        "startLine": 278,
+        "startChar": 4,
+        "endLine": 278,
+        "endChar": 17
+      },
+      "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4485aa83_dbc8ae5a",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-08-06T12:19:26Z",
+      "side": 1,
+      "message": "there is never any use case for an all-zero ICCID.  I don\u0027t see why we should add that in the code and why it should provide any advantage.  If you want to specify length constraints, then that is what max_len and min_len are for.  That is the actual \"useful indicator for number of digits\" as expressed by this class.  Any code that wants to use that information in some kind of UI can use that.",
+      "parentUuid": "64b7939f_cdedf895",
       "range": {
         "startLine": 278,
         "startChar": 4,
