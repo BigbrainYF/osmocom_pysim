@@ -157,6 +157,24 @@
       "parentUuid": "662ef91a_bf689b6b",
       "revId": "67995146eb289e4e23be795043154eedd315dd13",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9eb76ed_9d0b6c51",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1000161
+      },
+      "writtenOn": "2025-08-14T15:44:28Z",
+      "side": 1,
+      "message": "I fail to understand what exactly we are now discussing here for a simple change from print to logger.debug. The json output is massive so it is reasonably truncated to the beginning because that is where something interesting might be found and what exactly is dumping full kilobytes of json supposed to accomplish? In particular with chunked, fat pp. The % style is what was originally used, i kept it that way, because I did not want to discuss why I changed it to a new fancy f-string. Yet here we are.",
+      "parentUuid": "a91458ea_95a41cde",
+      "revId": "67995146eb289e4e23be795043154eedd315dd13",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
