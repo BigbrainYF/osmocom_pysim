@@ -193,6 +193,24 @@
       "parentUuid": "b9eb76ed_9d0b6c51",
       "revId": "67995146eb289e4e23be795043154eedd315dd13",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "45c5e6d7_ddd5e627",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1000161
+      },
+      "writtenOn": "2025-08-14T18:36:15Z",
+      "side": 1,
+      "message": "Ok, but still not related to the change. NOTHING here is about performance.",
+      "parentUuid": "3f22d345_a90cb5a9",
+      "revId": "67995146eb289e4e23be795043154eedd315dd13",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
