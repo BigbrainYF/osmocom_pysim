@@ -175,6 +175,24 @@
       "parentUuid": "a91458ea_95a41cde",
       "revId": "67995146eb289e4e23be795043154eedd315dd13",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f22d345_a90cb5a9",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1000015
+      },
+      "writtenOn": "2025-08-14T18:24:14Z",
+      "side": 1,
+      "message": "1) logger.debug(\"foo %s\" % json.dumps(output)[:200]) will always do the string.format() even in cases, when debug output isn\u0027t enabled.\nHowever logger.debug() supports doing it, when debug is enabled by:\n`logger.debug(\"foo %s\", json.dumps(output)[:200])` (notice the , replaced the %).\n\nImproves performance.\n\n2) json.dumps() is a very expensive operation, because of this, I thought it would be worth checking, if it is a huge object, put it behind logger.isEnabledFor().\n\nAfter a second look, I see the function is return the json object anyways as string, you could save the json object in a variable and use logger as described in 1) to have the best performance.",
+      "parentUuid": "b9eb76ed_9d0b6c51",
+      "revId": "67995146eb289e4e23be795043154eedd315dd13",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
