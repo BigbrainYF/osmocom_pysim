@@ -211,6 +211,24 @@
       "parentUuid": "3f22d345_a90cb5a9",
       "revId": "67995146eb289e4e23be795043154eedd315dd13",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "67edbff9_f2fccd0f",
+        "filename": "osmo-smdpp.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1000015
+      },
+      "writtenOn": "2025-08-15T10:25:55Z",
+      "side": 1,
+      "message": "Maybe it is not about the less than optimal performant. Ok, you could do it in a different commit.\n\nBut if you want to replace print() with logger.debug(), please use the logger.debug(\u0027foo %s\u0027, args) way, which is the intended way of use logger.debug() with such string substitude formats.",
+      "parentUuid": "45c5e6d7_ddd5e627",
+      "revId": "67995146eb289e4e23be795043154eedd315dd13",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
