@@ -28,6 +28,7 @@ case "$JOB_TYPE" in
 
 	pip install -r requirements.txt
 	pip install pyshark
+	pip install .[smdpp]
 
 	# Execute automatically discovered unit tests first
 	python -m unittest discover -v -s tests/unittests
@@ -62,6 +63,7 @@ case "$JOB_TYPE" in
 	. venv/bin/activate
 
 	pip install .
+	pip install .[smdpp]
 
 	# Run pylint to find potential errors
 	# Ignore E1102: not-callable
