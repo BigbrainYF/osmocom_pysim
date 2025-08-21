@@ -16,6 +16,24 @@
       "message": "there are too many different logical changes for one patch.  test mode should be a separate patch. Cc support another one, ...",
       "revId": "41c097546823656bb2691f361202e2bef632f93f",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e8669eae_7f3e38db",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000161
+      },
+      "writtenOn": "2025-08-21T16:02:45Z",
+      "side": 1,
+      "message": "The original idea was to merge all the changes that happened during building the tests but this is too complicated and useless and we don\u0027t have the time for that.",
+      "parentUuid": "9d107f0d_d27c890f",
+      "revId": "41c097546823656bb2691f361202e2bef632f93f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
