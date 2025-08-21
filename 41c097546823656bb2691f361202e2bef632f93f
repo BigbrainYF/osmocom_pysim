@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d107f0d_d27c890f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-08-21T14:53:59Z",
+      "side": 1,
+      "message": "there are too many different logical changes for one patch.  test mode should be a separate patch. Cc support another one, ...",
+      "revId": "41c097546823656bb2691f361202e2bef632f93f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
