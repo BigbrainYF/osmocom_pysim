@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "73e6eea7_647aa32d",
+        "filename": "requirements.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-08-27T12:55:07Z",
+      "side": 1,
+      "message": "I am not sure if it\u0027s a good idea to set `\u003c3.0` here. This is only relevant for building documentation, running with cmd2 should still be possible, right?",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 16
+      },
+      "revId": "076fec267ae7d7ab40f05b8415a8bf8084184e16",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
