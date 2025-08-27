@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3dff30b4_35c571d5",
+        "filename": "contrib/sima-response-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-08-27T08:31:36Z",
+      "side": 1,
+      "message": "Thanks. (I have tried to get those constants from asn1tools using introspection, but I couldn\u0027t figure this out. Unlike the ServicesList (see saip-tool.py), this is just a plain integer type.)",
+      "parentUuid": "ef39092f_02ef0a29",
+      "range": {
+        "startLine": 57,
+        "startChar": 0,
+        "endLine": 58,
+        "endChar": 49
+      },
+      "revId": "c2f06701c689dc7a36a308bd6147bf3dc83c819c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a8664bda_356868c9",
@@ -37,6 +61,30 @@
       "writtenOn": "2025-08-27T06:57:42Z",
       "side": 1,
       "message": "```suggestion\n        return \"%d \u003d %04x (proprietary)\" % (status, status)\n```\n\n(same typo in other places in this file)",
+      "range": {
+        "startLine": 74,
+        "startChar": 27,
+        "endLine": 74,
+        "endChar": 37
+      },
+      "revId": "c2f06701c689dc7a36a308bd6147bf3dc83c819c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7e0745d2_0a71f0ee",
+        "filename": "contrib/sima-response-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-08-27T08:31:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a8664bda_356868c9",
       "range": {
         "startLine": 74,
         "startChar": 27,
@@ -64,6 +112,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f0461b4_d757dbfb",
+        "filename": "contrib/sima-response-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-08-27T08:31:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cc8717fb_99af552b",
+      "revId": "c2f06701c689dc7a36a308bd6147bf3dc83c819c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7a0dd315_06111ac3",
@@ -77,6 +143,24 @@
       "writtenOn": "2025-08-27T06:57:42Z",
       "side": 1,
       "message": "Is comparing against `is None` correct here? I wonder if it should be compared against `is True` as the print then says `True`.",
+      "revId": "c2f06701c689dc7a36a308bd6147bf3dc83c819c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0361bb31_74aee998",
+        "filename": "contrib/sima-response-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-08-27T08:31:36Z",
+      "side": 1,
+      "message": "I agree, this is confusing. The type is defined as profileInstallationAborted NULL OPTIONAL. This means, that when it is present it has the value None, so None effectively means True then. False is when profileInstallationAborted is not present at all. Unfortunately the confusion already starts with the ASN.1 definition. I have added a comment to make it more clear.",
+      "parentUuid": "7a0dd315_06111ac3",
       "revId": "c2f06701c689dc7a36a308bd6147bf3dc83c819c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
