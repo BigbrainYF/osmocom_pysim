@@ -1,0 +1,84 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef39092f_02ef0a29",
+        "filename": "contrib/sima-response-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2025-08-27T06:57:42Z",
+      "side": 1,
+      "message": "```suggestion\n                     8 : \u0027lib-not-supported\u0027,\n                     9 : \u0027template-not-supported\u0027,\n```",
+      "range": {
+        "startLine": 57,
+        "startChar": 0,
+        "endLine": 58,
+        "endChar": 49
+      },
+      "revId": "c2f06701c689dc7a36a308bd6147bf3dc83c819c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a8664bda_356868c9",
+        "filename": "contrib/sima-response-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2025-08-27T06:57:42Z",
+      "side": 1,
+      "message": "```suggestion\n        return \"%d \u003d %04x (proprietary)\" % (status, status)\n```\n\n(same typo in other places in this file)",
+      "range": {
+        "startLine": 74,
+        "startChar": 27,
+        "endLine": 74,
+        "endChar": 37
+      },
+      "revId": "c2f06701c689dc7a36a308bd6147bf3dc83c819c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cc8717fb_99af552b",
+        "filename": "contrib/sima-response-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2025-08-27T06:57:42Z",
+      "side": 1,
+      "message": "contrib/sima-response-tool.py:77:11: E1305: Too many arguments for format string (too-many-format-args)",
+      "revId": "c2f06701c689dc7a36a308bd6147bf3dc83c819c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a0dd315_06111ac3",
+        "filename": "contrib/sima-response-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2025-08-27T06:57:42Z",
+      "side": 1,
+      "message": "Is comparing against `is None` correct here? I wonder if it should be compared against `is True` as the print then says `True`.",
+      "revId": "c2f06701c689dc7a36a308bd6147bf3dc83c819c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
