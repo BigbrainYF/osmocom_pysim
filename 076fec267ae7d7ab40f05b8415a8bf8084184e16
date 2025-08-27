@@ -22,6 +22,30 @@
       },
       "revId": "076fec267ae7d7ab40f05b8415a8bf8084184e16",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05390852_ea12e661",
+        "filename": "requirements.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2025-08-27T13:14:03Z",
+      "side": 1,
+      "message": "I\u0027m not sure I understand what you mean. This sets the range of versions of cmd2 from 2.6.2 or higher to \u003c 3.0. Users can either install these via pip, which has these versions, or just ignore that list and use distro packages with other versions. Or modify requirements.txt and use different versions too, but as they probably have breakage, we guard against automatically installing them.",
+      "parentUuid": "73e6eea7_647aa32d",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 16
+      },
+      "revId": "076fec267ae7d7ab40f05b8415a8bf8084184e16",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
