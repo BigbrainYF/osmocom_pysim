@@ -46,6 +46,30 @@
       },
       "revId": "076fec267ae7d7ab40f05b8415a8bf8084184e16",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "acee596e_69475f5a",
+        "filename": "requirements.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-08-28T12:04:43Z",
+      "side": 1,
+      "message": "Ah, indeed this does not limit those who may have `\u003e\u003d3.0` provided by their distribution. Fine then.",
+      "parentUuid": "05390852_ea12e661",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 16
+      },
+      "revId": "076fec267ae7d7ab40f05b8415a8bf8084184e16",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
