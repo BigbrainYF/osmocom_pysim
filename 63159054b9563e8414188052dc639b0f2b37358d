@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6edbc466_eefbb451",
+        "filename": "contrib/analyze_simaResponse.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-08-28T21:43:33Z",
+      "side": 1,
+      "message": "sp: analyze",
+      "revId": "63159054b9563e8414188052dc639b0f2b37358d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c58c7e2_f51de4f5",
+        "filename": "contrib/analyze_simaResponse.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-08-28T21:43:33Z",
+      "side": 1,
+      "message": "the correct abbreviated version of the company name is \"sysmocom - s.f.m.c. GmbH\", i.e. lowercase and with dash.",
+      "range": {
+        "startLine": 5,
+        "startChar": 14,
+        "endLine": 5,
+        "endChar": 36
+      },
+      "revId": "63159054b9563e8414188052dc639b0f2b37358d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
