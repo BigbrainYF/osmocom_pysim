@@ -22,6 +22,30 @@
       },
       "revId": "f340a95fab3adc871c557b7bf6a38582278f2031",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6a1c1b5_0c3e4a90",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-10-17T16:08:50Z",
+      "side": 1,
+      "message": "I also think that just printing is not the ideal solution here. Unfortunately we do not have a reference to the app object. Also I think we have a general problem here. I have looked around. Python indeed has Warning classes which work similar to exceptions but do not disturb the program flow. I will put a patch before this one.",
+      "parentUuid": "3dce52c3_0b3379db",
+      "range": {
+        "startLine": 551,
+        "startChar": 0,
+        "endLine": 551,
+        "endChar": 2
+      },
+      "revId": "f340a95fab3adc871c557b7bf6a38582278f2031",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
