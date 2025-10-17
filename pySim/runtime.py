@@ -17,11 +17,13 @@
 # You should have received a copy of the GNU General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
+from warnings import warn
 from typing import Optional, Tuple
 from osmocom.utils import h2b, i2h, is_hex, Hexstr
 from osmocom.tlv import bertlv_parse_one
 
 from pySim.exceptions import *
+from pySim.warnings import Info
 from pySim.filesystem import *
 
 def lchan_nr_from_cla(cla: int) -> int:
@@ -66,7 +68,7 @@ class RuntimeState:
         for addon_cls in self.profile.addons:
             addon = addon_cls()
             if addon.probe(self.card):
-                print("Detected %s Add-on \"%s\"" % (self.profile, addon))
+                warn("Detected %s Add-on \"%s\"" % (self.profile, addon), Info)
                 for f in addon.files_in_mf:
                     self.mf.add_file(f)
 
@@ -100,18 +102,18 @@ class RuntimeState:
         apps_taken = []
         if aids_card:
             aids_taken = []
-            print("AIDs on card:")
+            warn("AIDs on card:", Info)
             for a in aids_card:
                 for f in apps_profile:
                     if f.aid in a:
-                        print(" %s: %s (EF.DIR)" % (f.name, a))
+                        warn(" %s: %s (EF.DIR)" % (f.name, a), Info)
                         aids_taken.append(a)
                         apps_taken.append(f)
             aids_unknown = set(aids_card) - set(aids_taken)
             for a in aids_unknown:
-                print(" unknown: %s (EF.DIR)" % a)
+                warn(" unknown: %s (EF.DIR)" % a, Info)
         else:
-            print("warning: EF.DIR seems to be empty!")
+            warn("EF.DIR seems to be empty!", Warning)
 
         # Some card applications may not be registered in EF.DIR, we will actively
         # probe for those applications
@@ -126,7 +128,7 @@ class RuntimeState:
                 _data, sw = self.card.select_adf_by_aid(f.aid)
                 self.selected_adf = f
                 if sw == "9000":
-                    print(" %s: %s" % (f.name, f.aid))
+                    warn(" %s: %s" % (f.name, f.aid), Info)
                     apps_taken.append(f)
             except (SwMatchError, ProtocolError):
                 pass
