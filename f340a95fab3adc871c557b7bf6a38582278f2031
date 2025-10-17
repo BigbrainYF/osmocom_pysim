@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3dce52c3_0b3379db",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-10-17T10:45:09Z",
+      "side": 1,
+      "message": "I don\u0027t think printing is the best option. It probably works, but I think we should use the cmd2 functions for generating output, *iff* we are assuming this code is called from pySim-shell.\n\nI\u0027m not sure the RuntimeLchan nor the RuntimeState have any reference to the cmd_app, and that\u0027s probably a good sign of abstraction.  Existing code like the select() methods are passing the cmd_app via an optional function argument.  This could be used here, too. If the caller passes in cmd_app, then use that to generate output; otherwise fall back to printing.\n\nAnother option would be to define something like a \"Warning\" exception class and raise that from here.  The pySim-shell code could then explicitly catch such an excception and print it yellow, rather than going through the normal red exception case?",
+      "range": {
+        "startLine": 551,
+        "startChar": 0,
+        "endLine": 551,
+        "endChar": 2
+      },
+      "revId": "f340a95fab3adc871c557b7bf6a38582278f2031",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
