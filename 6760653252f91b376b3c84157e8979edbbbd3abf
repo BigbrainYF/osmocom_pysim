@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "14581789_1a01ee1b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-10-20T15:56:02Z",
+      "side": 1,
+      "message": "As suggested by @fixeria I have now migrated the approach to pythons logging framework. I think that this also technically cleaner and the integration is easier. I made it so that the setup is very simple. There are also safe defaults. In case no logging is set up, the output should not change.",
+      "revId": "6760653252f91b376b3c84157e8979edbbbd3abf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
