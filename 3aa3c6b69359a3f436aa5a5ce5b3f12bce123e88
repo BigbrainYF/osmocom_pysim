@@ -16,6 +16,24 @@
       "message": "Honestly, this looks overengineered to me. Especially the `Info` class, which is a `Warning` but not really a warning. Why not using the standard logging module, which does have all the necessary facilities (logging categories, logging targets, etc.)? You can then define a logging target that prints messages using `cmd2`.",
       "revId": "3aa3c6b69359a3f436aa5a5ce5b3f12bce123e88",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f350a1df_9d6d3255",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-10-20T08:43:07Z",
+      "side": 1,
+      "message": "I think that using the standard logging is an equal solution for the same problem. I will try it out to see which solution is better.",
+      "parentUuid": "39802742_847dfb75",
+      "revId": "3aa3c6b69359a3f436aa5a5ce5b3f12bce123e88",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
