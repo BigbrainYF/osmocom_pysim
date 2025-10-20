@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99120cd9_2e9f1cee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-10-20T18:12:48Z",
+      "side": 1,
+      "message": "It would be nice to have a command line option `-v/--verbose` to increase logging verbosity of pySim-shell.py (and other apps). Here\u0027s an example from my pet project:\n\nhttps://gitea.osmocom.org/fixeria/sedbgmux/src/commit/b82a26f5b80a09687b82d9b277b0b8ac1c104a2b/sedbgmux-shell.py#L311\nhttps://gitea.osmocom.org/fixeria/sedbgmux/src/commit/b82a26f5b80a09687b82d9b277b0b8ac1c104a2b/sedbgmux-shell.py#L54",
+      "revId": "b32dd704816eace6dc6b7b0b9a177069d5900748",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "616d417b_62814ea4",
+        "filename": "pySim/log.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-10-20T18:12:48Z",
+      "side": 1,
+      "message": "You can use the `@classmethod` instead, which allows to reference \"this class\".\n\n```\n@classmethod\ndef _log_callback(cls, message, record):\n    if not cls.print_callback:\n    # ...\n```",
+      "range": {
+        "startLine": 62,
+        "startChar": 5,
+        "endLine": 62,
+        "endChar": 17
+      },
+      "revId": "b32dd704816eace6dc6b7b0b9a177069d5900748",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5e552fe_003d2042",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-10-20T18:12:48Z",
+      "side": 1,
+      "message": "A more usual approach is to have a module-local logger:\n\n```\nlog \u003d PySimLogger.get(__name__)\n```\n\nThis way all functions and classes can use it. For example:\n\nhttps://gitea.osmocom.org/fixeria/sedbgmux/src/commit/b82a26f5b80a09687b82d9b277b0b8ac1c104a2b/sedbgmux/client.py#L33\n\nAnd moreover, you get precise control over logging level for each module:\n\nhttps://gitea.osmocom.org/fixeria/sedbgmux/src/commit/b82a26f5b80a09687b82d9b277b0b8ac1c104a2b/sedbgmux-shell.py#L121\n\nDoes not mean you cannot have per-instance loggers though.",
+      "revId": "b32dd704816eace6dc6b7b0b9a177069d5900748",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
