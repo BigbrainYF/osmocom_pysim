@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "929ba4d7_3f732c76",
+        "filename": "tests/pySim-trace_test/pySim-trace_test_gsmtap.pcapng.ok",
+        "patchSetId": 6
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-10-21T11:05:57Z",
+      "side": 0,
+      "message": "is it intentional that we\u0027re loosing this output in the unit test?\nNot a rhethorical question.",
+      "revId": "e5f39fbd3413017f700c697f046e8569dd4ef138",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
