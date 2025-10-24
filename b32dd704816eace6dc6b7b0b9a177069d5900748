@@ -18,6 +18,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "098b78c3_924fc4ba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-10-24T10:36:15Z",
+      "side": 1,
+      "message": "I have now added method to control the log level and the verbosity. In pySim-shell i have have now added a setable \"verbose\" that uses both methods in a simplified way. I also don\u0027t think that we need much here. In any case debugging will become a lot easier when we see the module name and the line number in the log.",
+      "parentUuid": "99120cd9_2e9f1cee",
+      "revId": "b32dd704816eace6dc6b7b0b9a177069d5900748",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "616d417b_62814ea4",
@@ -41,6 +59,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "307c21c4_a38fae9b",
+        "filename": "pySim/log.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-10-24T10:36:15Z",
+      "side": 1,
+      "message": "I think I have tried that, but _log_callback is passed to PySimLogHandler and this class may have problems with the cls parameter. I think I have tried that. At least @staticmethod worked better for me.",
+      "parentUuid": "616d417b_62814ea4",
+      "range": {
+        "startLine": 62,
+        "startChar": 5,
+        "endLine": 62,
+        "endChar": 17
+      },
+      "revId": "b32dd704816eace6dc6b7b0b9a177069d5900748",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c5e552fe_003d2042",
@@ -54,6 +96,24 @@
       "writtenOn": "2025-10-20T18:12:48Z",
       "side": 1,
       "message": "A more usual approach is to have a module-local logger:\n\n```\nlog \u003d PySimLogger.get(__name__)\n```\n\nThis way all functions and classes can use it. For example:\n\nhttps://gitea.osmocom.org/fixeria/sedbgmux/src/commit/b82a26f5b80a09687b82d9b277b0b8ac1c104a2b/sedbgmux/client.py#L33\n\nAnd moreover, you get precise control over logging level for each module:\n\nhttps://gitea.osmocom.org/fixeria/sedbgmux/src/commit/b82a26f5b80a09687b82d9b277b0b8ac1c104a2b/sedbgmux-shell.py#L121\n\nDoes not mean you cannot have per-instance loggers though.",
+      "revId": "b32dd704816eace6dc6b7b0b9a177069d5900748",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "55f0c876_d059ad11",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-10-24T10:36:15Z",
+      "side": 1,
+      "message": "I have now changed it to a module local logger. Makes sense. I found out that we can always get the module name from the logger (%(module)s). The parameter we give to getLogger may be just an arbitrary name (%(name)s). \n\nSo I think we should get the log using \n\nlog \u003d PySimLogger.get(\"ABC\")\n\n\"ABC\" is then the log facility.",
+      "parentUuid": "c5e552fe_003d2042",
       "revId": "b32dd704816eace6dc6b7b0b9a177069d5900748",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
