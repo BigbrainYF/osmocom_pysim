@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2ba2d68d_90ac92c0",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 555,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-10-27T14:03:55Z",
+      "side": 1,
+      "message": "\"from warnings import warn\" ist vmtl. noetig, siehe linter output",
+      "range": {
+        "startLine": 555,
+        "startChar": 12,
+        "endLine": 555,
+        "endChar": 16
+      },
+      "revId": "8126b372da57dc3d960e6156c201d537da5240ca",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
