@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0cefa7fc_8544c399",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-10-28T12:43:07Z",
+      "side": 1,
+      "message": "This is now upgraded to use the PySimLogger",
+      "revId": "f94f366cf90f75d88229c68f7ec8951ef82cf2bf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
