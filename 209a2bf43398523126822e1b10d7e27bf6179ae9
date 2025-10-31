@@ -16,6 +16,29 @@
       "message": "I have now improved the user experience. Users now can specify the pin type in its human readable form (just like with the verify_adm command).",
       "revId": "209a2bf43398523126822e1b10d7e27bf6179ae9",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "320cb227_e9bab154",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 942,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-10-31T14:00:08Z",
+      "side": 1,
+      "message": "vague hypothesis regarding the linter error: it might be that (the linter things) this is not possible for a staticmethod, as it might be called from some very early code at runtime at a time the inverse property has not been set up yet?\n\nOtherwise I don\u0027t see why in line 857 the same approach passses the linter, while here it doesn\u0027t",
+      "range": {
+        "startLine": 942,
+        "startChar": 0,
+        "endLine": 942,
+        "endChar": 2
+      },
+      "revId": "209a2bf43398523126822e1b10d7e27bf6179ae9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
