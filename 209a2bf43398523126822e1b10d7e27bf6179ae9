@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d39fb46_5b44583c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-10-31T12:37:14Z",
+      "side": 1,
+      "message": "I have now improved the user experience. Users now can specify the pin type in its human readable form (just like with the verify_adm command).",
+      "revId": "209a2bf43398523126822e1b10d7e27bf6179ae9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
