@@ -18,6 +18,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 """
 
 import io
+import hashlib
 from copy import deepcopy
 from typing import Optional, List, Dict, Tuple
 from construct import Optional as COptional
@@ -1051,10 +1052,18 @@ def compute_kcv_aes(key:bytes) -> bytes:
     cipher = AES.new(key, AES.MODE_ECB)
     return cipher.encrypt(plaintext)
 
+def compute_kcv_sha1(key:bytes) -> bytes:
+    # GPC 2.2 B RAM over HTTP Section 3.8: A key check value shall be computed as the three most
+    # significant bytes of the SHA-1 digest of the PSK TLS Key
+    m = hashlib.sha1()
+    m.update(key)
+    return m.digest()[:3]
+
 # dict is keyed by the string name of the KeyType enum above in this file
 KCV_CALCULATOR = {
         'aes': compute_kcv_aes,
         'des': compute_kcv_des,
+        'tls_psk': compute_kcv_sha1,
     }
 
 def compute_kcv(key_type: str, key: bytes) -> Optional[bytes]:
