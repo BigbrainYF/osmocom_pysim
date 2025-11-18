@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fd3b5f5d_d6280b65",
+        "filename": "tests/unittests/test_card_key_provider.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-11-18T14:42:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "63cea0c8_66d384fa",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 71,
+        "endChar": 2
+      },
+      "revId": "9ab98bd65e0877eea234baa3b216566d522941d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "85be7056_d75fa882",
@@ -37,6 +61,30 @@
       "writtenOn": "2025-11-18T13:48:51Z",
       "side": 1,
       "message": "```suggestion\n            self.assertEqual(result, t.get(\u0027EXPECTED\u0027))\n\n```",
+      "range": {
+        "startLine": 79,
+        "startChar": 0,
+        "endLine": 81,
+        "endChar": 2
+      },
+      "revId": "9ab98bd65e0877eea234baa3b216566d522941d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "394654d3_39b0b359",
+        "filename": "tests/unittests/test_card_key_provider.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-11-18T14:42:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "85be7056_d75fa882",
       "range": {
         "startLine": 79,
         "startChar": 0,
