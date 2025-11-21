@@ -55,6 +55,9 @@ setup(
             "service-identity",
             "pyopenssl",
             "requests",
+        ],
+        "CardKeyProviderPsql": [
+            "psycopg2-binary",
         ]
     },
 )
