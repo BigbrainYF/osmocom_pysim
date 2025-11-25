@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "",
+      "url": "",
+      "key": {
+        "uuid": "dbdc53e1_0538a54e",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-11-25T16:30:13Z",
+      "side": 1,
+      "message": "\u0027availabe\u0027 may be misspelled - perhaps \u0027available\u0027?",
+      "revId": "73355b518a1d215e5c6a1879e8b3c45f48227348",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "",
+      "url": "",
+      "key": {
+        "uuid": "c65fb3b8_cfe1c7d5",
+        "filename": "docs/card-key-provider.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-11-25T16:30:13Z",
+      "side": 1,
+      "message": "\u0027Plattform\u0027 may be misspelled - perhaps \u0027Platform\u0027?",
+      "revId": "73355b518a1d215e5c6a1879e8b3c45f48227348",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "",
+      "url": "",
+      "key": {
+        "uuid": "af57878f_3376d5e9",
+        "filename": "docs/card-key-provider.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-11-25T16:30:13Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "73355b518a1d215e5c6a1879e8b3c45f48227348",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
