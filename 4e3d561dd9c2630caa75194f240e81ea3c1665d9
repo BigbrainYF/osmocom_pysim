@@ -26,6 +26,69 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bca5d7b1_fe5f280e",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-11-26T17:49:41Z",
+      "side": 1,
+      "message": "Other than `YELLOW`, `cmd2` API is not used in this script. I would avoid importing it just because you want a color in logging. I believe you can just use an ASCII color code?",
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8cd99406_fee94e2b",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-11-26T17:49:41Z",
+      "side": 1,
+      "message": "BTW, for logging API it\u0027s recommended to use lazy format-sting evaluation:\n\n```\nlog.info(\"CSV file: %s\", opts.csv)\n```",
+      "range": {
+        "startLine": 225,
+        "startChar": 4,
+        "endLine": 225,
+        "endChar": 39
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee7844fb_d607dda4",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-11-26T17:49:41Z",
+      "side": 1,
+      "message": "Does `open()` return `None` at all? It raises an exception on error.",
+      "range": {
+        "startLine": 227,
+        "startChar": 4,
+        "endLine": 227,
+        "endChar": 20
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "416458c8_79aedbad",
         "filename": "docs/card-key-provider.rst",
         "patchSetId": 4
@@ -187,6 +250,52 @@
       "side": 1,
       "message": "yeah. this is actually true in any programming language: Always use the parameter expansion/susbstitution features of the library, never use format strings.",
       "parentUuid": "1fed683c_51be4aaf",
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3cf45c38_64837df4",
+        "filename": "pySim/card_key_provider.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-11-26T17:49:41Z",
+      "side": 1,
+      "message": "cosmetic: semicolon is not needed here",
+      "range": {
+        "startLine": 242,
+        "startChar": 16,
+        "endLine": 242,
+        "endChar": 22
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1548a453_b40f2048",
+        "filename": "setup.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-11-26T17:49:41Z",
+      "side": 1,
+      "message": "Not blocking here, but do we really want this as a required dependency? This list is already quite long, giving headaches to those trying to package pySim...",
+      "range": {
+        "startLine": 37,
+        "startChar": 9,
+        "endLine": 37,
+        "endChar": 24
+      },
       "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
