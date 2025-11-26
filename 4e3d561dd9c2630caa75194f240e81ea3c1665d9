@@ -1,0 +1,176 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "830fbe59_38a2a5b1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2025-11-26T11:33:40Z",
+      "side": 1,
+      "message": "remove\n```suggestion\nThis patch adds PostgreSQL support next to the existing CSV\n```",
+      "range": {
+        "startLine": 15,
+        "startChar": 16,
+        "endLine": 15,
+        "endChar": 17
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "416458c8_79aedbad",
+        "filename": "docs/card-key-provider.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2025-11-26T11:33:40Z",
+      "side": 1,
+      "message": "```suggestion\nto retrieve the key material from a PostgreSQL database (`CardKeyProviderPgsql`).\n```",
+      "range": {
+        "startLine": 25,
+        "startChar": 58,
+        "endLine": 25,
+        "endChar": 76
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2ffa0714_cff589f2",
+        "filename": "docs/card-key-provider.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2025-11-26T11:33:40Z",
+      "side": 1,
+      "message": "may",
+      "range": {
+        "startLine": 142,
+        "startChar": 0,
+        "endLine": 142,
+        "endChar": 2
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1d98c1e2_4365c390",
+        "filename": "docs/card-key-provider.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2025-11-26T11:33:40Z",
+      "side": 1,
+      "message": "```suggestion\navailable from within pySim-shell via the `CardKeyProviderPgsql`.\n```",
+      "range": {
+        "startLine": 245,
+        "startChar": 58,
+        "endLine": 245,
+        "endChar": 61
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "11c4895c_135a7fa2",
+        "filename": "docs/card-key-provider.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2025-11-26T11:33:40Z",
+      "side": 1,
+      "message": "```suggestion\nAs soon as the CardKeyProvider finds a line (row) in your CSV file\n```",
+      "range": {
+        "startLine": 293,
+        "startChar": 15,
+        "endLine": 293,
+        "endChar": 33
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8fc0f5c2_901d0501",
+        "filename": "pySim-shell.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1186,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2025-11-26T11:33:40Z",
+      "side": 1,
+      "message": "That means you can use both providers at the same time, right?",
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef0e5aef_fab2de36",
+        "filename": "pySim/card_key_provider.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2025-11-26T11:33:40Z",
+      "side": 1,
+      "message": "This can be done with join:\n```\ncolumn_names \u003d \", \".join([f.lower() for f in fields])\n```",
+      "range": {
+        "startLine": 218,
+        "startChar": 0,
+        "endLine": 221,
+        "endChar": 40
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1fed683c_51be4aaf",
+        "filename": "pySim/card_key_provider.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2025-11-26T11:33:40Z",
+      "side": 1,
+      "message": "I believe here and in all other cur.execute statements you don\u0027t want to use \u0027%\". See https://www.psycopg.org/docs/usage.html#sql-injection\n\npsycopg takes care of escaping etc., just pass the arguments in a tuple as a separate parameter (e.g. `, (t,)` instead of `% t` here)\n\nThat\u0027s probably even more important in the import script above!",
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
