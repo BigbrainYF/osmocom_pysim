@@ -171,6 +171,24 @@
       "message": "I believe here and in all other cur.execute statements you don\u0027t want to use \u0027%\". See https://www.psycopg.org/docs/usage.html#sql-injection\n\npsycopg takes care of escaping etc., just pass the arguments in a tuple as a separate parameter (e.g. `, (t,)` instead of `% t` here)\n\nThat\u0027s probably even more important in the import script above!",
       "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7abd6bed_c71e9487",
+        "filename": "pySim/card_key_provider.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-11-26T11:54:38Z",
+      "side": 1,
+      "message": "yeah. this is actually true in any programming language: Always use the parameter expansion/susbstitution features of the library, never use format strings.",
+      "parentUuid": "1fed683c_51be4aaf",
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
