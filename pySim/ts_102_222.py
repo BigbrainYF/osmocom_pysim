@@ -145,7 +145,7 @@ class Ts102222Commands(CommandSet):
         elif opts.structure == 'ber_tlv':
             self._cmd.perror("BER-TLV creation not yet fully supported, sorry")
             return
-        ies = [FileDescriptor(decoded=file_descriptor), FileIdentifier(decoded=opts.FILE_ID),
+        ies = [FileDescriptor(decoded=file_descriptor), FileIdentifier(decoded=opts.FILE_ID.to_bytes()),
                LifeCycleStatusInteger(decoded='operational_activated'),
                SecurityAttribReferenced(decoded={'ef_arr_file_id': opts.ef_arr_file_id,
                                                  'ef_arr_record_nr': opts.ef_arr_record_nr }),
