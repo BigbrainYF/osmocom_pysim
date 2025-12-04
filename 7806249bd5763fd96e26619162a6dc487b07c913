@@ -1,4 +1,28 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "243e04e8_9d5e54be",
+        "filename": "pySim/ts_102_222.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-12-04T13:48:52Z",
+      "side": 1,
+      "message": "There\u0027re other instances of `FileIdentifier` in this file:\n\n```\npySim/ts_102_222.py:153:               ShortFileIdentifier(decoded\u003dopts.short_file_id),\npySim/ts_102_222.py:189:        ies.append(FileIdentifier(decoded\u003dopts.FILE_ID))\npySim/ts_102_222.py:221:        ies \u003d [FileIdentifier(decoded\u003df.fid),\n```\n\nShould they also be fixed?",
+      "range": {
+        "startLine": 148,
+        "startChar": 92,
+        "endLine": 148,
+        "endChar": 100
+      },
+      "revId": "7806249bd5763fd96e26619162a6dc487b07c913",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ],
   "submitRequirementResults": []
 }
