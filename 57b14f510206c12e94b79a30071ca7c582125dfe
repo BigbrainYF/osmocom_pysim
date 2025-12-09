@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ae45f5d_e2bcd23c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-09T14:59:38Z",
+      "side": 1,
+      "message": "As far as I can see this patch looks good. I have left one comment with an idea to make this approach more general.",
+      "revId": "57b14f510206c12e94b79a30071ca7c582125dfe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "255ce142_ced8e17d",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-09T14:59:38Z",
+      "side": 1,
+      "message": "I think this is ok. I see lines like this in select also. However, it might be worth checking if is possible to generalize this with a method or function that just gets us the file object either by name or by FID. This function would then accept case insensitive FIDs and case sensitive file names.",
+      "revId": "57b14f510206c12e94b79a30071ca7c582125dfe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
