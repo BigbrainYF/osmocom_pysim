@@ -33,6 +33,24 @@
       "message": "I think this is ok. I see lines like this in select also. However, it might be worth checking if is possible to generalize this with a method or function that just gets us the file object either by name or by FID. This function would then accept case insensitive FIDs and case sensitive file names.",
       "revId": "57b14f510206c12e94b79a30071ca7c582125dfe",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "310f142b_11307f59",
+        "filename": "pySim/runtime.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-09T16:24:30Z",
+      "side": 1,
+      "message": "I agree, but didn\u0027t immediately see a way to implement this in a generic way.",
+      "parentUuid": "255ce142_ced8e17d",
+      "revId": "57b14f510206c12e94b79a30071ca7c582125dfe",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
