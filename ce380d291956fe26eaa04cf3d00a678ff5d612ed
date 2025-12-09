@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b61eb84_57aabe40",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-09T14:26:18Z",
+      "side": 1,
+      "message": "As far as I can see the patch is correct. However, I didn\u0027t test it though but the code looks correct.",
+      "revId": "ce380d291956fe26eaa04cf3d00a678ff5d612ed",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
