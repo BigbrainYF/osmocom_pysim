@@ -16,6 +16,24 @@
       "message": "I believe it\u0027s worth mentioning that `debian:trixie` provides `2.5.11`, and `pySim-shell` still works fine with that older version. The only problem was artifacts in auto-generated documentation (https://osmocom.org/issues/6776). The version was bumped here: https://gerrit.osmocom.org/c/pysim/+/40952 and honestly I am not sure if this alone is a strong reason to require `2.6.2`.\n\nAnother thing I wanted to bring up with backwards compatibility quirks in `pySim-shell.py` (grep for `cmd2.__version__`). If we go for bumping the minimum version to `2.6.2`, it no longer makes sense to have the quirks for `\u003c2.3.0` and `\u003c2.0.0`.",
       "revId": "d4ed1633ff29f50624e19f7426e89c5fd6649868",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2fa44036_30d0b349",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2025-12-10T14:40:02Z",
+      "side": 1,
+      "message": "Good points. I think we need to figure out which versions of cmd2 we want to support. We could do e.g. the following:\n\n1) Use this patch as-is and just require cmd2 \u003e\u003d 2.6.2 for PySim. We can then remove the backwards compatibility code you mentioned in a follow-up patch. The big advantage is that users won\u0027t have ancient cmd2 versions, against which we potentially might have incompatibilities over time without realizing it. It would make sense to update the description in README.md for installing pysim to rely on pip packages instead of debian packages:\n\n```\n$ python3 -m venv .venv\n$ . .venv/bin/activate\n$ pip install -r requirements.txt\n```\n\n2) Require cmd2 \u003e\u003d 1.5 (as before) in both setup.py and requirements.txt, and force in contrib/jenkins.sh that cmd2 \u003e\u003d 2.6.2 is installed similar to https://gitea.osmocom.org/sim-card/pysim/commit/004b06eab1d89ba2b29d7de9b7747cc2cdd0c8fd. This has the advantage that people can still use their older versions from distro packages.\n\nWe don\u0027t build pysim in the Osmocom OBS. Personally I would be fine with 1), but maybe others have different opinions. Thoughts?",
+      "parentUuid": "d10e4a71_cbfd9395",
+      "revId": "d4ed1633ff29f50624e19f7426e89c5fd6649868",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
