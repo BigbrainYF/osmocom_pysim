@@ -16,6 +16,24 @@
       "message": "We should migrate to pyproject.toml (https://packaging.python.org/en/latest/guides/writing-pyproject-toml/) and get rid of `setup.cfg` + `setup.py` + `requirements.txt`.",
       "revId": "ff4f2491b817fef3271a5d8135c95764f2f66d41",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c4971c2_8aaaf2dd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-10T13:32:08Z",
+      "side": 1,
+      "message": "I tend to agree, but it would have to be done ideally by somebody with knowledge + experience, which AFAICT neither @dexter nor I have.",
+      "parentUuid": "8eff3d0a_4f9ec7b3",
+      "revId": "ff4f2491b817fef3271a5d8135c95764f2f66d41",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
