@@ -34,6 +34,24 @@
       "parentUuid": "d10e4a71_cbfd9395",
       "revId": "d4ed1633ff29f50624e19f7426e89c5fd6649868",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e467c91e_760a37ae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-15T16:43:40Z",
+      "side": 1,
+      "message": "I\u0027m fine with raising the minimum version.",
+      "parentUuid": "2fa44036_30d0b349",
+      "revId": "d4ed1633ff29f50624e19f7426e89c5fd6649868",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
