@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f31a6a3_5e21136c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-16T15:35:41Z",
+      "side": 1,
+      "message": "for the record: I manually verified that those three parameters work;  We still need to think about automatic testing for the esim.saip.personalization in general, not just for those newly-added ones.",
+      "revId": "02287996241403963b1702e452720764c2a230bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
