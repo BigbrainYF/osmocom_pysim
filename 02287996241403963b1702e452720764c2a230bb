@@ -16,6 +16,29 @@
       "message": "for the record: I manually verified that those three parameters work;  We still need to think about automatic testing for the esim.saip.personalization in general, not just for those newly-added ones.",
       "revId": "02287996241403963b1702e452720764c2a230bb",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "afec0fbc_e237bff5",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-12-16T17:06:23Z",
+      "side": 1,
+      "message": "Looks like you want to call this first, before checking length of something that may not be a `bytes`/`bytearray` object?",
+      "range": {
+        "startLine": 341,
+        "startChar": 8,
+        "endLine": 341,
+        "endChar": 26
+      },
+      "revId": "02287996241403963b1702e452720764c2a230bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
