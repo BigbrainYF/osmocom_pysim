@@ -143,6 +143,23 @@
       },
       "revId": "02287996241403963b1702e452720764c2a230bb",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8970c604_0160f346",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-12-17T21:49:48Z",
+      "side": 1,
+      "message": "question from the future: what is a good default value for this? is 1 ok? thx!",
+      "revId": "02287996241403963b1702e452720764c2a230bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
