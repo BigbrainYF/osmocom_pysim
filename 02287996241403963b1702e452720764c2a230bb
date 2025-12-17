@@ -18,6 +18,40 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6690635e_188a1b6b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-12-17T21:02:10Z",
+      "side": 1,
+      "message": "general remark: on my saip branch, I will need each ConfigurableParameter to be able to convert some or other string input to the correct type. You don\u0027t need to worry about this here, i have it covered on the branch.",
+      "revId": "02287996241403963b1702e452720764c2a230bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f7c28278_0be1b87e",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 327,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-12-17T21:02:10Z",
+      "side": 1,
+      "message": "Which type exactly goes into the PES?\n\nI assume it is a bytes() of len() \u003d 5 octets? i.e. not a hex string, right?\n\n(i\u0027m pretty sure it\u0027s not, but from the doc one could get the idea that the highest unused bit might be stripped to leave 5 * 7 bits)",
+      "revId": "02287996241403963b1702e452720764c2a230bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2c5a228f_bf8463e4",
@@ -77,6 +111,30 @@
       "writtenOn": "2025-12-16T17:06:23Z",
       "side": 1,
       "message": "Looks like you want to call this first, before checking length of something that may not be a `bytes`/`bytearray` object?",
+      "range": {
+        "startLine": 341,
+        "startChar": 8,
+        "endLine": 341,
+        "endChar": 26
+      },
+      "revId": "02287996241403963b1702e452720764c2a230bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0650529a_bde4714d",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2025-12-17T21:02:10Z",
+      "side": 1,
+      "message": "(On my branch I will inherit from BinaryParam,AlgoConfig and set allowed_len, so this won\u0027t need its own validate() implementation. That can happen later when the branch gets merged.)",
+      "parentUuid": "afec0fbc_e237bff5",
       "range": {
         "startLine": 341,
         "startChar": 8,
