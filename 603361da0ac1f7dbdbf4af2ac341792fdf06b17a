@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "49d82687_91abe667",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-18T16:04:09Z",
+      "side": 1,
+      "message": "I was a bit confused by the Const(7,...) in the code... I have looked it up in the spec. Maybe \"...considers \u0027111\u0027 to be the default.\" is more precise?",
+      "revId": "603361da0ac1f7dbdbf4af2ac341792fdf06b17a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
