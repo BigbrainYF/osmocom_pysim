@@ -616,6 +616,30 @@
       },
       "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5fa580e_954c6b8a",
+        "filename": "setup.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-18T19:47:23Z",
+      "side": 1,
+      "message": "I agree it should be extras_require",
+      "parentUuid": "3e9c6337_a820596a",
+      "range": {
+        "startLine": 37,
+        "startChar": 9,
+        "endLine": 37,
+        "endChar": 24
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
