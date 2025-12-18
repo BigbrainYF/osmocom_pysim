@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2a3b526c_05475850",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-12-18T18:51:15Z",
+      "side": 1,
+      "message": "Maybe do the `self.table \u003d lower(table_name)` here to avoid doing this in each query?",
+      "range": {
+        "startLine": 38,
+        "startChar": 21,
+        "endLine": 38,
+        "endChar": 31
+      },
+      "revId": "a3469bc03b3232ef9e25ae1864b6936c76527143",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f78ee9bd_3c7e041e",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-12-18T18:51:15Z",
+      "side": 1,
+      "message": "Why not using `SQL(\"...\").format(...)` here like you do above?",
+      "range": {
+        "startLine": 132,
+        "startChar": 96,
+        "endLine": 132,
+        "endChar": 124
+      },
+      "revId": "a3469bc03b3232ef9e25ae1864b6936c76527143",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}

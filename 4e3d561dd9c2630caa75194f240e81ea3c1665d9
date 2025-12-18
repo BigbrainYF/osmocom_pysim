@@ -592,6 +592,30 @@
       },
       "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e9c6337_a820596a",
+        "filename": "setup.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-12-18T18:51:15Z",
+      "side": 1,
+      "message": "\u003e What if we leave it out and mention it in the manual that it is needed \n\nwhen someone wants to use the CardKeyProviderPgsql? Would that be an option?\n\nThis is indeed an option. Also, we do have `extras_require` below - this is where you can specify optional dependencies. You would also need to take care of importing the `psycopg2` not globally, but in a specific place (e.g. during the class instance instantiation).",
+      "parentUuid": "d7076949_c8c8decc",
+      "range": {
+        "startLine": 37,
+        "startChar": 9,
+        "endLine": 37,
+        "endChar": 24
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
