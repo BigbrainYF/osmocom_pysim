@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8083cfcd_669b57d1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-18T15:03:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "830fbe59_38a2a5b1",
+      "range": {
+        "startLine": 15,
+        "startChar": 16,
+        "endLine": 15,
+        "endChar": 17
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bca5d7b1_fe5f280e",
@@ -41,6 +65,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc72029d_059cfcd5",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-18T15:03:54Z",
+      "side": 1,
+      "message": "ufortunately the API of the PySimLogger only accepts those CMD2 enums. To make the use of the PySimLogger easier in stand-alone programs like this I have added some flexibility to it (see the patch before this one). Now we can just pass an ANSI color code like you suggest.",
+      "parentUuid": "bca5d7b1_fe5f280e",
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8cd99406_fee94e2b",
@@ -54,6 +96,30 @@
       "writtenOn": "2025-11-26T17:49:41Z",
       "side": 1,
       "message": "BTW, for logging API it\u0027s recommended to use lazy format-sting evaluation:\n\n```\nlog.info(\"CSV file: %s\", opts.csv)\n```",
+      "range": {
+        "startLine": 225,
+        "startChar": 4,
+        "endLine": 225,
+        "endChar": 39
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "56531c3a_9f84d5da",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-18T15:03:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8cd99406_fee94e2b",
       "range": {
         "startLine": 225,
         "startChar": 4,
@@ -87,6 +153,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "595274da_852549e8",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-18T15:03:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ee7844fb_d607dda4",
+      "range": {
+        "startLine": 227,
+        "startChar": 4,
+        "endLine": 227,
+        "endChar": 20
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "416458c8_79aedbad",
@@ -100,6 +190,30 @@
       "writtenOn": "2025-11-26T11:33:40Z",
       "side": 1,
       "message": "```suggestion\nto retrieve the key material from a PostgreSQL database (`CardKeyProviderPgsql`).\n```",
+      "range": {
+        "startLine": 25,
+        "startChar": 58,
+        "endLine": 25,
+        "endChar": 76
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7fd57bd5_aeef8df7",
+        "filename": "docs/card-key-provider.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-18T15:03:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "416458c8_79aedbad",
       "range": {
         "startLine": 25,
         "startChar": 58,
@@ -133,6 +247,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "613c6eea_29bcf859",
+        "filename": "docs/card-key-provider.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-18T15:03:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2ffa0714_cff589f2",
+      "range": {
+        "startLine": 142,
+        "startChar": 0,
+        "endLine": 142,
+        "endChar": 2
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1d98c1e2_4365c390",
@@ -146,6 +284,30 @@
       "writtenOn": "2025-11-26T11:33:40Z",
       "side": 1,
       "message": "```suggestion\navailable from within pySim-shell via the `CardKeyProviderPgsql`.\n```",
+      "range": {
+        "startLine": 245,
+        "startChar": 58,
+        "endLine": 245,
+        "endChar": 61
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a459779_803ddada",
+        "filename": "docs/card-key-provider.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-18T15:03:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1d98c1e2_4365c390",
       "range": {
         "startLine": 245,
         "startChar": 58,
@@ -179,6 +341,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "225a8913_729f0b94",
+        "filename": "docs/card-key-provider.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-18T15:03:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "11c4895c_135a7fa2",
+      "range": {
+        "startLine": 293,
+        "startChar": 15,
+        "endLine": 293,
+        "endChar": 33
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8fc0f5c2_901d0501",
@@ -196,6 +382,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "93310cc0_a32d38b1",
+        "filename": "pySim-shell.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1186,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-18T15:03:54Z",
+      "side": 1,
+      "message": "Yes, this is intentional. Users may want to use a local CSV file in addition. However, one of the two will probably the usual case.",
+      "parentUuid": "8fc0f5c2_901d0501",
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ef0e5aef_fab2de36",
@@ -209,6 +413,30 @@
       "writtenOn": "2025-11-26T11:33:40Z",
       "side": 1,
       "message": "This can be done with join:\n```\ncolumn_names \u003d \", \".join([f.lower() for f in fields])\n```",
+      "range": {
+        "startLine": 218,
+        "startChar": 0,
+        "endLine": 221,
+        "endChar": 40
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d87bf4d6_7746f75b",
+        "filename": "pySim/card_key_provider.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-18T15:03:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ef0e5aef_fab2de36",
       "range": {
         "startLine": 218,
         "startChar": 0,
@@ -254,6 +482,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "49b3cc87_d865a700",
+        "filename": "pySim/card_key_provider.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-18T15:03:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7abd6bed_c71e9487",
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3cf45c38_64837df4",
@@ -277,6 +523,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d34e1fa_f35aee47",
+        "filename": "pySim/card_key_provider.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-18T15:03:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3cf45c38_64837df4",
+      "range": {
+        "startLine": 242,
+        "startChar": 16,
+        "endLine": 242,
+        "endChar": 22
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1548a453_b40f2048",
@@ -290,6 +560,30 @@
       "writtenOn": "2025-11-26T17:49:41Z",
       "side": 1,
       "message": "Not blocking here, but do we really want this as a required dependency? This list is already quite long, giving headaches to those trying to package pySim...",
+      "range": {
+        "startLine": 37,
+        "startChar": 9,
+        "endLine": 37,
+        "endChar": 24
+      },
+      "revId": "4e3d561dd9c2630caa75194f240e81ea3c1665d9",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d7076949_c8c8decc",
+        "filename": "setup.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-18T15:03:54Z",
+      "side": 1,
+      "message": "What if we leave it out and mention it in the manual that it is needed when someone wants to use the CardKeyProviderPgsql? Would that be an option? There shouldn\u0027t be any problems until someone tries to actually use CardKeyProviderPgsql.",
+      "parentUuid": "1548a453_b40f2048",
       "range": {
         "startLine": 37,
         "startChar": 9,
