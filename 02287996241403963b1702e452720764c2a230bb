@@ -52,6 +52,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1948a1f7_972b23ff",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 327,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-18T14:09:12Z",
+      "side": 1,
+      "message": "yes, it\u0027s 5 bytes, each of which contains an uint8_t whose value shall not exceed 127.\n\nbtw, the default value is\n```\n        rotationConstants       OCTET STRING (SIZE (5)) DEFAULT \u00274000204060\u0027H,\n\n\n```\ni.e. this will be used if the user doesn\u0027t provide any override for this ConfigurableParameter",
+      "parentUuid": "f7c28278_0be1b87e",
+      "revId": "02287996241403963b1702e452720764c2a230bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2c5a228f_bf8463e4",
@@ -75,6 +93,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2222a348_b4c93b29",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-18T14:09:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2c5a228f_bf8463e4",
+      "range": {
+        "startLine": 331,
+        "startChar": 12,
+        "endLine": 331,
+        "endChar": 53
+      },
+      "revId": "02287996241403963b1702e452720764c2a230bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7b8eba9e_e28ba023",
@@ -88,6 +130,30 @@
       "writtenOn": "2025-12-16T17:07:23Z",
       "side": 1,
       "message": "Raise an exception, not a string (linter).",
+      "range": {
+        "startLine": 340,
+        "startChar": 12,
+        "endLine": 340,
+        "endChar": 54
+      },
+      "revId": "02287996241403963b1702e452720764c2a230bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2b4dc86_02fd838c",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-18T14:09:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7b8eba9e_e28ba023",
       "range": {
         "startLine": 340,
         "startChar": 12,
@@ -145,6 +211,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7635a2a8_7c68e04a",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-18T14:09:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0650529a_bde4714d",
+      "range": {
+        "startLine": 341,
+        "startChar": 8,
+        "endLine": 341,
+        "endChar": 26
+      },
+      "revId": "02287996241403963b1702e452720764c2a230bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8970c604_0160f346",
@@ -158,6 +248,24 @@
       "writtenOn": "2025-12-17T21:49:48Z",
       "side": 1,
       "message": "question from the future: what is a good default value for this? is 1 ok? thx!",
+      "revId": "02287996241403963b1702e452720764c2a230bb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "db4dd2ad_672a2160",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-18T14:09:12Z",
+      "side": 1,
+      "message": "Yes, 1 is the default as specified in 3GPP TS 35.231. It is also what the SAIP ASN.1 definition lists as default if the field is absent:\n```\nnumberOfKeccak  UInt8 DEFAULT 1\n```",
+      "parentUuid": "8970c604_0160f346",
       "revId": "02287996241403963b1702e452720764c2a230bb",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
