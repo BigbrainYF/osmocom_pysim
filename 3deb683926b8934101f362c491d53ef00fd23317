@@ -16,6 +16,24 @@
       "message": "I have tried to check back why this patch fails the unit-tests. The GSMTAP header in the test trace looks correct. The type is 4. For me the test also fails. Wireshark seems to have problems as well. With gsmtap.type \u003d\u003d 4 no packets are shown.\n\nThe wireshark on my system is: Version 4.0.17 (Git v4.0.17 packaged as 4.0.17-0+deb12u1),\nThe pyshark version is 0.6p, li { white-space: pre-wrap; }",
       "revId": "3deb683926b8934101f362c491d53ef00fd23317",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "97e46d52_548891e1",
+        "filename": "pySim/apdu_source/pyshark_gsmtap.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-18T19:48:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d04deefb_8a7a5900",
+      "revId": "3deb683926b8934101f362c491d53ef00fd23317",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
