@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "59f3f933_945e2466",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-19T15:26:56Z",
+      "side": 1,
+      "message": "This detects the type of the table. If the table is called something like \"my_euicc_keys_for_something\" the program knows that it has to create a table for eUICC cards. When the table is called something like \"all_my_uicc_keys\", then it knows that it has to create a table for UICC cards.",
+      "parentUuid": "6292c988_7e6f1025",
+      "range": {
+        "startLine": 80,
+        "startChar": 31,
+        "endLine": 80,
+        "endChar": 41
+      },
+      "revId": "7ec7e4689539caed6e0a5da9942e39ae82942b46",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d13e6ef2_6ce3a423",
@@ -37,6 +61,30 @@
       "writtenOn": "2025-12-19T12:15:17Z",
       "side": 1,
       "message": "```suggestion\n        log.info(\"New database table created: %s\", self.table)\n```",
+      "range": {
+        "startLine": 117,
+        "startChar": 51,
+        "endLine": 117,
+        "endChar": 75
+      },
+      "revId": "7ec7e4689539caed6e0a5da9942e39ae82942b46",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae58843e_c8526744",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-19T15:26:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d13e6ef2_6ce3a423",
       "range": {
         "startLine": 117,
         "startChar": 51,
