@@ -34,6 +34,24 @@
       "parentUuid": "afb6c19b_18ec7206",
       "revId": "c118012fb963a68e8bbd9446f180f50df2945192",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "549fa4f7_543a1d35",
+        "filename": "pySim/log.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-12-19T14:16:12Z",
+      "side": 1,
+      "message": "I believe Harald\u0027s suggestion was to do `isinstance(color, str)` instead of `type(color) is str`, but you are now doing both?\n\n```\n\u003e\u003e\u003e cmd2.Fg.RED\n\u003cFg.RED: 31\u003e\n\u003e\u003e\u003e type(cmd2.Fg.RED)\n\u003cenum \u0027Fg\u0027\u003e\n\u003e\u003e\u003e isinstance(cmd2.Fg.RED, str)\nFalse\n```\n\nThis patch most likely breaks passing cmd2 color.",
+      "parentUuid": "8914a10f_dded18f6",
+      "revId": "c118012fb963a68e8bbd9446f180f50df2945192",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
