@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "93e6a195_f50a4150",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-19T23:26:34Z",
+      "side": 1,
+      "message": "PGSQL or PSQL are usual acronyms for postgres.  But not PQSQL",
+      "range": {
+        "startLine": 37,
+        "startChar": 31,
+        "endLine": 37,
+        "endChar": 36
+      },
+      "revId": "1906e4e44794155a6103de2951b29d2f068c2555",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "16159947_6e3bcf78",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-19T23:26:34Z",
+      "side": 1,
+      "message": "Not critical, but I guess the clean/pythonic way would be to use `os.path.join() to concatenate paths. Furthermore, you can use \n`os.path.expanduser(\"~/.osmocom/pysim/card_data_pgsql.cfg\")` to avoid nany manual concatenation whatsoever.\n\nIf that is needed at all? Why should the help print the absolute path instad the ~/... referring to the users home?  Keeping the \"~\" would make he help output consistent across systems, and not expose user names (through directory names) if someone copy+pastes something into a bug report or mailing list / forum post.",
+      "range": {
+        "startLine": 261,
+        "startChar": 39,
+        "endLine": 261,
+        "endChar": 95
+      },
+      "revId": "1906e4e44794155a6103de2951b29d2f068c2555",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
