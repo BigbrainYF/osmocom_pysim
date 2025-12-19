@@ -52,6 +52,24 @@
       "parentUuid": "8914a10f_dded18f6",
       "revId": "c118012fb963a68e8bbd9446f180f50df2945192",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "98801bb5_2bb58a62",
+        "filename": "pySim/log.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-19T15:26:56Z",
+      "side": 1,
+      "message": "I think I missed the line - it worked when I tested it with an ANSI string ;-/",
+      "parentUuid": "549fa4f7_543a1d35",
+      "revId": "c118012fb963a68e8bbd9446f180f50df2945192",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
