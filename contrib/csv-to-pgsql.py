@@ -35,7 +35,7 @@ class CardKeyDatabase:
             return user.get('name'), user.get('pass')
 
         log = PySimLogger.get("PQSQL")
-        self.table = table_name
+        self.table = table_name.lower()
         self.cols = None
 
         # Depending on the table type, the table name must contain either the substring "uicc_keys" or "euicc_keys".
