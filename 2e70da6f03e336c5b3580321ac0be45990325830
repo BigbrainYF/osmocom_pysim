@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44f91d63_85caf54c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-19T12:07:28Z",
+      "side": 1,
+      "message": "V2.3 of the SAIP ASN.1:\n```\nef-nsi {\n   fileDescriptor : {\n      efFileSize \u002714\u0027H -- 20 bytes\n   },\n   fillFileContent : \u0027FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF\u0027H\n},\n\n```\nV3.3.1 of the SAPI ASN.1 (whcih we use in pySim):\n```\nef-supinai {\n   fileDescriptor : {\n      efFileSize \u002714\u0027H -- 20 bytes\n   },\n   fillFileContent : \u0027FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF\u0027H\n},\n```",
+      "revId": "2e70da6f03e336c5b3580321ac0be45990325830",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
