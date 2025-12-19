@@ -520,7 +520,18 @@ Online manual available at https://downloads.osmocom.org/docs/pysim/master/html/
     def do_version(self, opts):
         """Print the pySim software version."""
         import pkg_resources
-        self.poutput(pkg_resources.get_distribution('pySim'))
+        from pkg_resources import DistributionNotFound
+        try:
+            self.poutput(pkg_resources.get_distribution('pySim'))
+        except DistributionNotFound as e:
+            import subprocess
+            import os
+            cwd = os.path.dirname(os.path.realpath(__file__))
+            if os.path.isdir(cwd + "/.git"):
+                version = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=cwd).decode('ascii').strip()
+                self.poutput("pySim-git-" + version)
+            else:
+                raise(e)
 
 @with_default_category('pySim Commands')
 class PySimCommands(CommandSet):
