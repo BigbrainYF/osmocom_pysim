@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa021929_2f32b1be",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-19T10:57:27Z",
+      "side": 1,
+      "message": "I guess you wante to add something here?",
+      "revId": "0c2c09617aee3e7679210f9ecf4b675a1bfed36f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
