@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6292c988_7e6f1025",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-12-19T12:15:17Z",
+      "side": 1,
+      "message": "Shouldn\u0027t this be `table_names`?",
+      "range": {
+        "startLine": 80,
+        "startChar": 31,
+        "endLine": 80,
+        "endChar": 41
+      },
+      "revId": "7ec7e4689539caed6e0a5da9942e39ae82942b46",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d13e6ef2_6ce3a423",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-12-19T12:15:17Z",
+      "side": 1,
+      "message": "```suggestion\n        log.info(\"New database table created: %s\", self.table)\n```",
+      "range": {
+        "startLine": 117,
+        "startChar": 51,
+        "endLine": 117,
+        "endChar": 75
+      },
+      "revId": "7ec7e4689539caed6e0a5da9942e39ae82942b46",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}

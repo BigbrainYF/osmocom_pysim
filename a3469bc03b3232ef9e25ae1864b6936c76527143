@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f886c0de_bb80e006",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2025-12-19T12:15:17Z",
+      "side": 1,
+      "message": "Consistency with what? Now that you have `.lower()` here, I see no point doing this below.",
+      "parentUuid": "bb352254_c969d0db",
+      "range": {
+        "startLine": 38,
+        "startChar": 21,
+        "endLine": 38,
+        "endChar": 31
+      },
+      "revId": "a3469bc03b3232ef9e25ae1864b6936c76527143",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f78ee9bd_3c7e041e",
         "filename": "contrib/csv-to-pgsql.py",
         "patchSetId": 5
