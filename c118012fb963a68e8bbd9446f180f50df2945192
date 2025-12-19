@@ -16,6 +16,24 @@
       "message": "I think isinstance(color, str) would be the more appropriate, as the above only matches if it\u0027s *exactly* a str, while failing on str-derived subclasses.  See https://switowski.com/blog/type-vs-isinstance/#difference-between-isinstance-and-type",
       "revId": "c118012fb963a68e8bbd9446f180f50df2945192",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8914a10f_dded18f6",
+        "filename": "pySim/log.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-19T11:49:11Z",
+      "side": 1,
+      "message": "Thanks for the hint. I haven\u0027t had that in mind.",
+      "parentUuid": "afb6c19b_18ec7206",
+      "revId": "c118012fb963a68e8bbd9446f180f50df2945192",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
