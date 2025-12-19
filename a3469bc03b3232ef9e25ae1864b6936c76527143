@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bb352254_c969d0db",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-19T12:00:50Z",
+      "side": 1,
+      "message": "I am not sure, yes we could do the .lower() here. I think its ok to keep the .lower() calls in the queries for consistency.",
+      "parentUuid": "2a3b526c_05475850",
+      "range": {
+        "startLine": 38,
+        "startChar": 21,
+        "endLine": 38,
+        "endChar": 31
+      },
+      "revId": "a3469bc03b3232ef9e25ae1864b6936c76527143",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f78ee9bd_3c7e041e",
@@ -37,6 +61,30 @@
       "writtenOn": "2025-12-18T18:51:15Z",
       "side": 1,
       "message": "Why not using `SQL(\"...\").format(...)` here like you do above?",
+      "range": {
+        "startLine": 132,
+        "startChar": 96,
+        "endLine": 132,
+        "endChar": 124
+      },
+      "revId": "a3469bc03b3232ef9e25ae1864b6936c76527143",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "93780c15_6ce6f79b",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-19T12:00:50Z",
+      "side": 1,
+      "message": "In this case it was possible to spare the SQL(). The escaping for values is done by the execute method. However, identifier names cannot be run through the escaping of the execute method. That is what SQL().format is then used for.",
+      "parentUuid": "f78ee9bd_3c7e041e",
       "range": {
         "startLine": 132,
         "startChar": 96,
