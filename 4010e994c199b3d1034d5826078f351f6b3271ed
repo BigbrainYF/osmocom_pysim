@@ -1,0 +1,23 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "",
+      "url": "",
+      "key": {
+        "uuid": "8f948d97_13afc301",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 531,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2025-12-19T16:44:20Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "4010e994c199b3d1034d5826078f351f6b3271ed",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
