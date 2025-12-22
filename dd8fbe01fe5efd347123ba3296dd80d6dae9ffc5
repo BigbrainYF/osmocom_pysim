@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d663be33_037b9c8a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2025-12-22T14:05:08Z",
+      "side": 1,
+      "message": "I was just about to propose that --script and --card_handler should also use expanduser, but after testing this seems to already work.\n\nAre you sure that FILE and PATH metavars don\u0027t already expand \u0027~\u0027?",
+      "revId": "dd8fbe01fe5efd347123ba3296dd80d6dae9ffc5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
