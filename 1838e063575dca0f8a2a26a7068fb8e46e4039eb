@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "03a6a76a_809307d4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-22T16:22:50Z",
+      "side": 1,
+      "message": "I have the feeling that file2pe method might bear a risk to cause inconsistencies.",
+      "revId": "1838e063575dca0f8a2a26a7068fb8e46e4039eb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1bfc32fc_48031ac1",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 636,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-22T16:22:50Z",
+      "side": 1,
+      "message": "Maybe replace \"f\" with \"file\" to make it more uniform to the add_file method?",
+      "revId": "1838e063575dca0f8a2a26a7068fb8e46e4039eb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8b68b5b9_6ab4f070",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 638,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-22T16:22:50Z",
+      "side": 1,
+      "message": "There is something I am struggling with. There is already the add_file() method. This method adds files to self.files and does a couple of other things as well. When we now use file2pe to put a file from whatever source into self.decoded. Then the rest of the class members (self.files, etc.) know nothing about the update. For example, the next time we run files2pe, the updated file gets overwritten with the old content. Maybe we need a more elaborated update function, similar to add_file?",
+      "revId": "1838e063575dca0f8a2a26a7068fb8e46e4039eb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
