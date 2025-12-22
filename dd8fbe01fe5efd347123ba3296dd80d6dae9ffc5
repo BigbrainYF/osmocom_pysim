@@ -34,6 +34,24 @@
       "parentUuid": "d663be33_037b9c8a",
       "revId": "dd8fbe01fe5efd347123ba3296dd80d6dae9ffc5",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f504e35a_7d26483a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000008
+      },
+      "writtenOn": "2025-12-22T17:12:54Z",
+      "side": 1,
+      "message": "That was it. Quoting the script and card_handler arguments with \u0027\"\u0027 doesn\u0027t expand \u0027~\u0027.\nSo it would be nice to use expandpath for those as well.",
+      "parentUuid": "9caab807_c470327c",
+      "revId": "dd8fbe01fe5efd347123ba3296dd80d6dae9ffc5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
