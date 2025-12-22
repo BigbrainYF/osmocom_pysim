@@ -16,6 +16,24 @@
       "message": "I was just about to propose that --script and --card_handler should also use expanduser, but after testing this seems to already work.\n\nAre you sure that FILE and PATH metavars don\u0027t already expand \u0027~\u0027?",
       "revId": "dd8fbe01fe5efd347123ba3296dd80d6dae9ffc5",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9caab807_c470327c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-22T16:39:03Z",
+      "side": 1,
+      "message": "I bet it works for --script annd --card_handler because the ~ is resolved by the shell before the path is passed to python?\n\nI have tried it out it stops working when i remove os.path.expanduser()",
+      "parentUuid": "d663be33_037b9c8a",
+      "revId": "dd8fbe01fe5efd347123ba3296dd80d6dae9ffc5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
