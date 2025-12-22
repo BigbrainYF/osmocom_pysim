@@ -70,6 +70,24 @@
       "parentUuid": "e467c91e_760a37ae",
       "revId": "d4ed1633ff29f50624e19f7426e89c5fd6649868",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6e339bec_1b5d6818",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-22T15:15:17Z",
+      "side": 1,
+      "message": "I am currently using pySim-shell with 2.5.0, no issues to far. I bet 2.6.2 will also work well. I think that raising the version requirements would be good because we could get rid of backward compatibility workarounds (e.g. the colors in pySim-shell.py). But I also see the point that there might be users out there that are still bound to cmd2 1.5 for some reason.",
+      "parentUuid": "b8c283eb_ee2c75b0",
+      "revId": "d4ed1633ff29f50624e19f7426e89c5fd6649868",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
