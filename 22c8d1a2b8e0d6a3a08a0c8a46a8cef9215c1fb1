@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "88b928f9_51c60694",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 530,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-22T13:26:24Z",
+      "side": 1,
+      "message": "AFAIK os.path.join instead of string concatenation exists so would be the OS-independent version that would still work e.g. on windows where backslashes are used.",
+      "range": {
+        "startLine": 530,
+        "startChar": 29,
+        "endLine": 530,
+        "endChar": 42
+      },
+      "revId": "22c8d1a2b8e0d6a3a08a0c8a46a8cef9215c1fb1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
