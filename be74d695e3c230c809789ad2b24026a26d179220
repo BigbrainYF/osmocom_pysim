@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "49704ef4_5749d713",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-22T14:42:10Z",
+      "side": 1,
+      "message": "I have now carefully looked at this. To my eyes, everything looks fine. I also thing that you have already tried that out somewhere.",
+      "revId": "be74d695e3c230c809789ad2b24026a26d179220",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "904ba84c_cfcd40a4",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-22T14:42:10Z",
+      "side": 1,
+      "message": "I am not 100% sure here, maybe our application does not even require this. But in \"eUICC Profile Package: Interoperable Format Technical Specification\" I see that the ED.SMSP not only appears in USIM, it appears in ISIM and CSIM as well, but as optional files.",
+      "revId": "be74d695e3c230c809789ad2b24026a26d179220",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ee93085_3a48a739",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-22T14:42:10Z",
+      "side": 1,
+      "message": "This should be ok, in \"eUICC Profile Package: Interoperable Format Technical Specification\", section 9.5.1 I can see that EF.SMSP is on the list with the mandatory files, so it should be always there.",
+      "revId": "be74d695e3c230c809789ad2b24026a26d179220",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5f6fa0e_5631de6b",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-22T14:42:10Z",
+      "side": 1,
+      "message": "Do you want to keep this commented out debug print? (there is another one below)",
+      "revId": "be74d695e3c230c809789ad2b24026a26d179220",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
