@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8964b23f_e07d400f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-22T14:15:20Z",
+      "side": 1,
+      "message": "I have tested this on a SysmoISIM, the phoe number (911) is properly displayed. I think we can merge this.",
+      "revId": "22e34a28de35f1c4dad7e0c466345c8bbc68a0c1",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
