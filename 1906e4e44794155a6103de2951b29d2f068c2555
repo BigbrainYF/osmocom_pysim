@@ -93,6 +93,30 @@
       },
       "revId": "1906e4e44794155a6103de2951b29d2f068c2555",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0cd7fc66_a624270a",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-23T09:55:53Z",
+      "side": 1,
+      "message": "thanks - but why is it still called pqsql? As I commented earlier, pgsql or psql are industry standard abbreviations; I\u0027ve never seen pqsql.  Also, what should the first \u0027q\u0027 stand for? It\u0027s PostGreSQL and not postQreSQL.",
+      "parentUuid": "72a70abc_64ec120c",
+      "range": {
+        "startLine": 261,
+        "startChar": 39,
+        "endLine": 261,
+        "endChar": 95
+      },
+      "revId": "1906e4e44794155a6103de2951b29d2f068c2555",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
