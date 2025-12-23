@@ -35,6 +35,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b30d506_d18534c1",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-23T20:06:30Z",
+      "side": 1,
+      "message": "youi are correct in that an EF.SMSP can separately exist for both ISIM and CSIM.  The latter is currently not supported at all from our codebase, so I\u0027m fine with that.  For ISIM, it is potentially more intresting.  In reality, I\u0027d expect 99.9% of all IMS enabled eSIMs out there not to contain a separate EF.SMSP, at which point the UE falls back to ADF.USIM/EF.SMSP.  If we had a requirement for different SMSP for USIM and ISIM (or multiple USIM and/or ISIM in the profile, which is permitted under the spec), the problem is: How would the user specify which of those he wants to set.  As the entire ConfigurableParameter only exists once, we\u0027d probably at least want to rename this to UsimSmspTpScAddr and add a similar IsimSmspTpScAddr, to cover the most common case.",
+      "parentUuid": "904ba84c_cfcd40a4",
+      "revId": "be74d695e3c230c809789ad2b24026a26d179220",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "6ee93085_3a48a739",
@@ -65,6 +83,24 @@
       "writtenOn": "2025-12-22T14:42:10Z",
       "side": 1,
       "message": "Do you want to keep this commented out debug print? (there is another one below)",
+      "revId": "be74d695e3c230c809789ad2b24026a26d179220",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68188a7b_5abafee7",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-23T20:06:30Z",
+      "side": 1,
+      "message": "I\u0027ll remove it in the next version, thanks.",
+      "parentUuid": "b5f6fa0e_5631de6b",
       "revId": "be74d695e3c230c809789ad2b24026a26d179220",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
