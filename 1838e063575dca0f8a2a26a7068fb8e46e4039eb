@@ -68,6 +68,24 @@
       "parentUuid": "8b68b5b9_6ab4f070",
       "revId": "1838e063575dca0f8a2a26a7068fb8e46e4039eb",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85b83f7d_acea57c5",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 638,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-23T17:50:26Z",
+      "side": 1,
+      "message": "Ah ok. I see. Its intentional. Then option a is probably the preferred one. Maybe a comment that explains that changes might be lost when files2pe is run would be a good idea I think.",
+      "parentUuid": "df7e1368_78bda566",
+      "revId": "1838e063575dca0f8a2a26a7068fb8e46e4039eb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
