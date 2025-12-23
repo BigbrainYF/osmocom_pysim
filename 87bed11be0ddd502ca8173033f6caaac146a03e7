@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2c626d7_d63ce8a8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-12-23T09:47:54Z",
+      "side": 1,
+      "message": "I wonder if pySim-shell could benefit from a --version command line option. Then scripts also could retrieve the version string. On the other hand, if someone really needs the version on sh level, there is always --noprompt and command.",
+      "revId": "87bed11be0ddd502ca8173033f6caaac146a03e7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
