@@ -50,6 +50,24 @@
       "message": "There is something I am struggling with. There is already the add_file() method. This method adds files to self.files and does a couple of other things as well. When we now use file2pe to put a file from whatever source into self.decoded. Then the rest of the class members (self.files, etc.) know nothing about the update. For example, the next time we run files2pe, the updated file gets overwritten with the old content. Maybe we need a more elaborated update function, similar to add_file?",
       "revId": "1838e063575dca0f8a2a26a7068fb8e46e4039eb",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df7e1368_78bda566",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 638,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-23T10:02:28Z",
+      "side": 1,
+      "message": "we could\na) make sure that the caller-provided file is actually contained in self.files (which is how I intended it to be used) and not some completely different source\nb) pass a path into this function, resolve the File from self.files and then update it.  This would incur the look-up cost, which is why I decided to permit passing the file instance directly\n\nIn any case, the fundamental problem is:\n* we have the decoded representation in self.files. It may not always be 100% correct yet as the code matures\n* we have very basic/inclomplete encoder capabilities, so re-encoding all the content (like files2pe below) is very likely to incur some losses in translation\n* during personalization, we still want to modify individual files. In case of EF.SMSP we want to replace the entire file contents, so calling a single-file `file2pe` sounds like the approach where at least we don\u0027t corrupt any other files\n\nDue to the many nasty details of the SAIP file format, and it\u0027s various encoding options, referral to [various differnt versions of] templates with default content, etc. I think it will be a long time until we have code that can reliably and loss-free translate decoded -\u003e files -\u003e decoded for the whole PE.",
+      "parentUuid": "8b68b5b9_6ab4f070",
+      "revId": "1838e063575dca0f8a2a26a7068fb8e46e4039eb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
