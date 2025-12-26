@@ -16,6 +16,24 @@
       "message": "Not sure if `(...)` is a valid type-spec. for tuples.\nIIRC, it should be `tuple[...]` or `Tuple[...]` for older Python versions.",
       "revId": "bd58698a609c2b7ce1b5084e600fc599b8a6524d",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9f9bb7c_00563352",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2025-12-26T07:42:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d47f12d7_9c90ec4f",
+      "revId": "bd58698a609c2b7ce1b5084e600fc599b8a6524d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
