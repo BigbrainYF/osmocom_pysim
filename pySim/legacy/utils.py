@@ -334,6 +334,16 @@ def enc_addr_tlv(addr, addr_type='00'):
     return s
 
 
+def dec_smsc_from_smsp(smsp):
+    y = (len(smsp) // 2) - 28
+    if y <= 0:
+        return None
+    tp_sca = smsp[((y+14)*2):((y+25)*2)]
+    prefix = '+' if tp_sca[0:2] == '91' else ''
+
+    return prefix + swap_nibbles(tp_sca[2:]).rstrip('f')
+
+
 def dec_msisdn(ef_msisdn: Hexstr) -> Optional[Tuple[int, int, Optional[str]]]:
     """
     Decode MSISDN from EF.MSISDN or EF.ADN (same structure).
