@@ -88,6 +88,24 @@
       "parentUuid": "b8c283eb_ee2c75b0",
       "revId": "d4ed1633ff29f50624e19f7426e89c5fd6649868",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ede46583_3d117f4b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-06T13:10:14Z",
+      "side": 1,
+      "message": "ok, will you please work on removing the compatibility workarounds then?",
+      "parentUuid": "6e339bec_1b5d6818",
+      "revId": "d4ed1633ff29f50624e19f7426e89c5fd6649868",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
