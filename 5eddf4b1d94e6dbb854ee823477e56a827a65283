@@ -16,6 +16,24 @@
       "message": "none of the comments from April addressed so far.",
       "revId": "5eddf4b1d94e6dbb854ee823477e56a827a65283",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f78779f_d03ca755",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-07T12:45:14Z",
+      "side": 1,
+      "message": "none of the comments from April adressed even in January of the following year.",
+      "parentUuid": "77abbf64_cbb18fda",
+      "revId": "5eddf4b1d94e6dbb854ee823477e56a827a65283",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
