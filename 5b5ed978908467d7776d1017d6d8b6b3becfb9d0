@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0edc817_9132f588",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-07T12:31:05Z",
+      "side": 1,
+      "message": "I still don\u0027t understand why an abstract class is not inheriting from abc.ABC (especially as it has abc.abtstractmethod, I\u0027ve never seen the latter without the former).  I\u0027d appreciate if my curiosity is satisfied, but this is not a blocker for getting the patch merged.",
+      "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
