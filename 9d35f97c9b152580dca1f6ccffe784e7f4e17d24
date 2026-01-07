@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "056f337c_dbb9e79b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-07T10:25:48Z",
+      "side": 1,
+      "message": "This lokks like a workaround for asn1struct which ahould do this in a generic way based on the ASN.1 dwfinition. Id rather see a generic fix there, or at least an attempt to avoid redefining information contained in the ASN.1 [like string to numeric mapping]",
+      "revId": "9d35f97c9b152580dca1f6ccffe784e7f4e17d24",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
