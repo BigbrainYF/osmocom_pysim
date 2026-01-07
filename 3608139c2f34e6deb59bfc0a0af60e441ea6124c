@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1805b11b_6432130b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-07T10:15:34Z",
+      "side": 1,
+      "message": "What purpose does this serve? Why do we have linter calls that are outside /separate and hence different from the automatic build verification?",
+      "revId": "3608139c2f34e6deb59bfc0a0af60e441ea6124c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
