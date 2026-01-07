@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e210e63_6c36867e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-07T12:38:56Z",
+      "side": 1,
+      "message": "earlier comments from August (!) 2025 have still not been adressed 😞",
+      "revId": "ed3b7216695db92f6e39f9fd8fd5add91e90ff27",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
