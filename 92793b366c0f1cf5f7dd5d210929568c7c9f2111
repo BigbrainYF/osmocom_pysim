@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3df6f705_7c725af6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-07T10:19:31Z",
+      "side": 1,
+      "message": "I wiuld like to see some test coverage for the RE based expansion, particularly as it seems more complex constructs like 00*32 are supported",
+      "revId": "92793b366c0f1cf5f7dd5d210929568c7c9f2111",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
