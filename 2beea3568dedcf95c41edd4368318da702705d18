@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10f73314_cb98b3e5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-07T10:14:34Z",
+      "side": 1,
+      "message": "What purpose does this serve? Why is it separate from what contrib/jenkins.sh executes? If at all, we should have one way to execute the linter, and one place where the parameters are defined.",
+      "revId": "2beea3568dedcf95c41edd4368318da702705d18",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
