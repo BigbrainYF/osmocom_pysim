@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cc2eaa80_450200e0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-07T10:08:45Z",
+      "side": 1,
+      "message": "For cryptograpbic key material, i agree that this is what we should use. For PIN values I think it might be overkill and I fear we\u0027d quixkly manage to deplete OS randomness at least on systems without hardware RNG?",
+      "revId": "126432919274c520adf22e9283215fd71bf4e35f",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
