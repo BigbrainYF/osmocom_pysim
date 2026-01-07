@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0e56907_98f7dc8a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-07T12:44:16Z",
+      "side": 1,
+      "message": "I think this must be possible to solve more elegantly or at least in my mind more pythonic. For example, by inheriting from an additional parent class in case the parameter is non-abstract (shall we call it concrete?).\n\nAt that point you could then use @isinstance(foo, ConcreteParameter) in your @get_all_implementations()@ method.",
+      "revId": "6ba0713c14ff951de47b9d03308c202fee30771a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
