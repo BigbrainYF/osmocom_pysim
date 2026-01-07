@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2f87899c_6f43a69f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-07T10:13:12Z",
+      "side": 1,
+      "message": "When/how is this used? IMHO It is not clear or common that multiple NAA would have the same key material. I think multiple USIM is a hypothetical option, but USIM and ISIM with different keys might be more realistic/common",
+      "revId": "a4d75b0b5e57445521b9f0ca7f59da172bba71e8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
