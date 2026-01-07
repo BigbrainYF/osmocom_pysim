@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1d2a9dd_ba94fea7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 10
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-07T12:37:52Z",
+      "side": 1,
+      "message": "I am somewhat surprisd by this, I could have sworn I\u0027d been using this quite a bit for manual personalization of eSIM profiles, and manually looking at re-decoded output from saip-tool.  So either that was using an older version that didn\u0027t have that \"bug\" yet, or I was really just looking at modified K/OPc and not at modified SdKey.  I can look at the output data of those personalization jobs to investigate.  But this is of course not a blocker for this patch, just an anecdote.",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 2
+      },
+      "revId": "9605041660342a30eb074f8a86f1008707e74908",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
