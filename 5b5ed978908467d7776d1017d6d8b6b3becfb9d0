@@ -16,6 +16,24 @@
       "message": "I still don\u0027t understand why an abstract class is not inheriting from abc.ABC (especially as it has abc.abtstractmethod, I\u0027ve never seen the latter without the former).  I\u0027d appreciate if my curiosity is satisfied, but this is not a blocker for getting the patch merged.",
       "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "61ccade4_4862c6f7",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-07T23:23:11Z",
+      "side": 1,
+      "message": "abc has no purpose and it doesn\u0027t work.\n\nThe first time this comment came up, I tried to use abc to determine which ConfigurableParameter classes are abstract. This did not work at all.\n\nAdding empty cruft to code is not what I do.\n\nThis has been my position for a long time now. I am not defending this position to spite reviews, but the logical reason to change the patch is simply not present. I would love to accept your point, but explain to me why exactly you want to see abc in there.\n\nIf the reason is cosmetic, then let me know. I will disagree and i will still have to use a simple boolean flag to make it work as it should, but then I could at least understand what on earth you mean and why it is so important.",
+      "parentUuid": "e0edc817_9132f588",
+      "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
