@@ -34,6 +34,24 @@
       "parentUuid": "184e7b34_c6b81a61",
       "revId": "a3c93948841408659c320d3723ea9cd7ecb1b25b",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ff15e96_dcd87e98",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 571,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-07T23:30:36Z",
+      "side": 1,
+      "message": "yes, that is accurate.\n\nso -- if the Algorithm chosen is TUAK, then the K length can be 256bit, right?\nThat is a first -- the valid range of one ConfigurableParam being influenced by the value of another.\n\nI will simply allow both lengths in K and rely on the user to choose the right length.\nThen certain downstream projects can later additionally validate the user input to match the Algorithm choice, like it warns against duplicate keys.",
+      "parentUuid": "2b804b83_a05eac88",
+      "revId": "a3c93948841408659c320d3723ea9cd7ecb1b25b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
