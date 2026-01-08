@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f813caa2_9a573a85",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-08T00:32:32Z",
+      "side": 1,
+      "message": "(a +1 was lost from fixing the lint failure)",
+      "revId": "18886a7817268b9e2ea4259acc5f0fb19f986634",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
