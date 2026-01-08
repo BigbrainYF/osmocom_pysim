@@ -34,6 +34,24 @@
       "parentUuid": "e0edc817_9132f588",
       "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7cf3efb_5b554be9",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-08T14:54:29Z",
+      "side": 1,
+      "message": "\u003e abc has no purpose and it doesn\u0027t work.\n\n\nMy gist was that it doesn\u0027t solve exactly the problem you are trying to solve, but that doesn\u0027t mean it has no porpose and doesn\u0027t work.\n\n\n\u003e The first time this comment came up, I tried to use abc to determine which ConfigurableParameter classes are abstract. This did not work at all.\n\nSadly code review (particularly dragging on over the better part of a year so everyone forgets about what exactly was discussed before) is not a method of how you could demonstrate what exactly was not working in which way exactly.  In such instances I would appreciate a \"this is the branch containing what I tried, and it does not do XYZ while I\u0027m trying to achieve ABC\".\n\n\n\u003e Adding empty cruft to code is not what I do.\n\nYou sound like adding type annotations is also empty cruft?  \n\nIf a class is not supposed to be used directly, but only inherited by other classes (one of which finally being none-abstract), it\u0027s an abstract base class.  Adding the annotation by inheriting from abc.ABC shows that at the very least to whoever is reading the code, and ideally also allows the python runtime to raise meaningful exceptions if someone ever should try to instantiate the ABC directly.  If you don\u0027t do that, people could just instantiate your class.\n\n\n\u003e the logical reason to change the patch is simply not present. I would love to accept your point, but explain to me why exactly you want to see abc in there.\n\nThe logical point is simply: there is a python standard library method of declaring \"this class is abstract and shall not be instantiated directly\". If your class falls into that category, it should be declared that way.\n\nFurthermore, the code contains abc.abstractmethod decorator on a class that is not an ABC.  According to the documentation this violates the abc module requirements:\n\n```\nA decorator indicating abstract methods. Using this decorator requires that the class’s metaclass is ABCMeta or is derived from it.\nSee https://docs.python.org/3/library/abc.html#abc.abstractmethod\n```\n\n\n\u003e If the reason is cosmetic, then let me know. \n\n\u003e I will disagree and i will still have to use a simple boolean flag to make it work as it should, \n\nYou may need to do that, to solve your specific problem (different from what abc may solve). But to this point, after lots of code review I still don\u0027t fully understand the full picture, especially as I have no example/branch of \"what doesn\u0027t work\".  I\u0027m not trying to undestand everything in the review of this specific patch, but I\u0027m merely saying\n* if the class is abstract it should be labelled as such\n* if you use abc.abstractmethod, the python standard library documentation says you must also mark the class as ABC\n\nI\u0027m not saying the above is solving all of your problems in the way you are trying to solve them.",
+      "parentUuid": "61ccade4_4862c6f7",
+      "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
