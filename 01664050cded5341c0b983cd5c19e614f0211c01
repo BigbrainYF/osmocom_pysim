@@ -72,6 +72,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2e3e2313_3818ba93",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-08T00:57:59Z",
+      "side": 1,
+      "message": "ok, makes sense, I will definitely at least rename it.\n\nThe most relevant point is that in pysim, this is merely information provided, and not used for anything.\nWhether we do a prefilled input field with this content needs to be discussed in the downstream project (SYS#7822)",
+      "parentUuid": "5a0d0620_f6c77562",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 43
+      },
+      "revId": "01664050cded5341c0b983cd5c19e614f0211c01",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dc3446be_48aa8fe5",
