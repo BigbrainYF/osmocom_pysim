@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "400e8e0b_2c8d3ad2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-08T00:56:55Z",
+      "side": 1,
+      "message": "a +1 was lost from fixing something minor",
+      "revId": "f470c3560e1785a40585268c2f84d72d1835a980",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
