@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cff9854e_eccc28d3",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 362,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-08T14:57:56Z",
+      "side": 1,
+      "message": "this should be given as type annotation instead of a comment.  I realize that the original code didn\u0027t have it, but if you\u0027re adding that missing annotation, please do it in a way that benefits both linters and the human developer instead of just the latter.",
+      "range": {
+        "startLine": 362,
+        "startChar": 11,
+        "endLine": 362,
+        "endChar": 65
+      },
+      "revId": "cc38effc08867a8d14020c1e2d75951771fdcb28",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
