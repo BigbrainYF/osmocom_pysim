@@ -52,6 +52,24 @@
       "parentUuid": "61ccade4_4862c6f7",
       "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3aed4a5e_4936a1db",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-11T02:43:20Z",
+      "side": 1,
+      "message": "I would have liked that my opinion on mini minor aspects would be heard as a useful choice that has been made to save time, and not ridden out over and over until i have to, again, completely give up my entire point -- mind you in disapproval.\n\nI will adjust the patch now, which means I will read up on how to use abstract decorators properly, again, to probably conclude, again, that it is not solving any problem of remote relevance to this branch. I will remember, again, that I have never seen it being used in any RL lib or app anywhere. Mixins, inheritance: yes; ABC: no. I have seen a fair share of python and seeing ABC here did not help me, but confused me into ivestiating what is so different here that it needs ABC; turns out, nothing. So why am I adding this? There is for many months now *objectively* no reason to spend any time on this, at all. I will still add it back despite all this, and I am not very happy about it.\n\nrelated: I thought about my is_abstract flag and I think it is a misnomer and \nstill the wrong approach. I will comment about that on the patch adding \nthe is_abstract flag...",
+      "parentUuid": "b7cf3efb_5b554be9",
+      "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
