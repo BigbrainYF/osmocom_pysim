@@ -16,6 +16,23 @@
       "message": "I think this must be possible to solve more elegantly or at least in my mind more pythonic. For example, by inheriting from an additional parent class in case the parameter is non-abstract (shall we call it concrete?).\n\nAt that point you could then use @isinstance(foo, ConcreteParameter) in your @get_all_implementations()@ method.",
       "revId": "6ba0713c14ff951de47b9d03308c202fee30771a",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3074109_e05cb4c9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-11T03:52:40Z",
+      "side": 1,
+      "message": "I\u0027ve rethought the concept of this patch.\n\nThe purpose of the is_abstract flag is to magically create a list of all parameters that I want.\nThe real functionality now is, it provides always the same specific list of all parameters, stable or experimental.\n\nInstead, I think we could just drop this patch completely.\n\nOr, if we keep this, then add a specific tuple of parameter classes in the end of the module.\n(or a function returning a list? doesn\u0027t really matter)\n\nFor downstream projects, it matters that they can control which parameters suddenly appear in their user interfaces.\nThey want to maybe stay with the bunch of *stable* parameters, so a list of stable paramters and a list of experimental parameters?\n\nIn favor of simplicity, I think I would just drop this patch and put the burdon of selecting classes completely onto the caller.\ni.e. instead of adding one specific list here for who knows what purposes, let the callers make their own list because they do know their purpose.\nAnd they should anyway explicitly control what parameters they expose.\n\nWe don\u0027t really need the magic discovery and it is actually harmful.\n\nagreed?",
+      "revId": "6ba0713c14ff951de47b9d03308c202fee30771a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
