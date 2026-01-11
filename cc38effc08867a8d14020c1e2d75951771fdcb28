@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0eeedb02_0b6db228",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-11T03:40:28Z",
+      "side": 1,
+      "message": "(i hope i\u0027m allowed to just resolve this because of the abstract method aspect)",
+      "revId": "cc38effc08867a8d14020c1e2d75951771fdcb28",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cff9854e_eccc28d3",
@@ -38,6 +55,30 @@
       "side": 1,
       "message": "This is a specific implementation of an abstract class method.\nI don\u0027t want a linter to tell us that the subclass is not allowed to change the function signature or something.\nPython itself really doesn\u0027t care.\n\nso why spend time looking up how to type hint a tuple with a bool and a str in it.\napparently i can write \":tuple[bool,str]\" or \":(bool,str)\" .. are they equivalent? .. since the type isn\u0027t enforced, it\u0027s hard to tell whether i\u0027m just making it up.\n\nso i originally decided to just write a short comment, as in, to not spread out this weirdly complex fringe detail that is based in laguage evanglism, far from practical usefulness, and not spend more time on it than i need at this point.",
       "parentUuid": "cff9854e_eccc28d3",
+      "range": {
+        "startLine": 362,
+        "startChar": 11,
+        "endLine": 362,
+        "endChar": 65
+      },
+      "revId": "cc38effc08867a8d14020c1e2d75951771fdcb28",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8337a2e2_81b72db2",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 362,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-11T03:40:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "08b50116_023e1ca5",
       "range": {
         "startLine": 362,
         "startChar": 11,
