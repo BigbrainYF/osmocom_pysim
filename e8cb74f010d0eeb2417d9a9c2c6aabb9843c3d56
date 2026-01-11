@@ -16,6 +16,24 @@
       "message": "I don\u0027t think we want to merge this, sorry. `pySim-{read,prog}` are legacy tools that are virtually unmaintained except major bugfixes for many years by now.\n The proper thing to do is to reimplement the same functionality based on `pySim.filesystem` and all the powerful encoder/decoder functionality we have in `pySim-shell`. But sadly we haven\u0027t seen anyone volunteering fo that yet ;)\n \n Meanwhilw, if we were to add a new decoder for a file (like SMSP here), it should use the class `pySim.ts_51_011.EF_SMSP()` for decoding and not implement another open-coded/manual encoder.",
       "revId": "e8cb74f010d0eeb2417d9a9c2c6aabb9843c3d56",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f264055_db457d77",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-11T21:33:14Z",
+      "side": 1,
+      "message": "comment was not addressed in any of the further patches.",
+      "parentUuid": "0cae17c1_ac6f2540",
+      "revId": "e8cb74f010d0eeb2417d9a9c2c6aabb9843c3d56",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
