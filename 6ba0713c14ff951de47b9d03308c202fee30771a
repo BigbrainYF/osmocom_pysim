@@ -33,6 +33,24 @@
       "message": "I\u0027ve rethought the concept of this patch.\n\nThe purpose of the is_abstract flag is to magically create a list of all parameters that I want.\nThe real functionality now is, it provides always the same specific list of all parameters, stable or experimental.\n\nInstead, I think we could just drop this patch completely.\n\nOr, if we keep this, then add a specific tuple of parameter classes in the end of the module.\n(or a function returning a list? doesn\u0027t really matter)\n\nFor downstream projects, it matters that they can control which parameters suddenly appear in their user interfaces.\nThey want to maybe stay with the bunch of *stable* parameters, so a list of stable paramters and a list of experimental parameters?\n\nIn favor of simplicity, I think I would just drop this patch and put the burdon of selecting classes completely onto the caller.\ni.e. instead of adding one specific list here for who knows what purposes, let the callers make their own list because they do know their purpose.\nAnd they should anyway explicitly control what parameters they expose.\n\nWe don\u0027t really need the magic discovery and it is actually harmful.\n\nagreed?",
       "revId": "6ba0713c14ff951de47b9d03308c202fee30771a",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a162ebdf_df9c755b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-11T04:02:28Z",
+      "side": 1,
+      "message": "I agree that this is not elegant, and in the other comment i argue more towards dropping this patch entirely, but in case we don\u0027t drop it:\n\ni think the simplest approach to serve the purpuse is to make one list containing all the \"concrete\" classes implemented in this file. like\n\nALL_CONFIGURABLE_PARAMETERS \u003d [Imsi, Iccid, ....]\n\nthe fixed list because: it\u0027s questionable whether magically using all implemented subclasses is a good idea for anyone. I mean, *any* merged patch or imported module that happens to contain *any* weird experimental kind of ConfigurableParameter subclass suddenly appears in a magic discovery list. It\u0027s like a global variable. Do I want that to mess with my eSIM profiles in unexpected ways? No, so the list should be static, not magic.\n\ni.e. anything using inheritance discovery is IMO not a good idea and it should be static.",
+      "parentUuid": "e0e56907_98f7dc8a",
+      "revId": "6ba0713c14ff951de47b9d03308c202fee30771a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
