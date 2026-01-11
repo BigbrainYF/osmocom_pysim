@@ -52,6 +52,24 @@
       "parentUuid": "6f78779f_d03ca755",
       "revId": "5eddf4b1d94e6dbb854ee823477e56a827a65283",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "01a86ce5_4fa104b4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-11T15:31:26Z",
+      "side": 1,
+      "message": "I think we have had this discussion in the osmocom community before, and the general social consensus is to avoid pushing branches to \"probe build status\".  Usually (pysim is different due to the tests with physical cards not available locally) the local execution of `./contrib/jenkins.sh` can be used for that.\n\nThe rationale is that every reviewer will get notified about the new patch version, open it, look at it, and then only to discover that the last feedback has not been adressed in the code, nor has there been any comment from the author why it has not been adressed.\n\nSo yes, it may happen occasionally that builds fail unexpectedly, or having overlooked some review comments. But IMHO we should generally avoid pushing changes *knowing* that some review is still pending being adressed.",
+      "parentUuid": "b20ddb2d_2b909734",
+      "revId": "5eddf4b1d94e6dbb854ee823477e56a827a65283",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
