@@ -88,6 +88,24 @@
       "parentUuid": "61ccade4_4862c6f7",
       "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a298d06b_1c3273fc",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000074
+      },
+      "writtenOn": "2026-01-12T10:17:01Z",
+      "side": 1,
+      "message": "While I\u0027m not a python expert, I agree with fixeria and laforge here, I think fixeria wrote down quite well my thoughts on it.",
+      "parentUuid": "8185ff57_1a27e96d",
+      "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
