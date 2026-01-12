@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "42088bcb_428be370",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-12T12:11:25Z",
+      "side": 1,
+      "message": "merging as nobody else has brought up any feeeback for weeks",
+      "revId": "fddab8639f54e530d3140a7c0f8ea20697d457ad",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
