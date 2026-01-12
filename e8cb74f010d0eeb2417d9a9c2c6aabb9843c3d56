@@ -34,6 +34,24 @@
       "parentUuid": "0cae17c1_ac6f2540",
       "revId": "e8cb74f010d0eeb2417d9a9c2c6aabb9843c3d56",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9a35ab9_bc998283",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000279
+      },
+      "writtenOn": "2026-01-12T11:57:22Z",
+      "side": 1,
+      "message": "Sorry for this. I tried to get hold of testing system first. Now changed to use EF_SMSP instead",
+      "parentUuid": "6f264055_db457d77",
+      "revId": "e8cb74f010d0eeb2417d9a9c2c6aabb9843c3d56",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
