@@ -865,7 +865,7 @@ class ADF_SD(CardADF):
         install_cap_parser_inst_prm_g = install_cap_parser.add_mutually_exclusive_group()
         install_cap_parser_inst_prm_g.add_argument('--install-parameters', type=is_hexstr, default=None,
                                                    help='install Parameters (GPC_SPE_034, section 11.5.2.3.7, table 11-49)')
-        install_cap_parser_inst_prm_g_grp = install_cap_parser_inst_prm_g.add_argument_group()
+        install_cap_parser_inst_prm_g_grp = install_cap_parser.add_argument_group()
         install_cap_parser_inst_prm_g_grp.add_argument('--install-parameters-volatile-memory-quota',
                                                        type=int, default=None,
                                                        help='volatile memory quota (GPC_SPE_034, section 11.5.2.3.7, table 11-49)')
