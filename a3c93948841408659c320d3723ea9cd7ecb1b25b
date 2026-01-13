@@ -52,6 +52,24 @@
       "parentUuid": "2b804b83_a05eac88",
       "revId": "a3c93948841408659c320d3723ea9cd7ecb1b25b",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8a750446_8efc764b",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 571,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-13T09:49:15Z",
+      "side": 1,
+      "message": "Yes, if Algo is TUAK, then the K length can be 128 or 256.  And the OPc must be 256. See the related sysmocom-internal ticket where I made a nice table.\n\nI think independent of user input validation of downstream applications, the ProfileElementAKA should get code to validate those constraints before tyring to encode something potentially illegal into DER.  This doesn\u0027t have to happen here.\n\nBut the code here would have to permit both lengths, and it should probably have a comment stating that applications using these classes shall ensure consistency between chosen algo and key material length with specifications.",
+      "parentUuid": "1ff15e96_dcd87e98",
+      "revId": "a3c93948841408659c320d3723ea9cd7ecb1b25b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
