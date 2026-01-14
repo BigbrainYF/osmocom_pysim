@@ -1,0 +1,8 @@
+Verified+1: Jenkins Builder
+Code-Review+2: neels <nhofmeyr@sysmocom.de>
+Submitted-by: laforge <laforge@osmocom.org>
+Submitted-at: Wed, 14 Jan 2026 00:21:33 +0000
+Reviewed-on: https://gerrit.osmocom.org/c/pysim/+/41686
+Comments-Total: 2
+Project: pysim
+Branch: refs/heads/master
