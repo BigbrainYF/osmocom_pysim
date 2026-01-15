@@ -16,6 +16,24 @@
       "message": "This lokks like a workaround for asn1struct which ahould do this in a generic way based on the ASN.1 dwfinition. Id rather see a generic fix there, or at least an attempt to avoid redefining information contained in the ASN.1 [like string to numeric mapping]",
       "revId": "9d35f97c9b152580dca1f6ccffe784e7f4e17d24",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "35232d1b_d3ee30a9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-15T04:09:21Z",
+      "side": 1,
+      "message": "(Slight counter argument: This is not a map to the binary representation.\nThese are definitions for the AlgorithmId(EnumParam) caller, let\u0027s call it the frontend, so it is semantically correct to be separate from whichever binary representation the backend chooses.)\n\nBut I agree that it is less shimmy if we can just pick up all possible values from the asn.1 def.\n\nMy problem: it is highly mysterious to me how to use the asn.1 mappings, because they magically appear without a python definition i can look up.\nplease assist with a quick code snippet, at least a starting point? that would help tremendously, thanks",
+      "parentUuid": "056f337c_dbb9e79b",
+      "revId": "9d35f97c9b152580dca1f6ccffe784e7f4e17d24",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
