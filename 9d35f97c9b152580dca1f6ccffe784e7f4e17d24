@@ -34,6 +34,24 @@
       "parentUuid": "056f337c_dbb9e79b",
       "revId": "9d35f97c9b152580dca1f6ccffe784e7f4e17d24",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "96ff2903_87ec16e1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000161
+      },
+      "writtenOn": "2026-01-15T13:31:23Z",
+      "side": 1,
+      "message": "as far as I know the compiled asn1 representation loses the schema information/name, so you would need to access the schema instead. a somewhat concise way would be something like this, by getting the schema as well in compile_asn1_subdir and then working with the schema dict. this would basically leave the compiled asn1 alone and would not interfere with anything else:\n\n    def compile_asn1_subdir(subdir_name:str, codec\u003d\u0027der\u0027):\n        \"\"\"Helper function that compiles ASN.1 syntax from all files within given subdir\"\"\"\n        import asn1tools\n        asn_txt \u003d \u0027\u0027\n        __ver \u003d sys.version_info\n        if (__ver.major, __ver.minor) \u003e\u003d (3, 9):\n            for i in resources.files(\u0027pySim.esim\u0027).joinpath(\u0027asn1\u0027).joinpath(subdir_name).iterdir():\n                asn_txt +\u003d i.read_text()\n                asn_txt +\u003d \"\\n\"\n        #else:\n            #print(resources.read_text(__name__, \u0027asn1/rsp.asn\u0027))\n        asn1_schema \u003d asn1tools.parse_string(asn_txt, codec\u003dcodec)\n        return asn1tools.compile_dict(asn1_schema, codec\u003d\u0027ber\u0027), asn1_schema\n\n\n\n\nin saip/__init__.py\n\n    asn1, asn1_schema \u003d compile_asn1_subdir(\u0027saip\u0027) # or asn, _ \u003d compile_asn1_subdir(...) if schema not needed\n\nsomewhere else\n\n    from pySim.esim.saip import asn1_schema as saip_schema\n    print(saip_schema[\u0027PEDefinitions\u0027][\u0027types\u0027][\u0027AlgoParameter\u0027][\u0027members\u0027][0][\u0027named-numbers\u0027])\n    # {\u0027milenage\u0027: 1, \u0027tuak\u0027: 2, \u0027usim-test-algorithm\u0027: 3}",
+      "parentUuid": "35232d1b_d3ee30a9",
+      "revId": "9d35f97c9b152580dca1f6ccffe784e7f4e17d24",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
