@@ -72,6 +72,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "770a282b_008ad68b",
+        "filename": "pySim/esim/saip/param_source.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-15T02:33:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "41a057b9_9d0ab5b3",
+      "range": {
+        "startLine": 33,
+        "startChar": 5,
+        "endLine": 33,
+        "endChar": 13
+      },
+      "revId": "fa5365f94f57afa301850ae1d37c0fc6c765158e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9aa7501a_9cbcced8",
@@ -119,6 +143,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8d6da696_1f0fd0b1",
+        "filename": "pySim/esim/saip/param_source.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-15T02:33:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "beaada05_43381e9f",
+      "range": {
+        "startLine": 132,
+        "startChar": 21,
+        "endLine": 132,
+        "endChar": 38
+      },
+      "revId": "fa5365f94f57afa301850ae1d37c0fc6c765158e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ddc198b0_c5058a11",
@@ -150,6 +198,24 @@
       "side": 1,
       "message": "(i never got over it, python used to be so single-quote-y, but at some point linters started making me use double quotes, now my usage ends up completely chaotic, a mix of remembering and forgetting. i mean, you need SHIFT for double quotes...!)",
       "parentUuid": "ddc198b0_c5058a11",
+      "revId": "fa5365f94f57afa301850ae1d37c0fc6c765158e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "41ec6dc4_2a00211f",
+        "filename": "pySim/esim/saip/param_source.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-15T02:33:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7011df78_b8e47521",
       "revId": "fa5365f94f57afa301850ae1d37c0fc6c765158e",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
