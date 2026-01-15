@@ -106,6 +106,24 @@
       "parentUuid": "8185ff57_1a27e96d",
       "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b19c4092_a565db5d",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-15T04:21:38Z",
+      "side": 1,
+      "message": "Guys, think before jumping on the scrum.\n\nABC is quite shortsighted about abstractness.\nIn C++, abstract is well defined: a member function is NULL and the program will crash.\nIn python, I can even instantiate a class, and then assign a function to it after that.\n\nIn the particular use case, there are \"abstract\" classes that have a usable function definition. The concrete implementation then simply sets class member variables to form a useful result. So there is no use in probing whether a function is marked @abstract or not. because if i mark it abstract, i cannot instantiate it. The abstract concept is simply not related to where I can put those ABC decorators!\n\nThe real landscape of what is useful to a caller is as complex as it is all the time.\nCallers pick the useful bits from an abundant API.\nWe do not *need* to prevent anyone from instantiating anything.\n\nI can imagine scenarios where someone could lose important data when using an abstract database backend, or something.\n\nThis here is not like that in any way.\n\nUsing ABC here serves no purpose, and the ABC abstract decorators do not work.\n\nAs I said, ABC servers no purpose and doesn\u0027t work.\nIf you don\u0027t follow, then please stop tossing sticks between my legs, because I have spent a few hours thinking about this topic already because you guys will not stop pestering nonsense at me!",
+      "parentUuid": "a298d06b_1c3273fc",
+      "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
