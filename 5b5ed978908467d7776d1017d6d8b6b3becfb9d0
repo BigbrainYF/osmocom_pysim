@@ -160,6 +160,24 @@
       "parentUuid": "15931b3a_b0426ffe",
       "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "700e9523_cd141005",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-01-15T22:06:10Z",
+      "side": 1,
+      "message": "\u003e re the build failure, dear Vadim, on the contrary.\n\u003e This is a prime example why we don\u0027t need to prevent instantiation.\n\u003e The apply_val() implementation follows in a separate patch, neatly separated for readability during CR. I spent time to separate that.\n\nIf something is not there yet, one can still define a stub like this:\n\n```\ndef apply_val(cls, pes: ProfileElementSequence, val):\n    raise NotImplementedError # XXX/TODO\n\n```\n\nAnyways, I am not willing/going to block here. \"Heightening the misery\" is certainly not what I was aiming for. I just shared my understanding of the `abc` stuff in Python and I am sorry if my comments were giving you additional headaches. This is not a project that I am directly involved in and you\u0027re not modifying the code that I wrote, so I am bailing out from the review loop of this patchset.",
+      "parentUuid": "c3752c25_f6e7c520",
+      "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
