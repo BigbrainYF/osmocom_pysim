@@ -124,6 +124,24 @@
       "parentUuid": "a298d06b_1c3273fc",
       "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "15931b3a_b0426ffe",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-15T04:37:47Z",
+      "side": 1,
+      "message": "re the build failure, dear Vadim, on the contrary.\nThis is a prime example why we don\u0027t need to prevent instantiation.\nThe apply_val() implementation follows in a separate patch, neatly separated for readability during CR. I spent time to separate that.\n\nNow we have ABC sliding in the way, telling us that, no, we cannot even run the test suite because there seems to be an incomplete class.\n\nWhich is, surprise, in development, and expected to be as yet incomplete.\n\nI have unit tests for the Pin1 class to tell me whether it works.\n\nI do explicitly not need the build to fail before the test can even run.\n\nThere is no mixup of apply() and apply_val(), the one is the instance-method and the other the class-method.\n\nThis is simply more and more delay from discussing fringe language evangelisms for months on end. I hope to get to fixing errors any day now, maximally annoying CR situation here, and you are all tuning in to heighten the misery.",
+      "parentUuid": "b19c4092_a565db5d",
+      "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
