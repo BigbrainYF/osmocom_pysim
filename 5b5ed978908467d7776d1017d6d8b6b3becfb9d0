@@ -142,6 +142,24 @@
       "parentUuid": "b19c4092_a565db5d",
       "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3752c25_f6e7c520",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-15T04:41:59Z",
+      "side": 1,
+      "message": "it looks like i have to squash six commits in order to make the build not fail for ABC reasons. Should I do that? (the subsequent commits with a \"refactor\" commit log)\n\n\nInstead I can remove the @abstractmethod decorator so the test suite can run.\n\nLet me know your opinions.",
+      "parentUuid": "15931b3a_b0426ffe",
+      "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
