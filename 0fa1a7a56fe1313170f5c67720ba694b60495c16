@@ -52,6 +52,24 @@
       "parentUuid": "ccd47056_e6bd6df5",
       "revId": "0fa1a7a56fe1313170f5c67720ba694b60495c16",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb05b4d2_246c128c",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-19T12:54:39Z",
+      "side": 1,
+      "message": "I think this was where I took the idea from: https://www.geeksforgeeks.org/python/private-methods-in-python/\n\nI didn\u0027t know that double underscore method/function names were explicitly reserved for python internal stuff, but given that most of the python internals start with a double underscore you may have a point.\n\nIn any case, don\u0027t let me block you with this. Just wanted to share a thought.",
+      "parentUuid": "628f5a6c_eb8e07ec",
+      "revId": "0fa1a7a56fe1313170f5c67720ba694b60495c16",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
