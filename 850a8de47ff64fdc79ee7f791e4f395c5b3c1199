@@ -1,0 +1,23 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "",
+      "url": "",
+      "key": {
+        "uuid": "9012bc16_e34d679f",
+        "filename": "pySim/esim/http_json_api.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 375,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2026-01-19T17:08:35Z",
+      "side": 1,
+      "message": "\u0027apropriate\u0027 may be misspelled - perhaps \u0027appropriate\u0027?",
+      "revId": "850a8de47ff64fdc79ee7f791e4f395c5b3c1199",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
