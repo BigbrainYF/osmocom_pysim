@@ -16,6 +16,29 @@
       "message": "I think this is correct and we also see plausible results in the tests (.ok files pass the tests).",
       "revId": "4bfc2d7bfbe03d072211d24445fc446f318a8244",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ddc12aea_0d8520b7",
+        "filename": "pySim-read.py",
+        "patchSetId": 14
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-01-19T12:55:45Z",
+      "side": 1,
+      "message": "`smsc_a.get()` may return `None`, resulting in an exception:\n\n```\nAttributeError: \u0027NoneType\u0027 object has no attribute \u0027get\u0027\n\n```\n\nSame applies to `smsc_n.get()` above: `smsc_n` can be `None`,",
+      "range": {
+        "startLine": 148,
+        "startChar": 11,
+        "endLine": 148,
+        "endChar": 42
+      },
+      "revId": "4bfc2d7bfbe03d072211d24445fc446f318a8244",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
