@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75c15c8a_2b140b3e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-19T12:15:33Z",
+      "side": 1,
+      "message": "I bet this is ok. I also assume that this was tested on real-world examples. However I find it difficult to follow up to make sure the checks are indeed correct.",
+      "revId": "8538a05f1a4ea735669871bb90634eaa97f2c5e8",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
