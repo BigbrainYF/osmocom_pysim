@@ -106,6 +106,24 @@
       "parentUuid": "6e339bec_1b5d6818",
       "revId": "d4ed1633ff29f50624e19f7426e89c5fd6649868",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "58aadf14_b9a35625",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-19T12:59:30Z",
+      "side": 1,
+      "message": "No problem. I can remove them.",
+      "parentUuid": "ede46583_3d117f4b",
+      "revId": "d4ed1633ff29f50624e19f7426e89c5fd6649868",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
