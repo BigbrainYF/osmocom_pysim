@@ -32,7 +32,7 @@ from osmocom.utils import b2h
 from datetime import datetime
 from analyze_simaResponse import split_sima_response
 
-logger = logging.getLogger(__name__)
+logger = logging.getLogger("es2p_server")
 
 parser = argparse.ArgumentParser(description="""
 Utility to receive and log requests against the ES2+ API of an SM-DP+ according to GSMA SGP.22.""")
