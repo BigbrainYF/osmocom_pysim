@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f613d73_4ff5bc1e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 15
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-20T10:49:44Z",
+      "side": 1,
+      "message": "I have tried this out and it works fine. I have also set the EF.SMSP record 1 to all FF to see what happens. No problem, it just shows \"SMSC: \"\n\nI would suggest to indent the SMSC: output to make more clear that it is related to SMSP. (similar to SIM Service Table, there you have the hex string and below are the parsed results with an indentation. Maybe also print \"SMSC: (none)\" in case it is not set.\n\nIn any case, those are just cosmetic suggestions. I think its ok the way it is and I don\u0027t want to block you. Also the output of pySim-read.py has some consistency issues here and there anyway.",
+      "revId": "bf8ab8b3627f1aec52165e0a1fc416100e9832ce",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
