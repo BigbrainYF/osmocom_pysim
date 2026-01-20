@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2130702_24bbd46b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-20T09:22:01Z",
+      "side": 1,
+      "message": "treat",
+      "range": {
+        "startLine": 17,
+        "startChar": 60,
+        "endLine": 17,
+        "endChar": 65
+      },
+      "revId": "850a8de47ff64fdc79ee7f791e4f395c5b3c1199",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d19d320_0a8193a1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-20T09:22:01Z",
+      "side": 1,
+      "message": "\"to treat the header\"? Not sure what you mean",
+      "range": {
+        "startLine": 27,
+        "startChar": 21,
+        "endLine": 27,
+        "endChar": 30
+      },
+      "revId": "850a8de47ff64fdc79ee7f791e4f395c5b3c1199",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "14a1601f_2704f52e",
+        "filename": "pySim/esim/es2p.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-20T09:22:01Z",
+      "side": 1,
+      "message": "wouldn\u0027t it be better to have an abc.ABC here? that way, the code woul fail to start if anyone ever did not override all the methods.  But I guess here you actually want to permit users who do not override all the methods?",
+      "range": {
+        "startLine": 252,
+        "startChar": 38,
+        "endLine": 252,
+        "endChar": 74
+      },
+      "revId": "850a8de47ff64fdc79ee7f791e4f395c5b3c1199",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
