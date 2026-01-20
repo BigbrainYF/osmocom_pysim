@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ae57ca20_fe11b030",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-01-20T13:33:23Z",
+      "side": 1,
+      "message": "use lazy formatting here",
+      "range": {
+        "startLine": 214,
+        "startChar": 38,
+        "endLine": 214,
+        "endChar": 39
+      },
+      "revId": "0eaa5802869566c944fabbc6b74833d640ba0437",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
