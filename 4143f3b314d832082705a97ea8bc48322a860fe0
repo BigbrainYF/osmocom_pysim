@@ -3,6 +3,40 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "81eab98c_0a6648d1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-20T10:25:56Z",
+      "side": 1,
+      "message": "I think it would be good to write a sentence or two what this is patch is about and how it can be useful. I can see it is for pySim-trace, but I do not get the usecase.",
+      "revId": "4143f3b314d832082705a97ea8bc48322a860fe0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fb375cac_d9938528",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-20T10:25:56Z",
+      "side": 1,
+      "message": "I have tried this out. and fed it some APDUs (the testcases from current master, /tests/pySim-shell_test/apdu/test_apdu.script). Case 1-3 seem to work fine but when I enter 00a40004023f0000 (case 4) it seems to have problems. Leaving out the Le field also does not help.\n\nHere is what I tried: \n\n./pySim-trace.py stdin-hex\nINFO     root: Opening source stdin-hex...\nDetected UICC Add-on \"SIM\"\nDetected UICC Add-on \"GSM-R\"\nDetected UICC Add-on \"RUIM\"\nCan\u0027t read AIDs from SIM -- \u0027list\u0027 object has no attribute \u0027lower\u0027\nwarning: EF.DIR seems to be empty!\n ADF.ECASD: a0000005591010ffffffff8900000200\n ADF.ISD-R: a0000005591010ffffffff8900000100\n ISIM: a0000000871004\n USIM: a0000000871002\nINFO     root: Entering main loop...\nC-APDU \u003e00a40004023f0000\nC-APDU \u003e\n(nothing happens, so I just press enter...)\nTraceback (most recent call last):\n  File \"/home/user/work/git_master/pysim/./pySim-trace.py\", line 220, in \u003cmodule\u003e\n    tracer.main()\n  File \"/home/user/work/git_master/pysim/./pySim-trace.py\", line 117, in main\n    apdu \u003d self.source.read()\n           ^^^^^^^^^^^^^^^^^^\n  File \"/home/user/work/git_master/pysim/pySim/apdu_source/__init__.py\", line 23, in read\n    r \u003d self.read_packet()\n        ^^^^^^^^^^^^^^^^^^\n  File \"/home/user/work/git_master/pysim/pySim/apdu_source/stdin_hex.py\", line 40, in read_packet\n    return ApduCommands.parse_cmd_bytes(h2b(command) + h2b(response))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/user/work/git_master/pysim/pySim/apdu/__init__.py\", line 405, in parse_cmd_bytes\n    raise ValueError(\u0027Unknown CLA\u003d%02X INS\u003d%02X\u0027 % (cla, ins))\nValueError: Unknown CLA\u003d90 INS\u003d00\n\nI also wonder what is with the responses? Those aren\u0027t intended to be analyzed?. Maybe I am just using it wrong. As I said, some more info in the commit message would be helpful.",
+      "revId": "4143f3b314d832082705a97ea8bc48322a860fe0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a93a18d6_ed1e14ef",
         "filename": "pySim/apdu_source/stdin_hex.py",
         "patchSetId": 1
