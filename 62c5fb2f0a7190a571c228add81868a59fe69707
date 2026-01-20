@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a0a318b2_b4d65e45",
+        "filename": "contrib/es2p_server.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-20T09:22:57Z",
+      "side": 1,
+      "message": "this is not yet including the simaResponse decode, which is the most important part, IMHO.",
+      "revId": "62c5fb2f0a7190a571c228add81868a59fe69707",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
