@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ebd4111c_b3b280ea",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-20T13:07:26Z",
+      "side": 1,
+      "message": "I wasn\u0027t aware that there is a deeper concept behind the logger name. I have now put a patch before this one to align that.",
+      "parentUuid": "15d4aabd_75e6313c",
+      "range": {
+        "startLine": 34,
+        "startChar": 23,
+        "endLine": 34,
+        "endChar": 32
+      },
+      "revId": "ff2e9ac61b145ebbe6ced27bc4dd6ba23aa1ca9d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "750862b2_f0053b1f",
@@ -37,6 +61,30 @@
       "writtenOn": "2026-01-19T07:34:18Z",
       "side": 1,
       "message": "Please use lazy format string rendering here and below.",
+      "range": {
+        "startLine": 49,
+        "startChar": 8,
+        "endLine": 49,
+        "endChar": 16
+      },
+      "revId": "ff2e9ac61b145ebbe6ced27bc4dd6ba23aa1ca9d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7681b717_b6df0209",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-20T13:07:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "750862b2_f0053b1f",
       "range": {
         "startLine": 49,
         "startChar": 8,
