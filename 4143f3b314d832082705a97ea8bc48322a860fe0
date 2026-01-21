@@ -58,6 +58,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fef7e5fa_34b678fa",
+        "filename": "pySim/apdu_source/stdin_hex.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-21T06:40:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a93a18d6_ed1e14ef",
+      "range": {
+        "startLine": 35,
+        "startChar": 8,
+        "endLine": 36,
+        "endChar": 23
+      },
+      "revId": "4143f3b314d832082705a97ea8bc48322a860fe0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6b207f0b_9bd335c8",
@@ -95,6 +119,30 @@
       "side": 1,
       "message": "yeah, likely a copy+paste result. I\u0027ll revisit it.",
       "parentUuid": "6b207f0b_9bd335c8",
+      "range": {
+        "startLine": 41,
+        "startChar": 8,
+        "endLine": 41,
+        "endChar": 27
+      },
+      "revId": "4143f3b314d832082705a97ea8bc48322a860fe0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8ab0b894_76cf370c",
+        "filename": "pySim/apdu_source/stdin_hex.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-21T06:40:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f14f8b40_762de7ce",
       "range": {
         "startLine": 41,
         "startChar": 8,
