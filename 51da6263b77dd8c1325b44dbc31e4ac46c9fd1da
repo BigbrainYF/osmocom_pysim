@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "73037ea6_6ef60476",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 890,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-01-21T20:31:00Z",
+      "side": 0,
+      "message": "Why removing these TODOs? They could be included in `_test_de_encode[]` too.",
+      "range": {
+        "startLine": 889,
+        "startChar": 0,
+        "endLine": 890,
+        "endChar": 2
+      },
+      "revId": "51da6263b77dd8c1325b44dbc31e4ac46c9fd1da",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
