@@ -40,7 +40,7 @@ from osmocom.utils import *
 from osmocom.construct import *
 
 from pySim.utils import dec_iccid, enc_iccid, dec_imsi, enc_imsi, dec_plmn, enc_plmn, dec_xplmn_w_act
-from pySim.utils import bytes_for_nibbles
+from pySim.utils import bytes_for_nibbles, gsm7_unpack, gsm7_pack
 from pySim.profile import CardProfile, CardProfileAddon
 from pySim.filesystem import *
 from pySim.ts_31_102_telecom import DF_PHONEBOOK, DF_MULTIMEDIA, DF_MCS, DF_V2X
@@ -884,19 +884,56 @@ class EF_CFIS(LinFixedEF):
                                  'cap_conf_id'/Int8ub,
                                  ext_name/Int8ub)
 
+
+class NetworkNameAdapter(Adapter):
+    """Adapter for Network Name IE per TS 24.008 Section 10.5.3.5a."""
+
+    def _decode(self, obj, context, path):
+        if len(obj) < 1:
+            return ''
+        header = obj[0]
+        coding_scheme = (header >> 6) & 0x01  # bit 7: 0=GSM7, 1=UCS2
+        spare_bits = header & 0x07            # bits 3-1
+        data = obj[1:]
+        if not data:
+            return ''
+        if coding_scheme == 0:
+            # GSM 7-bit packed
+            unpacked = gsm7_unpack(data, spare_bits)
+            return unpacked.decode('gsm03.38')
+        else:
+            # UCS-2 (UTF-16 BE)
+            return data.decode('utf_16_be')
+
+    def _encode(self, obj, context, path):
+        if not obj:
+            return b'\x80'  # Empty with GSM7 coding
+        # Try GSM 7-bit first
+        try:
+            unpacked = obj.encode('gsm03.38')
+            packed, spare_bits = gsm7_pack(unpacked)
+            header = 0x80 | spare_bits  # ext=1, coding=0, ci=0
+            return bytes([header]) + packed
+        except UnicodeEncodeError:
+            # Fall back to UCS-2
+            encoded = obj.encode('utf_16_be')
+            header = 0x80 | 0x40  # ext=1, coding=1
+            return bytes([header]) + encoded
+
+
 # TS 51.011 Section 4.2.58
 class EF_PNN(LinFixedEF):
-    # TODO: 430a82d432bbbc7eb75de432450a82d432bbbc7eb75de432ffffffff
-    # TODO: 430a82c596b34cbfbfe5eb39ffffffffffffffffffffffffffffffffffff
+    _test_de_encode = [
+        ('430584c330bc0c', [{'full_name_for_network': 'Cape'}]),
+    ]
+
     class FullNameForNetwork(BER_TLV_IE, tag=0x43):
         # TS 24.008 10.5.3.5a
-        # TODO: proper decode
-        _construct = GreedyBytes
+        _construct = NetworkNameAdapter(GreedyBytes)
 
     class ShortNameForNetwork(BER_TLV_IE, tag=0x45):
         # TS 24.008 10.5.3.5a
-        # TODO: proper decode
-        _construct = GreedyBytes
+        _construct = NetworkNameAdapter(GreedyBytes)
 
     class NetworkNameCollection(TLV_IE_Collection, nested=[FullNameForNetwork, ShortNameForNetwork]):
         pass

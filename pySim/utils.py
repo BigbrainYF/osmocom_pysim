@@ -78,6 +78,50 @@ def dec_imsi(ef: Hexstr) -> Optional[str]:
     return imsi
 
 
+def gsm7_unpack(packed_data: bytes, num_spare_bits: int = 0) -> bytes:
+    """Unpack GSM 7-bit packed data to unpacked bytes (one septet per byte).
+
+    Args:
+        packed_data: The packed 7-bit data bytes
+        num_spare_bits: Number of spare bits in the last octet (0-6)
+
+    Returns:
+        Unpacked bytes where each byte contains one 7-bit character value
+    """
+    if not packed_data:
+        return b''
+    packed_int = int.from_bytes(packed_data, byteorder='little')
+    num_bits = len(packed_data) * 8 - num_spare_bits
+    num_septets = num_bits // 7
+    unpacked = bytearray()
+    for i in range(num_septets):
+        septet = (packed_int >> (i * 7)) & 0x7f
+        unpacked.append(septet)
+    return bytes(unpacked)
+
+
+def gsm7_pack(unpacked_data: bytes) -> Tuple[bytes, int]:
+    """Pack unpacked GSM 7-bit data into packed format.
+
+    Args:
+        unpacked_data: Unpacked bytes (one septet per byte, high bit ignored)
+
+    Returns:
+        Tuple of (packed_data, num_spare_bits)
+    """
+    if not unpacked_data:
+        return b'', 0
+    num_septets = len(unpacked_data)
+    num_bits = num_septets * 7
+    num_bytes = (num_bits + 7) // 8
+    num_spare_bits = num_bytes * 8 - num_bits
+    packed_int = 0
+    for i, septet in enumerate(unpacked_data):
+        packed_int |= (septet & 0x7f) << (i * 7)
+    packed = packed_int.to_bytes(num_bytes, byteorder='little')
+    return packed, num_spare_bits
+
+
 def dec_iccid(ef: Hexstr) -> str:
     return swap_nibbles(ef).strip('f')
 
