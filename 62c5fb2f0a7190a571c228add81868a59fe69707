@@ -16,6 +16,24 @@
       "message": "this is not yet including the simaResponse decode, which is the most important part, IMHO.",
       "revId": "62c5fb2f0a7190a571c228add81868a59fe69707",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "27af0012_586194f3",
+        "filename": "contrib/es2p_server.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-22T17:53:44Z",
+      "side": 1,
+      "message": "(resultData was also still displayed as a blob). I have extended this now so that it decodes resultData and the simaResponse in it. Everything is no displayed in a single line as JSON. This is probably not the most human friendly format though.",
+      "parentUuid": "a0a318b2_b4d65e45",
+      "revId": "62c5fb2f0a7190a571c228add81868a59fe69707",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
