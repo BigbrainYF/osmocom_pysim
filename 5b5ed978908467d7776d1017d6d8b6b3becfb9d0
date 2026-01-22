@@ -196,6 +196,24 @@
       "parentUuid": "700e9523_cd141005",
       "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8ed0850d_737929b1",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-22T23:54:44Z",
+      "side": 1,
+      "message": "I\u0027d like to try and see if i\u0027m allowed to resolve this now...",
+      "parentUuid": "7c69df23_a36ab212",
+      "revId": "5b5ed978908467d7776d1017d6d8b6b3becfb9d0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
