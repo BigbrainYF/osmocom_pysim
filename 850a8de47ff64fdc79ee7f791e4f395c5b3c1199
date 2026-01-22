@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b413bf5d_165a5e1f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-22T17:53:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a2130702_24bbd46b",
+      "range": {
+        "startLine": 17,
+        "startChar": 60,
+        "endLine": 17,
+        "endChar": 65
+      },
+      "revId": "850a8de47ff64fdc79ee7f791e4f395c5b3c1199",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4d19d320_0a8193a1",
@@ -47,6 +71,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dfd56789_3fb07f7c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-22T17:53:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4d19d320_0a8193a1",
+      "range": {
+        "startLine": 27,
+        "startChar": 21,
+        "endLine": 27,
+        "endChar": 30
+      },
+      "revId": "850a8de47ff64fdc79ee7f791e4f395c5b3c1199",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "14a1601f_2704f52e",
@@ -60,6 +108,30 @@
       "writtenOn": "2026-01-20T09:22:01Z",
       "side": 1,
       "message": "wouldn\u0027t it be better to have an abc.ABC here? that way, the code woul fail to start if anyone ever did not override all the methods.  But I guess here you actually want to permit users who do not override all the methods?",
+      "range": {
+        "startLine": 252,
+        "startChar": 38,
+        "endLine": 252,
+        "endChar": 74
+      },
+      "revId": "850a8de47ff64fdc79ee7f791e4f395c5b3c1199",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7ad11e30_61cdff78",
+        "filename": "pySim/esim/es2p.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-22T17:53:44Z",
+      "side": 1,
+      "message": "My original idea is that that the APU user only overrides the methods he needs. The other methods then would still exist, but requests would return Failed.\n\nI have thought a bit about this and now I think that an approach with abstract classes is indeed better since it is more specific. The SMDP+ side should always implement all methods expect the one for call_handleDownloadProgressInfo and on the MNO side we should see call_handleDownloadProgressInfo as the only method. The class model now reflects that.",
+      "parentUuid": "14a1601f_2704f52e",
       "range": {
         "startLine": 252,
         "startChar": 38,
