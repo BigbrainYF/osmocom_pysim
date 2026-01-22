@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "04d0fe21_5aef6e1d",
+        "filename": "pySim/ts_51_011.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 906,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-22T16:17:16Z",
+      "side": 1,
+      "message": "I\u0027d assume this is all possible without too much imperative code and with some construct-magic.\n\nI also see potential overlap with the existing GsmOrUcs2Adapter in pyosmocom construct.py.  Although the GsmString there is an octet-aligned 7bit GSM encoding.  In any case, I think having additional adapters over there seems to make more sense to me, using ideally some common codebase.  Maybe we can also parameterize the existing adapters so that they can work with 8bit-aligned 7bit GSM charactres by default but when used as `GsmAdapter(octet_aligned\u003dFalse)` or `GsmOrUcs2Adapter(gsm_7bit_octet_aligned\u003dFalse)` or the like?",
+      "range": {
+        "startLine": 891,
+        "startChar": 5,
+        "endLine": 906,
+        "endChar": 43
+      },
+      "revId": "c8c7c1c5358b4631158421fa820a6a3fe39f0985",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee1b7fd3_425b3ee7",
+        "filename": "pySim/utils.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-22T16:17:16Z",
+      "side": 1,
+      "message": "I would think those are useful/relevant beyond pySim and should go into pyosmocom instead?",
+      "range": {
+        "startLine": 81,
+        "startChar": 0,
+        "endLine": 81,
+        "endChar": 2
+      },
+      "revId": "c8c7c1c5358b4631158421fa820a6a3fe39f0985",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
