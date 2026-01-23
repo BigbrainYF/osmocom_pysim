@@ -34,6 +34,24 @@
       "parentUuid": "f2a0ebeb_dd9f40d5",
       "revId": "112edb1e0d9eaaa1cb1e7d064b9822353a104021",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ff3c44f_a6cc5735",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-23T02:34:44Z",
+      "side": 1,
+      "message": "IIRC i leaned on this one:\n \ncommit 284efda086ee1f590c488310f307ad9d8314e3a4\nRefs: 1.0-559-g284efda0\nAuthor:     Harald Welte \u003claforge@osmocom.org\u003e\nAuthorDate: Tue Jul 11 11:08:24 2023 +0200\nCommit:     Harald Welte \u003claforge@osmocom.org\u003e\nCommitDate: Tue Jul 11 11:09:00 2023 +0200\n\n    pySim-prog: Also accept 18-digit ICCIDs\n\n    There are cards with 18-digit ICCIDs, so let\u0027s be a bit more tolerant.\n\n\n\nUnfortunately I don\u0027t remember the context anymore, let\u0027s just abandon...?",
+      "parentUuid": "7df446bd_54adf231",
+      "revId": "112edb1e0d9eaaa1cb1e7d064b9822353a104021",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
