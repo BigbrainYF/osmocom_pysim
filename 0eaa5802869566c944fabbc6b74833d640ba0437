@@ -22,6 +22,30 @@
       },
       "revId": "0eaa5802869566c944fabbc6b74833d640ba0437",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a1718ae0_89ad90aa",
+        "filename": "pySim/transport/__init__.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-26T16:19:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ae57ca20_fe11b030",
+      "range": {
+        "startLine": 214,
+        "startChar": 38,
+        "endLine": 214,
+        "endChar": 39
+      },
+      "revId": "0eaa5802869566c944fabbc6b74833d640ba0437",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
