@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "092ac33a_b5dbcf88",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-26T16:19:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f4052dc8_95f1a433",
+      "range": {
+        "startLine": 15,
+        "startChar": 22,
+        "endLine": 15,
+        "endChar": 30
+      },
+      "revId": "270c2b33c5a0f15b76d9d826e46dae55aa722a06",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f3d50379_6033ad63",
@@ -37,6 +61,30 @@
       "writtenOn": "2026-01-20T13:32:09Z",
       "side": 1,
       "message": "This becomes an equivalent of the logger above, and thus can be removed?",
+      "range": {
+        "startLine": 38,
+        "startChar": 8,
+        "endLine": 38,
+        "endChar": 39
+      },
+      "revId": "270c2b33c5a0f15b76d9d826e46dae55aa722a06",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e6685a48_90b09133",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-26T16:19:41Z",
+      "side": 1,
+      "message": "I remember having problems here. This code location was not able to access the globel log object. Maybe I should pass it with the constructor then?",
+      "parentUuid": "f3d50379_6033ad63",
       "range": {
         "startLine": 38,
         "startChar": 8,
@@ -70,6 +118,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f880deed_9db762ad",
+        "filename": "pySim-shell.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-26T16:19:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "404036ff_6b74e1e8",
+      "range": {
+        "startLine": 77,
+        "startChar": 22,
+        "endLine": 77,
+        "endChar": 30
+      },
+      "revId": "270c2b33c5a0f15b76d9d826e46dae55aa722a06",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "02487ed1_7f3e06e2",
@@ -83,6 +155,30 @@
       "writtenOn": "2026-01-20T13:32:09Z",
       "side": 1,
       "message": "You no longer need to call `PySimLogger.get` here nor in other modules of the `pySim` namespace. Instead, you can do the following:\n\n```\nimport logging  # already imported above\n\nlog \u003d logging.getLogger(__name__)\n```\n\nBeing part of the module hierarchy, this module inherits logging configuration of the parent loggers. The only place where you\u0027ll still need to use the `PySimLogger` API is top-level scripts (entry-points) like `pySim-shell.py`.\n\nThis can be done in a separate patch.",
+      "range": {
+        "startLine": 41,
+        "startChar": 6,
+        "endLine": 41,
+        "endChar": 21
+      },
+      "revId": "270c2b33c5a0f15b76d9d826e46dae55aa722a06",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1512115e_105e32c1",
+        "filename": "pySim/card_key_provider.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-26T16:19:41Z",
+      "side": 1,
+      "message": "I gave this a try, but as it seems it is not the same.\n\nWith the log object from PySimLogger.get I get:\nWARNING: HELLO (in yellow)\n\nWith the log object from logging.getLogger I get\nHELLO (without color)",
+      "parentUuid": "02487ed1_7f3e06e2",
       "range": {
         "startLine": 41,
         "startChar": 6,
