@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c6febb5_f5c029bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-26T14:14:22Z",
+      "side": 1,
+      "message": "I have re-tested this and it seems to work fine. The reason why 00a40004023f0000 did not generate any output at first was that it is a SELECT APDU and since pySim-trace does suppress those by default, no output was visible. This lead to some confusion.\n\nWith\n\n./pySim-trace.py --no-suppress-select stdin-hex\n\nI get the expected output. As far as I can see, everything looks good to me and we could merge this patch now.",
+      "revId": "b32bd51d87f1fe88ba71a020c01a2cf9a77d218c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
