@@ -121,6 +121,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5dfca265_536b2b24",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-01-26T20:51:20Z",
+      "side": 1,
+      "message": "Indeed, `log` should be accessible globally. Having a dedicated logger just for the `__init__()` method is weird and makes even less sense with this patch applied.\n\nNot blocking here, though. You can address this in a separate patch.",
+      "parentUuid": "d39d8c3e_6c7fa219",
+      "range": {
+        "startLine": 38,
+        "startChar": 8,
+        "endLine": 38,
+        "endChar": 39
+      },
+      "revId": "270c2b33c5a0f15b76d9d826e46dae55aa722a06",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "404036ff_6b74e1e8",
         "filename": "pySim-shell.py",
         "patchSetId": 1
@@ -203,6 +227,30 @@
       "side": 1,
       "message": "I gave this a try, but as it seems it is not the same.\n\nWith the log object from PySimLogger.get I get:\nWARNING: HELLO (in yellow)\n\nWith the log object from logging.getLogger I get\nHELLO (without color)",
       "parentUuid": "02487ed1_7f3e06e2",
+      "range": {
+        "startLine": 41,
+        "startChar": 6,
+        "endLine": 41,
+        "endChar": 21
+      },
+      "revId": "270c2b33c5a0f15b76d9d826e46dae55aa722a06",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "725711da_08ecf9cb",
+        "filename": "pySim/card_key_provider.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-01-26T20:51:20Z",
+      "side": 1,
+      "message": "I was wrong about inheriting configuration of the parent loggers then. Perhaps you need to configure the `root` logger in `pySim-shell.py` and `pySim-trace.py` then. Anyways, not blocking here. Can be done in a separate patch (I can work on it).",
+      "parentUuid": "1512115e_105e32c1",
       "range": {
         "startLine": 41,
         "startChar": 6,
