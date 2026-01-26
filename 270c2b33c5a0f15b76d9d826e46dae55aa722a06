@@ -97,6 +97,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d39d8c3e_6c7fa219",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-26T18:33:39Z",
+      "side": 1,
+      "message": "this is odd, the code should have acces to global variabls of the same module.  WE definitely don\u0027t want to pass the log object around explicitly.",
+      "parentUuid": "e6685a48_90b09133",
+      "range": {
+        "startLine": 38,
+        "startChar": 8,
+        "endLine": 38,
+        "endChar": 39
+      },
+      "revId": "270c2b33c5a0f15b76d9d826e46dae55aa722a06",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "404036ff_6b74e1e8",
         "filename": "pySim-shell.py",
         "patchSetId": 1

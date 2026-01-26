@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "806c0158_35bbe05a",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-26T18:33:39Z",
+      "side": 1,
+      "message": "you can generalize this with\n```\nfrom pathlib import Path\nprint(Path(__file__).stem)\n```\n\nthis way it automatically adjusts if we should ever rename the script file.",
+      "revId": "c2424efbd5b3a42637cc1322d09aefb19d39df33",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dfdb3b62_d0ef2dd2",
+        "filename": "contrib/es2p_server.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-26T18:33:39Z",
+      "side": 1,
+      "message": "you can generalize this with\n```\nfrom pathlib import Path\nprint(Path(__file__).stem)\n```\n\nthis way it automatically adjusts if we should ever rename the script file.",
+      "revId": "c2424efbd5b3a42637cc1322d09aefb19d39df33",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
