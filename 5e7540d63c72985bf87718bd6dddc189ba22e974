@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8dc1dd68_93276169",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-26T15:20:30Z",
+      "side": 1,
+      "message": "maybe return also return a ValueError? (The caller does not have to check for the ValueError and raise an exception? We return ValueErrors in other modules too, but I don\u0027t really get the concept)",
+      "revId": "5e7540d63c72985bf87718bd6dddc189ba22e974",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a672edec_36f63d2d",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 463,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-26T15:20:30Z",
+      "side": 1,
+      "message": "cur is set to 0 at the beginning but it does not get re-assigned. Maybe there is something missing here?",
+      "revId": "5e7540d63c72985bf87718bd6dddc189ba22e974",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
