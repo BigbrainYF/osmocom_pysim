@@ -18,6 +18,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac897176_428d8634",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-28T11:20:19Z",
+      "side": 1,
+      "message": "Thanks for the hint. This works fine. I have updated it now in the other code locations as well.",
+      "parentUuid": "806c0158_35bbe05a",
+      "revId": "c2424efbd5b3a42637cc1322d09aefb19d39df33",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dfdb3b62_d0ef2dd2",
@@ -31,6 +49,24 @@
       "writtenOn": "2026-01-26T18:33:39Z",
       "side": 1,
       "message": "you can generalize this with\n```\nfrom pathlib import Path\nprint(Path(__file__).stem)\n```\n\nthis way it automatically adjusts if we should ever rename the script file.",
+      "revId": "c2424efbd5b3a42637cc1322d09aefb19d39df33",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6da24d19_7e307dbe",
+        "filename": "contrib/es2p_server.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-28T11:20:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dfdb3b62_d0ef2dd2",
       "revId": "c2424efbd5b3a42637cc1322d09aefb19d39df33",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }

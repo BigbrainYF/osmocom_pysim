@@ -143,6 +143,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3454230a_e2a27094",
+        "filename": "contrib/csv-to-pgsql.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-28T11:20:19Z",
+      "side": 1,
+      "message": "I have re-tested this. There seems to be no problem when removing the line. I think I was just irritated. Maybe the problems I had when I was writing the original code were caused by something else that resolved itself later.",
+      "parentUuid": "5dfca265_536b2b24",
+      "range": {
+        "startLine": 38,
+        "startChar": 8,
+        "endLine": 38,
+        "endChar": 39
+      },
+      "revId": "270c2b33c5a0f15b76d9d826e46dae55aa722a06",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "404036ff_6b74e1e8",
@@ -251,6 +275,30 @@
       "side": 1,
       "message": "I was wrong about inheriting configuration of the parent loggers then. Perhaps you need to configure the `root` logger in `pySim-shell.py` and `pySim-trace.py` then. Anyways, not blocking here. Can be done in a separate patch (I can work on it).",
       "parentUuid": "1512115e_105e32c1",
+      "range": {
+        "startLine": 41,
+        "startChar": 6,
+        "endLine": 41,
+        "endChar": 21
+      },
+      "revId": "270c2b33c5a0f15b76d9d826e46dae55aa722a06",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "67cfccd3_240db4ec",
+        "filename": "pySim/card_key_provider.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-28T11:20:19Z",
+      "side": 1,
+      "message": "ACK, then we work on this later. I think it would be great if we could make it work this way. Things would be a lot simpler then.",
+      "parentUuid": "725711da_08ecf9cb",
       "range": {
         "startLine": 41,
         "startChar": 6,
