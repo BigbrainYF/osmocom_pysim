@@ -82,7 +82,7 @@ parser_ntfi.add_argument('--transaction-id', required=True,
                          help='transactionId of previous ES9+ download')
 parser_ntfi.add_argument('--notification-address', help='notificationAddress, if different from URL')
 parser_ntfi.add_argument('--iccid', type=is_hexstr, help='ICCID to which the notification relates')
-parser_ntfi.add_argument('--smdpp-oid', required=True, help='SM-DP+ OID (as in CERT.DPpb.ECDSA)')
+parser_ntfi.add_argument('--smdpp-oid', help='SM-DP+ OID (as in CERT.DPpb.ECDSA)')
 parser_ntfi.add_argument('--isdp-aid', type=is_hexstr, required=True,
                          help='AID of the ISD-P of the installed profile')
 parser_ntfi.add_argument('--sima-response', type=is_hexstr, required=True,
@@ -130,12 +130,13 @@ class Es9pClient:
             pird = {
                 'transactionId': self.opts.transaction_id,
                 'notificationMetadata': ntf_metadata,
-                'smdpOid': self.opts.smdpp_oid,
                 'finalResult': ('successResult', {
                     'aid': self.opts.isdp_aid,
                     'simaResponse': self.opts.sima_response,
                     }),
             }
+            if self.opts.smdpp_oid:
+                pird['smdpOid'] = self.opts.smdpp_oid
             pird_bin = rsp.asn1.encode('ProfileInstallationResultData', pird)
             signature = self.cert_and_key.ecdsa_sign(pird_bin)
             pn_dict = ('profileInstallationResult', {
