@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fd6956da_1ead86c5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-28T09:37:36Z",
+      "side": 1,
+      "message": "I didn\u0027t try it out but I had a closer look at the file types described in templates.py. To me this patch looks correct.",
+      "revId": "167d6aca365b64c84b2485a70cb43bbf3a4e4f2d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
