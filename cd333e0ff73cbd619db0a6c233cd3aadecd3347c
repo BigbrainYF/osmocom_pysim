@@ -33,6 +33,24 @@
       "message": "Maybe one last suggestion: We should check if the input is empty, otherwise \u00279000\u0027 ends up in parse_cmd_bytes and this may produce error messages that may be confusing to the user.",
       "revId": "cd333e0ff73cbd619db0a6c233cd3aadecd3347c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cf7a2fa4_231d4896",
+        "filename": "pySim/apdu_source/stdin_hex.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-29T23:58:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "781b7925_2851b5fe",
+      "revId": "cd333e0ff73cbd619db0a6c233cd3aadecd3347c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
