@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07b5b569_9e66bc63",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-29T23:48:28Z",
+      "side": 1,
+      "message": "@pmaier@sysmocom.de would be good if you could test this actually against our smdpp code base.",
+      "revId": "9dd81b483bc09829bfc749ba809beee47b445d17",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
