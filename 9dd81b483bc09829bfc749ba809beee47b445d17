@@ -16,6 +16,41 @@
       "message": "@pmaier@sysmocom.de would be good if you could test this actually against our smdpp code base.",
       "revId": "9dd81b483bc09829bfc749ba809beee47b445d17",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd606f94_2c787c71",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-30T15:40:13Z",
+      "side": 1,
+      "message": "I have tested it. There were some hiccups (unrelated to this patch), but I fixed those.",
+      "parentUuid": "07b5b569_9e66bc63",
+      "revId": "9dd81b483bc09829bfc749ba809beee47b445d17",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "77f8efac_1da75ceb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-30T15:40:13Z",
+      "side": 1,
+      "message": "From what I can see this patch looks ok. The fields get properly parsed on the SMDP+ side and I can see the profile lifecycle change when the notification is received.",
+      "revId": "9dd81b483bc09829bfc749ba809beee47b445d17",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
