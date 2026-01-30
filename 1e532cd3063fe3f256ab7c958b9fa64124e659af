@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b72f1045_0a1b2da0",
+        "filename": "pySim/esim/saip/param_source.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-30T19:38:26Z",
+      "side": 1,
+      "message": "This is dead code. You would just write `pass` here as it is impossible to instantiate an instance of an ABC-inheriting class without overriding all the abstractmethods in that derived class.",
+      "range": {
+        "startLine": 50,
+        "startChar": 0,
+        "endLine": 50,
+        "endChar": 2
+      },
+      "revId": "1e532cd3063fe3f256ab7c958b9fa64124e659af",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e47f088e_2679bd4c",
+        "filename": "pySim/esim/saip/param_source.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-30T19:38:26Z",
+      "side": 1,
+      "message": "likewise here, just `pass` will do.",
+      "range": {
+        "startLine": 84,
+        "startChar": 0,
+        "endLine": 84,
+        "endChar": 2
+      },
+      "revId": "1e532cd3063fe3f256ab7c958b9fa64124e659af",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c3482f5_4e1f1342",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-30T19:38:26Z",
+      "side": 1,
+      "message": "highly unusual formatting which we don\u0027t do this way in any other part o the code.  Do we really need those kind of cosmetic experiments?  Also, we use spaces between name of the parameter and the type annotation.  I\u0027m not sure why code added doesn\u0027t just by default always uses the surrounding style without any attempt to do something different.",
+      "revId": "1e532cd3063fe3f256ab7c958b9fa64124e659af",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
