@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70410140_f675ee86",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-30T15:42:14Z",
+      "side": 1,
+      "message": "I stumbled upon this too ;-) - This patch looks correct to me.",
+      "revId": "0d2f92c911233e58d70ae50801072d040fb4baeb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
