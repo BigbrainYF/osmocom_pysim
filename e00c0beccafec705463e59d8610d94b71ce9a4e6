@@ -1,4 +1,22 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef2890c3_ad970d22",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-01-31T05:54:47Z",
+      "side": 1,
+      "message": "This patch creates an API incompatibility that currently sabotages downstream SM-DP+ proxy implementations.\n\nIt would be great if the client API could keep its old names in a compatible way, and the new server side gets new, unused names? Or keep the old name, and add a new name with \"2\" in the end?",
+      "revId": "e00c0beccafec705463e59d8610d94b71ce9a4e6",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ],
   "submitRequirementResults": []
 }
