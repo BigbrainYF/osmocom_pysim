@@ -52,6 +52,24 @@
       "parentUuid": "7df446bd_54adf231",
       "revId": "112edb1e0d9eaaa1cb1e7d064b9822353a104021",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2634357_86951694",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-01-31T10:50:28Z",
+      "side": 1,
+      "message": "Mh, ok, if we permit 18 digits for physical cards, we should be consistent and also allow it for eSIM profiles.",
+      "parentUuid": "4ff3c44f_a6cc5735",
+      "revId": "112edb1e0d9eaaa1cb1e7d064b9822353a104021",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
