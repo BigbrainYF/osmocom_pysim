@@ -41,6 +41,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d7c7e735_819bcc53",
+        "filename": "pySim/esim/http_json_api.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-02-04T14:08:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "090284ee_c20b95bc",
+      "range": {
+        "startLine": 237,
+        "startChar": 0,
+        "endLine": 237,
+        "endChar": 2
+      },
+      "revId": "0928d0b79a8eb172b278c6d012becfa34d290b97",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e88d4c63_8452cb4a",
@@ -54,6 +78,30 @@
       "writtenOn": "2026-02-04T13:44:37Z",
       "side": 1,
       "message": "not sure we want those all the time from sysmo-esim-mgr. I expect every API call would trigger one, right?",
+      "range": {
+        "startLine": 272,
+        "startChar": 0,
+        "endLine": 272,
+        "endChar": 2
+      },
+      "revId": "0928d0b79a8eb172b278c6d012becfa34d290b97",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4286226_1b0a0490",
+        "filename": "pySim/esim/http_json_api.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-02-04T14:08:22Z",
+      "side": 1,
+      "message": "Its probably enough if we warn once during the instantiation.",
+      "parentUuid": "e88d4c63_8452cb4a",
       "range": {
         "startLine": 272,
         "startChar": 0,
