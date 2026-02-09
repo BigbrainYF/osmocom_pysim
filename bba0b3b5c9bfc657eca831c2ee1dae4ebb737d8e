@@ -16,6 +16,23 @@
       "message": "```\n     File \"/usr/local/lib/python3.13/dist-packages/sphinxarg/ext.py\", line 96, in print_action_groups\n        section \u003d nodes.section(ids\u003d[action_group[\u0027title\u0027].replace(\u0027 \u0027, \u0027-\u0027).lower()])\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    AttributeError: \u0027NoneType\u0027 object has no attribute \u0027replace\u0027\n\n```",
       "revId": "bba0b3b5c9bfc657eca831c2ee1dae4ebb737d8e",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "521c13db_afe48a16",
+        "filename": "pySim/global_platform/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 868,
+      "author": {
+        "id": 1000147
+      },
+      "writtenOn": "2026-02-09T13:23:06Z",
+      "side": 1,
+      "message": "I looked into the CI failure (docs):\n```\n      File \"/usr/local/lib/python3.13/dist-packages/sphinxarg/ext.py\", line 96, in print_action_groups\n        section \u003d nodes.section(ids\u003d[action_group[\u0027title\u0027].replace(\u0027 \u0027, \u0027-\u0027).lower()])\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    AttributeError: \u0027NoneType\u0027 object has no attribute \u0027replace\u0027\n```\n\nsphinxargs trips over the group not having a title for some reason, with this it works:\n```py\n        install_cap_parser_inst_prm_g_grp \u003d install_cap_parser.add_argument_group(\"title\")\n\n```\n\nupstream code:\n\nhttps://github.com/sphinx-doc/sphinx-argparse/blob/61b8bf0e2ffab20664acaba99e0f16e6f04e0ad0/sphinxarg/ext.py#L135",
+      "revId": "bba0b3b5c9bfc657eca831c2ee1dae4ebb737d8e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
