@@ -22,6 +22,30 @@
       },
       "revId": "5eb3ffca1fe66e5cbf1214ddb94c5c7521f73b73",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a5c8b5e_51b9db4c",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2007,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-02-09T12:22:35Z",
+      "side": 1,
+      "message": "it\u0027s not needed at all. I just didn\u0027t change anything but the syntax error... and the apostrophe existed before I patched the line.",
+      "parentUuid": "ff965f98_584e0a71",
+      "range": {
+        "startLine": 2007,
+        "startChar": 16,
+        "endLine": 2007,
+        "endChar": 17
+      },
+      "revId": "5eb3ffca1fe66e5cbf1214ddb94c5c7521f73b73",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
