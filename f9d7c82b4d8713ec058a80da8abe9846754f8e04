@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a9c9283c_9c9756e5",
+        "filename": "pySim/esim/http_json_api.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-02-09T13:52:17Z",
+      "side": 1,
+      "message": "ignores len(kwargs)\n(any arg could also be passed as kwarg)",
+      "revId": "f9d7c82b4d8713ec058a80da8abe9846754f8e04",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5dce0c51_2c01ee29",
+        "filename": "pySim/esim/http_json_api.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-02-09T13:52:17Z",
+      "side": 1,
+      "message": "role will always be \u0027legacy_client\u0027 bc the role arg is not part of kwargs",
+      "revId": "f9d7c82b4d8713ec058a80da8abe9846754f8e04",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
