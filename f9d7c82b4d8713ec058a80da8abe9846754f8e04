@@ -1,6 +1,40 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b67cc59c_b1582a47",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-02-09T14:32:19Z",
+      "side": 1,
+      "message": "I would vote for a simpler approach, without needing to interfere with class instantiation: choose a different class name for the new client, leave the \"legacy\" class as-is, except, if needed, moving some bits to a new base class that old and new implementations can inherit from. IMHO that should be far easier to read and maintain.",
+      "revId": "f9d7c82b4d8713ec058a80da8abe9846754f8e04",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f2a94a1_dc29af89",
+        "filename": "pySim/esim/http_json_api.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-02-09T14:32:19Z",
+      "side": 1,
+      "message": "if not attr_name.startswith(\u0027__\u0027)",
+      "revId": "f9d7c82b4d8713ec058a80da8abe9846754f8e04",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a9c9283c_9c9756e5",
