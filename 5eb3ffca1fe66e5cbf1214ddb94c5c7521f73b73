@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff965f98_584e0a71",
+        "filename": "pySim/esim/saip/__init__.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2007,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-02-09T12:07:06Z",
+      "side": 1,
+      "message": "Why is this comma needed here?",
+      "range": {
+        "startLine": 2007,
+        "startChar": 16,
+        "endLine": 2007,
+        "endChar": 17
+      },
+      "revId": "5eb3ffca1fe66e5cbf1214ddb94c5c7521f73b73",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
