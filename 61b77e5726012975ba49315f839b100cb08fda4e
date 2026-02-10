@@ -3,6 +3,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "7a73393f_11b88450",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000015
+      },
+      "writtenOn": "2026-02-10T11:09:15Z",
+      "side": 1,
+      "message": "Might be relevant for the esim-mgr as well. Also there the imsi are shown with padding. @nhofmeyr@sysmocom.de",
+      "revId": "61b77e5726012975ba49315f839b100cb08fda4e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "72695480_3c90754b",
         "filename": "tests/pySim-shell_test/euicc/get_profiles_info.ok",
         "patchSetId": 1
