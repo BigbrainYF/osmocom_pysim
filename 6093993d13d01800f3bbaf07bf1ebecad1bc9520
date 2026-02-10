@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "57fc7062_983d5fdd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-02-10T13:05:15Z",
+      "side": 1,
+      "message": "The code looks ok to me, but when I try out the --all parameter I see the same output as before. Is this expected?",
+      "revId": "6093993d13d01800f3bbaf07bf1ebecad1bc9520",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
