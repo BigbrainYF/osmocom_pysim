@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72695480_3c90754b",
+        "filename": "tests/pySim-shell_test/euicc/get_profiles_info.ok",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-02-10T10:27:33Z",
+      "side": 1,
+      "message": "(the iccid is now displayed without the padding)",
+      "revId": "61b77e5726012975ba49315f839b100cb08fda4e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "579de146_25c57324",
+        "filename": "tests/pySim-shell_test/euicc/test_gen_notif.script",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-02-10T10:27:33Z",
+      "side": 1,
+      "message": "(This is a cosmetic change, the padded also works)",
+      "revId": "61b77e5726012975ba49315f839b100cb08fda4e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
