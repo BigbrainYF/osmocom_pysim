@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7703cf08_2844a799",
+        "filename": "pySim/euicc.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 232,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-02-10T13:18:40Z",
+      "side": 1,
+      "message": "in rsp.asn ProfileInfo the NotificationConfigurationInfo comes before the ProfilePolicyRules. Maybe swap the position of both to maintain order?",
+      "revId": "1d0d26c63f5247a4912021a6676f3ea175e99644",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
