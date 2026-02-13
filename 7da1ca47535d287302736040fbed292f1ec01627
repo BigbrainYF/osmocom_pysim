@@ -18,6 +18,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c38393c_36aa12cf",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-02-13T17:05:49Z",
+      "side": 1,
+      "message": "it is that way in our pySim/esim/asn1/rsp/rsp.asn file. Sadly there is nothing like a git repo with the full version history of the ASN.1 syntax available...",
+      "parentUuid": "e9414046_e6208a3e",
+      "revId": "7da1ca47535d287302736040fbed292f1ec01627",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "2176490a_0591d707",
