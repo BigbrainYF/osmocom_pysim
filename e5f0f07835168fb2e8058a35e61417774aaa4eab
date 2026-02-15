@@ -46,6 +46,30 @@
       },
       "revId": "e5f0f07835168fb2e8058a35e61417774aaa4eab",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1fcd61ee_e48dadd4",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-02-15T17:24:00Z",
+      "side": 1,
+      "message": "fixed in subsequent patch .. let me just squash them.",
+      "parentUuid": "6748553e_7e8c1591",
+      "range": {
+        "startLine": 56,
+        "startChar": 0,
+        "endLine": 56,
+        "endChar": 2
+      },
+      "revId": "e5f0f07835168fb2e8058a35e61417774aaa4eab",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
