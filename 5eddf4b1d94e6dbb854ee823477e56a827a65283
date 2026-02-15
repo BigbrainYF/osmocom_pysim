@@ -70,6 +70,24 @@
       "parentUuid": "b20ddb2d_2b909734",
       "revId": "5eddf4b1d94e6dbb854ee823477e56a827a65283",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cd9c908b_5ee30faa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-02-15T17:08:05Z",
+      "side": 1,
+      "message": "In simple patches this makes sense, but there is a bound to this:\n\nAs a developer I need to be able to *use* the infrastructure that we have instead of running my laptop hot, also considering that i cannot run the complete pysim test suite on my laptop to begin with.\n\nWith a sufficiently complex branch, trying to be considerate about what to push becomes unfeasible.\n\nWhen the gerrit job takes \u003e10 minutes to finish each commit, it must be allowed to push ahead and not have to wait on each patch individually.\n\nIMHO we have the [x] Resolved / DONE markings to indicate patch status for reviewers.",
+      "parentUuid": "01a86ce5_4fa104b4",
+      "revId": "5eddf4b1d94e6dbb854ee823477e56a827a65283",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }

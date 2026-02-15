@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4c1deccc_ed242473",
+        "filename": "pySim/esim/saip/param_source.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-02-15T17:08:05Z",
+      "side": 1,
+      "message": "ok, then yet another ABC cycle.\n\nAck, with that useless @abstractmethod decorator it is indeed dead code. \n\nWe clearly have different approaches. In my opinion, *ABC* is the dead code, and you keep advocating it besides the points I make against it -- I have many points against it and I find them logical and simple.\n\nNot least that I have spent days exploring the world of ABC, found mostly problems it creates, and *one* valid point for it: that developers can read in the code that there is inheritance, which a single word comment can do likewise.\n\nSo I would very much enjoy if ABC took far less space and time in CR from now on.",
+      "parentUuid": "b72f1045_0a1b2da0",
+      "range": {
+        "startLine": 50,
+        "startChar": 0,
+        "endLine": 50,
+        "endChar": 2
+      },
+      "revId": "1e532cd3063fe3f256ab7c958b9fa64124e659af",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e47f088e_2679bd4c",
         "filename": "pySim/esim/saip/param_source.py",
         "patchSetId": 10
@@ -37,6 +61,30 @@
       "writtenOn": "2026-01-30T19:38:26Z",
       "side": 1,
       "message": "likewise here, just `pass` will do.",
+      "range": {
+        "startLine": 84,
+        "startChar": 0,
+        "endLine": 84,
+        "endChar": 2
+      },
+      "revId": "1e532cd3063fe3f256ab7c958b9fa64124e659af",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "059a7954_db20a739",
+        "filename": "pySim/esim/saip/param_source.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-02-15T17:08:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e47f088e_2679bd4c",
       "range": {
         "startLine": 84,
         "startChar": 0,
@@ -60,6 +108,24 @@
       "writtenOn": "2026-01-30T19:38:26Z",
       "side": 1,
       "message": "highly unusual formatting which we don\u0027t do this way in any other part o the code.  Do we really need those kind of cosmetic experiments?  Also, we use spaces between name of the parameter and the type annotation.  I\u0027m not sure why code added doesn\u0027t just by default always uses the surrounding style without any attempt to do something different.",
+      "revId": "1e532cd3063fe3f256ab7c958b9fa64124e659af",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af6ada37_3f165569",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-02-15T17:08:05Z",
+      "side": 1,
+      "message": "I am trying hard to read this CR as neutral fact. Thank you for a considerate choice of words in CR comments.\n\nI find this formatting readable, because the type annotations clutter up the function signature.\n\nFor important styling, we should have a linter.\n\nFor perspective, I have recently seen a pysim patch with weird spaces in the function signature, and including an obvious bug, being +2 and merged within minutes. So, what I mean is, I could use any help to get this branch merged.",
+      "parentUuid": "9c3482f5_4e1f1342",
       "revId": "1e532cd3063fe3f256ab7c958b9fa64124e659af",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
