@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bfdf1094_cad99d15",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-02-23T17:04:16Z",
+      "side": 1,
+      "message": "this is not a milenage rotation constant? Maybe slipped in by accident?",
+      "range": {
+        "startLine": 355,
+        "startChar": 0,
+        "endLine": 355,
+        "endChar": 2
+      },
+      "revId": "828bdffbb55537241b40d08ba5b05bc3b8103718",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
