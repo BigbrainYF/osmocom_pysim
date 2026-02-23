@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "",
+      "url": "",
+      "key": {
+        "uuid": "231ea033_25a6c185",
+        "filename": "tests/pySim-smpp2sim_test/testcase_3des_cbc2_rfm.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2026-02-23T13:56:28Z",
+      "side": 1,
+      "message": "\u0027Preperation\u0027 may be misspelled - perhaps \u0027Preparation\u0027?",
+      "revId": "d94e40ff8c8eb0b7770690d69276cdb42241253d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "",
+      "url": "",
+      "key": {
+        "uuid": "b0769943_c49c7a44",
+        "filename": "tests/pySim-smpp2sim_test/testcase_aes128_cbc_cmac_rfm.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2026-02-23T13:56:28Z",
+      "side": 1,
+      "message": "\u0027Preperation\u0027 may be misspelled - perhaps \u0027Preparation\u0027?",
+      "revId": "d94e40ff8c8eb0b7770690d69276cdb42241253d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "robotId": "checkpatch",
+      "robotRunId": "",
+      "url": "",
+      "key": {
+        "uuid": "ba722dd4_718bc7ef",
+        "filename": "tests/pySim-smpp2sim_test/testcase_aes256_cbc_cmac_rfm.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000002
+      },
+      "writtenOn": "2026-02-23T13:56:28Z",
+      "side": 1,
+      "message": "\u0027Preperation\u0027 may be misspelled - perhaps \u0027Preparation\u0027?",
+      "revId": "d94e40ff8c8eb0b7770690d69276cdb42241253d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
