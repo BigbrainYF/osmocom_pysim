@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe1b7808_f9859115",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-02-23T17:27:13Z",
+      "side": 1,
+      "message": "now if we still don\u0027t fix asn1tools and want to work around here, I would argue that anything representing an enum should be based on enum (either inheritance or by having a member variable of that type) from the standard library: https://docs.python.org/3/library/enum.html",
+      "revId": "5e0ef1c28a0ec02e3daea0580ce57a4812a68e21",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
