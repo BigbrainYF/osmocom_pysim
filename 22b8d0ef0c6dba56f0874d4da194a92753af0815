@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e12f41c3_e58a7843",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-02-23T17:38:26Z",
+      "side": 1,
+      "message": "I wish there was an @classproperty to avoid the awkward get_... methods in favor of accessing a property. However, it seems there are only instance properties, not class properties in python3.",
+      "revId": "22b8d0ef0c6dba56f0874d4da194a92753af0815",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
