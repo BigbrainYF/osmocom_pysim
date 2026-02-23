@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4696b347_1e63106c",
+        "filename": "contrib/smpp-ota-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-02-23T16:55:53Z",
+      "side": 1,
+      "message": "spelling: different",
+      "range": {
+        "startLine": 218,
+        "startChar": 62,
+        "endLine": 218,
+        "endChar": 71
+      },
+      "revId": "c1021e3b4c973bae9d3f22b31a3e0c5bc8560f3e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
