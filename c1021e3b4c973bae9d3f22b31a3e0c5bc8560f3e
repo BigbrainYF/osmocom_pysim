@@ -22,6 +22,30 @@
       },
       "revId": "c1021e3b4c973bae9d3f22b31a3e0c5bc8560f3e",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aaa50b48_3ece8221",
+        "filename": "contrib/smpp-ota-tool.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-02-24T08:54:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4696b347_1e63106c",
+      "range": {
+        "startLine": 218,
+        "startChar": 62,
+        "endLine": 218,
+        "endChar": 71
+      },
+      "revId": "c1021e3b4c973bae9d3f22b31a3e0c5bc8560f3e",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
