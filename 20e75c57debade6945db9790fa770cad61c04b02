@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1f866ebf_bd1dcd34",
+        "filename": "tests/card_sanitizer/card_backup_3b9f96801f878031e073fe211b674a357530350265f8_8949440000001155314.script",
+        "patchSetId": 4
+      },
+      "lineNbr": 2205,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-02-25T11:45:03Z",
+      "side": 1,
+      "message": "This was a bit subtle - no wonder that this patch failed the tests after some time.",
+      "revId": "20e75c57debade6945db9790fa770cad61c04b02",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
