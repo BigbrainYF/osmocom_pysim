@@ -16,6 +16,24 @@
       "message": "this is not used anymore now, and should be removed.  If any subsequent patches depend on it, those patches should be converted to use the File() class.",
       "revId": "1e27754bb4393422130a43c64c05764bf4f675bf",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1581bd2d_13550247",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-03-03T23:32:53Z",
+      "side": 1,
+      "message": "oof thx how did i miss that",
+      "parentUuid": "e1ec42a7_56d7167a",
+      "revId": "1e27754bb4393422130a43c64c05764bf4f675bf",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
