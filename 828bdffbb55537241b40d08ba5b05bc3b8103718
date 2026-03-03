@@ -22,6 +22,30 @@
       },
       "revId": "828bdffbb55537241b40d08ba5b05bc3b8103718",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7303b678_311ae4d8",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-03-03T23:31:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bfdf1094_cad99d15",
+      "range": {
+        "startLine": 355,
+        "startChar": 0,
+        "endLine": 355,
+        "endChar": 2
+      },
+      "revId": "828bdffbb55537241b40d08ba5b05bc3b8103718",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
