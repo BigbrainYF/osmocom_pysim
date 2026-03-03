@@ -16,6 +16,24 @@
       "message": "why is it imported here if I don\u0027t find any existing or newly-introduced code using it?",
       "revId": "9c6cdc76508b79cda727935167a75b6633d06bff",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7543ff56_b5018ae1",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1000005
+      },
+      "writtenOn": "2026-03-03T23:32:08Z",
+      "side": 1,
+      "message": "belonged to subsequent patch...",
+      "parentUuid": "c6360c68_d9d7d8ef",
+      "revId": "9c6cdc76508b79cda727935167a75b6633d06bff",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
