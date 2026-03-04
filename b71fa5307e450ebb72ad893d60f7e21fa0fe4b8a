@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8d58b37c_c06c3d7c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-03-04T14:04:37Z",
+      "side": 1,
+      "message": "do we have a rationale for that? it was one of the neat features to not force everyone to manually set a rasonable-looking (e.g. json-serializable) name.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 2
+      },
+      "revId": "b71fa5307e450ebb72ad893d60f7e21fa0fe4b8a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
