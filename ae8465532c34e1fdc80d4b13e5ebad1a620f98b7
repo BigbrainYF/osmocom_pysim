@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59eda287_eb94a4c9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-03-04T14:20:03Z",
+      "side": 1,
+      "message": "I\u0027m not sure why raising an exception on a parsing error is not considered well-defined?  Isn\u0027t that the normal/expected behaviour if some input data doesn\u0027t parse?\n\nI think we have the following situations:\n* file contains something specified by 3GPP/ETSI specs for the given file: should not raise exception and instead return a value; \"None\" in case of an empty value\n* file contains something unexpected/unforseen by 3GPP/ETSI specs for the given file: exception makes sense",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 28
+      },
+      "revId": "ae8465532c34e1fdc80d4b13e5ebad1a620f98b7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
