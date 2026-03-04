@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "945c8ade_5c933a56",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-03-04T14:21:52Z",
+      "side": 1,
+      "message": "you\u0027re introducing this and in the immediately next comment following, you\u0027re removing it again?",
+      "revId": "44dbbe5509c2adfe64daab7d6c8ab224648bb9e0",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
