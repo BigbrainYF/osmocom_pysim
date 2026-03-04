@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a48a4e16_55f9ead3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-03-04T14:30:11Z",
+      "side": 1,
+      "message": "You\u0027re introducing the change from 0x48 to 0xc8 only a few commits earlier in I713a008fd26bbfcf437e0f29717b753f058ce76a - I think those commites should be squashed.",
+      "revId": "5c34d36b488045ec1bdd0d61f88d9aec3657ea07",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
