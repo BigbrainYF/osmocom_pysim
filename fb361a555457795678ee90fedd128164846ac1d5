@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c982ba7_fe7dba96",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-06T10:07:26Z",
+      "side": 1,
+      "message": "As a simplification, I have split off the patch that changes the card sanitizer backup.",
+      "revId": "fb361a555457795678ee90fedd128164846ac1d5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
