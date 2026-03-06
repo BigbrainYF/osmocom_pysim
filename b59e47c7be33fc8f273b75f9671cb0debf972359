@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "00440fee_5c4ac0f8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-06T10:17:02Z",
+      "side": 1,
+      "message": "At the moment I am re-programming the keys manually to make the testcases in the follow-up patch pass. The problem is that the card sanitizer resets the keys to the original ones every 24h. So we need to be a bit careful when merging the follow up patches. I think the safest way would be to wait 24h before we continue with merging the follow up patches.",
+      "revId": "b59e47c7be33fc8f273b75f9671cb0debf972359",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
