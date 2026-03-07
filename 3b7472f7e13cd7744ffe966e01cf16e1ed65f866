@@ -43,6 +43,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3509898e_31a05743",
+        "filename": "pySim/esim/http_json_api.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-03-07T14:32:49Z",
+      "side": 1,
+      "message": "This is not a valid type spec. for a tuple. It should be:\n\n```suggestion\n    def rewrite_url(self, data: dict, url: str) -\u003e tuple[dict, str]:\n\n```\n\n\nor `Tuple[dict, str]`, in case we care about EOL Python versions \u003c3.9.\n\nIt might be a good idea to do more type checking using pylint (or mypy) during the build verification for Python projects in Jenkins. It could be a separate job just posting comments and printing the resulting code quality score, but not failing the build (V-1).\n\n@osmith@sysmocom.de, @laforge@osmocom.org what do you think?",
+      "range": {
+        "startLine": 339,
+        "startChar": 48,
+        "endLine": 339,
+        "endChar": 63
+      },
+      "revId": "3b7472f7e13cd7744ffe966e01cf16e1ed65f866",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f26df76c_487ad55d",
         "filename": "pySim/esim/http_json_api.py",
         "patchSetId": 1
