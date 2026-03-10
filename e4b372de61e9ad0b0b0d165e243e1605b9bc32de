@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1628bc9e_00677628",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-03-10T14:33:24Z",
+      "side": 1,
+      "message": "Please note that I haven\u0027t tested this patch.\n@pmaier@sysmocom.de If you can test it, it would be appreciated. Thanks!",
+      "revId": "e4b372de61e9ad0b0b0d165e243e1605b9bc32de",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
