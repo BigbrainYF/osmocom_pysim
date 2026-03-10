@@ -289,6 +289,9 @@ if __name__ == '__main__':
     if (opts.verbose):
         PySimLogger.set_verbose(True)
         PySimLogger.set_level(logging.DEBUG)
+    else
+        PySimLogger.set_verbose(False)
+        PySimLogger.set_level(logging.INFO)
 
     # Open CSV file
     cr = open_csv(opts)
