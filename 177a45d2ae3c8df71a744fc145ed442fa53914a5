@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d02dc6e7_d739cea5",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 2
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-13T17:20:51Z",
+      "side": 1,
+      "message": "I am not sure with this range. I found it in the following patch: \nhttps://cgit.osmocom.org/pysim/commit/?h\u003dneels/wip\u0026id\u003d52e84a0badd49518f1f5bfeffdef00d637a9eb33\n\nHowever, when I try to provision a SCP81 key in this range, the card does not accept the key.",
+      "revId": "177a45d2ae3c8df71a744fc145ed442fa53914a5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e399c246_e2140b13",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 2
+      },
+      "lineNbr": 462,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-13T17:20:51Z",
+      "side": 1,
+      "message": "I am not sure with the purpose of those two keys. Its just an educated guess: We have the PSK for TLS and a DEK key in case we want to do key updates.",
+      "revId": "177a45d2ae3c8df71a744fc145ed442fa53914a5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ebb60afd_8df5f58f",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 2
+      },
+      "lineNbr": 808,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-13T17:20:51Z",
+      "side": 1,
+      "message": "I also tried to provision the key within the permitted range from the table above but it didn\u0027t work.",
+      "revId": "177a45d2ae3c8df71a744fc145ed442fa53914a5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
