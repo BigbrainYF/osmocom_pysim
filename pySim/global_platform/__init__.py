@@ -864,7 +864,7 @@ class ADF_SD(CardADF):
                                         help='JAVA-CARD CAP file to install')
         # Ideally, the parser should enforce that:
         #  * either the `--install-parameters` is given alone,
-        #  * or all `--install-parameters-*` are given together.
+        #  * or distinct `--install-parameters-*` are given instead.
         # We tried to achieve this using mutually exclusive groups (add_mutually_exclusive_group).
         # However, group nesting was never supported, often failed to work correctly, and was unintentionally
         # exposed through inheritance.  It has been deprecated since version 3.11, removed in version 3.14.
@@ -898,11 +898,7 @@ class ADF_SD(CardADF):
             if opts.install_parameters is not None:
                 install_parameters = opts.install_parameters;
             else:
-                # `--install-parameters-*` are mutually inclusive
-                if opts.install_parameters_non_volatile_memory_quota is None or \
-                   opts.install_parameters_volatile_memory_quota is None or \
-                   opts.install_parameters_stk is None:
-                    raise ValueError("Either --install-parameters alone, or all --install-parameters-* must be specified")
+                # `--install-parameters-*` are all optional
                 install_parameters = gen_install_parameters(opts.install_parameters_non_volatile_memory_quota,
                                                             opts.install_parameters_volatile_memory_quota,
                                                             opts.install_parameters_stk)
