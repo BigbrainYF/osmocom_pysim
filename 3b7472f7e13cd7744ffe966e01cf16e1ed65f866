@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "bc1b3125_cf12f0a0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-16T14:13:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "07c133c0_b73f763b",
+      "range": {
+        "startLine": 15,
+        "startChar": 32,
+        "endLine": 15,
+        "endChar": 43
+      },
+      "revId": "3b7472f7e13cd7744ffe966e01cf16e1ed65f866",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "cffddd1f_7cf3ed06",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -111,6 +135,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c121aab3_6f575351",
+        "filename": "pySim/esim/http_json_api.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 373,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-16T14:13:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f26df76c_487ad55d",
+      "range": {
+        "startLine": 373,
+        "startChar": 97,
+        "endLine": 373,
+        "endChar": 106
+      },
+      "revId": "3b7472f7e13cd7744ffe966e01cf16e1ed65f866",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d46ac3f2_5f524633",
@@ -124,6 +172,30 @@
       "writtenOn": "2026-03-06T20:11:54Z",
       "side": 1,
       "message": "maybe it would be good to complete composition of data before calling rewrite_url()? i mean, maybe rather call rewrite_url() below this line, not above?\n\nthe header shouldn\u0027t ever be relevant for rewrite_url, i\u0027m just thinking it would be logically simpler when there is only one relevant state for data...\n\n(unless you chose this order on purpose)",
+      "range": {
+        "startLine": 391,
+        "startChar": 12,
+        "endLine": 391,
+        "endChar": 16
+      },
+      "revId": "3b7472f7e13cd7744ffe966e01cf16e1ed65f866",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "759bb415_adf8ef87",
+        "filename": "pySim/esim/http_json_api.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-16T14:13:13Z",
+      "side": 1,
+      "message": "We can move it below the line. I see no problems with that.",
+      "parentUuid": "d46ac3f2_5f524633",
       "range": {
         "startLine": 391,
         "startChar": 12,
