@@ -64,6 +64,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "73a6a630_6f0289a2",
+        "filename": "pySim/esim/http_json_api.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-16T14:05:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3509898e_31a05743",
+      "range": {
+        "startLine": 339,
+        "startChar": 48,
+        "endLine": 339,
+        "endChar": 63
+      },
+      "revId": "3b7472f7e13cd7744ffe966e01cf16e1ed65f866",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f26df76c_487ad55d",
