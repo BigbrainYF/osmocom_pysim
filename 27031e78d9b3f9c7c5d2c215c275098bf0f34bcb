@@ -35,6 +35,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "65ba7ee0_957615ec",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-03-17T15:38:21Z",
+      "side": 1,
+      "message": "This patch was written before I analyzed pySim with Claude, so if anyone was chasing its own tail here - that was me :) I quickly looked at `gen_install_parameters()` and based on the type hints for arguments (none of them were marked `Optional`) assumed that they\u0027re all mandatory and mutually inclusive. Then I realized that actually they\u0027re all optional.",
+      "parentUuid": "a5aa9cd0_4710f350",
+      "revId": "27031e78d9b3f9c7c5d2c215c275098bf0f34bcb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "05344e8c_d2a12e07",
@@ -54,6 +72,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "894d9651_64ad41ca",
+        "filename": "pySim/global_platform/__init__.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 904,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-03-17T15:38:21Z",
+      "side": 1,
+      "message": "I\u0027ll rework this patch and remove the mutually inclusiveness check completely.",
+      "parentUuid": "05344e8c_d2a12e07",
+      "revId": "27031e78d9b3f9c7c5d2c215c275098bf0f34bcb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "529fa6d8_68998018",
         "filename": "pySim/global_platform/__init__.py",
         "patchSetId": 2
@@ -65,6 +101,24 @@
       "writtenOn": "2026-03-17T14:39:24Z",
       "side": 1,
       "message": "I would write \"--install-parameters cannot be mixed with --install-parameters-* arguments.\". Actually none of those --install-parameters-* is mandatory, see gen_install_parameters in install_param.py",
+      "revId": "27031e78d9b3f9c7c5d2c215c275098bf0f34bcb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d557a3f9_b5acaff0",
+        "filename": "pySim/global_platform/__init__.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 905,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-03-17T15:38:21Z",
+      "side": 1,
+      "message": "Thanks for confirming. I realized this later while working on the second patch.",
+      "parentUuid": "529fa6d8_68998018",
       "revId": "27031e78d9b3f9c7c5d2c215c275098bf0f34bcb",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
