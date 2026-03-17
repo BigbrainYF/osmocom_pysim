@@ -20,6 +20,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "05344e8c_d2a12e07",
+        "filename": "pySim/global_platform/__init__.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 904,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-17T14:58:31Z",
+      "side": 1,
+      "message": "When one of the --install-parameters-* is missing we throw an exception. Maybe move this code part to the if branch above and compare with \"not None\"?",
+      "revId": "27031e78d9b3f9c7c5d2c215c275098bf0f34bcb",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "529fa6d8_68998018",
         "filename": "pySim/global_platform/__init__.py",
         "patchSetId": 2
