@@ -16,6 +16,23 @@
       "message": "This patch wouldn\u0027t alter the behavior of existing APDU scripts. As far as I know pySim-shell, pySim-prog and pySim-read are the only programs that make use of the pySim/transport API. In case there are other projects that use this API, those would need fixing if they still use TPDUs instead of APDUs. If this is a concern we should find an alternative.",
       "revId": "35384b1c963b84b752a1bdd48edd2314a8e33e42",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c6e719a_072c902c",
+        "filename": "pySim/commands.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-03-19T19:25:37Z",
+      "side": 1,
+      "message": "You\u0027re missing to update API docs here and below (new parameter).",
+      "revId": "35384b1c963b84b752a1bdd48edd2314a8e33e42",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
