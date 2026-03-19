@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c021df19_2f94a405",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-19T16:52:25Z",
+      "side": 1,
+      "message": "I managed to find a source for the KVN range used with SCP80. So all open questions have found an answer now.",
+      "revId": "d82f047f91134f5f74d9d38cffc250d25d7bcd7d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
