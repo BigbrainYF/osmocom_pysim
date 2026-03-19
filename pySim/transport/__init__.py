@@ -90,7 +90,6 @@ class LinkBase(abc.ABC):
         self.sw_interpreter = sw_interpreter
         self.apdu_tracer = apdu_tracer
         self.proactive_handler = proactive_handler
-        self.apdu_strict = False
 
     @abc.abstractmethod
     def __str__(self) -> str:
@@ -141,11 +140,12 @@ class LinkBase(abc.ABC):
             self.apdu_tracer.trace_reset()
         return self._reset_card()
 
-    def send_apdu(self, apdu: Hexstr) -> ResTuple:
+    def send_apdu(self, apdu: Hexstr, apdu_strict: bool = True) -> ResTuple:
         """Sends an APDU with minimal processing
 
         Args:
            apdu : string of hexadecimal characters (ex. "A0A40000023F00", must comply to ISO/IEC 7816-3, section 12.1)
+           apdu_strict : strictly apply APDU format according to ISO/IEC 7816-3, table 12
         Returns:
            tuple(data, sw), where
                         data : string (in hex) of returned data (ex. "074F4EFFFF")
@@ -174,26 +174,27 @@ class LinkBase(abc.ABC):
         if len(data) > 0 and (case == 3 or case == 1):
             exeption_str = 'received unexpected response data, incorrect APDU-case ' + \
             '(%d, should be %d, missing Le field?)!' % (case, case + 1)
-            if self.apdu_strict:
+            if apdu_strict:
                 raise ValueError(exeption_str)
             else:
                 log.warning(exeption_str)
 
         return (data, sw)
 
-    def send_apdu_checksw(self, apdu: Hexstr, sw: SwMatchstr = "9000") -> ResTuple:
+    def send_apdu_checksw(self, apdu: Hexstr, sw: SwMatchstr = "9000", apdu_strict: bool = True) -> ResTuple:
         """Sends an APDU and check returned SW
 
         Args:
            apdu : string of hexadecimal characters (ex. "A0A40000023F00", must comply to ISO/IEC 7816-3, section 12.1)
-           sw : string of 4 hexadecimal characters (ex. "9000"). The user may mask out certain
-                        digits using a '?' to add some ambiguity if needed.
+           sw : string of 4 hexadecimal characters (ex. "9000"). The user may mask out certain digits using a '?'
+                to add some ambiguity if needed.
+           apdu_strict : strictly apply APDU format according to ISO/IEC 7816-3, table 12
         Returns:
                 tuple(data, sw), where
                         data : string (in hex) of returned data (ex. "074F4EFFFF")
                         sw   : string (in hex) of status word (ex. "9000")
         """
-        rv = self.send_apdu(apdu)
+        rv = self.send_apdu(apdu, apdu_strict)
         last_sw = rv[1]
 
         while sw == '9000' and sw_match(last_sw, '91xx'):

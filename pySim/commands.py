@@ -87,7 +87,7 @@ class SimCardCommands:
         else:
             return 255
 
-    def send_apdu(self, pdu: Hexstr, apply_lchan:bool = True) -> ResTuple:
+    def send_apdu(self, pdu: Hexstr, apply_lchan:bool = True, apdu_strict: bool = True) -> ResTuple:
         """Sends an APDU and auto fetch response data
 
         Args:
@@ -101,11 +101,12 @@ class SimCardCommands:
         if apply_lchan:
             pdu = cla_with_lchan(pdu[0:2], self.lchan_nr) + pdu[2:]
         if self.scp:
-            return self.scp.send_apdu_wrapper(self._tp.send_apdu, pdu)
+            return self.scp.send_apdu_wrapper(self._tp.send_apdu, pdu, apdu_strict = apdu_strict)
         else:
-            return self._tp.send_apdu(pdu)
+            return self._tp.send_apdu(pdu, apdu_strict = apdu_strict)
 
-    def send_apdu_checksw(self, pdu: Hexstr, sw: SwMatchstr = "9000", apply_lchan:bool = True) -> ResTuple:
+    def send_apdu_checksw(self, pdu: Hexstr, sw: SwMatchstr = "9000", apply_lchan:bool = True,
+                          apdu_strict: bool = True) -> ResTuple:
         """Sends an APDU and check returned SW
 
         Args:
@@ -121,12 +122,13 @@ class SimCardCommands:
         if apply_lchan:
             pdu = cla_with_lchan(pdu[0:2], self.lchan_nr) + pdu[2:]
         if self.scp:
-            return self.scp.send_apdu_wrapper(self._tp.send_apdu_checksw, pdu, sw)
+            return self.scp.send_apdu_wrapper(self._tp.send_apdu_checksw, pdu, sw, apdu_strict = apdu_strict)
         else:
-            return self._tp.send_apdu_checksw(pdu, sw)
+            return self._tp.send_apdu_checksw(pdu, sw, apdu_strict = apdu_strict)
 
     def send_apdu_constr(self, cla: Hexstr, ins: Hexstr, p1: Hexstr, p2: Hexstr, cmd_constr: Construct,
-                         cmd_data: Hexstr, resp_constr: Construct, apply_lchan:bool = True) -> Tuple[dict, SwHexstr]:
+                         cmd_data: Hexstr, resp_constr: Construct, apply_lchan:bool = True,
+                         apdu_strict: bool = True) -> Tuple[dict, SwHexstr]:
         """Build and sends an APDU using a 'construct' definition; parses response.
 
         Args:
@@ -145,7 +147,7 @@ class SimCardCommands:
         lc = i2h([len(cmd)]) if cmd_data else ''
         le = '00' if resp_constr else ''
         pdu = ''.join([cla, ins, p1, p2, lc, b2h(cmd), le])
-        (data, sw) = self.send_apdu(pdu, apply_lchan = apply_lchan)
+        (data, sw) = self.send_apdu(pdu, apply_lchan = apply_lchan, apdu_strict = apdu_strict)
         if data:
             # filter the resulting dict to avoid '_io' members inside
             rsp = filter_dict(resp_constr.parse(h2b(data)))
@@ -155,7 +157,8 @@ class SimCardCommands:
 
     def send_apdu_constr_checksw(self, cla: Hexstr, ins: Hexstr, p1: Hexstr, p2: Hexstr,
                                  cmd_constr: Construct, cmd_data: Hexstr, resp_constr: Construct,
-                                 sw_exp: SwMatchstr="9000", apply_lchan:bool = True) -> Tuple[dict, SwHexstr]:
+                                 sw_exp: SwMatchstr="9000", apply_lchan:bool = True,
+                                 apdu_strict: bool = True) -> Tuple[dict, SwHexstr]:
         """Build and sends an APDU using a 'construct' definition; parses response.
 
         Args:
@@ -171,7 +174,7 @@ class SimCardCommands:
                 Tuple of (decoded_data, sw)
         """
         (rsp, sw) = self.send_apdu_constr(cla, ins, p1, p2, cmd_constr, cmd_data, resp_constr,
-                                          apply_lchan = apply_lchan)
+                                          apply_lchan = apply_lchan, apdu_strict = apdu_strict)
         if not sw_match(sw, sw_exp):
             raise SwMatchError(sw, sw_exp.lower(), self._tp.sw_interpreter)
         return (rsp, sw)
