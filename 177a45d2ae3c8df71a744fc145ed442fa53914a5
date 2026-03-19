@@ -53,6 +53,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b26a03d3_2f32e64e",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 2
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-19T16:50:40Z",
+      "side": 1,
+      "message": "I finally found a reference for the KVN range used with SCP81 and it even aligns with my practical observations.",
+      "parentUuid": "d02dc6e7_d739cea5",
+      "revId": "177a45d2ae3c8df71a744fc145ed442fa53914a5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e399c246_e2140b13",
@@ -101,6 +119,24 @@
       "writtenOn": "2026-03-13T17:20:51Z",
       "side": 1,
       "message": "I also tried to provision the key within the permitted range from the table above but it didn\u0027t work.",
+      "revId": "177a45d2ae3c8df71a744fc145ed442fa53914a5",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0fd3061e_302f0487",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 2
+      },
+      "lineNbr": 808,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-19T16:50:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ebb60afd_8df5f58f",
       "revId": "177a45d2ae3c8df71a744fc145ed442fa53914a5",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }

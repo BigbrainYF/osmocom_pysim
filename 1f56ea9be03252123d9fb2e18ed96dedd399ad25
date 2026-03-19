@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ce3aeaf3_76986e40",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-19T16:50:40Z",
+      "side": 1,
+      "message": "I have reworked the part about the ISD-P. I think this should be good now. The only open question that still remains is the KVN range commonly used for SCP81.",
+      "revId": "1f56ea9be03252123d9fb2e18ed96dedd399ad25",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
