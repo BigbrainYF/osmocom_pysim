@@ -20,6 +20,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "facff718_da2a1c75",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-03-20T21:08:46Z",
+      "side": 1,
+      "message": "don\u0027t you think it would make sense to have the strict APDU enabled by default?\n\nOr at least print a warning in case a user runs an old script, stating that this legacy mode will not be supported by default in the future?",
+      "revId": "35384b1c963b84b752a1bdd48edd2314a8e33e42",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9c6e719a_072c902c",
         "filename": "pySim/commands.py",
         "patchSetId": 1
