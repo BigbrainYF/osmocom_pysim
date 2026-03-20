@@ -41,6 +41,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dbe5c561_5c018433",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-20T09:43:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9a08cf9e_2c3d4711",
+      "range": {
+        "startLine": 16,
+        "startChar": 6,
+        "endLine": 16,
+        "endChar": 8
+      },
+      "revId": "d82f047f91134f5f74d9d38cffc250d25d7bcd7d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7ceaf48a_a1171787",
@@ -54,6 +78,30 @@
       "writtenOn": "2026-03-19T19:19:44Z",
       "side": 1,
       "message": "[two domains] exist",
+      "range": {
+        "startLine": 39,
+        "startChar": 27,
+        "endLine": 39,
+        "endChar": 33
+      },
+      "revId": "d82f047f91134f5f74d9d38cffc250d25d7bcd7d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74677cb0_77145249",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-20T09:43:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7ceaf48a_a1171787",
       "range": {
         "startLine": 39,
         "startChar": 27,
@@ -87,6 +135,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cc93f9e0_2dd45d47",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-20T09:43:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e1e6bc27_6b31c18e",
+      "range": {
+        "startLine": 46,
+        "startChar": 97,
+        "endLine": 46,
+        "endChar": 107
+      },
+      "revId": "d82f047f91134f5f74d9d38cffc250d25d7bcd7d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f176888e_78814630",
@@ -100,6 +172,30 @@
       "writtenOn": "2026-03-19T19:19:44Z",
       "side": 1,
       "message": "something is not right here, do you mean \"we simply force pySim-shell\"?",
+      "range": {
+        "startLine": 67,
+        "startChar": 89,
+        "endLine": 68,
+        "endChar": 57
+      },
+      "revId": "d82f047f91134f5f74d9d38cffc250d25d7bcd7d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8a1feaec_2ea7f731",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-20T09:43:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f176888e_78814630",
       "range": {
         "startLine": 67,
         "startChar": 89,
@@ -133,6 +229,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f546f385_0f72d328",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-20T09:43:48Z",
+      "side": 1,
+      "message": "I thought this would be obvious, but who knows. Maybe there are people out there who mistakenly think that those keys are \"default keys\" that always work. This might become a trap indeed. Also for GlobalPlatform default keys indeed exist, so people might be used to this.",
+      "parentUuid": "580b829a_2579c42a",
+      "range": {
+        "startLine": 91,
+        "startChar": 0,
+        "endLine": 91,
+        "endChar": 58
+      },
+      "revId": "d82f047f91134f5f74d9d38cffc250d25d7bcd7d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3640903d_6550ce3e",
@@ -156,6 +276,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a777de2_26e55692",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-20T09:43:48Z",
+      "side": 1,
+      "message": "The funny thing here is that this command-line indeed works without the --key-ver argument. The reason for this is that the default of --key-ver is 0, which tells the ISD to use the first available keyset and this is by coincidence the one with KVN 122. However, we do not want to rely on coincidences here.",
+      "parentUuid": "3640903d_6550ce3e",
+      "range": {
+        "startLine": 108,
+        "startChar": 33,
+        "endLine": 108,
+        "endChar": 48
+      },
+      "revId": "d82f047f91134f5f74d9d38cffc250d25d7bcd7d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "078ef73b_2442bb88",
@@ -169,6 +313,30 @@
       "writtenOn": "2026-03-19T19:19:44Z",
       "side": 1,
       "message": "Looks like the halves of this sentence are swapped. How about: \"the second example shows that different ]]ъu are possible\"?",
+      "range": {
+        "startLine": 440,
+        "startChar": 0,
+        "endLine": 440,
+        "endChar": 60
+      },
+      "revId": "d82f047f91134f5f74d9d38cffc250d25d7bcd7d",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c01f5864_4c5ccafe",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 4
+      },
+      "lineNbr": 440,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-20T09:43:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "078ef73b_2442bb88",
       "range": {
         "startLine": 440,
         "startChar": 0,
