@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d048e1ac_52da42ee",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 5
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-03-20T12:04:33Z",
+      "side": 1,
+      "message": "You\u0027re saying \"The SCP03 keyset we use is tied to KVN 50\" above, so this one should also be `--key-ver 50`?",
+      "range": {
+        "startLine": 138,
+        "startChar": 275,
+        "endLine": 138,
+        "endChar": 287
+      },
+      "revId": "47ad8b1e7f2d60d03385b71de12bd345cd00a7a7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
