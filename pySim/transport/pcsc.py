@@ -26,6 +26,7 @@ from smartcard.CardRequest import CardRequest
 from smartcard.Exceptions import NoCardException, CardRequestTimeoutException, CardConnectionException
 from smartcard.System import readers
 from smartcard.ExclusiveConnectCardConnection import ExclusiveConnectCardConnection
+from smartcard.ATR import ATR
 
 from osmocom.utils import h2i, i2h, Hexstr
 
@@ -85,12 +86,12 @@ class PcscSimLink(LinkBaseTpdu):
 
             # Make card connection and select a suitable communication protocol
             self._con.connect()
-            supported_protocols = self._con.getProtocol();
+            atr = ATR(self._con.getATR())
             self.disconnect()
-            if (supported_protocols & CardConnection.T0_protocol):
-                protocol =  CardConnection.T0_protocol
+            if atr.isT0Supported():
+                protocol = CardConnection.T0_protocol
                 self.set_tpdu_format(0)
-            elif (supported_protocols & CardConnection.T1_protocol):
+            elif atr.isT1Supported():
                 protocol = CardConnection.T1_protocol
                 self.set_tpdu_format(1)
             else:
