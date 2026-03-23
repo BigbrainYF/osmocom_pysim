@@ -37,6 +37,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "dfa68fae_c022912f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-23T12:53:41Z",
+      "side": 1,
+      "message": "For the apdu command in pySim-shell.py I think we should keep the non strict mode as default for some longer time. Printing a warning along with some info makes sense. I have added a warning along with some info now.\n\nWhile thinking over the changes in the pySim.transport API I noticed that the apdu_strict mode is more of a workaround that we probably want to get rid off some day. I think the ultimate goal should be that we consistently use APDUs as specified in ISO/IEC 7816-3 everywhere.\n\nSo I reverted to the old Class-Property-Way but set the apdu_strict property to True by default. In the apdu command the mode is then switched depending on the status of the apdu_strict setable. The effect is the same but in the current form it will be easier to remove the workaround at some later point.",
+      "parentUuid": "facff718_da2a1c75",
+      "revId": "35384b1c963b84b752a1bdd48edd2314a8e33e42",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9c6e719a_072c902c",
         "filename": "pySim/commands.py",
         "patchSetId": 1
@@ -48,6 +66,24 @@
       "writtenOn": "2026-03-19T19:25:37Z",
       "side": 1,
       "message": "You\u0027re missing to update API docs here and below (new parameter).",
+      "revId": "35384b1c963b84b752a1bdd48edd2314a8e33e42",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a0a4e8e_53a8fbe5",
+        "filename": "pySim/commands.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-23T12:53:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9c6e719a_072c902c",
       "revId": "35384b1c963b84b752a1bdd48edd2314a8e33e42",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
