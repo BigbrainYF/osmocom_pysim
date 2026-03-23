@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "16ae5a4d_6d5abd65",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-03-23T17:14:07Z",
+      "side": 1,
+      "message": "Might make sense to add a comment explaining this is a workaround and linking to the issue",
+      "revId": "4665650de4a78930c2acbe72da396c527b57df4c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
