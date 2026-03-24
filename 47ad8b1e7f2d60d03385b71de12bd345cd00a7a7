@@ -24,6 +24,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "034a4b86_d5073b00",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 5
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-24T12:22:49Z",
+      "side": 1,
+      "message": "I also understood it this way. I have now checked this back in SGP.02. There is indeed a difference between the ISD-P and the Security Domain we are interested in. I hope the paragraph now reflects that correctly.",
+      "parentUuid": "677d853a_aa55c651",
+      "range": {
+        "startLine": 38,
+        "startChar": 96,
+        "endLine": 42,
+        "endChar": 51
+      },
+      "revId": "47ad8b1e7f2d60d03385b71de12bd345cd00a7a7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ecdc10e0_7a3146a0",
@@ -37,6 +61,30 @@
       "writtenOn": "2026-03-20T21:30:52Z",
       "side": 1,
       "message": "I would remove the \"commonly used\" sections here.  Simply stating one is the older than the other and the two algorithms should be sufficient and we know is factually true.  I would argue neither SCP02 nor SCP03 are particularly common with UICCs nor eUICCS as what is common there is SCP80 and SCP81.  No normal phone has any code to perform SCP02/SCP03.",
+      "range": {
+        "startLine": 78,
+        "startChar": 102,
+        "endLine": 79,
+        "endChar": 85
+      },
+      "revId": "47ad8b1e7f2d60d03385b71de12bd345cd00a7a7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f8da9d2c_69158dba",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 5
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-24T12:22:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ecdc10e0_7a3146a0",
       "range": {
         "startLine": 78,
         "startChar": 102,
