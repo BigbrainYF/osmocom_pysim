@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bbabf3f8_e6c9684d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-03-24T10:53:42Z",
+      "side": 1,
+      "message": "s/TS/TP/?",
+      "revId": "1a241132ec28ee918a021d6424a0816346a4f2a2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
