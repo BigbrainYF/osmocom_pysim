@@ -564,6 +564,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "672d4e8e_8c823d30",
+        "filename": "pySim/esim/saip/param_source.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-25T11:46:50Z",
+      "side": 1,
+      "message": "Ah ok, I understand. The caller can digest hexstrings and bytearrays. I wasn not aware of this. To mee it looked a bit off that all get_next methods return hexstrings except this one.\n\nHowever, if it is ok to return either a hexstring or bytes. Then you could also add a comment + type annotation to the get_next method in ParamSource.",
+      "parentUuid": "691ffc9a_b4ce4220",
+      "revId": "a65886ca3f8d82f6ec2843babd0cdfaa64b5a700",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b44471ae_26d9b7ba",

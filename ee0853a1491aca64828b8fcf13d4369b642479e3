@@ -16,6 +16,40 @@
       "message": "I have squashed a few later patches into this one to avoid merge conflicts and reduce the load on jenkins.\n\nAlso code review items have been applied; one part of which is a rejigger of the ParamSource constructor.",
       "revId": "ee0853a1491aca64828b8fcf13d4369b642479e3",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7d8fe705_08fed5ad",
+        "filename": "pySim/esim/saip/param_source.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-25T11:46:50Z",
+      "side": 1,
+      "message": "I wonder what happens when input_str is something like this: \"12..345\". Then num_digits is 2 but the last_value actually has 3 digits. As you assign self.num_digits I guess that you need this value for something later. I would recommend to check back if it is ok when self.num_digits is not equal to the actual number of digits in self.last_value.",
+      "revId": "ee0853a1491aca64828b8fcf13d4369b642479e3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "65c55d8e_d701d5b5",
+        "filename": "pySim/esim/saip/param_source.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-25T11:46:50Z",
+      "side": 1,
+      "message": "The line where you assign self.val_first_last in DecimalRangeSource has been removed (this also seems to be the reason why pylint fails). Maybe you can do: \n\nrandom.randint(self.first_value, self.last_value)",
+      "revId": "ee0853a1491aca64828b8fcf13d4369b642479e3",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
