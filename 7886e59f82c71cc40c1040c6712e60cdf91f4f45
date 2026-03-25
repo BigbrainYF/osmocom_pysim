@@ -123,6 +123,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "defadd47_8d597171",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-25T15:20:37Z",
+      "side": 1,
+      "message": "I think everything is fine here. (I now know that the code uses bytes and hexstrings for parameters.)",
+      "parentUuid": "a27f69de_37436e9b",
+      "revId": "7886e59f82c71cc40c1040c6712e60cdf91f4f45",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "501ac867_7f438d57",
@@ -154,6 +172,24 @@
       "side": 1,
       "message": "I got this code from elsewhere (or reversing code from elsewhere?)\nand I am positively sure that it works as intended.\n\nthis is how PIN and PUK are stored, apparently actually the ascii codes of the PIN/PUK digits. The function makes a PIN/PUK human readable.\n\nThe only reason to not directly do a .decode(\u0027ascii\u0027) is apparently the rpad / unrpad.",
       "parentUuid": "501ac867_7f438d57",
+      "revId": "7886e59f82c71cc40c1040c6712e60cdf91f4f45",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4480cc7e_385b26a5",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-25T15:20:37Z",
+      "side": 1,
+      "message": "Ah ok. So \"4141\" \u003d\u003e \"AA\" is indeed what you want. Then everything is fine.",
+      "parentUuid": "8184e5b7_69812655",
       "revId": "7886e59f82c71cc40c1040c6712e60cdf91f4f45",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }

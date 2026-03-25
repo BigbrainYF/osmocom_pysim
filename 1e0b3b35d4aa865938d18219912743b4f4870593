@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "93ad8d03_71ab5317",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-25T15:20:37Z",
+      "side": 1,
+      "message": "To me everything looks fine here.",
+      "revId": "1e0b3b35d4aa865938d18219912743b4f4870593",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "79fa47ec_fb919824",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-25T15:20:37Z",
+      "side": 1,
+      "message": "Apparently we are doing nothing with acc_f but I can see that in the following patch acc_f is used. If you want to make it perfect you could move this line into the correct patch, but I think it is not necessary.",
+      "revId": "1e0b3b35d4aa865938d18219912743b4f4870593",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
