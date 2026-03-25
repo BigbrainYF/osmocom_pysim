@@ -51,6 +51,24 @@
       "parentUuid": "96a9a801_96a414a3",
       "revId": "c9c5bd24701b3d880530775ee3a9c6b45ac57a94",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9412245_b3d4ba17",
+        "filename": "pySim/esim/saip/personalization.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 362,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-25T15:26:57Z",
+      "side": 1,
+      "message": "Ah ok. I probably get it. Before everything ends up in the eSIM profile it runs through vaidate_val anyway. And this ensures that the luhn is always present.",
+      "parentUuid": "5017d927_a08d38f5",
+      "revId": "c9c5bd24701b3d880530775ee3a9c6b45ac57a94",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
