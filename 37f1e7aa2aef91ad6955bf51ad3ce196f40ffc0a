@@ -16,6 +16,24 @@
       "message": "I have now looked at this again. I think the code is 100% correct now. I also re-tested the applet installation and it still works. I think we can merge this now.",
       "revId": "37f1e7aa2aef91ad6955bf51ad3ce196f40ffc0a",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d3e6a626_cb289e87",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-03-25T10:22:55Z",
+      "side": 1,
+      "message": "Thank you, Philipp!",
+      "parentUuid": "75c43378_2ed2e111",
+      "revId": "37f1e7aa2aef91ad6955bf51ad3ce196f40ffc0a",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
