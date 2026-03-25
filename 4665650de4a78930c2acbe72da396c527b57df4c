@@ -34,6 +34,24 @@
       "parentUuid": "16ae5a4d_6d5abd65",
       "revId": "4665650de4a78930c2acbe72da396c527b57df4c",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5d2429b_9debde9b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-25T13:16:10Z",
+      "side": 1,
+      "message": "I have now added a comment. I have also checked pyscard manual again. There is no explicit suggestion or preferred way how to do deal with the protocol selection. I think the way we do it now is perfectly valid. The API even provides a setProtocol method, which I am using now. With that we do not have to close and re-open the connection.",
+      "parentUuid": "0c3321e1_669d9223",
+      "revId": "4665650de4a78930c2acbe72da396c527b57df4c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
