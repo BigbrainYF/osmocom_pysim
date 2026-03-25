@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c0f8902e_a475f2b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-25T14:47:15Z",
+      "side": 1,
+      "message": "I think now everything is fine, the check properly detects an invalid combination:\n\ninstall_cap /home/user/work/simcard_applet_loading/apletts/HelloSTK_09122024.cap --install-parameters 000000 --install-parameters-non-volatile-memory-quota 255 --install-parameters-volatile-memory-quota 255 --install-parameters-stk 010001001505000000000000000000000000\nloading cap file: /home/user/work/simcard_applet_loading/apletts/HelloSTK_09122024.cap ...\nusage: pySim-shell.py FILE [--install-parameters | --install-parameters-*]\npySim-shell.py: error: arguments --install-parameters-* are not allowed with --install-parameters\n\nI think this patch is now ready to get merged.",
+      "revId": "03e6cc15e127d285fd17946d85ba1be5cc511d3c",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
