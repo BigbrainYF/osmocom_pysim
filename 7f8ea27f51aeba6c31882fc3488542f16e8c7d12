@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2f24036c_27e46aef",
+        "filename": "pySim/transport/pcsc.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-03-25T13:20:07Z",
+      "side": 1,
+      "message": "\u0027on\u0027 is not needed here?",
+      "range": {
+        "startLine": 88,
+        "startChar": 114,
+        "endLine": 88,
+        "endChar": 116
+      },
+      "revId": "7f8ea27f51aeba6c31882fc3488542f16e8c7d12",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
