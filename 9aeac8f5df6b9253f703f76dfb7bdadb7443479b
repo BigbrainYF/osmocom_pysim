@@ -70,6 +70,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d353d7d_0e6225af",
+        "filename": "pySim/global_platform/install_param.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-25T09:57:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b9231988_b76b76bc",
+      "revId": "9aeac8f5df6b9253f703f76dfb7bdadb7443479b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5e06b89d_f4093258",
@@ -105,6 +123,24 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fdb01422_854d156b",
+        "filename": "pySim/global_platform/install_param.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-25T09:57:49Z",
+      "side": 1,
+      "message": "I am not sure. This was only a suggestion. If you think this is too much verbosity, than this is fine with me.",
+      "parentUuid": "e1c76a65_c1199d38",
+      "revId": "9aeac8f5df6b9253f703f76dfb7bdadb7443479b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c798f8f3_49d13fda",
@@ -136,6 +172,24 @@
       "side": 1,
       "message": "Not sure what you mean where, but let me explain why I am changing this line.\n\nAn empty string is not `None`, so `gen_install_parameters()` appends a single empty parameter. This causes the unit test to fail, so this is why I am removing the arguments here (this way they all become `None`).",
       "parentUuid": "c798f8f3_49d13fda",
+      "revId": "9aeac8f5df6b9253f703f76dfb7bdadb7443479b",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e3dfa33_3bc54d60",
+        "filename": "tests/unittests/test_globalplatform.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-25T09:57:49Z",
+      "side": 1,
+      "message": "Thanks. I now understand. This worked before because of the bug in install_param.py, which is now fixed.",
+      "parentUuid": "1cf491e1_af6f8640",
       "revId": "9aeac8f5df6b9253f703f76dfb7bdadb7443479b",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
