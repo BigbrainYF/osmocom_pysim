@@ -33,6 +33,24 @@
       "message": "Now there is no check that makes sure that none of the opts.install_parameters_* is set. This means that when someone passes --install-parameters xyz in addition with for e.g.  --install-parameters-volaitile-memory-quota 1234, the --install-parameters-volaitile-memory-quota parameter gets silently ignored.",
       "revId": "6453405d82874183a24802cf33638e5aa0cd9bad",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "52866453_f7d3268e",
+        "filename": "pySim/global_platform/__init__.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 898,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-03-25T12:41:53Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "27682eb8_69b8aea1",
+      "revId": "6453405d82874183a24802cf33638e5aa0cd9bad",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
