@@ -34,6 +34,24 @@
       "parentUuid": "bbabf3f8_e6c9684d",
       "revId": "1a241132ec28ee918a021d6424a0816346a4f2a2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "222c58c7_c0eeb6d0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-03-25T19:07:22Z",
+      "side": 1,
+      "message": "\u003e TS 31.102 consistently and repeatedly calls it \"TS-Service Centre Address\"\n\n3 x times it\u0027s TS-Service Centre Address, and 1 x time it\u0027s TP-Service Centre Address. Also, in our code the respective field is named `tp_sc_addr` - this is why I got suspicious. TP is Transport Protocol, TS is... I have no idea. Anyways, not a merge blocker.",
+      "parentUuid": "ef7d6f9b_e43c6193",
+      "revId": "1a241132ec28ee918a021d6424a0816346a4f2a2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
