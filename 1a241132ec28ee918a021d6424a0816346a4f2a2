@@ -16,6 +16,24 @@
       "message": "s/TS/TP/?",
       "revId": "1a241132ec28ee918a021d6424a0816346a4f2a2",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef7d6f9b_e43c6193",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-03-25T18:04:44Z",
+      "side": 1,
+      "message": "TS 31.102 consistently and repeatedly calls it \"TS-Service Centre Address\"",
+      "parentUuid": "bbabf3f8_e6c9684d",
+      "revId": "1a241132ec28ee918a021d6424a0816346a4f2a2",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
