@@ -48,6 +48,30 @@
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5796edb8_7625f39b",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 5
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-25T12:02:24Z",
+      "side": 1,
+      "message": "(It might be better to reference to SGP.22 instead as this is the more commonly used spec and regarding the MNO-SD SGP.22 and SGP.02 tell the same. However I think SGP.02 explains it a bit better.)",
+      "parentUuid": "034a4b86_d5073b00",
+      "range": {
+        "startLine": 38,
+        "startChar": 96,
+        "endLine": 42,
+        "endChar": 51
+      },
+      "revId": "47ad8b1e7f2d60d03385b71de12bd345cd00a7a7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ecdc10e0_7a3146a0",
@@ -108,6 +132,30 @@
       "writtenOn": "2026-03-20T12:04:33Z",
       "side": 1,
       "message": "You\u0027re saying \"The SCP03 keyset we use is tied to KVN 50\" above, so this one should also be `--key-ver 50`?",
+      "range": {
+        "startLine": 138,
+        "startChar": 275,
+        "endLine": 138,
+        "endChar": 287
+      },
+      "revId": "47ad8b1e7f2d60d03385b71de12bd345cd00a7a7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "988cadab_acc5df78",
+        "filename": "docs/put_key-tutorial.rst",
+        "patchSetId": 5
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-25T12:02:24Z",
+      "side": 1,
+      "message": "I changed the example later where I used a different KVN. I have now made it consistent with the text above.",
+      "parentUuid": "d048e1ac_52da42ee",
       "range": {
         "startLine": 138,
         "startChar": 275,
