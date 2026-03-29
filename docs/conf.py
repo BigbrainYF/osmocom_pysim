@@ -64,3 +64,23 @@ html_theme = 'alabaster'
 html_static_path = ['_static']
 
 autoclass_content = 'both'
+
+# sphinxarg.ext generates generic sub-headings ("Named arguments",
+# "Positional arguments", "Sub-commands", "General options", ...) for every
+# argparse command/tool.  These repeat across many files and trigger tons
+# of autosectionlabel duplicate-label warnings.
+#
+# `autosectionlabel_maxdepth = 3` eliminates most of them (depth-4+ sub-headings
+# inside each command block), but cross-file collisions at depth 3 ("serial
+# reader", "decode_hex", etc.) still slip through.  Suppress the residual
+# warnings per-file; cross-references into these sections are not a supported
+# use-case.
+autosectionlabel_maxdepth = 3
+suppress_warnings = [
+    'autosectionlabel.saip-tool',
+    'autosectionlabel.shell',
+    'autosectionlabel.smpp2sim',
+    'autosectionlabel.smpp-ota-tool',
+    'autosectionlabel.suci-keytool',
+    'autosectionlabel.trace',
+]
