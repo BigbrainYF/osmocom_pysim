@@ -13,6 +13,7 @@
 import os
 import sys
 sys.path.insert(0, os.path.abspath('..'))
+sys.path.insert(0, os.path.abspath('.'))   # for local extensions (pysim_fs_sphinx, …)
 
 
 # -- Project information -----------------------------------------------------
@@ -39,7 +40,8 @@ extensions = [
         "sphinx.ext.autodoc",
         "sphinxarg.ext",
         "sphinx.ext.autosectionlabel",
-        "sphinx.ext.napoleon"
+        "sphinx.ext.napoleon",
+        "pysim_fs_sphinx",
 ]
 
 # Add any paths that contain templates here, relative to this directory.
@@ -81,8 +83,13 @@ autodoc_mock_imports = ['klein', 'twisted']
 # reader", "decode_hex", etc.) still slip through.  Suppress the residual
 # warnings per-file; cross-references into these sections are not a supported
 # use-case.
+#
+# filesystem.rst is auto-generated and intentionally repeats DF names across
+# different application sections (e.g. DF.PHONEBOOK in both ADF.USIM and
+# DF.GSM); suppress its duplicate-label warnings for the same reason.
 autosectionlabel_maxdepth = 3
 suppress_warnings = [
+    'autosectionlabel.filesystem',
     'autosectionlabel.saip-tool',
     'autosectionlabel.shell',
     'autosectionlabel.smpp2sim',
