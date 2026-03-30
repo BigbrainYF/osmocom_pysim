@@ -65,6 +65,12 @@ html_static_path = ['_static']
 
 autoclass_content = 'both'
 
+# es2p and http_json_api/es9p use optional server-side deps (klein, twisted.web)
+# that may be absent or Python-version-incompatible (twisted 23.x uses the
+# `cgi` stdlib module removed in Python 3.13).  Mock them so autodoc can still
+# import and document those modules.
+autodoc_mock_imports = ['klein', 'twisted']
+
 # sphinxarg.ext generates generic sub-headings ("Named arguments",
 # "Positional arguments", "Sub-commands", "General options", ...) for every
 # argparse command/tool.  These repeat across many files and trigger tons
