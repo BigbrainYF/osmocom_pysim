@@ -22,6 +22,30 @@
       },
       "revId": "dd2fb82cda032b3df23006b17f62053b3e500997",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "11abab2c_82ee45f6",
+        "filename": "pySim-shell.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-03-31T11:18:23Z",
+      "side": 1,
+      "message": "In this case I am using the _onchange_verbose() method to switch the verbose mode. The reason why I am doing this is that I want to ensure that we go through the same code path that we also use when we do \"set verbose true\" on the console.\n\nOne could pass the verbose argument, but since we call _onchange_verbose immediately after, it would not have any effect.",
+      "parentUuid": "8b04ba8a_d5f00ed6",
+      "range": {
+        "startLine": 110,
+        "startChar": 20,
+        "endLine": 110,
+        "endChar": 25
+      },
+      "revId": "dd2fb82cda032b3df23006b17f62053b3e500997",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
