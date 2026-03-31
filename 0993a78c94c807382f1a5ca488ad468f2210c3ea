@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9d55b450_26a1e057",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-03-31T12:17:32Z",
+      "side": 1,
+      "message": "There\u0027s quite a lot of them, see https://jenkins.osmocom.org/jenkins/view/master/job/master-pysim/2075/JOB_TYPE\u003ddocs,a1\u003ddefault,a3\u003ddefault,a4\u003ddefault,label\u003dosmocom-master/consoleText (grep for `WARNING: duplicate label`). I don\u0027t think we really want them in the commit message?",
+      "parentUuid": "83ddc73f_177ae83d",
+      "revId": "0993a78c94c807382f1a5ca488ad468f2210c3ea",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "58ec306b_f95fad3e",
         "filename": "docs/conf.py",
         "patchSetId": 2
@@ -31,6 +49,24 @@
       "writtenOn": "2026-03-31T10:06:58Z",
       "side": 1,
       "message": "Instead of this verbose (llm generated?) comment block I suggest:\n\n```\n# Workaround for duplicate label warnings:\n# https://github.com/sphinx-doc/sphinx-argparse/issues/14\n```",
+      "revId": "0993a78c94c807382f1a5ca488ad468f2210c3ea",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1bd4d127_7284717a",
+        "filename": "docs/conf.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-03-31T12:17:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "58ec306b_f95fad3e",
       "revId": "0993a78c94c807382f1a5ca488ad468f2210c3ea",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
