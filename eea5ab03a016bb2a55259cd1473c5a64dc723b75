@@ -16,6 +16,24 @@
       "message": "if we manually need to maintain this list here (which is error-prone) I think we should find a way how to make developers aware of that.  For example, some kind of step during build verification which detects if python modules define EF/DF children but are not listed here.",
       "revId": "eea5ab03a016bb2a55259cd1473c5a64dc723b75",
       "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6533af5c_8d3730ed",
+        "filename": "docs/pysim_fs_sphinx.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1000010
+      },
+      "writtenOn": "2026-03-31T21:55:00Z",
+      "side": 1,
+      "message": "Good idea. I have added a unit test that catches missing entries.\nTested manually by removing items from `SECTIONS[]` - seems to work.",
+      "parentUuid": "3d7c2b3e_3251a68a",
+      "revId": "eea5ab03a016bb2a55259cd1473c5a64dc723b75",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
     }
   ]
 }
