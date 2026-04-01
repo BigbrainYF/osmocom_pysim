@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "19ae5ac9_1130de3e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-04-01T09:26:10Z",
+      "side": 1,
+      "message": "I\u0027ve looked at the generated output and it looks good.  However, I think the examples don\u0027t indicate if they are for a single record or for the entire file.  It might make sense to somehow indicate that.\nEither by mentioning the structure of the given file (linar-fixed/transparent) (and?) or by idicating if an example is for the full file or for a single record.\n\n*I* of course can tell from looking at the data and knowing the files... but the tool exists for people who don\u0027t have that deep background knowledge.",
+      "revId": "445ca57e829670114feb4b9a85848388f41ab3d7",
+      "serverId": "035e6965-6537-41bd-912c-053f3cf69326"
+    }
+  ]
+}
